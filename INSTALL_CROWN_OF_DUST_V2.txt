@@ -1,0 +1,14 @@
+Crown of Dust v2 — تاج الغبار (0 A.D. Release 28 Arabic Mobile Edition)
+جاهز للتثبيت مباشرة كملف APK واحد (لا يحتاج تجميع!).
+
+الملف الجاهز:
+- الاسم: crown-of-dust-v2-arm64.apk
+- الحجم: 1,948,259,665 bytes (~1.95 GB)
+- SHA-256: 0a998b3b976fadee9a7f9a2c57e3a6b0a1cacb77d3242f31bdb51bcb8d46b4be
+- الرابط: https://drive.google.com/file/d/1SiWBHDJinGI_VmUNKLG0f239YDcVCa31/view
+
+ملاحظات التثبيت:
+- احذف أي نسخة سابقة من 0 A.D. أو Crown of Dust أولاً (مفتاح توقيع v2 جديد).
+- وفّر على الأقل 6 GB مساحة فارغة على الهاتف (POCO X7 Pro / ARM64 / Android 10+).
+- عند أول تشغيل انتظر تهيئة البيانات ثم اضغط "ابدأ اللعب".
+- الحضارة العربية الجديدة: العرب (الأنباط) — مع الشعار النبطي وأعجوبة خزنة البتراء.

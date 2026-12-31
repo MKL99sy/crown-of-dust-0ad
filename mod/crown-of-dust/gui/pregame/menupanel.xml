@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object>
+
+	<object name="pgToolTip" style="TranslucentPanel" type="text" hidden="true" size="100%-340 24 100%-12 220" ghost="true"/>
+
+	<object name="mainMenu" type="image" style="MainMenuPanel" size="28 -2 348 100%+2" z="50">
+		<object name="mainMenuButtons" size="12 108 100%-12 430" z="60">
+			<repeat count="10">
+				<object name="mainMenuButton[n]" type="button" style="StoneButtonFancy" tooltip_style="pgToolTip"/>
+			</repeat>
+		</object>
+
+		<object name="MainMenuPanelRightBorderTop" type="image" sprite="MainMenuPanelRightBorder" ghost="true" size="100%-2 0 100% 100%"/>
+		<object name="MainMenuPanelRightBorderBottom" type="image" sprite="MainMenuPanelRightBorder" ghost="true" size="100%-2 0 100% 100%"/>
+
+		<include file="gui/pregame/ProjectInformation.xml"/>
+	</object>
+
+	<object name="submenu" type="image" style="SubmenuPanel" size="28 0 348 0%" hidden="true">
+		<object name="submenuButtons" type="image" size="8 6 100%-8 100%-6" tooltip_style="pgToolTip">
+			<repeat count="30">
+				<object type="button" style="StoneButtonFancy" tooltip_style="pgToolTip"/>
+			</repeat>
+		</object>
+	</object>
+
+	<object name="closeMenuButton" type="button" hotkey="cancel"/>
+
+</object>

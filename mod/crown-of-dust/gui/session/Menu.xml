@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object name="menuButtonPanel"
+	style="StonePanelThinBorder"
+	type="image"
+	z="70"
+	size="100%-224 48 100% 48"
+>
+	<repeat count="15">
+		<object
+			type="button"
+			size="6 6 100%-6 46"
+			style="StoneButtonFancy"
+			tooltip_style="sessionToolTip"
+			hidden="true"
+		/>
+	</repeat>
+</object>

@@ -1,0 +1,21 @@
+{
+	"type": "global",
+	"affects": [
+		"Trader"
+	],
+	"affectedPlayers": [
+		"MutualAlly"
+	],
+	"modifications": [
+		{
+			"value": "Trader/GainMultiplier",
+			"multiply": 1.15
+		},
+		{
+			"value": "UnitMotion/WalkSpeed",
+			"multiply": 1.1
+		}
+	],
+	"auraName": "Incense Road Allies",
+	"auraDescription": "Traders +15% trade profit and +10% movement speed."
+}

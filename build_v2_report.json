@@ -1,0 +1,18 @@
+{
+  "apk": "/home/antigravity/crown-of-dust/crown-of-dust-v2-arm64.apk",
+  "size_bytes": 1948259665,
+  "sha256": "0a998b3b976fadee9a7f9a2c57e3a6b0a1cacb77d3242f31bdb51bcb8d46b4be",
+  "po_counts": {
+    "files": 18,
+    "total": 7022,
+    "translated": 7022,
+    "fuzzy": 0,
+    "shaped_msgstrs": 7071
+  },
+  "public_zip_stats": {
+    "replaced": 30,
+    "added": 106,
+    "dropped_xmb": 21,
+    "po_files": 16
+  }
+}

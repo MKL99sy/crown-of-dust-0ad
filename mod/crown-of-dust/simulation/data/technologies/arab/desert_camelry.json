@@ -1,0 +1,35 @@
+{
+	"genericName": "Desert Camelry",
+	"cost": {
+		"food": 300,
+		"metal": 250
+	},
+	"requirements": {
+		"all": [
+			{
+				"tech": "phase_city"
+			},
+			{
+				"civ": "arab"
+			}
+		]
+	},
+	"requirementsTooltip": "Unlocked in City Phase.",
+	"icon": "cavalry_speed.png",
+	"researchTime": 45,
+	"tooltip": "Cavalry and Camel units +15% health and +10% speed.",
+	"modifications": [
+		{
+			"value": "Health/Max",
+			"multiply": 1.15
+		},
+		{
+			"value": "UnitMotion/WalkSpeed",
+			"multiply": 1.1
+		}
+	],
+	"affects": [
+		"Cavalry"
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

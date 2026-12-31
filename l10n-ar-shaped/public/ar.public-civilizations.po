@@ -1,0 +1,1414 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-11-12 01:27+0000\n"
+"PO-Revision-Date: 2025-11-12 01:27+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/data/civs/athen.json
+msgid "Silver Owls"
+msgstr "ﻲﻀﻔﻟﺍ ﻡﻮﺒﻟﺍ"
+
+#: simulation/data/civs/athen.json
+msgid ""
+"The mines at Laureion in Attica provided Athens with a wealth of silver from which to "
+"mint her famous and highly prized coin, The Athenian Owl."
+msgstr ".ﺎﻨﻴﺛﺃ ﺔﻣﻮﺑ ،ﺔﺑﻮﻏﺮﻤﻟﺍ ﺓﺮﻴﻬﺸﻟﺍ ﺎﻬﺘﻠﻤﻋ ﺎﻬﻨﻣ ﺖﻜّﺳ ﺔﻀﻔﻟﺍ ﻦﻣ ﺓﻭﺮﺛ ﺎﻨﻴﺛﻷ ﺎﻜﻴﺗﺃ ﻲﻓ ﻥﻮﻳﺭﻭﻻ ﻢﺟﺎﻨﻣ ﺕﺮﻓّﻭ"
+
+#: simulation/data/civs/athen.json
+msgid "Workers +10% metal gather rate per phase advance."
+msgstr ".ﺔﻠﺣﺮﻤﻟﺍ ﻲﻓ ﻡﺪّﻘﺗ ﻞﻛ ﻊﻣ ﻥﺪﻌﻤﻟﺍ ﻊﻤﺟ ﻝﺪّﻌﻤﻟ +10% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/civs/athen.json
+msgid "Epilektoi Infantry"
+msgstr "ﻱﻮﺘﻜﻴﻠﻴﺑﻹﺍ ﺓﺎﺸﻣ"
+
+#: simulation/data/civs/athen.json
+msgid "The best of the hoplites were chosen to form a group of elite professional soldiers."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻦﻴﻓﺮﺘﺤﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻦﻣ ﺔﻋﺎﻤﺟ ﻞﻴﻜﺸﺘﻟ ﺖﻴﻠﺑﻮﻬﻟﺍ ﻞﻀﻓﺃ ﺮﻴﺘﺧﺍ"
+
+#: simulation/data/civs/athen.json
+msgid "Elite Hoplites can promote to Champion Spearmen."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻦﻴﺣﺎﻣّﺭ ﻰﻟﺇ ﺔﺒﺨﻨﻟﺍ ﺖﻴﻠﺑﻮﻫ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ"
+
+#: simulation/data/civs/athen.json
+msgid "Alcibiades"
+msgstr "ﺱﺩﺎﻴﺒﻴﻜﻟﺃ"
+
+#: simulation/data/civs/athen.json
+msgid "Aristides"
+msgstr "ﺱﺪﻴﺘﺴﻳﺭﺃ"
+
+#: simulation/data/civs/athen.json
+msgid "Callias"
+msgstr "ﺱﺎﻴﻟﺎﻛ"
+
+#: simulation/data/civs/athen.json
+msgid "Chabrias"
+msgstr "ﺱﺎﻳﺮﺑﺎﺧ"
+
+#: simulation/data/civs/athen.json
+msgid "Cimon"
+msgstr "ﻥﻮﻤﻴﻛ"
+
+#: simulation/data/civs/athen.json
+msgid "Cleisthenes"
+msgstr "ﺲﻨﻴﺜﺴﻴﻠﻛ"
+
+#: simulation/data/civs/athen.json
+msgid "Cleon"
+msgstr "ﻥﻮﻴﻠﻛ"
+
+#: simulation/data/civs/athen.json
+msgid "Cleophon"
+msgstr "ﻥﻮﻓﻮﻴﻠﻛ"
+
+#: simulation/data/civs/athen.json
+msgid "Conon"
+msgstr "ﻥﻮﻧﻮﻛ"
+
+#: simulation/data/civs/athen.json
+msgid "Demosthenes"
+msgstr "ﺲﻨﻴﺘﺳﻮﻤﻳﺩ"
+
+#: simulation/data/civs/athen.json
+msgid "Ephialtes"
+msgstr "ﺲﺘﻟﺎﻴﻓﺇ"
+
+#: simulation/data/civs/athen.json
+msgid "Hippias"
+msgstr "ﺱﺎﻴﺒﻴﻫ"
+
+#: simulation/data/civs/athen.json
+msgid "Miltiades"
+msgstr "ﺱﺩﺎﻴﺘﻠﻴﻣ"
+
+#: simulation/data/civs/athen.json
+msgid "Nicias"
+msgstr "ﺱﺎﻴﻜﻴﻧ"
+
+#: simulation/data/civs/athen.json
+msgid "Phocion"
+msgstr "ﻥﻮﻴﻛﻮﻓ"
+
+#: simulation/data/civs/athen.json
+msgid "Pisistratus"
+msgstr "ﺱﻮﺗﺍﺮﺘﺴﻴﺴﻴﺑ"
+
+#: simulation/data/civs/athen.json
+msgid "Thrasybulus"
+msgstr "ﺱﻮﻟﻮﺒﻴﺳﺍﺮﺛ"
+
+#: simulation/data/civs/athen.json
+msgid "Thucydides"
+msgstr "ﺱﺪﻳﺪﻴﻗﻮﺛ"
+
+#: simulation/data/civs/athen.json
+msgid "Xenophon"
+msgstr "ﻥﻮﻓﻮﻨﻳﺯ"
+
+#: simulation/data/civs/brit.json
+msgid "Adminius"
+msgstr "ﺱﻮﻴﻨﻴﻣﺩﺃ"
+
+#: simulation/data/civs/brit.json
+msgid "Cassivellaunus"
+msgstr "ﺱﻮﻧﻭﻼﻴﻔﻴﺳﺎﻛ"
+
+#: simulation/data/civs/brit.json
+msgid "Cogidubnus"
+msgstr "ﺱﻮﻨﺑﻭﺪﻴﻏﻮﻛ"
+
+#: simulation/data/civs/brit.json
+msgid "Commius"
+msgstr "ﺱﻮﻴﻣﻮﻛ"
+
+#: simulation/data/civs/brit.json
+msgid "Comux"
+msgstr "ﺲﻛﻮﻣﻮﻛ"
+
+#: simulation/data/civs/brit.json
+msgid "Dubnovellaunus"
+msgstr "ﺱﻮﻧﻭﻼﻴﻓﻮﻨﺑﻭﺩ"
+
+#: simulation/data/civs/brit.json
+msgid "Imanuentius"
+msgstr "ﺱﻮﻴﺘﻨﻳﻮﻧﺎﻤﻳﺇ"
+
+#: simulation/data/civs/brit.json
+msgid "Mandubracius"
+msgstr "ﺱﻮﻴﻛﺍﺮﺑﻭﺪﻧﺎﻣ"
+
+#: simulation/data/civs/brit.json
+msgid "Prasutagus"
+msgstr "ﺱﻮﻏﺎﺗﻮﺳﺍﺮﺑ"
+
+#: simulation/data/civs/brit.json
+msgid "Venutius"
+msgstr "ﺱﻮﻴﺗﻮﻨﻴﻓ"
+
+#: simulation/data/civs/brit.json
+msgid "Vosenius"
+msgstr "ﺱﻮﻴﻨﻴﺳﻮﻓ"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gaul.json
+msgid "Deas Celtica"
+msgstr "ﺕﺎﻴﺘﻠﻜﻟﺍ ﺕﺎﺑّﺮﻟﺍ"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gaul.json
+msgid "Celtic religion and druidry inspired their warlike mindset."
+msgstr ".ﺔﺑﺭﺎﺤﻤﻟﺍ ﻢﻬﺘﻴﻠﻘﻋ ﺔﻳﺪﻳﻭﺭﺪﻟﺍﻭ ﺔﻴﺘﻠﻜﻟﺍ ﺔﻧﺎﻳﺪﻟﺍ ﺖﻤﻬﻟﺃ"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gaul.json
+msgid "Druids increase attack rates of soldiers near them by 5%."
+msgstr ".5% ﺔﺒﺴﻨﺑ ﻢﻬﻨﻣ ﻦﻴﺒﻳﺮﻘﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻡﻮﺠﻫ ﻝﺪّﻌﻣ ﺪﻳﻭﺭﺪﻟﺍ ﺪﻳﺰﻳ"
+
+#: simulation/data/civs/cart.json
+msgid "Trademasters"
+msgstr "ﺓﺭﺎﺠﺘﻟﺍ ﺩﺎﻴﺳﺃ"
+
+#: simulation/data/civs/cart.json
+msgid ""
+"The Carthaginians were broadly known for their extensive trade over the Mediterranean "
+"Sea."
+msgstr ".ﻂﺳﻮﺘﻤﻟﺍ ﺮﺤﺒﻟﺍ ﺮﺒﻋ ﺔﻌﺳﺍﻮﻟﺍ ﻢﻬﺗﺭﺎﺠﺘﺑ ﻊﺳﺍﻭ ﻕﺎﻄﻧ ﻰﻠﻋ ﻥﻮﻴﺟﺎﻃﺮﻘﻟﺍ ﺮﻬﺘﺷﺍ"
+
+#: simulation/data/civs/cart.json
+msgid "Trade ships are available in the Village Phase."
+msgstr ".ﺔﻳﺮﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﺔﺣﺎﺘﻣ ﺓﺭﺎﺠﺘﻟﺍ ﻦﻔﺳ"
+
+#: simulation/data/civs/cart.json
+msgid "Mining Economy"
+msgstr "ﻦﻳﺪﻌﺘﻟﺍ ﺩﺎﺼﺘﻗﺍ"
+
+#: simulation/data/civs/cart.json
+msgid ""
+"The Carthaginian economy was centered around mining, with stone comprising much of "
+"Carthage's structures."
+msgstr ".ﺎﻬﻴﻧﺎﺒﻣ ﻦﻣ ﺍﺮًﻴﺒﻛ ﺎﺒًﻧﺎﺟ ﺮﺠﺤﻟﺍ ﻞﻜّﺷ ﺫﺇ ،ﻦﻳﺪﻌﺘﻟﺍ ﻝﻮﺣ ﺝﺎﻃﺮﻗ ﺩﺎﺼﺘﻗﺍ ﺭﻮﺤﻤﺗ"
+
+#: simulation/data/civs/cart.json
+msgid "Stone mining technologies are free and instant."
+msgstr ".ﺔﻳﺭﻮﻓﻭ ﺔﻴﻧﺎﺠﻣ ﺮﺠﺤﻟﺍ ﻦﻳﺪﻌﺗ ﺕﺎﻴﻨﻘﺗ"
+
+#: simulation/data/civs/cart.json
+msgid "Numidian Cavalry"
+msgstr "ﺎﻳﺪﻴﻣﻮﻧ ﻥﺎﺳﺮﻓ"
+
+#: simulation/data/civs/cart.json
+msgid ""
+"The Numidian cavalry's horses, ancestors of the Berber horse, were small compared with "
+"other horses of the era, and were well adapted for faster movement over long distances."
+msgstr ".ﺔﻠﻳﻮﻃ ﺕﺎﻓﺎﺴﻣ ﺮﺒﻋ ﻉﺮﺳﺃ ﺔﻛﺮﺤﻟ ﺍﺪًﻴﺟ ﺓﺄﻴّﻬﻣﻭ ،ﻯﺮﺧﻷﺍ ﺎﻫﺮﺼﻋ ﻝﻮﻴﺨﺑ ﺔﻧﺭﺎﻘﻣ ﺓﺮﻴﻐﺻ ،ﻱﺮﺑﺮﺒﻟﺍ ﻥﺎﺼﺤﻟﺍ ﻑﻼﺳﺃ ،ﺎﻳﺪﻴﻣﻮﻧ ﻥﺎﺳﺮﻓ ﻝﻮﻴﺧ ﺖﻧﺎﻛ"
+
+#: simulation/data/civs/cart.json
+msgid "Cavalry Javelineers +10% walk speed."
+msgstr ".ﻲﺸﻤﻟﺍ ﺔﻋﺮﺴﻟ +10% :ﻥﺎﺳﺮﻔﻟﺍ ﻦﻣ ﻖﻳﺭﺍﺰﻤﻟﺍ ﺓﺎﻣﺭ"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal Barca"
+msgstr "ﺎﻗﺮﺑ ﻞﻌﺑﺭﺪﺻ"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal Gisco"
+msgstr "ﻮﻜﺴﻴﺟ ﻞﻌﺑﺭﺪﺻ"
+
+#: simulation/data/civs/cart.json
+msgid "Hanno the Elder"
+msgstr "ﺮﺒﻛﻷﺍ ﻥﻮﻨّﺣ"
+
+#: simulation/data/civs/cart.json
+msgid "Mago Barca"
+msgstr "ﺎﻗﺮﺑ ﻥﻮﻏﺎﻣ"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal the Fair"
+msgstr "ﻢﻴﺳﻮﻟﺍ ﻞﻌﺑﺭﺪﺻ"
+
+#: simulation/data/civs/cart.json
+msgid "Hanno the Great"
+msgstr "ﻢﻴﻈﻌﻟﺍ ﻥﻮﻨّﺣ"
+
+#: simulation/data/civs/cart.json
+msgid "Himilco"
+msgstr "ﻮﻜﻠﻴﻤﻴﻫ"
+
+#: simulation/data/civs/cart.json
+msgid "Hampsicora"
+msgstr "ﺍﺭﻮﻜﻴﺴﺒﻣﺎﻫ"
+
+#: simulation/data/civs/cart.json
+msgid "Hannibal Gisco"
+msgstr "ﻮﻜﺴﻴﺟ ﻞﻌﺒﻨﺣ"
+
+#: simulation/data/civs/cart.json
+msgid "Dido"
+msgstr "(ﻭﺪﻳﺩ) ﺔﺴﻴﻠﻋ"
+
+#: simulation/data/civs/cart.json
+msgid "Xanthippus"
+msgstr "ﺱﻮﺒﻴﺜﻧﺎﺴﻛ"
+
+#: simulation/data/civs/cart.json
+msgid "Himilco Phameas"
+msgstr "ﺱﺎﻴﻣﺎﻓ ﻮﻜﻠﻴﻤﻴﻫ"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal the Boetharch"
+msgstr "ﺥﺭﺎﺛﻮﺒﻟﺍ ﻞﻌﺑﺭﺪﺻ"
+
+#: simulation/data/civs/gaul.json
+msgid "Cativolcus"
+msgstr "ﺱﻮﻜﻟﻮﻔﻴﺗﺎﻛ"
+
+#: simulation/data/civs/gaul.json
+msgid "Cingetorix"
+msgstr "ﺲﻜﻳﺭﻮﺘﻴﻐﻨﻴﻛ"
+
+#: simulation/data/civs/gaul.json
+msgid "Ambiorix"
+msgstr "ﺲﻜﻳﺭﻮﻴﺒﻣﺃ"
+
+#: simulation/data/civs/gaul.json
+msgid "Liscus"
+msgstr "ﺱﻮﻜﺴﻴﻟ"
+
+#: simulation/data/civs/gaul.json
+msgid "Orgetorix"
+msgstr "ﺲﻜﻳﺭﻮﺘﻴﻏﺭﻭﺃ"
+
+#: simulation/data/civs/gaul.json
+msgid "Valetiacus"
+msgstr "ﺱﻮﻛﺎﻴﺘﻴﻟﺎﻓ"
+
+#: simulation/data/civs/gaul.json
+msgid "Viridovix"
+msgstr "ﺲﻜﻴﻓﻭﺪﻳﺮﻴﻓ"
+
+#: simulation/data/civs/gaul.json simulation/data/civs/germ.json
+msgid "Divico"
+msgstr "ﻮﻜﻴﻔﻳﺩ"
+
+#: simulation/data/civs/germ.json
+msgid "Seeresses"
+msgstr "ﺕﺎﻓﺍﺮّﻌﻟﺍ"
+
+#: simulation/data/civs/germ.json
+msgid ""
+"Seeresses accompanied the Germanic armies and envisioned prophecies of victory from "
+"sacrifices."
+msgstr ".ﻦﻴﺑﺍﺮﻘﻟﺍ ﻦﻣ ﺮﺼﻨﻟﺍ ﺕﺍﺀﻮﺒﻧ ﻦﻓﺮﺸﺘﺳﺍﻭ ﺔﻴﻧﺎﻣﺮﺠﻟﺍ ﺵﻮﻴﺠﻟﺍ ﺕﺎﻓﺍﺮّﻌﻟﺍ ﺖﻘﻓﺍﺭ"
+
+#: simulation/data/civs/germ.json
+msgid "A unique Champion Healer unit is available in City Phase."
+msgstr ".ﺔﻨﻳﺪﻤﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﺔﺣﺎﺘﻣ ﺓﺪﻳﺮﻓ ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺞﻟﺎﻌﻣ ﺓﺪﺣﻭ"
+
+#: simulation/data/civs/germ.json
+msgid "Claodicus"
+msgstr "ﺱﻮﻜﻳﺩﻭﻼﻛ"
+
+#: simulation/data/civs/germ.json
+msgid "Caesorix"
+msgstr "ﺲﻜﻳﺭﻮﺴﻳﺎﻛ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Ying"
+msgstr "ﻎﻨﻴﻳ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Gong"
+msgstr "ﻎﻧﻮﻏ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Heng"
+msgstr "ﻎﻨﻫ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Qi"
+msgstr "ﻲﺸﺗ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Che"
+msgstr "ﻪﺸﺗ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Fuling"
+msgstr "ﻎﻨﻴﻟﻮﻓ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu He"
+msgstr "ﻪﺧ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bingyi"
+msgstr "ﻲﻴﻐﻨﻴﺑ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Shi"
+msgstr "ﻲﺷ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Ao"
+msgstr "ﻭﺁ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xin"
+msgstr "ﻦﻴﺷ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Kan"
+msgstr "ﻥﺎﻛ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xuan"
+msgstr "ﻥﺍﻮﺷ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xiu"
+msgstr "ﻮﻴﺷ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhuang"
+msgstr "ﻎﻧﺍﻮﺸﺗ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Da"
+msgstr "ﺍﺩ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhao"
+msgstr "ﻭﺎﺸﺗ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Long"
+msgstr "ﻎﻧﻮﻟ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Hu"
+msgstr "ﻮﻫ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Yi"
+msgstr "ﻲﻳ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bao"
+msgstr "ﻭﺎﺑ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bing"
+msgstr "ﻎﻨﻴﺑ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zuan"
+msgstr "ﻥﺍﻮﺴﺗ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhi"
+msgstr "ﻲﺸﺗ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bian"
+msgstr "ﻥﺎﻴﺑ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xie"
+msgstr "ﻪﻴﺷ ﻮﻴﻟ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Hong"
+msgstr "ﻎﻧﻮﻫ ﻮﻴﻟ"
+
+#: simulation/data/civs/iber.json
+msgid "Starting Walls"
+msgstr "ﺔﻳﺍﺪﺒﻟﺍ ﺭﺍﻮﺳﺃ"
+
+#: simulation/data/civs/iber.json
+msgid ""
+"With exception to alluvial plains and river valleys, stone is abundant in the Iberian "
+"Peninsula and was greatly used in construction of structures of all types."
+msgstr ".ﺎﻬﻋﺍﻮﻧﺃ ﻑﻼﺘﺧﺍ ﻰﻠﻋ ﺕﺂﺸﻨﻤﻟﺍ ﺀﺎﻨﺑ ﻲﻓ ﻊﺳﺍﻭ ﻕﺎﻄﻧ ﻰﻠﻋ ﻡﺪﺨﺘُﺳﺍﻭ ،ﺔﻳﺮﻴﺒﻳﻷﺍ ﺓﺮﻳﺰﺠﻟﺍ ﻪﺒﺷ ﻲﻓ ﺓﺮﺜﻜﺑ ﺮﺠﺤﻟﺍ ﺮﻓﺍﻮﺘﻳ ،ﺭﺎﻬﻧﻷﺍ ﻥﺎﻳﺩﻭﻭ ﺔﻴﺑﻮﺳﺮﻟﺍ ﻝﻮﻬﺴﻟﺍ ﺀﺎﻨﺜﺘﺳﺎﺑ"
+
+#: simulation/data/civs/iber.json
+msgid "Iberians start with City Walls around their base on most maps."
+msgstr ".ﻂﺋﺍﺮﺨﻟﺍ ﻢﻈﻌﻣ ﻲﻓ ﻢﻬﺗﺪﻋﺎﻗ ﻝﻮﺣ ﺔﻨﻳﺪﻣ ﺭﺍﻮﺳﺄﺑ ﻥﻮﻳﺮﻴﺒﻳﻷﺍ ﺃﺪﺒﻳ"
+
+#: simulation/data/civs/iber.json
+msgid "Massive Towers"
+msgstr "ﺔﻤﺨﺿ ﺝﺍﺮﺑﺃ"
+
+#: simulation/data/civs/iber.json
+msgid ""
+"Stone Towers −50% wood cost, +150% stone cost, +33% build time, +60% health, +3 "
+"garrison capacity, and +1 default arrow count."
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻡﺎﻬﺴﻟﺍ ﺩﺪﻌﻟ +1ﻭ ،ﺔﻴﻣﺎﺤﻟﺍ ﺔﻌﺴﻟ +3ﻭ ،ﺔﺤﺼﻠﻟ +60%ﻭ ،ﺀﺎﻨﺒﻟﺍ ﺖﻗﻮﻟ +33%ﻭ ،ﺮﺠﺤﻟﺍ ﺔﻔﻠﻜﺘﻟ +150%ﻭ ،ﺐﺸﺨﻟﺍ ﺔﻔﻠﻜﺘﻟ −50% :ﺔﻳﺮﺠﺤﻟﺍ ﺝﺍﺮﺑﻷﺍ"
+
+#: simulation/data/civs/iber.json
+msgid "Audax"
+msgstr "ﺲﻛﺍﺩﻭﺃ"
+
+#: simulation/data/civs/iber.json
+msgid "Calcus"
+msgstr "ﺱﻮﻜﻟﺎﻛ"
+
+#: simulation/data/civs/iber.json
+msgid "Ditalcus"
+msgstr "ﺱﻮﻜﻟﺎﺘﻳﺩ"
+
+#: simulation/data/civs/iber.json
+msgid "Litennon"
+msgstr "ﻥﻮﻨّﺘﻴﻟ"
+
+#: simulation/data/civs/iber.json
+msgid "Minurus"
+msgstr "ﺱﻭﺭﻮﻨﻴﻣ"
+
+#: simulation/data/civs/iber.json
+msgid "Olyndicus"
+msgstr "ﺱﻮﻜﻳﺪﻨﻴﻟﻭﺃ"
+
+#: simulation/data/civs/iber.json
+msgid "Orison"
+msgstr "ﻥﻮﺴﻳﺭﻭﺃ"
+
+#: simulation/data/civs/iber.json
+msgid "Tanginus"
+msgstr "ﺱﻮﻨﻴﻐﻧﺎﺗ"
+
+#: simulation/data/civs/iber.json
+msgid "Tautalus"
+msgstr "ﺱﻮﻟﺎﺗﻭﺎﺗ"
+
+#: simulation/data/civs/kush.json
+msgid "Kashta"
+msgstr "ﺎﺘﺷﺎﻛ"
+
+#: simulation/data/civs/kush.json
+msgid "Alara"
+msgstr "ﺍﺭﻻﺃ"
+
+#: simulation/data/civs/kush.json
+msgid "Pebatjma"
+msgstr "ﺎﻤﺠﺗﺎﺒﻴﺑ"
+
+#: simulation/data/civs/kush.json
+msgid "Shabaka"
+msgstr "ﺎﻛﺎﺒﺷ"
+
+#: simulation/data/civs/kush.json
+msgid "Shebitku"
+msgstr "ﻮﻜﺘﻴﺒﻴﺷ"
+
+#: simulation/data/civs/kush.json
+msgid "Qalhata"
+msgstr "ﺎﺗﺎﻬﻟﺎﻗ"
+
+#: simulation/data/civs/kush.json
+msgid "Takahatenamun"
+msgstr "ﻥﻮﻣﺎﻨﻴﺗﺎﻫﺎﻛﺎﺗ"
+
+#: simulation/data/civs/kush.json
+msgid "Tantamani"
+msgstr "ﻥﻮﻣﺁ ﺕﻮﻧﺎﺗ"
+
+#: simulation/data/civs/kush.json
+msgid "Atlanersa"
+msgstr "ﺎﺳﺮﻴﻧﻼﺗﺃ"
+
+#: simulation/data/civs/kush.json
+msgid "Nasalsa"
+msgstr "ﺎﺴﻟﺎﺳﺎﻧ"
+
+#: simulation/data/civs/kush.json
+msgid "Malewiebamani"
+msgstr "ﻲﻧﺎﻣﺎﺒﻳﻮﻴﻟﺎﻣ"
+
+#: simulation/data/civs/kush.json
+msgid "Shanakdakhete"
+msgstr "ﻲﺘﻴﺧﺍﺪﻛﺎﻧﺎﺷ"
+
+#: simulation/data/civs/kush.json
+msgid "Amanishakheto"
+msgstr "ﻮﺘﻴﺧﺎﺸﻴﻧﺎﻣﺃ"
+
+#: simulation/data/civs/kush.json simulation/data/civs/pers.json
+msgid "Large Rams"
+msgstr "ﺓﺮﻴﺒﻛ ﺵﺎﺒﻛ"
+
+#: simulation/data/civs/kush.json simulation/data/civs/pers.json
+msgid "Battering Rams +20% attack damage and +2 garrison capacity."
+msgstr ".ﺔﻴﻣﺎﺤﻟﺍ ﺔﻌﺴﻟ +2ﻭ ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +20% :ﺵﺎﺒﻜﻟﺍ"
+
+#: simulation/data/civs/mace.json
+msgid "Antipater"
+msgstr "ﺮﺗﺎﺒﻴﺘﻧﺃ"
+
+#: simulation/data/civs/mace.json
+msgid "Philip IV"
+msgstr "ﻊﺑﺍﺮﻟﺍ ﺐﻴﻠﻴﻓ"
+
+#: simulation/data/civs/mace.json
+msgid "Lysimachus"
+msgstr "ﺱﻮﺧﺎﻤﻴﺴﻴﻟ"
+
+#: simulation/data/civs/mace.json
+msgid "Pyrrhus of Epirus"
+msgstr "ﺱﻭﺮﻴﺑﺇ ﻚﻠﻣ ﺱﻭﺮﻴﺑ"
+
+#: simulation/data/civs/mace.json
+msgid "Antigonus II Gonatas"
+msgstr "ﺱﺎﺗﺎﻧﻮﻏ ﻲﻧﺎﺜﻟﺍ ﺱﻮﻧﻮﻐﻴﺘﻧﺃ"
+
+#: simulation/data/civs/mace.json
+msgid "Demetrius II Aetolicus"
+msgstr "ﻲﻟﻮﺘﻳﻷﺍ ﻲﻧﺎﺜﻟﺍ ﺱﻮﻳﺮﺘﻤﻳﺩ"
+
+#: simulation/data/civs/mace.json
+msgid "Philip V"
+msgstr "ﺲﻣﺎﺨﻟﺍ ﺐﻴﻠﻴﻓ"
+
+#: simulation/data/civs/mace.json
+msgid "Perseus"
+msgstr "ﺱﻮﻴﺳﺮﻴﺑ"
+
+#: simulation/data/civs/mace.json
+msgid "Craterus"
+msgstr "ﺱﻭﺮﻴﺗﺍﺮﻛ"
+
+#: simulation/data/civs/mace.json
+msgid "Meleager"
+msgstr "ﺮﻏﺎﻴﻠﻴﻣ"
+
+#: simulation/data/civs/mace.json simulation/data/civs/spart.json
+msgid "Lysander"
+msgstr "ﺭﺪﻧﺎﺴﻴﻟ"
+
+#: simulation/data/civs/maur.json
+msgid "Bindusara Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﺍﺭﺎﺳﻭﺪﻨﻴﺑ"
+
+#: simulation/data/civs/maur.json
+msgid "Brihadratha Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﺎﺗﺍﺭﺩﺎﻬﻳﺮﺑ"
+
+#: simulation/data/civs/maur.json
+msgid "Dasharatha Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﺎﺗﺍﺭﺎﺷﺍﺩ"
+
+#: simulation/data/civs/maur.json
+msgid "Devavarman Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﻥﺎﻣﺭﺎﻓﺎﻔﻳﺩ"
+
+#: simulation/data/civs/maur.json
+msgid "Kunala Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﻻﺎﻧﻮﻛ"
+
+#: simulation/data/civs/maur.json
+msgid "Samprati Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﻲﺗﺍﺮﺒﻣﺎﺳ"
+
+#: simulation/data/civs/maur.json
+msgid "Shalishuka Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﺎﻛﻮﺸﻴﻟﺎﺷ"
+
+#: simulation/data/civs/maur.json
+msgid "Shatadhanvan Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﻥﺎﻔﻧﺎﻫﺩﺎﺗﺎﺷ"
+
+#: simulation/data/civs/maur.json
+msgid "Tivala Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﻻﺎﻔﻴﺗ"
+
+#: simulation/data/civs/pers.json
+msgid "Darics"
+msgstr "ﻚﻳﺭﺍﺪﻟﺍ ﺕﻼﻤﻋ"
+
+#: simulation/data/civs/pers.json
+msgid "Land Traders +25% trade gain."
+msgstr ".ﺓﺭﺎﺠﺘﻟﺍ ﺐﺳﺎﻜﻤﻟ +25% :ﺮﺒﻟﺍ ﺭﺎﺠﺗ"
+
+#: simulation/data/civs/pers.json
+msgid "Times of War"
+msgstr "ﺏﺮﺤﻟﺍ ﺔﻨﻣﺯﺃ"
+
+#: simulation/data/civs/pers.json
+msgid "The Persians were known for their large cavalry contingent."
+msgstr ".ﺓﺮﻴﺒﻜﻟﺍ ﻢﻬﻧﺎﺳﺮﻓ ﺓﻮﻘﺑ ﺱﺮﻔﻟﺍ ﺮﻬﺘﺷﺍ"
+
+#: simulation/data/civs/pers.json
+msgid "The batch training time of units trained in Stables decreases each phase advance."
+msgstr ".ﺔﻠﺣﺮﻤﻟﺍ ﻲﻓ ﻡﺪّﻘﺗ ﻞﻛ ﻊﻣ ﺕﻼﺒﻄﺳﻹﺍ ﻲﻓ ﺔﺑﺭَّﺪﻤﻟﺍ ﺕﺍﺪﺣﻮﻠﻟ ﺕﺎﻌﻓﺪﻟﺎﺑ ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻭ ﺾﻔﺨﻨﻳ"
+
+#: simulation/data/civs/pers.json
+msgid "Satrapy Tribute"
+msgstr "ﺕﺎﻴﻧﺎﺑﺯﺮﻤﻟﺍ ﺓﻭﺎﺗﺇ"
+
+#: simulation/data/civs/pers.json
+msgid ""
+"The empire was divided into provinces, called “Satrapies,” that sent yearly tribute to "
+"the ruling Persian dynasty in Persepolis as a form of tax."
+msgstr ".ﺔﺒﻳﺮﻀﻟﺍ ﻦﻣ ﺎﺑًﺮﺿ ﺎﻬﻔﺻﻮﺑ ﺲﻴﻟﻮﺒﻴﺳﺮﺑ ﻲﻓ ﺔﻤﻛﺎﺤﻟﺍ ﺔﻴﺳﺭﺎﻔﻟﺍ ﺓﺮﺳﻷﺍ ﻰﻟﺇ ﺔﻳﻮﻨﺳ ﺓﻭﺎﺗﺇ ﻞﺳﺮﺗ ﺖﻧﺎﻛ ،«ﺕﺎﻴﻧﺎﺑﺯﺮﻤﻟﺍ» ﻰﻋﺪﺗُ ﺕﺎﻳﻻﻭ ﻰﻟﺇ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺖﻤﺴّﻗُ"
+
+#: simulation/data/civs/pers.json
+msgid "Upgrade the Throne Hall to receive a free trickle of a desired resource."
+msgstr ".ﻙﺭﺎﻴﺘﺧﺍ ﻦﻣ ﺩﺭﻮﻣ ﻦﻣ ﺮﻤﺘﺴﻣ ﻲﻧﺎﺠﻣ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺵﺮﻌﻟﺍ ﺔﻋﺎﻗ ﻕِّﺭ"
+
+#: simulation/data/civs/pers.json
+msgid "Cambyses II"
+msgstr "ﻲﻧﺎﺜﻟﺍ ﺰﻴﺒﻤﻗ"
+
+#: simulation/data/civs/pers.json
+msgid "Bardiya"
+msgstr "ﺎﻳﺩﺭﺎﺑ"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha I"
+msgstr "ﻝﻭﻷﺍ ﺎﺘﺴﺸﺤﺗﺭﺃ"
+
+#: simulation/data/civs/pers.json
+msgid "Darayavahush II"
+msgstr "ﻲﻧﺎﺜﻟﺍ ﺍﺭﺍﺩ"
+
+#: simulation/data/civs/pers.json
+msgid "Darayavahush III"
+msgstr "ﺚﻟﺎﺜﻟﺍ ﺍﺭﺍﺩ"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha II"
+msgstr "ﻲﻧﺎﺜﻟﺍ ﺎﺘﺴﺸﺤﺗﺭﺃ"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha III"
+msgstr "ﺚﻟﺎﺜﻟﺍ ﺎﺘﺴﺸﺤﺗﺭﺃ"
+
+#: simulation/data/civs/pers.json
+msgid "Haxamanish"
+msgstr "ﺶﻨﻣﺎﺨﻫ"
+
+#: simulation/data/civs/pers.json
+msgid "Xsayarsa II"
+msgstr "ﻲﻧﺎﺜﻟﺍ ﺎﺷﺭﺎﻳﺎﺸﺧ"
+
+#: simulation/data/civs/ptol.json
+msgid "Polybolos"
+msgstr "ﺱﻮﻟﻮﺒﻴﻟﻮﺒﻟﺍ"
+
+#: simulation/data/civs/ptol.json
+msgid "Bolt Shooters −45% attack damage and −50% attack time."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺖﻗﻮﻟ −50%ﻭ ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ −45% :ﺓﺮﻴﺒﻜﻟﺍ ﻡﺎﻬﺴﻟﺍ ﺕﺎﻓﺫﺎﻗ"
+
+#: simulation/data/civs/ptol.json
+msgid "Nile Delta"
+msgstr "ﻞﻴﻨﻟﺍ ﺎﺘﻟﺩ"
+
+#: simulation/data/civs/ptol.json
+msgid ""
+"The Nile Delta is a region where the Nile River divides into several branches to flow "
+"into the Mediterranean Sea, in northern Egypt."
+msgstr ".ﺮﺼﻣ ﻝﺎﻤﺷ ﻲﻓ ،ﻂﺳﻮﺘﻤﻟﺍ ﺮﺤﺒﻟﺍ ﻲﻓ ﺐّﺼﻴﻟ ﻉﻭﺮﻓ ﺓﺪّﻋ ﻰﻟﺇ ﻞﻴﻨﻟﺍ ﺮﻬﻧ ﺎﻬﻴﻓ ﻉﺮّﻔﺘﻳ ﺔﻘﻄﻨﻣ ﻞﻴﻨﻟﺍ ﺎﺘﻟﺩ"
+
+#: simulation/data/civs/ptol.json
+msgid "The three farming technologies are available in Village Phase."
+msgstr ".ﺔﻳﺮﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﺔﺣﺎﺘﻣ ﺙﻼﺜﻟﺍ ﺔﻋﺍﺭﺰﻟﺍ ﺕﺎﻴﻨﻘﺗ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Philadelphus"
+msgstr "ﺱﻮﻔﻟﺩﻼﻴﻓ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Epigone"
+msgstr "ﺱﻮﻧﻮﻐﻴﺑﺇ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Eurgetes"
+msgstr "ﺲﻴﺘﻴﻏﺭﻮﻳ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Epiphanes"
+msgstr "ﺲﻴﻧﺎﻔﻴﺑﺇ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Philometor"
+msgstr "ﺭﻮﺘﻴﻣﻮﻠﻴﻓ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Eupator"
+msgstr "ﺭﻮﺗﺎﺑﻮﻳ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Alexander"
+msgstr "ﺭﺪﻨﻜﺳﻹﺍ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Neos Dionysos"
+msgstr "ﺱﻮﺴﻴﻧﻮﻳﺩ ﺱﻮﻴﻧ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Neos Philopater"
+msgstr "ﺭﻮﺗﺎﺑﻮﻠﻴﻓ ﺱﻮﻴﻧ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Berenice Philopater"
+msgstr "ﺭﻮﺗﺎﺑﻮﻠﻴﻓ ﻲﻜﻴﻧﺮﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Tryphaena"
+msgstr "ﺎﻨﻳﺎﻔﻳﺮﺗ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/data/civs/ptol.json
+msgid "Berenice Epiphaneia"
+msgstr "ﺎﻴﻧﺎﻔﻴﺑﺇ ﻲﻜﻴﻧﺮﺑ"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Philopater"
+msgstr "ﺭﻮﺗﺎﺑﻮﻠﻴﻓ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Selene"
+msgstr "ﻲﻨﻴﻠﻴﺳ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra II Philometora Soteira"
+msgstr "ﺍﺮﻴﺗﻮﺳ ﺍﺭﻮﺘﻴﻣﻮﻠﻴﻓ ﺔﻴﻧﺎﺜﻟﺍ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/data/civs/ptol.json
+msgid "Arsinoe IV"
+msgstr "ﺔﻌﺑﺍﺮﻟﺍ ﻱﻮﻨﻴﺳﺭﺃ"
+
+#: simulation/data/civs/ptol.json
+msgid "Arsinoe II"
+msgstr "ﺔﻴﻧﺎﺜﻟﺍ ﻱﻮﻨﻴﺳﺭﺃ"
+
+#: simulation/data/civs/rome.json
+msgid "Fertility"
+msgstr "ﺔﺑﻮﺼﺨﻟﺍ"
+
+#: simulation/data/civs/rome.json
+msgid "Rome was one of the most populous cities in the ancient world."
+msgstr ".ﺎﻧًﺎﻜﺳ ﻢﻳﺪﻘﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻥﺪﻣ ﺮﺜﻛﺃ ﻦﻣ ﺎﻣﻭﺭ ﺖﻧﺎﻛ"
+
+#: simulation/data/civs/rome.json
+msgid "Women train from houses without the need to research Fertility Festival."
+msgstr ".ﺔﺑﻮﺼﺨﻟﺍ ﻥﺎﺟﺮﻬﻣ ﺚﺤﺑ ﻰﻟﺇ ﺔﺟﺎﺣ ﻥﻭﺩ ﺕﻮﻴﺒﻟﺍ ﻦﻣ ﺀﺎﺴﻨﻟﺍ ﺏﺭّﺪﺘﺗ"
+
+#: simulation/data/civs/rome.json
+msgid "Testudo Formation"
+msgstr "(ﺓﺎﻔﺤﻠﺴﻟﺍ) ﻭﺩﻮﺘﺴﻴﺘﻟﺍ ﻞﻴﻜﺸﺗ"
+
+#: simulation/data/civs/rome.json
+msgid ""
+"The Romans commonly used the Testudo or 'turtle' formation for defense: Legionaries "
+"were formed into hollow squares with twelve men on each side, standing so close "
+"together that their shields overlapped like fish scales."
+msgstr ".ﻚﻤﺴﻟﺍ ﺭﻮﺸﻘﻛ ﻢﻬﺳﻭﺮﺗ ﺐﻛﺍﺮﺘﺗ ﻰﺘﺣ ﻦﻴﺑﺭﺎﻘﺘﻣ ﻥﻮﻔﻘﻳ ،ﻼًﺟﺭ ﺮﺸﻋ ﺎﻨﺛﺍ ﺎﻬﻨﻣ ﺐﻧﺎﺟ ﻞﻛ ﻲﻓ ،ﺔﻓﻮّﺠﻣ ﺕﺎﻌﺑﺮﻣ ﻲﻓ ﻖﻟﺎﻴﻔﻟﺍ ﺩﻮﻨﺟ ﻒّﻄﺻﺍ ﺫﺇ :ﻉﺎﻓﺪﻠﻟ ،«ﺓﺎﻔﺤﻠﺴﻟﺍ» ﻱﺃ ،ﻭﺩﻮﺘﺴﻴﺘﻟﺍ ﻞﻴﻜﺸﺗ ﻡﺍﺪﺨﺘﺳﺍ ﻥﺎﻣﻭﺮﻟﺍ ﻯﺪﻟ ﻉﺎﺷ"
+
+#: simulation/data/civs/rome.json
+msgid "Roman Legionaries can form a Testudo."
+msgstr ".ﻭﺩﻮﺘﺴﻴﺘﻟﺍ ﻞﻴﻜﺸﺗ ﺔﻴﻧﺎﻣﻭﺮﻟﺍ ﻖﻟﺎﻴﻔﻟﺍ ﺩﻮﻨﺠﻟ ﻦﻜﻤﻳ"
+
+#: simulation/data/civs/rome.json
+msgid "Centurions"
+msgstr "ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ"
+
+#: simulation/data/civs/rome.json
+msgid "Centurions were the officers responsible for a centuria, a group of 100 soldiers."
+msgstr ".ﻱﺪﻨﺟ 100 ﻦﻣ ﺓﺪﺣﻭ ﻲﻫﻭ ،ﺎﻳﺭﻮﺘﻨﺴﻟﺍ ﻦﻋ ﻦﻴﻟﻭﺆﺴﻤﻟﺍ ﻁﺎﺒﻀﻟﺍ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﻥﺎﻛ"
+
+#: simulation/data/civs/rome.json
+msgid "Promote Elite Rank Spearmen or Swordsmen to Champion Centurions."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺔﺋﺎﻣ ﺓﺩﺎﻗ ﻰﻟﺇ ﺔﺒﺨﻨﻟﺍ ﺔﺒﺗﺭ ﻦﻣ ﻦﻴﻓﺎﻴّﺴﻟﺍ ﻭﺃ ﻦﻴﺣﺎﻣّﺮﻟﺍ ﻕِّﺭ"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Junius Brutus"
+msgstr "ﺱﻮﺗﻭﺮﺑ ﺱﻮﻴﻧﻮﻳ ﺱﻮﻴﺳﻮﻟ"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Tarquinius Collatinus"
+msgstr "ﺱﻮﻨﻴﺗﻻﻮﻛ ﺱﻮﻴﻨﻳﻮﻛﺭﺎﺗ ﺱﻮﻴﺳﻮﻟ"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Julius Caesar Octavianus"
+msgstr "ﺱﻮﻧﺎﻴﻓﺎﺘﻛﻭﺃ ﺮﺼﻴﻗ ﺱﻮﻴﻟﻮﻳ ﺱﻮﻳﺎﻏ"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Vipsanius Agrippa"
+msgstr "ﺎﺒﻳﺮﻏﺃ ﺱﻮﻴﻧﺎﺴﺒﻴﻓ ﺱﻮﻛﺭﺎﻣ"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Iulius Iullus"
+msgstr "ﺱﻮﻟﻮﻳ ﺱﻮﻴﻟﻮﻳ ﺱﻮﻳﺎﻏ"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Servilius Structus Ahala"
+msgstr "ﻻﺎﻫﺃ ﺱﻮﺘﻛﻭﺮﺘﺳ ﺱﻮﻴﻠﻴﻓﺮﻴﺳ ﺱﻮﻳﺎﻏ"
+
+#: simulation/data/civs/rome.json
+msgid "Publius Cornelius Rufinus"
+msgstr "ﺱﻮﻨﻴﻓﻭﺭ ﺱﻮﻴﻠﻴﻧﺭﻮﻛ ﺱﻮﻴﻠﺑﻮﺑ"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Papirius Cursor"
+msgstr "ﺭﻮﺳﺭﻮﻛ ﺱﻮﻳﺮﻴﺑﺎﺑ ﺱﻮﻴﺳﻮﻟ"
+
+#: simulation/data/civs/rome.json
+msgid "Aulus Manlius Capitolinus"
+msgstr "ﺱﻮﻨﻴﻟﻮﺘﻴﺑﺎﻛ ﺱﻮﻴﻠﻧﺎﻣ ﺱﻮﻟﻭﺃ"
+
+#: simulation/data/civs/rome.json
+msgid "Publius Sempronius Tuditanus"
+msgstr "ﺱﻮﻧﺎﺘﻳﺩﻮﺗ ﺱﻮﻴﻧﻭﺮﺒﻤﻴﺳ ﺱﻮﻴﻠﺑﻮﺑ"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Cornelius Cethegus"
+msgstr "ﺱﻮﻐﻴﺜﻴﻛ ﺱﻮﻴﻠﻴﻧﺭﻮﻛ ﺱﻮﻛﺭﺎﻣ"
+
+#: simulation/data/civs/rome.json
+msgid "Quintus Caecilius Metellus Pius"
+msgstr "ﺱﻮﻴﺑ ﺱﻮﻠﻴﺘﻴﻣ ﺱﻮﻴﻠﻴﻜﻳﺎﻛ ﺱﻮﺘﻨﻳﻮﻛ"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Licinius Crassus"
+msgstr "ﺱﻮﺳﺍﺮﻛ ﺱﻮﻴﻨﻴﺴﻴﻟ ﺱﻮﻛﺭﺎﻣ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus I Soter"
+msgstr "ﺮﻴﺗﻮﺳ ﻝﻭﻷﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus II Theos"
+msgstr "ﺱﻮﻴﺛ ﻲﻧﺎﺜﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus II Callinicus"
+msgstr "ﺱﻮﻜﻴﻨﻴﻟﺎﻛ ﻲﻧﺎﺜﻟﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus III Ceraunus"
+msgstr "ﺱﻮﻧﻭﺍﺮﻴﻛ ﺚﻟﺎﺜﻟﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus IV Philopator"
+msgstr "ﺭﻮﺗﺎﺑﻮﻠﻴﻓ ﻊﺑﺍﺮﻟﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus V Eupator"
+msgstr "ﺭﻮﺗﺎﺑﻮﻳ ﺲﻣﺎﺨﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius I Soter"
+msgstr "ﺮﻴﺗﻮﺳ ﻝﻭﻷﺍ ﺱﻮﻳﺮﺘﻤﻳﺩ"
+
+#: simulation/data/civs/sele.json
+msgid "Alexander I Balas"
+msgstr "ﺱﻻﺎﺑ ﻝﻭﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VI Dionysus"
+msgstr "ﺱﻮﺴﻴﻧﻮﻳﺩ ﺱﺩﺎﺴﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Diodotus Tryphon"
+msgstr "ﻥﻮﻔﻳﺮﺗ ﺱﻮﺗﻭﺩﻮﻳﺩ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VII Sidetes"
+msgstr "ﺲﻴﺘﻳﺪﻴﺳ ﻊﺑﺎﺴﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Alexander II Zabinas"
+msgstr "ﺱﺎﻨﻴﺑﺍﺯ ﻲﻧﺎﺜﻟﺍ ﺭﺪﻨﻜﺳﻹﺍ"
+
+#: simulation/data/civs/sele.json
+msgid "Cleopatra Thea"
+msgstr "ﺎﻴﺛ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus V Philometor"
+msgstr "ﺭﻮﺘﻴﻣﻮﻠﻴﻓ ﺲﻣﺎﺨﻟﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VIII Grypus"
+msgstr "ﺱﻮﺒﻳﺮﻏ ﻦﻣﺎﺜﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus IX Cyzicenus"
+msgstr "ﺱﻮﻨﻴﻜﻳﺰﻴﻛ ﻊﺳﺎﺘﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus VI Epiphanes"
+msgstr "ﺲﻴﻧﺎﻔﻴﺑﺇ ﺱﺩﺎﺴﻟﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus X Eusebes"
+msgstr "ﺲﺒﻴﺳﻮﻳ ﺮﺷﺎﻌﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius III Eucaerus"
+msgstr "ﺱﻭﺮﻳﺎﻛﻮﻳ ﺚﻟﺎﺜﻟﺍ ﺱﻮﻳﺮﺘﻤﻳﺩ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XI Epiphanes"
+msgstr "ﺲﻴﻧﺎﻔﻴﺑﺇ ﺮﺸﻋ ﻱﺩﺎﺤﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Philip I Philadelphus"
+msgstr "ﺱﻮﻔﻟﺩﻼﻴﻓ ﻝﻭﻷﺍ ﺐﻴﻠﻴﻓ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XII Dionysus"
+msgstr "ﺱﻮﺴﻴﻧﻮﻳﺩ ﺮﺸﻋ ﻲﻧﺎﺜﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus VII Kybiosaktes"
+msgstr "ﺲﻴﺘﻛﺎﺳﻮﻴﺒﻴﻛ ﻊﺑﺎﺴﻟﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XIII Asiaticus"
+msgstr "ﻱﻮﻴﺳﻵﺍ ﺮﺸﻋ ﺚﻟﺎﺜﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/data/civs/sele.json
+msgid "Philip II Philoromaeus"
+msgstr "ﺱﻮﻳﺎﻣﻭﺭﻮﻠﻴﻓ ﻲﻧﺎﺜﻟﺍ ﺐﻴﻠﻴﻓ"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius II Nicator"
+msgstr "ﺭﻮﺗﺎﻜﻴﻧ ﻲﻧﺎﺜﻟﺍ ﺱﻮﻳﺮﺘﻤﻳﺩ"
+
+#: simulation/data/civs/spart.json
+msgid "Ritualistic Exercise"
+msgstr "ﻲﺴﻘﻄﻟﺍ ﺐﻳﺭﺪﺘﻟﺍ"
+
+#: simulation/data/civs/spart.json
+msgid "Citizen-Soldiers +40% health and +50% melee attack hack damage."
+msgstr ".ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﻊﻄﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +50%ﻭ ﺔﺤﺼﻠﻟ +40% :ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/civs/spart.json
+msgid "Laws of Lycurgus"
+msgstr "ﺱﻮﻏﺭﻮﻜﻴﻟ ﻦﻴﻧﺍﻮﻗ"
+
+#: simulation/data/civs/spart.json
+msgid ""
+"Under the constitution written by the mythical lawgiver Lycurgus, society was shaped "
+"around the training and development of superior warriors in defense of the Spartan "
+"state."
+msgstr ".ﺔﻃﺮﺒﺳﺇ ﺔﻟﻭﺩ ﻦﻋ ﺎﻋًﺎﻓﺩ ﻢﻫﺮﻳﻮﻄﺗﻭ ﻦﻴﻗﻮّﻔﺘﻣ ﻦﻴﺑﺭﺎﺤﻣ ﺐﻳﺭﺪﺗ ﻝﻮﺣ ﻊﻤﺘﺠﻤﻟﺍ ﻞﻜّﺸﺗ ،ﺱﻮﻏﺭﻮﻜﻴﻟ ﻱﺭﻮﻄﺳﻷﺍ ﻉﺮّﺸﻤﻟﺍ ﻪﺒﺘﻛ ﻱﺬﻟﺍ ﺭﻮﺘﺳﺪﻟﺍ ﻞﻇ ﻲﻓ"
+
+#: simulation/data/civs/spart.json
+msgid ""
+"Champion Hoplites are available in village phase, and can promote to highly experienced"
+" Olympic Champions."
+msgstr ".ﺔﻴﻟﺎﻋ ﺓﺮﺒﺧ ﻱﻭﺫ ﻦﻴﻴﺒﻤﻟﻭﺃ ﻝﺎﻄﺑﺃ ﻰﻟﺇ ﻢﻬﺘﻴﻗﺮﺗ ﻦﻜﻤﻳﻭ ،ﺔﻳﺮﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﻥﻮﺣﺎﺘﻣ ﺔﺒﺨﻨﻟﺍ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/data/civs/spart.json
+msgid "Agoge"
+msgstr "ﻲﻏﻮﻏﻷﺍ"
+
+#: simulation/data/civs/spart.json
+msgid ""
+"The institution of the Agoge was established to rigorously train Spartan boys from the "
+"age of 6 to be fearsome warriors."
+msgstr ".ﻦﻴﺑﻮﻫﺮﻣ ﻦﻴﺑﺭﺎﺤﻣ ﺍﻮﺤﺒﺼﻴﻟ 6 ﻦﺳ ﺬﻨﻣ ﺎﻣًﺭﺎﺻ ﺎﺒًﻳﺭﺪﺗ ﺔﻃﺮﺒﺳﺇ ﻥﺎﻴﺘﻓ ﺐﻳﺭﺪﺘﻟ ﻲﻏﻮﻏﻷﺍ ﻡﺎﻈﻧ ﺊﺸﻧﺃُ"
+
+#: simulation/data/civs/spart.json
+msgid "Champion Hoplites -10% attack time."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺖﻗﻮﻟ -10% :ﺔﺒﺨﻨﻟﺍ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/data/civs/spart.json
+msgid "Agesilaus"
+msgstr "ﺱﻭﻼﻴﺴﻴﺟﺃ"
+
+#: simulation/data/civs/spart.json
+msgid "Agesipolis"
+msgstr "ﺲﻴﻟﻮﺒﻴﺴﻴﺟﺃ"
+
+#: simulation/data/civs/spart.json
+msgid "Agis II"
+msgstr "ﻲﻧﺎﺜﻟﺍ ﺲﻴﺟﺃ"
+
+#: simulation/data/civs/spart.json
+msgid "Anaxandridas"
+msgstr "ﺱﺍﺪﻳﺮﻧﺎﺴﻛﺎﻧﺃ"
+
+#: simulation/data/civs/spart.json
+msgid "Archidamus"
+msgstr "ﺱﻮﻣﺍﺪﻴﺧﺭﺃ"
+
+#: simulation/data/civs/spart.json
+msgid "Cleomenes"
+msgstr "ﺲﻨﻴﻣﻮﻴﻠﻛ"
+
+#: simulation/data/civs/spart.json
+msgid "Dienekes"
+msgstr "ﺲﻴﻜﻴﻨﻴﻳﺩ"
+
+#: simulation/data/civs/spart.json
+msgid "Echestratus"
+msgstr "ﺱﻮﺗﺍﺮﺘﺴﻴﺧﺇ"
+
+#: simulation/data/civs/spart.json
+msgid "Eucleidas"
+msgstr "ﺱﺍﺪﻴﻠﻛﻮﻳ"
+
+#: simulation/data/civs/spart.json
+msgid "Eurybiades"
+msgstr "ﺱﺩﺎﻴﺒﻳﺭﻮﻳ"
+
+#: simulation/data/civs/spart.json
+msgid "Eurycrates"
+msgstr "ﺲﺗﺍﺮﻜﻳﺭﻮﻳ"
+
+#: simulation/data/civs/spart.json
+msgid "Gylippus"
+msgstr "ﺱﻮﺒﻴﻠﻴﻏ"
+
+#: simulation/data/civs/spart.json
+msgid "Leotychidas"
+msgstr "ﺱﺍﺪﻴﺨﺗﻮﻴﻟ"
+
+#: simulation/data/civs/spart.json
+msgid "Pausanias"
+msgstr "ﺱﺎﻴﻧﺎﺳﻭﺎﺑ"
+
+#: simulation/templates/special/players/athen.xml:8
+msgid "Athenians"
+msgstr "ﻥﻮﻴﻨﻴﺛﻷﺍ"
+
+#: simulation/templates/special/players/athen.xml:9
+msgid ""
+"The Greek city-state of Athens is remembered as a famed center for the arts, learning, "
+"and philosophy, as well as one of the earliest forms of democracy. That wasn't to say "
+"that they weren't warriors. Athens at its height had one of the most powerful navies in"
+" the ancient world and through conquering and colonizing built a vast empire.\\nAncient"
+" Athens rose to an imperial power after defeating the invading Persians twice in the "
+"early fifth century BC and fell in 330 BC, when they lost the Battle of Chaeronea to "
+"King Phillip II of Macedonia. While after that it never rose again to power, Athens "
+"still was renowned for its learning and its scholars were well sought out as teachers."
+msgstr ".ﻦﻴﻤﻠّﻌﻣ ﺓﺪّﺸﺑ ﻦﻴﺑﻮﻠﻄﻣ ﺎﻫﺅﺎﻤﻠﻋ ﻥﺎﻛﻭ ،ﺎﻬﻤﻠﻌﺑ ﺓﺭﻮﻬﺸﻣ ﺖﻠّﻇ ،ﺍﺪًﺑﺃ ﺓﻮﻘﻟﺍ ﻰﻟﺇ ﻚﻟﺫ ﺪﻌﺑ ﺾﻬﻨﺗ ﻢﻟ ﺎﻬﻧﺃ ﻊﻣﻭ .ﺎﻴﻧﻭﺪﻘﻣ ﻚﻠﻣ ﻲﻧﺎﺜﻟﺍ ﺐﻴﻠﻴﻓ ﻚﻠﻤﻟﺍ ﻡﺎﻣﺃ ﺎﻴﻧﻭﺮﻴﺧ ﺔﻛﺮﻌﻣ ﺕﺮﺴﺧ ﻦﻴﺣ .ﻡ.ﻕ 330 ﻡﺎﻋ ﺖﻄﻘﺳﻭ ،.ﻡ.ﻕ ﺲﻣﺎﺨﻟﺍ ﻥﺮﻘﻟﺍ ﻊﻠﻄﻣ ﻲﻓ ﻦﻴﺗﺮﻣ ﺓﺍﺰﻐﻟﺍ ﺱﺮﻔﻟﺍ ﺖﻣﺰﻫ ﻥﺃ ﺪﻌﺑ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺓﻮﻗ ﻰﻟﺇ ﺔﻤﻳﺪﻘﻟﺍ ﺎﻨﻴﺛﺃ ﺖﻀﻬﻧn\\.ﺔﻌﺳﺍﻭ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺭﺎﻤﻌﺘﺳﻻﺍﻭ ﻭﺰﻐﻟﺎﺑ ﺖﻨﺑﻭ ،ﻢﻳﺪﻘﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻞﻴﻃﺎﺳﺃ ﻯﻮﻗﺃ ﻦﻣ ﺍﺪًﺣﺍﻭ ﺎﻬﺗﻭﺭﺫ ﻲﻓ ﺎﻨﻴﺛﺃ ﺖﻜﻠﺘﻣﺍ ﺪﻘﻓ ؛ﻦﻴﺑﺭﺎﺤﻣ ﺍﻮﻧﻮﻜﻳ ﻢﻟ ﺎﻬﻠﻫﺃ ﻥﺃ ﻚﻟﺫ ﻦِﻌﻳ ﻢﻟﻭ .ﺔﻴﻃﺍﺮﻘﻤﻳﺪﻟﺍ ﺭﻮﺻ ﻡﺪﻗﺃ ﻦﻣ ﺓﺪﺣﺍﻭﻭ ،ﺔﻔﺴﻠﻔﻟﺍﻭ ﻢﻠﻌﻟﺍﻭ ﻥﻮﻨﻔﻠﻟ ﺖﻴﺼﻟﺍ ﻊﺋﺍﺫ ﺍﺰًﻛﺮﻣ ﺎﻬﻔﺻﻮﺑ ،ﺔﻴﻧﺎﻧﻮﻴﻟﺍ ﺔﻟﻭﺪﻟﺍ-ﺔﻨﻳﺪﻤﻟﺍ ،ﺎﻨﻴﺛﺃ ﺮﻛَﺬﺗُ"
+
+#: simulation/templates/special/players/brit.xml:8
+msgid "Britons"
+msgstr "ﻥﻮﻴﻧﻮﻄﻳﺮﺒﻟﺍ"
+
+#: simulation/templates/special/players/brit.xml:9
+msgid ""
+"The Britons were the Celtic tribes of the British Isles. Using chariots, longswordsmen "
+"and powerful melee soldiers, they staged fearsome revolts against Rome to protect their"
+" customs and interests. Also, they built thousands of unique structures such as hill "
+"forts, crannogs and brochs."
+msgstr ".ﺕﺎﺧﻭﺮﺒﻟﺍﻭ ﺕﺎﻏﻮﻧﺍﺮﻜﻟﺍﻭ ﻝﻼﺘﻟﺍ ﻥﻮﺼﺣ ﻞﺜﻣ ،ﺓﺪﻳﺮﻔﻟﺍ ﺕﺂﺸﻨﻤﻟﺍ ﻑﻻﺁ ﺎﻀًﻳﺃ ﺍﻮﻨﺑﻭ .ﻢﻬﺤﻟﺎﺼﻣﻭ ﻢﻬﺗﺍﺩﺎﻌﻟ ﺔًﻳﺎﻤﺣ ﺎﻣﻭﺭ ﺪﺿ ﺔﺑﻮﻫﺮﻣ ﺕﺍﺭﻮﺛ ﺍﻮﻨّﺷ ،ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﺀﺎﻳﻮﻗﺃ ﺩﻮﻨﺟﻭ ﺔﻠﻳﻮﻄﻟﺍ ﻑﻮﻴﺴﻟﺍ ﻱﻭﺫ ﻦﻴﻓﺎﻴّﺴﻟﺍﻭ ﺔﻴﺑﺮﺤﻟﺍ ﺕﺎﺑﺮﻌﻟﺍ ﻡﺍﺪﺨﺘﺳﺎﺑﻭ .ﺔﻴﻧﺎﻄﻳﺮﺒﻟﺍ ﺭﺰﺠﻟﺍ ﻲﻓ ﺖﻠﻜﻟﺍ ﻞﺋﺎﺒﻗ ﻥﻮﻴﻧﻮﻄﻳﺮﺒﻟﺍ ﻥﺎﻛ"
+
+#: simulation/templates/special/players/cart.xml:8
+msgid "Carthaginians"
+msgstr "ﻥﻮﻴﺟﺎﻃﺮﻘﻟﺍ"
+
+#: simulation/templates/special/players/cart.xml:9
+msgid ""
+"Carthage, a city-state in modern-day Tunisia, was a formidable force in the western "
+"Mediterranean, eventually taking over much of North Africa and modern-day Spain in the "
+"third century BC. The sailors of Carthage were among the fiercest contenders on the "
+"high seas, and masters of naval trade. They deployed towered War Elephants on the "
+"battlefield to fearsome effect, and had defensive walls so strong, they were never "
+"breached."
+msgstr ".ﻂﻗ ﻕﺮﺘﺨﺗُ ﻢﻟ ﺚﻴﺤﺑ ﺓﻮﻘﻟﺍ ﻦﻣ ﺔﻴﻋﺎﻓﺪﻟﺍ ﺎﻫﺭﺍﻮﺳﺃ ﺖﻧﺎﻛﻭ ،ﺎﺑًﻮﻫﺮﻣ ﺍﺮًﺛﺃ ﺖﺛﺪﺣﺄﻓ ﺝﺍﺮﺑﻷﺍ ﺎﻫﻮﻠﻌﺗ ﺏﺮﺣ ﻝﺎﻴﻓﺃ ﺔﻛﺮﻌﻤﻟﺍ ﺔﺣﺎﺳ ﻲﻓ ﺕﺮﺸﻧﻭ .ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﺓﺩﺎﺳﻭ ،ﺭﺎﺤﺒﻟﺍ ﻲﻟﺎﻋﺃ ﻲﻓ ﻦﻴﺴﻓﺎﻨﻤﻟﺍ ﺱﺮﺷﺃ ﻦﻣ ﺎﻬﺗﺭﺎﺤّﺑ ﻥﺎﻛﻭ .ﻡ.ﻕ ﺚﻟﺎﺜﻟﺍ ﻥﺮﻘﻟﺍ ﻲﻓ ﺔﺜﻳﺪﺤﻟﺍ ﺎﻴﻧﺎﺒﺳﺇﻭ ﺎﻴﻘﻳﺮﻓﺃ ﻝﺎﻤﺷ ﻦﻣ ﺮﻴﺒﻛ ﺐﻧﺎﺟ ﻰﻠﻋ ﻑﺎﻄﻤﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﺕﺮﻄﻴﺳ ﺫﺇ ،ﻂﺳﻮﺘﻤﻟﺍ ﺮﺤﺒﻟﺍ ﺏﺮﻏ ﻲﻓ ﺔﻠﺋﺎﻫ ﺓﻮﻗ ،ﺔﺜﻳﺪﺤﻟﺍ ﺲﻧﻮﺗ ﻲﻓ ﺔﻟﻭﺩ-ﺔﻨﻳﺪﻣ ﻲﻫﻭ ،ﺝﺎﻃﺮﻗ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/gaia.xml:9
+msgid "Gaia"
+msgstr "ﺎﻳﺎﻏ"
+
+#: simulation/templates/special/players/gaul.xml:8
+msgid "Gauls"
+msgstr "ﻝﺎﻐﻟﺍ"
+
+#: simulation/templates/special/players/gaul.xml:9
+msgid ""
+"The Gauls were the Celtic tribes of continental Europe. Dominated by a priestly class "
+"of Druids, they featured a sophisticated culture of advanced metalworking, agriculture,"
+" trade and even road engineering. With heavy infantry and cavalry, Gallic warriors "
+"valiantly resisted Caesar's campaign of conquest and Rome's authoritarian rule."
+msgstr ".ﻱﺩﺍﺪﺒﺘﺳﻻﺍ ﺎﻣﻭﺭ ﻢﻜﺣﻭ ﻭﺰﻐﻠﻟ ﺮﺼﻴﻗ ﺔﻠﻤﺣ ﺔﻟﺎﺴﺒﺑ ﻝﺎﻐﻟﺍ ﻮﺑﺭﺎﺤﻣ ﻡﻭﺎﻗ ،ﻝﺎﻘﺛ ﻥﺎﺳﺮﻓﻭ ﺓﺎﺸﻤﺑﻭ .ﻕﺮﻄﻟﺍ ﺔﺳﺪﻨﻫ ﻰﺘﺣﻭ ﺓﺭﺎﺠﺘﻟﺍﻭ ﺔﻋﺍﺭﺰﻟﺍﻭ ﻥﺩﺎﻌﻤﻟﺍ ﻞﻴﻐﺸﺗ ﻲﻓ ﺔﻣﺪّﻘﺘﻣ ﺔﻓﺎﻘﺜﺑ ﺍﻭﺰﻴّﻤﺗﻭ ،ﺪﻳﻭﺭﺪﻟﺍ ﻦﻣ ﺔﻴﺗﻮﻨﻬﻛ ﺔﻘﺒﻃ ﻢﻬﻴﻠﻋ ﺖﻨﻤﻴﻫ ﺪﻗﻭ .ﺔﻳﺭﺎﻘﻟﺍ ﺎﺑﻭﺭﻭﺃ ﻲﻓ ﺖﻠﻜﻟﺍ ﻞﺋﺎﺒﻗ ﻝﺎﻐﻟﺍ ﻥﺎﻛ"
+
+#. Translation: This string does NOT refer to modern-day Germans, but rather to the ancient
+#. Germanic tribes such as the Cimbri.
+#: simulation/templates/special/players/germ.xml:8
+msgid "Germans"
+msgstr "ﻥﺎﻣﺮﺠﻟﺍ"
+
+#: simulation/templates/special/players/germ.xml:9
+msgid ""
+"The largest migration in Europe of this period was that of the Cimbri people. The "
+"Cimbri were a large group of Germanic peoples originally from the Jutland region, in "
+"the north of modern-day Denmark. In the late 2nd century BC, their migration south into"
+" Italy and France would spark the decade-long Cimbrian War against the Roman Republic, "
+"bringing \"Terror Germanicus\" to the hearts of the Roman people."
+msgstr ".ﻲﻧﺎﻣﻭﺮﻟﺍ ﺐﻌﺸﻟﺍ ﺏﻮﻠﻗ ﻲﻓ «ﻲﻧﺎﻣﺮﺠﻟﺍ ﺐﻋﺮﻟﺍ» ﺖﺜّﺑﻭ ،ﺔﻴﻧﺎﻣﻭﺮﻟﺍ ﺔﻳﺭﻮﻬﻤﺠﻟﺍ ﺪﺿ ﺍﺪًﻘﻋ ﺖﻣﺍﺩ ﻲﺘﻟﺍ ﻱﺮﺒﻤﻴﻜﻟﺍ ﺏﺮﺣ ﺎﺴﻧﺮﻓﻭ ﺎﻴﻟﺎﻄﻳﺇ ﻰﻟﺇ ﺎﺑًﻮﻨﺟ ﻢﻬﺗﺮﺠﻫ ﺖﻠﻌﺷﺃ ،.ﻡ.ﻕ ﻲﻧﺎﺜﻟﺍ ﻥﺮﻘﻟﺍ ﺮﺧﺍﻭﺃ ﻲﻓﻭ .ﺔﺜﻳﺪﺤﻟﺍ ﻙﺭﺎﻤﻧﺪﻟﺍ ﻝﺎﻤﺷ ﻲﻓ ﺪﻧﻼﺗﻮﻳ ﺔﻘﻄﻨﻣ ﻦﻣ ﺎﻬﻠﺻﺃ ﺔﻴﻧﺎﻣﺮﺠﻟﺍ ﺏﻮﻌﺸﻟﺍ ﻦﻣ ﺓﺮﻴﺒﻛ ﺔﻋﺎﻤﺟ ﻢﻫﻭ ،ﻱﺮﺒﻤﻴﻜﻟﺍ ﺐﻌﺷ ﺓﺮﺠﻫ ﺓﺮﺘﻔﻟﺍ ﻩﺬﻫ ﻲﻓ ﺎﺑﻭﺭﻭﺃ ﻲﻓ ﺓﺮﺠﻫ ﺮﺒﻛﺃ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/han.xml:16
+msgid "Han"
+msgstr "ﻥﺎﻬﻟﺍ"
+
+#: simulation/templates/special/players/han.xml:17
+msgid ""
+"The Han dynasty was the second imperial dynasty of China. Founded by the commoner Liu "
+"Bang, the empire lasted from 202 BC to AD 220 with a short break from AD 9 to AD 23 "
+"when Wang Mang took the throne, making it the longest imperial dynasty in Chinese "
+"history. The Han dynasty was a period of relative peace, as well as cultural and "
+"technological growth, and for that reason is considered the first \"Golden Age of "
+"China\". The name of today's largest ethnic group in the world, the Han Chinese, "
+"derives from this very period."
+msgstr ".ﻥﺎﻬﻟﺍ ﻮﻴﻨﻴﺻ ﻢﻫﻭ ،ﻡﻮﻴﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻲﻓ ﺔﻴﻗﺮﻋ ﺔﻋﺎﻤﺟ ﺮﺒﻛﺃ ﻢﺳﺍ ﻖّﺘُﺷﺍ ﺕﺍﺬﻟﺎﺑ ﺓﺮﺘﻔﻟﺍ ﻩﺬﻫ ﻦﻣﻭ .ﻦﻴﺼﻠﻟ «ﻲﺒﻫﺫ ﺮﺼﻋ» ﻝﻭﺃ ﺪّﻌﻳُ ﻚﻟﺬﻟﻭ ،ﻲﻨﻘﺗﻭ ﻲﻓﺎﻘﺛ ﻮﻤﻧﻭ ﻲﺒﺴﻧ ﻡﻼﺳ ﺓﺮﺘﻓ ﻥﺎﻫ ﺮﺼﻋ ﻥﺎﻛﻭ .ﻦﻴﺼﻟﺍ ﺦﻳﺭﺎﺗ ﻲﻓ ﺍﺮًﻤﻋ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺮﺳﻷﺍ ﻝﻮﻃﺃ ﺎﻬﻠﻌﺠﻳ ﺎﻣ ،ﺵﺮﻌﻟﺍ ﻎﻧﺎﻣ ﻎﻧﺍﻭ ﻰﻠﺘﻋﺍ ﻦﻴﺣ ﻡ 23 ﻰﻟﺇ ﻡ 9 ﻦﻣ ﺮﻴﺼﻗ ﻉﺎﻄﻘﻧﺍ ﻊﻣ ،ﻡ 220 ﻰﻟﺇ .ﻡ.ﻕ 202 ﻦﻣ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺖﻣﺍﺩﻭ ،ﺐﻌﺸﻟﺍ ﺔﻣﺎﻋ ﻦﻣ ﻮﻫﻭ ،ﻎﻧﺎﺑ ﻮﻴﻟ ﺎﻬﺴﺳّﺃ .ﻦﻴﺼﻟﺍ ﻲﻓ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺓﺮﺳﺃ ﻲﻧﺎﺛ ﻥﺎﻫ ﺓﺮﺳﺃ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/iber.xml:8
+msgid "Iberians"
+msgstr "ﻥﻮﻳﺮﻴﺒﻳﻹﺍ"
+
+#: simulation/templates/special/players/iber.xml:9
+msgid ""
+"The Iberians were a people of mysterious origins and language, with a strong tradition "
+"of horsemanship and metalworking. A relatively peaceful culture, they usually fought in"
+" other's battles only as mercenaries. However, they proved tenacious when Rome sought "
+"to take their land and freedom from them, and employed pioneering guerrilla tactics and"
+" flaming javelins as they fought back."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﻥﻭﺩّﺮﻳ ﻢﻫﻭ ﺔﻠﻌﺘﺸﻣ ﻖﻳﺭﺍﺰﻣﻭ ﺓﺪﺋﺍﺭ ﺕﺎﺑﺎﺼﻋ ﺏﺮﺣ ﺐﻴﻟﺎﺳﺃ ﺍﻮﻣﺪﺨﺘﺳﺍﻭ ،ﻢﻬﻨﻣ ﻢﻬﺘﻳﺮﺣﻭ ﻢﻬﺿﺭﺃ ﻉﺍﺰﺘﻧﺍ ﻰﻟﺇ ﺎﻣﻭﺭ ﺖﻌﺳ ﻦﻴﺣ ﺍﺪًﻳﺪﺷ ﺍﺩًﺎﻨﻋ ﺍﻮﺘﺒﺛﺃ ﻢﻬﻧﺃ ﺮﻴﻏ .ﺔﻗﺰﺗﺮﻣ ﻻﺇ ﻢﻫﺮﻴﻏ ﻙﺭﺎﻌﻣ ﻲﻓ ﺓﺩﺎﻋ ﺍﻮﻠﺗﺎﻘﻳ ﻢﻠﻓ ،ﺎﻴًﺒﺴﻧ ﺔﻤﻟﺎﺴﻣ ﻢﻬﺘﻓﺎﻘﺛ ﺖﻧﺎﻛﻭ .ﻥﺩﺎﻌﻤﻟﺍ ﻞﻴﻐﺸﺗﻭ ﺔﻴﺳﻭﺮﻔﻟﺍ ﻲﻓ ﺦﺳﺍﺭ ﺪﻴﻠﻘﺗ ﺍﺫ ،ﺔﻐﻠﻟﺍﻭ ﻝﻮﺻﻷﺍ ﺾﻣﺎﻏ ﺎﺒًﻌﺷ ﻥﻮﻳﺮﻴﺒﻳﻹﺍ ﻥﺎﻛ"
+
+#: simulation/templates/special/players/kush.xml:8
+msgid "Kushites"
+msgstr "ﻥﻮﻴﺷﻮﻜﻟﺍ"
+
+#: simulation/templates/special/players/kush.xml:9
+msgid ""
+"The Kingdom of Kush was an African kingdom located at the confluences of the Blue Nile,"
+" White Nile, and River Atbara, in present-day Sudan. It rose following the collapse of "
+"Egypt's New Kingdom, with its early capital at Napata. In the 8th century BC, the "
+"Kushites invaded Egypt and established the Twenty-fifth dynasty, ruling as Pharaohs "
+"until expelled by the Assyrians. The capital moved to Meroe, the center of the Meroitic"
+" kingdom known as Aethiopia in Greek geography. Weakened due to internal rebellion, The"
+" kingdom lasted until the 4th century AD and was overtaken by the Kingdom of Axum. "
+"Influenced by Egyptian culture, the Kushites built throughout their reign pyramids and "
+"temples and worshipped gods like Amun."
+msgstr ".ﻥﻮﻣﺁ ﻞﺜﻣ ﺔﻬﻟﺁ ﺍﻭﺪﺒﻋﻭ ﺪﺑﺎﻌﻤﻟﺍﻭ ﻡﺍﺮﻫﻷﺍ ﻢﻬﻤﻜﺣ ﻝﺍﻮﻃ ﻥﻮﻴﺷﻮﻜﻟﺍ ﻰﻨﺑ ،ﺔﻳﺮﺼﻤﻟﺍ ﺔﻓﺎﻘﺜﻟﺎﺑ ﻢﻫﺮﺛﺄﺗ ﻞﻀﻔﺑﻭ .ﻡﻮﺴﻛﺃ ﺔﻜﻠﻤﻣ ﺎﻬﻴﻠﻋ ﺖﻟﻮﺘﺳﺍ ﻢﺛ ،ﻱﺩﻼﻴﻤﻟﺍ ﻊﺑﺍﺮﻟﺍ ﻥﺮﻘﻟﺍ ﻰﺘﺣ ﺔﻤﺋﺎﻗ ،ﺔﻴﻠﺧﺍﺪﻟﺍ ﺕﺍﺭﻮﺜﻟﺍ ﺎﻬﺘﻔﻌﺿﺃ ﺪﻗﻭ ،ﺔﻜﻠﻤﻤﻟﺍ ﺖﻠّﻇﻭ .ﺔﻴﻧﺎﻧﻮﻴﻟﺍ ﺎﻴﻓﺍﺮﻐﺠﻟﺍ ﻲﻓ ﺎﻴﺑﻮﻴﺛﺇ ﻢﺳﺎﺑ ﺔﻓﻭﺮﻌﻤﻟﺍ ﻱﻭﺮﻣ ﺔﻜﻠﻤﻣ ﺰﻛﺮﻣ ،ﻱﻭﺮﻣ ﻰﻟﺇ ﺔﻤﺻﺎﻌﻟﺍ ﺖﻠﻘﺘﻧﺍ ﻢﺛ .ﻥﻮﻳﺭﻮﺷﻵﺍ ﻢﻫﺩﺮﻃ ﻰﺘﺣ ﺔﻨﻋﺍﺮﻓ ﺍﻮﻤﻜﺣﻭ ،ﻦﻳﺮﺸﻌﻟﺍﻭ ﺔﺴﻣﺎﺨﻟﺍ ﺓﺮﺳﻷﺍ ﺍﻮﺴﺳّﺃﻭ ﺮﺼﻣ ﻥﻮﻴﺷﻮﻜﻟﺍ ﺍﺰﻏ .ﻡ.ﻕ ﻦﻣﺎﺜﻟﺍ ﻥﺮﻘﻟﺍ ﻲﻓﻭ .ﺔﺘﺒﻧ ﻰﻟﻭﻷﺍ ﺎﻬﺘﻤﺻﺎﻋ ﺖﻧﺎﻛﻭ ،ﺮﺼﻣ ﻲﻓ ﺔﺜﻳﺪﺤﻟﺍ ﺔﻟﻭﺪﻟﺍ ﺭﺎﻴﻬﻧﺍ ﺐﻘﻋ ﺖﻀﻬﻧ .ﻲﻟﺎﺤﻟﺍ ﻥﺍﺩﻮﺴﻟﺍ ﻲﻓ ،ﺓﺮﺒﻄﻋ ﺮﻬﻧﻭ ﺾﻴﺑﻷﺍ ﻞﻴﻨﻟﺍﻭ ﻕﺭﺯﻷﺍ ﻞﻴﻨﻟﺍ ﻰﻘﺘﻠﻣ ﺪﻨﻋ ﻊﻘﺗ ﺔﻴﻘﻳﺮﻓﺃ ﺔﻜﻠﻤﻣ ﺵﻮﻛ ﺔﻜﻠﻤﻣ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/mace.xml:8
+msgid "Macedonians"
+msgstr "ﻥﻮﻴﻧﻭﺪﻘﻤﻟﺍ"
+
+#: simulation/templates/special/players/mace.xml:9
+msgid ""
+"Macedonia was an ancient Greek kingdom, centered in the northeastern part of the Greek "
+"peninsula. Under the leadership of Alexander the Great, Macedonian forces and allies "
+"took over most of the world they knew, including Egypt, Persia and parts of the Indian "
+"subcontinent, allowing a diffusion of Hellenic and eastern cultures for years to come."
+msgstr ".ﺔﻠﺒﻘﻣ ﺕﺍﻮﻨﺴﻟ ﺎﻤﻬﺤﻗﻼﺗﻭ ﺔﻴﻗﺮﺸﻟﺍﻭ ﺔﻴﻨﻴﻠﻴﻬﻟﺍ ﻦﻴﺘﻓﺎﻘﺜﻟﺍ ﺭﺎﺸﺘﻧﺍ ﺡﺎﺗﺃ ﺎﻣ ،ﺔﻳﺪﻨﻬﻟﺍ ﺓﺭﺎﻘﻟﺍ ﻪﺒﺷ ﻦﻣ ﺀﺍﺰﺟﺃﻭ ﺱﺭﺎﻓﻭ ﺮﺼﻣ ﻪﻴﻓ ﺎﻤﺑ ،ﻩﻮﻓﺮﻋ ﻱﺬﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻢﻈﻌﻣ ﻰﻠﻋ ﺎﻫﺅﺎﻔﻠﺣﻭ ﺎﻴﻧﻭﺪﻘﻣ ﺕﺍﻮﻗ ﺕﺮﻄﻴﺳ ،ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ ﺓﺩﺎﻴﻘﺑﻭ .ﺔﻴﻧﺎﻧﻮﻴﻟﺍ ﺓﺮﻳﺰﺠﻟﺍ ﻪﺒﺷ ﻦﻣ ﻲﻗﺮﺸﻟﺍ ﻲﻟﺎﻤﺸﻟﺍ ﺀﺰﺠﻟﺍ ﺎﻫﺰﻛﺮﻣ ،ﺔﻤﻳﺪﻗ ﺔﻴﻧﺎﻧﻮﻳ ﺔﻜﻠﻤﻣ ﺎﻴﻧﻭﺪﻘﻣ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/maur.xml:8
+msgid "Mauryas"
+msgstr "ﻥﻮﻳﺭﻭﺎﻤﻟﺍ"
+
+#: simulation/templates/special/players/maur.xml:9
+msgid ""
+"Founded in 322 BC by Chandragupta Maurya, the Mauryan Empire was the first to rule most"
+" of the Indian subcontinent, and was one of the largest and most populous empires of "
+"antiquity. Its military featured bowmen who used the long-range bamboo longbow, fierce "
+"female warriors, chariots, and thousands of armored war elephants. Its philosophers, "
+"especially the famous Acharya Chanakya, contributed to such varied fields such as "
+"economics, religion, diplomacy, warfare, and good governance. Under the rule of Ashoka "
+"the Great, the empire saw 40 years of peace, harmony, and prosperity."
+msgstr ".ﺭﺎﻫﺩﺯﻻﺍﻭ ﻡﺎﺋﻮﻟﺍﻭ ﻡﻼﺴﻟﺍ ﻦﻣ ﺎﻣًﺎﻋ 40 ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺕﺪﻬﺷ ،ﻢﻴﻈﻌﻟﺍ ﺎﻛﻮﺷﺃ ﺪﻬﻋ ﻲﻓﻭ .ﺪﻴﺷﺮﻟﺍ ﻢﻜﺤﻟﺍﻭ ﺏﺮﺤﻟﺍﻭ ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍﻭ ﻦﻳﺪﻟﺍﻭ ﺩﺎﺼﺘﻗﻻﺎﻛ ﺔﻋﻮﻨﺘﻣ ﺕﻻﺎﺠﻣ ﻲﻓ ،ﺮﻴﻬﺸﻟﺍ ﺎﻴﻛﺎﻧﺎﺸﺗ ﺎﻳﺭﺎﺸﺗﺁ ﺎﻤﻴﺳ ﻻﻭ ،ﺎﻬﺘﻔﺳﻼﻓ ﻢﻬﺳﺃﻭ .ﺔﻋﺭّﺪﻤﻟﺍ ﺏﺮﺤﻟﺍ ﻝﺎﻴﻓﺃ ﻦﻣ ﺎﻓًﻻﺁﻭ ،ﺔﻴﺑﺮﺣ ﺕﺎﺑﺮﻋﻭ ،ﺕﺎﺳﺮﺷ ﺕﺎﺑﺭﺎﺤﻣﻭ ،ﻯﺪﻤﻟﺍ ﺪﻴﻌﺑ ﻞﻳﻮﻄﻟﺍ ﻥﺍﺭﺰﻴﺨﻟﺍ ﺱﻮﻗ ﻥﻮﻣﺪﺨﺘﺴﻳ ﺓﺎﻣﺭ ﺎﻬﺸﻴﺟ ﻢّﺿﻭ .ﺎﻧًﺎﻜﺳ ﺎﻫﺮﺜﻛﺃﻭ ﺔﻤﻳﺪﻘﻟﺍ ﺭﻮﺼﻌﻟﺍ ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺮﺒﻛﺃ ﻦﻣ ﺓﺪﺣﺍﻭﻭ ،ﺔﻳﺪﻨﻬﻟﺍ ﺓﺭﺎﻘﻟﺍ ﻪﺒﺷ ﻢﻈﻌﻣ ﻢﻜﺤﺗ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﻝﻭﺃ ﺖﻧﺎﻛﻭ ،ﺎﻳﺭﻭﺎﻣ ﺎﺘﺑﻮﻏﺍﺭﺪﻧﺎﺸﺗ ﺪﻳ ﻰﻠﻋ .ﻡ.ﻕ 322 ﻡﺎﻋ ﺔﻳﺭﻭﺎﻤﻟﺍ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺖﺴﺳﺄﺗ"
+
+#: simulation/templates/special/players/pers.xml:8
+msgid "Persians"
+msgstr "ﺱﺮﻔﻟﺍ"
+
+#: simulation/templates/special/players/pers.xml:9
+msgid ""
+"The Persian Empire, when ruled by the Achaemenid dynasty, was one of the greatest "
+"empires of antiquity, stretching at its zenith from the Indus Valley in the east to "
+"Greece in the west. The Persians were the pioneers of empire-building of the ancient "
+"world, successfully imposing a centralized rule over various peoples with different "
+"customs, laws, religions and languages, and building a cosmopolitan army made up of "
+"contingents from each of these nations."
+msgstr ".ﻢﻣﻷﺍ ﻩﺬﻫ ﻦﻣ ﻞﻛ ﻦﻣ ﻕﺮﻓ ﻦﻣ ﺎﻔًﻟﺆﻣ ﻢﻣﻷﺍ ﺩﺪﻌﺘﻣ ﺎﺸًﻴﺟ ﺍﻮﻨﺑﻭ ،ﺎﻬﺗﺎﻐﻟﻭ ﺎﻬﻧﺎﻳﺩﺃﻭ ﺎﻬﻨﻴﻧﺍﻮﻗﻭ ﺎﻬﺗﺍﺩﺎﻋ ﻒﻠﺘﺨﺗ ﻰﺘﺷ ﺏﻮﻌﺷ ﻰﻠﻋ ﺎﻳًﺰﻛﺮﻣ ﺎﻤًﻜﺣ ﺡﺎﺠﻨﺑ ﺍﻮﺿﺮﻔﻓ ،ﻢﻳﺪﻘﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻲﻓ ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺀﺎﻨﺑ ﺩﺍﻭّﺭ ﺱﺮﻔﻟﺍ ﻥﺎﻛﻭ .ﺎﺑًﺮﻏ ﻥﺎﻧﻮﻴﻟﺍ ﻰﻟﺇ ﺎﻗًﺮﺷ ﺪﻨﺴﻟﺍ ﻱﺩﺍﻭ ﻦﻣ ﺎﻬﺗﻭﺭﺫ ﻲﻓ ﺕﺪﺘﻣﺍ ﺫﺇ ،ﺔﻤﻳﺪﻘﻟﺍ ﺭﻮﺼﻌﻟﺍ ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﻢﻈﻋﺃ ﻦﻣ ﺓﺪﺣﺍﻭ ،ﺔﻴﻨﻴﻤﺧﻷﺍ ﺓﺮﺳﻷﺍ ﺎﻬﺘﻤﻜﺣ ﻦﻴﺣ ،ﺔﻴﺳﺭﺎﻔﻟﺍ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/ptol.xml:16
+msgid "Ptolemies"
+msgstr "ﺔﻤﻟﺎﻄﺒﻟﺍ"
+
+#: simulation/templates/special/players/ptol.xml:17
+msgid ""
+"The Ptolemaic dynasty was a Macedonian Greek royal family which ruled the Ptolemaic "
+"Empire in Egypt during the Hellenistic period. Their rule lasted for 275 years, from "
+"305 BC to 30 BC. They were the last dynasty of ancient Egypt."
+msgstr ".ﺔﻤﻳﺪﻘﻟﺍ ﺮﺼﻣ ﺮﺳﺃ ﺮﺧﺁ ﺖﻧﺎﻛﻭ .ﻡ.ﻕ 30 ﻰﻟﺇ .ﻡ.ﻕ 305 ﻦﻣ ،ﺎﻣًﺎﻋ 275 ﺎﻬﻤﻜﺣ ﻡﺍﺩﻭ .ﻲﺘﺴﻨﻴﻠﻬﻟﺍ ﺮﺼﻌﻟﺍ ﻝﻼﺧ ﺮﺼﻣ ﻲﻓ ﺔﻴﻤﻠﻄﺒﻟﺍ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺖﻤﻜﺣ ﺔﻴﻧﺎﻧﻮﻳ ﺔﻴﻧﻭﺪﻘﻣ ﺔﻴﻜﻠﻣ ﺓﺮﺳﺃ ﺔﻴﻤﻠﻄﺒﻟﺍ ﺓﺮﺳﻷﺍ ﺖﻧﺎﻛ"
+
+#: simulation/templates/special/players/rome.xml:8
+msgid "Romans"
+msgstr "ﻥﺎﻣﻭﺮﻟﺍ"
+
+#: simulation/templates/special/players/rome.xml:9
+msgid ""
+"The Romans controlled one of the largest empires of the ancient world, stretching at "
+"its peak from southern Scotland to the Sahara Desert, and containing between 60 million"
+" and 80 million inhabitants, one quarter of the Earth's population at that time. Rome "
+"also remained one of the strongest nations on earth for almost 800 years. The Romans "
+"were the supreme builders of the ancient world, excelled at siege warfare and had an "
+"exquisite infantry and navy."
+msgstr ".ﻦﻴﻌﺋﺍﺭ ﻻًﻮﻄﺳﺃﻭ ﺓﺎﺸﻣ ﺍﻮﻜﻠﺘﻣﺍﻭ ،ﺭﺎﺼﺤﻟﺍ ﺏﺮﺣ ﻲﻓ ﺍﻮﻗﻮّﻔﺗﻭ ،ﻉﺮﺑﻷﺍ ﻢﻳﺪﻘﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻲﺋﺎﻨّﺑ ﻥﺎﻣﻭﺮﻟﺍ ﻥﺎﻛﻭ .ﻡﺎﻋ 800 ﺔﺑﺍﺮﻗ ﺽﺭﻷﺍ ﻢﻣﺃ ﻯﻮﻗﺃ ﻦﻣ ﺓﺪﺣﺍﻭ ﺎﻀًﻳﺃ ﺎﻣﻭﺭ ﺖﻠّﻇﻭ .ﻙﺍﺬﻧﺁ ﺽﺭﻷﺍ ﻥﺎﻜﺳ ﻊﺑﺭ ﻱﺃ ،ﺔﻤﺴﻧ ﻥﻮﻴﻠﻣ 80ﻭ 60 ﻦﻴﺑ ﺎﻣ ﺖﻤّﺿﻭ ،ﻯﺮﺒﻜﻟﺍ ﺀﺍﺮﺤﺼﻟﺍ ﻰﻟﺇ ﺍﺪﻨﻠﺘﻜﺳﺍ ﺏﻮﻨﺟ ﻦﻣ ﺎﻬﺗﻭﺭﺫ ﻲﻓ ﺕﺪﺘﻣﺍ ﺫﺇ ،ﻢﻳﺪﻘﻟﺍ ﻢﻟﺎﻌﻟﺍ ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺮﺒﻛﺃ ﻦﻣ ﺓﺪﺣﺍﻭ ﻰﻠﻋ ﻥﺎﻣﻭﺮﻟﺍ ﺮﻄﻴﺳ"
+
+#: simulation/templates/special/players/sele.xml:16
+msgid "Seleucids"
+msgstr "ﻥﻮﻴﻗﻮﻠﺴﻟﺍ"
+
+#: simulation/templates/special/players/sele.xml:17
+msgid "The Macedonian-Greek dynasty that ruled most of Alexander's former empire."
+msgstr ".ﺔﻘﺑﺎﺴﻟﺍ ﺭﺪﻨﻜﺳﻹﺍ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﻢﻈﻌﻣ ﺖﻤﻜﺣ ﻲﺘﻟﺍ ﺔﻴﻧﺎﻧﻮﻴﻟﺍ ﺔﻴﻧﻭﺪﻘﻤﻟﺍ ﺓﺮﺳﻷﺍ"
+
+#: simulation/templates/special/players/spart.xml:6
+msgid "Spartans"
+msgstr "ﻥﻮﻴﻃﺮﺒﺳﻹﺍ"
+
+#: simulation/templates/special/players/spart.xml:7
+msgid ""
+"Sparta was a prominent city-state in Ancient Greece, and its dominant military power "
+"started in the 7th century BC. It peaked after the Peloponnesian Wars in the late fifth"
+" century BC but declined soon after, ending when they lost to Thebes in the battle of "
+"Leuctra in 371 BC.\\nSpartan culture was obsessed with military training; all Spartan "
+"boys were drafted into strict training at age seven, and their military service lasted "
+"until they were sixty. All trades were done by their serfs, the Helots. Spartans lived "
+"a strict and minimalistic lifestyle, separate from many of the other civilizations, due"
+" to reforms such as iron money, which were given by Lycurgus, the legendary lawgiver."
+msgstr ".ﻱﺭﻮﻄﺳﻷﺍ ﻉﺮّﺸﻤﻟﺍ ،ﺱﻮﻏﺭﻮﻜﻴﻟ ﺎﻬﻌﺿﻭ ،ﺔﻳﺪﻳﺪﺤﻟﺍ ﺩﻮﻘﻨﻟﺎﻛ ﺕﺎﺣﻼﺻﺇ ﻞﻀﻔﺑ ،ﻯﺮﺧﻷﺍ ﺕﺍﺭﺎﻀﺤﻟﺍ ﻦﻣ ﺮﻴﺜﻛ ﻦﻋ ﻦﻴﻠﺼﻔﻨﻣ ،ﺔﻔﺸّﻘﺘﻣ ﺔﻣﺭﺎﺻ ﺓﺎﻴﺣ ﻥﻮﻴﻃﺮﺒﺳﻹﺍ ﺵﺎﻋﻭ .ﻑﺮﺤﻟﺍ ﻊﻴﻤﺠﺑ ،ﺕﻮﻠﻴﻬﻟﺍ ،ﻢﻬﻧﺎﻨﻗﺃ ﻡﺎﻗﻭ .ﻦﻴﺘﺴﻟﺍ ﺍﻮﻐﻠﺑ ﻰﺘﺣ ﺔﻳﺮﻜﺴﻌﻟﺍ ﻢﻬﺘﻣﺪﺧ ﺖﻣﺍﺩﻭ ،ﺔﻌﺑﺎﺴﻟﺍ ﻦﺳ ﻲﻓ ﻡﺭﺎﺻ ﺐﻳﺭﺪﺗ ﻲﻓ ﺔﻃﺮﺒﺳﺇ ﻥﺎﻴﺘﻓ ﻊﻴﻤﺟ ﺪﻨّﺟُ ﺫﺇ ؛ﻱﺮﻜﺴﻌﻟﺍ ﺐﻳﺭﺪﺘﻟﺎﺑ ﺔﺳﻭﻮﻬﻣ ﺔﻃﺮﺒﺳﺇ ﺔﻓﺎﻘﺛ ﺖﻧﺎﻛn\\.ﻡ.ﻕ 371 ﻡﺎﻋ ﺍﺮﺘﻛﻮﻴﻟ ﺔﻛﺮﻌﻣ ﻲﻓ ﺔﺒﻴﻃ ﻡﺎﻣﺃ ﺕﺮﺴﺧ ﻦﻴﺣ ﺎﻫﺮﻣﺃ ﻰﻬﺘﻧﺍﻭ ،ﺮﻴﺼﻗ ﺖﻗﻮﺑ ﻚﻟﺫ ﺪﻌﺑ ﻊﺟﺍﺮﺘﻟﺍ ﻲﻓ ﺕﺬﺧﺃ ﻢﺛ ،.ﻡ.ﻕ ﺲﻣﺎﺨﻟﺍ ﻥﺮﻘﻟﺍ ﺮﺧﺍﻭﺃ ﻲﻓ ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﻭﺮﺤﻟﺍ ﺪﻌﺑ ﺎﻬﺗﻭﺭﺫ ﺖﻐﻠﺑﻭ .ﻡ.ﻕ ﻊﺑﺎﺴﻟﺍ ﻥﺮﻘﻟﺍ ﻲﻓ ﺔﻨﻤﻴﻬﻤﻟﺍ ﺔﻳﺮﻜﺴﻌﻟﺍ ﺎﻬﺗﻮﻗ ﺕﺃﺪﺑﻭ ،ﺔﻤﻳﺪﻘﻟﺍ ﻥﺎﻧﻮﻴﻟﺍ ﻲﻓ ﺓﺯﺭﺎﺑ ﺔﻟﻭﺩ-ﺔﻨﻳﺪﻣ ﺔﻃﺮﺒﺳﺇ ﺖﻧﺎﻛ"
+
+#: crown-of-dust/arab-civ
+msgid "Arabs (Nabataeans)"
+msgstr "(ﻁﺎﺒﻧﻷﺍ) ﺏﺮﻌﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "The Nabataean Arabs rose from the sandstone canyons of Petra to control the legendary Incense Road linking Southern Arabia, Egypt, and the Mediterranean from the 4th century BCE to the 2nd century CE. Masters of desert hydraulics, rock-cut architecture, and long-distance camel caravans, they built thriving oasis cities like Petra and Hegra under kings such as Aretas IV."
+msgstr ".ﻊﺑﺍﺮﻟﺍ ﺙﺭﺎﺤﻟﺍ ﻝﺎﺜﻣﺃ ﻙﻮﻠﻣ ﺪﻬﻋ ﻲﻓ ﺮﺠﺤﻟﺍﻭ ﺀﺍﺮﺘﺒﻟﺎﻛ ﺓﺮﻫﺩﺰﻤﻟﺍ ﺕﺎﺣﺍﻮﻟﺍ ﻥﺪﻣ ﺍﻮﻨﺒﻓ ،ﺓﺪﻴﻌﺒﻟﺍ ﻞﺑﻹﺍ ﻞﻓﺍﻮﻗﻭ ﺮﺨﺼﻟﺍ ﻲﻓ ﺔﺗﻮﺤﻨﻤﻟﺍ ﺓﺭﺎﻤﻌﻟﺍﻭ ﺔﻳﻭﺍﺮﺤﺼﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺔﺳﺪﻨﻫ ﺍﻮﻨﻘﺗﺃ .ﻱﺩﻼﻴﻤﻟﺍ ﻲﻧﺎﺜﻟﺍ ﻥﺮﻘﻟﺍ ﻰﺘﺣ ﺩﻼﻴﻤﻟﺍ ﻞﺒﻗ ﻊﺑﺍﺮﻟﺍ ﻥﺮﻘﻟﺍ ﻦﻣ ﻂﺳﻮﺘﻤﻟﺍﻭ ﺮﺼﻣﻭ ﺔﻴﺑﺮﻌﻟﺍ ﺓﺮﻳﺰﺠﻟﺍ ﺏﻮﻨﺟ ﻂﺑﺭ ﻱﺬﻟﺍ ﻱﺭﻮﻄﺳﻷﺍ ﺭﻮﺨﺒﻟﺍ ﻖﻳﺮﻃ ﻰﻠﻋ ﺍﻭﺮﻄﻴﺴﻴﻟ ﺔﻳﺮﺨﺼﻟﺍ ﺀﺍﺮﺘﺒﻟﺍ ﻖﻧﺍﻮﺧ ﻦﻣ ﻁﺎﺒﻧﻷﺍ ﺏﺮﻌﻟﺍ ﺾﻬﻧ"
+
+#: crown-of-dust/arab-civ
+msgid "Incense Road Allies"
+msgstr "ﺭﻮﺨﺒﻟﺍ ﻖﻳﺮﻃ ﺀﺎﻔﻠﺣ"
+
+#: crown-of-dust/arab-civ
+msgid "Traders +15% trade profit and +10% movement speed."
+msgstr ".ﺔﻛﺮﺣ ﺔﻋﺮﺳ +10%ﻭ ﻱﺭﺎﺠﺗ ﺢﺑﺭ +15% ﺭﺎﺠﺘﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Incense Trade"
+msgstr "ﺭﻮﺨﺒﻟﺍ ﺓﺭﺎﺠﺗ"
+
+#: crown-of-dust/arab-civ
+msgid "Traders +20% trade gain and +15% movement speed."
+msgstr ".ﺔﻛﺮﺣ ﺔﻋﺮﺳ +15%ﻭ ﻱﺭﺎﺠﺗ ﺪﺋﺎﻋ +20% ﺭﺎﺠﺘﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Rock-Cut Cisterns"
+msgstr "ﺮﺨﺼﻟﺍ ﺞﻳﺭﺎﻬﺻ"
+
+#: crown-of-dust/arab-civ
+msgid "Civilians +15% farming gather rate and structures +10% health."
+msgstr ".ﻉﺭﺍﺰﻤﻟﺍ ﻦﻣ ﺏﻮﺒﺤﻟﺍ ﻊﻤﺟ ﺔﻋﺮﺳ +15% ﻥﻮﻴﻧﺪﻤﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Desert Camelry"
+msgstr "ﺀﺍﺮﺤﺼﻟﺍ ﺔﻧﺎﺠﻫ"
+
+#: crown-of-dust/arab-civ
+msgid "Cavalry and Camel units +15% health and +10% speed."
+msgstr ".ﺔﻋﺮﺳ +10%ﻭ ﺔﺤﺻ +15% ﺔﻧﺎﺠﻬﻟﺍﻭ ﻥﺎﺳﺮﻔﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Al-Qasr (Civic Center)"
+msgstr "(ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ) ﺮﺼﻘﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Bayt (House)"
+msgstr "ﺖﻴﺑ"
+
+#: crown-of-dust/arab-civ
+msgid "Souq (Market)"
+msgstr "ﻕﻮﺳ"
+
+#: crown-of-dust/arab-civ
+msgid "Muaskar (Barracks)"
+msgstr "(ﺕﺎﻨﻜﺛ) ﺮﻜﺴﻌﻣ"
+
+#: crown-of-dust/arab-civ
+msgid "Istabl (Stable)"
+msgstr "ﻞﺒﻄﺳﺇ"
+
+#: crown-of-dust/arab-civ
+msgid "Maydan (Archery Range)"
+msgstr "ﺔﻳﺎﻣﺭ ﻥﺍﺪﻴﻣ"
+
+#: crown-of-dust/arab-civ
+msgid "Temple of Dushara"
+msgstr "ﻯﺮﺸﻟﺍ ﻱﺫ ﺪﺒﻌﻣ"
+
+#: crown-of-dust/arab-civ
+msgid "Qalaa (Fortress)"
+msgstr "(ﻦﺼﺣ) ﺔﻌﻠﻗ"
+
+#: crown-of-dust/arab-civ
+msgid "Al-Khazneh (Treasury of Petra)"
+msgstr "(ﺀﺍﺮﺘﺒﻟﺍ ﺔﺑﻮﺠﻋﺃ) ﺔﻧﺰﺨﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Sur (Stone Wall)"
+msgstr "ﻱﺮﺠﺣ ﺭﻮﺳ"
+
+#: crown-of-dust/arab-civ
+msgid "Makhzan (Storehouse)"
+msgstr "ﻥﺰﺨﻣ"
+
+#: crown-of-dust/arab-civ
+msgid "Waha (Farmstead)"
+msgstr "(ﺔﻋﺭﺰﻣ) ﺔﺣﺍﻭ"
+
+#: crown-of-dust/arab-civ
+msgid "Mina (Dock)"
+msgstr "ﺀﺎﻨﻴﻣ"
+
+#: crown-of-dust/arab-civ
+msgid "Aretas IV (Nabataean King)"
+msgstr "(ﻁﺎﺒﻧﻷﺍ ﻚﻠﻣ) ﻊﺑﺍﺮﻟﺍ ﺙﺭﺎﺤﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Aretas IV (On Foot)"
+msgstr "(ﻞﺟﺍﺭ) ﻊﺑﺍﺮﻟﺍ ﺙﺭﺎﺤﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Obodas III"
+msgstr "ﺚﻟﺎﺜﻟﺍ ﺓﺩﺎﺒﻋ"
+
+#: crown-of-dust/arab-civ
+msgid "Malichus II"
+msgstr "ﻲﻧﺎﺜﻟﺍ ﻚﻟﺎﻣ"
+
+#: crown-of-dust/arab-civ
+msgid "Queen Shaqilat"
+msgstr "ﺔﻠﻴﻘﺷ ﺔﻜﻠﻤﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Caravans of Petra"
+msgstr "ﺀﺍﺮﺘﺒﻟﺍ ﻞﻓﺍﻮﻗ"
+
+#: crown-of-dust/arab-civ
+msgid "Allied and Arab Traders gain +15% trade profit and +10% movement speed."
+msgstr ".ﺔﻛﺮﺣ ﺔﻋﺮﺳ +10%ﻭ ﻱﺭﺎﺠﺗ ﺢﺑﺭ +15% ﻰﻠﻋ ﺀﺎﻔﻠﺤﻟﺍﻭ ﺏﺮﻌﻟﺍ ﺭﺎﺠﺘﻟﺍ ﻞﺼﺤﻳ"
+
+#: crown-of-dust/arab-civ
+msgid "Rock-Cut Engineering"
+msgstr "ﺮﺨﺼﻟﺍ ﻲﻓ ﺔﺗﻮﺤﻨﻤﻟﺍ ﺔﺳﺪﻨﻬﻟﺍ"
+
+#: crown-of-dust/arab-civ
+msgid "Access to Rock-Cut Cisterns, Incense Trade, and Desert Camelry technologies."
+msgstr ".ﺀﺍﺮﺤﺼﻟﺍ ﺔﻧﺎﺠﻫﻭ ﺭﻮﺨﺒﻟﺍ ﺓﺭﺎﺠﺗﻭ ﺮﺨﺼﻟﺍ ﺞﻳﺭﺎﻬﺻ ﺕﺎﻴﻨﻘﺗ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ"

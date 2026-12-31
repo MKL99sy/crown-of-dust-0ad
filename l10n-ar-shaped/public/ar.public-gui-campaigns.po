@@ -1,0 +1,184 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-02-06 01:24+0000\n"
+"PO-Revision-Date: 2025-02-06 01:24+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: campaigns/new_maps.json
+msgctxt "Campaign Template"
+msgid "Demo campaign - new maps"
+msgstr "ﺓﺪﻳﺪﺟ ﻂﺋﺍﺮﺧ — ﺔﻴﺒﻳﺮﺠﺗ ﺔﻠﻤﺣ"
+
+#: campaigns/new_maps.json
+msgctxt "Campaign Template"
+msgid ""
+"Discover the new and improved maps in Release XXVIII with a demo campaign, taking you "
+"through all of them."
+msgstr ".ﺎﻌًﻴﻤﺟ ﺎﻫﺮﺒﻋ ﺔﻟﻮﺟ ﻲﻓ ﻙﺬﺧﺄﺗ ﺔﻴﺒﻳﺮﺠﺗ ﺔﻠﻤﺣ ﻝﻼﺧ ﻦﻣ XXVIII ﺭﺍﺪﺻﻹﺍ ﻲﻓ ﺔﻨﺴّﺤﻤﻟﺍﻭ ﺓﺪﻳﺪﺠﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻒﺸﺘﻛﺍ"
+
+#: campaigns/tutorial.json
+msgctxt "Campaign Template"
+msgid "Tutorial"
+msgstr "ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ"
+
+#: campaigns/tutorial.json
+msgctxt "Campaign Template"
+msgid "Learn how to play 0 A.D."
+msgstr "A.D. 0 ﺐﻌﻟ ﺔﻴﻔﻴﻛ ﻢﻠّﻌﺗ"
+
+#: campaigns/tutorial.json
+msgctxt "Campaign Template"
+msgid "Introductory Tutorial"
+msgstr "ﻱﺪﻴﻬﻤﺘﻟﺍ ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ"
+
+#: campaigns/tutorial.json
+msgctxt "Campaign Template"
+msgid "This is a basic tutorial to get you started playing 0 A.D."
+msgstr "A.D. 0 ﺐﻌﻟ ﺀﺪﺒﻟ ﻚﺌﻴّﻬﻳ ﻲﺳﺎﺳﺃ ﻲﻤﻴﻠﻌﺗ ﺱﺭﺩ ﺍﺬﻫ"
+
+#: campaigns/tutorial.json
+msgctxt "Campaign Template"
+msgid "Economy Walkthrough"
+msgstr "ﺓﻮﻄﺨﺑ ﺓﻮﻄﺧ ﺩﺎﺼﺘﻗﻻﺍ ﺡﺮﺷ"
+
+#: campaigns/tutorial.json
+msgctxt "Campaign Template"
+msgid ""
+"This map will give a rough guide for starting the game effectively.  Early in the game "
+"the most important thing is to gather resources as fast as possible so you are able to "
+"build enough troops later. Warning: This is very fast at the start, be prepared to run "
+"through the initial bit several times."
+msgstr ".ﺕﺍﺮﻣ ﺓﺪﻋ ﻝﻭﻷﺍ ﺀﺰﺠﻟﺍ ﺭﺍﺮﻜﺘﻟ ﺪﻌﺘﺳﺎﻓ ،ﺍﺪًﺟ ﺔﻌﻳﺮﺳ ﺔﻳﺍﺪﺒﻟﺍ :ﺮﻳﺬﺤﺗ .ﺎﻘًﺣﻻ ﺔﻴﻓﺎﻛ ﺕﺍﻮﻗ ﺀﺎﻨﺑ ﻦﻣ ﻦﻜّﻤﺘﺘﻟ ﻦﻜﻤﻳ ﺎﻣ ﻉﺮﺳﺄﺑ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺟ ﻮﻫ ﻢﻫﻷﺍ ،ﺔﺒﻌﻠﻟﺍ ﻊﻠﻄﻣ ﻲﻓ .ﺔﻴﻠﻋﺎﻔﺑ ﺔﺒﻌﻠﻟﺍ ﺀﺪﺒﻟ ﺎﻴًﺒﻳﺮﻘﺗ ﻼًﻴﻟﺩ ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻫ ﻚﻟ ﻡﺪّﻘﺘﺳ"
+
+#: gui/campaigns/default_menu/CampaignMenu.js:185
+msgctxt "campaign status"
+msgid "Completed"
+msgstr "ﻞﻤﺘﻜﻣ"
+
+#: gui/campaigns/default_menu/CampaignMenu.js:187
+msgctxt "campaign status"
+msgid "Available"
+msgstr "ﺡﺎﺘﻣ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:14
+msgid "Campaign Name"
+msgstr "ﺔﻠﻤﺤﻟﺍ ﻢﺳﺍ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:27
+msgctxt "campaignLevelList"
+msgid "Scenario Name"
+msgstr "ﻮﻳﺭﺎﻨﻴﺴﻟﺍ ﻢﺳﺍ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:31
+msgctxt "campaignLevelList"
+msgid "Status"
+msgstr "ﺔﻟﺎﺤﻟﺍ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:45
+msgid "No scenario selected"
+msgstr "ﻮﻳﺭﺎﻨﻴﺳ ﻱﺃ ﺮﺘَﺨﻳُ ﻢﻟ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:58
+msgid "Back to Main Menu"
+msgstr "ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:62
+msgid "Saved Games"
+msgstr "ﺔﻇﻮﻔﺤﻤﻟﺍ ﺕﺎﻳﺭﺎﺒﻤﻟﺍ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:66
+msgid "Start Scenario"
+msgstr "ﻮﻳﺭﺎﻨﻴﺴﻟﺍ ﺀﺪﺑ"
+
+#: gui/campaigns/default_menu/CampaignMenu.xml:69
+msgid "Resume Saved Game"
+msgstr "ﺔﻇﻮﻔﺤﻤﻟﺍ ﺓﺍﺭﺎﺒﻤﻟﺍ ﻑﺎﻨﺌﺘﺳﺍ"
+
+#: gui/campaigns/load_modal/LoadModal.js:18
+msgid "file cannot be loaded"
+msgstr "ﻒﻠﻤﻟﺍ ﻞﻴﻤﺤﺗ ﺭﺬّﻌﺗ"
+
+#: gui/campaigns/load_modal/LoadModal.js:104
+#, javascript-format
+msgid "Are you sure you want to delete run %s? This cannot be undone."
+msgstr ".ﺀﺍﺮﺟﻹﺍ ﺍﺬﻫ ﻦﻋ ﻊﺟﺍﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ ؟%s ﺔﻠﻤﺤﻟﺍ ﺔﻟﻮﺟ ﻑﺬﺣ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: gui/campaigns/load_modal/LoadModal.js:105
+msgid "Confirmation"
+msgstr "ﺪﻴﻛﺄﺗ"
+
+#: gui/campaigns/load_modal/LoadModal.js:106
+msgid "No"
+msgstr "ﻻ"
+
+#: gui/campaigns/load_modal/LoadModal.js:106
+msgid "Yes"
+msgstr "ﻢﻌﻧ"
+
+#: gui/campaigns/load_modal/LoadModal.xml:13 gui/campaigns/load_modal/LoadModal.xml:39
+msgid "Load Campaign"
+msgstr "ﺔﻇﻮﻔﺤﻣ ﺔﻠﻤﺣ ﻞﻴﻤﺤﺗ"
+
+#: gui/campaigns/load_modal/LoadModal.xml:20
+msgid "No ongoing campaigns."
+msgstr ".ﺔﻳﺭﺎﺟ ﺕﻼﻤﺣ ﺪﺟﻮﺗ ﻻ"
+
+#: gui/campaigns/load_modal/LoadModal.xml:24
+msgid "Name of selected run:"
+msgstr ":ﺓﺩﺪﺤﻤﻟﺍ ﺔﻠﻤﺤﻟﺍ ﺔﻟﻮﺟ ﻢﺳﺍ"
+
+#: gui/campaigns/load_modal/LoadModal.xml:31 gui/campaigns/new_modal/NewCampaignModal.xml:23
+msgid "Cancel"
+msgstr "ﺀﺎﻐﻟﺇ"
+
+#: gui/campaigns/load_modal/LoadModal.xml:35
+msgid "Delete"
+msgstr "ﻑﺬﺣ"
+
+#: gui/campaigns/new_modal/NewCampaignModal.xml:12
+msgid "Start a campaign"
+msgstr "ﺔﻠﻤﺣ ﺀﺪﺑ"
+
+#: gui/campaigns/new_modal/NewCampaignModal.xml:16
+msgid "Please enter the name of your new campaign run:"
+msgstr ":ﺓﺪﻳﺪﺠﻟﺍ ﻚﺘﻠﻤﺣ ﺔﻟﻮﺟ ﻢﺳﺍ ﻞﺧﺩﺃ"
+
+#: gui/campaigns/new_modal/NewCampaignModal.xml:27
+#: gui/campaigns/setup/CampaignSetupPage.xml:55
+msgid "Start Campaign"
+msgstr "ﺔﻠﻤﺤﻟﺍ ﺀﺪﺑ"
+
+#: gui/campaigns/setup/CampaignSetupPage.js:40
+msgid "No campaign selected."
+msgstr ".ﺔﻠﻤﺣ ﻱﺃ ﺮﺘَﺨﺗُ ﻢﻟ"
+
+#: gui/campaigns/setup/CampaignSetupPage.xml:10
+msgid "Campaigns"
+msgstr "ﺕﻼﻤﺤﻟﺍ"
+
+#: gui/campaigns/setup/CampaignSetupPage.xml:26
+msgctxt "campaignsetup"
+msgid "Name"
+msgstr "ﻢﺳﻻﺍ"
+
+#: gui/campaigns/setup/CampaignSetupPage.xml:37
+msgid "No Campaign selected"
+msgstr "ﺔﻠﻤﺣ ﻱﺃ ﺮﺘَﺨﺗُ ﻢﻟ"
+
+#: gui/campaigns/setup/CampaignSetupPage.xml:50
+msgid "Main Menu"
+msgstr "ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ"
+
+#: gui/common/campaigns/CampaignRun.js:115
+#, javascript-format
+msgid "%(userDesc)s - %(templateName)s"
+msgstr "%(userDesc)s - %(templateName)s"

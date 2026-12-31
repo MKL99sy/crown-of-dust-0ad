@@ -1,0 +1,1950 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-11-03 01:30+0000\n"
+"PO-Revision-Date: 2025-11-03 01:30+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: gui/session/Cheats.js:78
+msgid "This cheat requires a numeric parameter."
+msgstr ".ﺎﻴًﻤﻗﺭ ﻼًﻣﺎﻌﻣ ﺶّﻐﻟﺍ ﺍﺬﻫ ﺐﻠﻄﺘﻳ"
+
+#: gui/session/GameSpeedControl.xml:11
+msgid "Choose game speed"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﺔﻋﺮﺳ ﺮﺘﺧﺍ"
+
+#: gui/session/Menu.js:39
+#, javascript-format
+msgid "Press %(hotkey)s to toggle this menu."
+msgstr ".ﺎﻬﺋﺎﻔﺧﺇ ﻭﺃ ﺔﻤﺋﺎﻘﻟﺍ ﻩﺬﻫ ﺭﺎﻬﻇﻹ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/MenuButtons.js:33
+msgid "Chat"
+msgstr "ﺔﺷﺩﺭﺪﻟﺍ"
+
+#: gui/session/MenuButtons.js:54
+msgid "Save"
+msgstr "ﻆﻔﺣ"
+
+#: gui/session/MenuButtons.js:78
+msgid "Summary"
+msgstr "ﺺﺨﻠﻤﻟﺍ"
+
+#: gui/session/MenuButtons.js:91
+#, javascript-format
+msgid "Press %(hotkey)s to open the summary screen."
+msgstr ".ﺺﺨﻠﻤﻟﺍ ﺔﺷﺎﺷ ﺢﺘﻔﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/MenuButtons.js:133
+msgid "Lobby"
+msgstr "ﺔﻫﺩﺮﻟﺍ"
+
+#: gui/session/MenuButtons.js:142
+#, javascript-format
+msgid "Press %(hotkey)s to open the multiplayer lobby page without leaving the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺓﺭﺩﺎﻐﻣ ﻥﻭﺩ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﺔﺤﻔﺻ ﺢﺘﻔﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/MenuButtons.js:161
+msgid "Options"
+msgstr "ﺕﺍﺭﺎﻴﺨﻟﺍ"
+
+#: gui/session/MenuButtons.js:180
+msgid "Hotkeys"
+msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+
+#: gui/session/MenuButtons.js:213
+msgid "Resume"
+msgstr "ﻑﺎﻨﺌﺘﺳﺍ"
+
+#: gui/session/MenuButtons.js:213
+msgid "Pause"
+msgstr "ﺖﻗﺆﻣ ﻑﺎﻘﻳﺇ"
+
+#: gui/session/MenuButtons.js:214
+#, javascript-format
+msgid "Press %(hotkey)s to pause or resume the game."
+msgstr ".ﺎﻬﻓﺎﻨﺌﺘﺳﺍ ﻭﺃ ﺎﺘًﻗﺆﻣ ﺔﺒﻌﻠﻟﺍ ﻑﺎﻘﻳﻹ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/MenuButtons.js:230
+msgid "Resign"
+msgstr "ﻡﻼﺴﺘﺳﻻﺍ"
+
+#: gui/session/MenuButtons.js:254 gui/session/NetworkStatusOverlay.xml:9
+msgid "Exit"
+msgstr "ﺝﻭﺮﺧ"
+
+#: gui/session/NetworkDelayOverlay.js:62
+#, javascript-format
+msgid "Delay to live stream: %(delay)ss"
+msgstr "ﺙ %(delay)s :ﺮﺷﺎﺒﻤﻟﺍ ﺚﺒﻟﺍ ﻦﻋ ﺮﻴﺧﺄﺘﻟﺍ"
+
+#: gui/session/NetworkStatusOverlay.js:38
+msgid "Connection to the server has been authenticated."
+msgstr ".ﻡﺩﺎﺨﻟﺎﺑ ﻝﺎﺼﺗﻻﺍ ﺔﻗﺩﺎﺼﻣ ﺖﻤﺗ"
+
+#: gui/session/NetworkStatusOverlay.js:39
+msgid "Connected to the server."
+msgstr ".ﻡﺩﺎﺨﻟﺎﺑ ﻝﺎﺼﺗﻻﺍ ﻢﺗ"
+
+#: gui/session/NetworkStatusOverlay.js:40
+msgid "Connection to the server has been lost."
+msgstr ".ﻡﺩﺎﺨﻟﺎﺑ ﻝﺎﺼﺗﻻﺍ ﺪﻘﻓُ"
+
+#: gui/session/NetworkStatusOverlay.js:42
+msgid "Waiting for players to connect:"
+msgstr ":ﻦﻴﺒﻋﻼﻟﺍ ﻝﺎﺼﺗﺍ ﺭﺎﻈﺘﻧﺎﺑ"
+
+#: gui/session/NetworkStatusOverlay.js:43
+msgid "Synchronizing gameplay with other players…"
+msgstr "…ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻣ ﺐﻌﻠﻟﺍ ﺔﻨﻣﺍﺰﻣ ﺭٍﺎﺟ"
+
+#: gui/session/NetworkStatusOverlay.js:47
+msgctxt "Separator for a list of client loading messages"
+msgid ", "
+msgstr " ،"
+
+#. Translation: The "x" means "times", with the mathematical meaning of multiplication.
+#: gui/session/OverlayCounterElapsedTime.js:33
+#, javascript-format
+msgid "%(time)s (%(speed)sx)"
+msgstr "%(time)s (%(speed)sx)"
+
+#: gui/session/PauseOverlay.js:40 gui/session/message_box/OutOfSyncNetwork.js:20
+msgctxt "Separator for a list of players"
+msgid ", "
+msgstr " ،"
+
+#: gui/session/PauseOverlay.js:45
+#, javascript-format
+msgid "Paused by %(players)s"
+msgstr "%(players)s :ﺎﺘًﻗﺆﻣ ﺔﺒﻌﻠﻟﺍ ﻒﻗﻭﺃ"
+
+#: gui/session/PauseOverlay.xml:7
+msgid "Game Paused"
+msgstr "ﺎﺘًﻗﺆﻣ ﺔﻔﻗﻮﺘﻣ ﺔﺒﻌﻠﻟﺍ"
+
+#: gui/session/PauseOverlay.xml:11
+msgid "Click to Resume Game"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﻑﺎﻨﺌﺘﺳﻻ ﺮﻘﻧﺍ"
+
+#: gui/session/ResearchProgress.js:114 gui/session/selection_details.js:257
+#: gui/session/selection_details.js:275 gui/session/selection_panels.js:604
+msgctxt "countdown format"
+msgid "m:ss"
+msgstr "m:ss"
+
+#. Translation: String displayed when the research is paused. E.g. by being garrisoned or
+#. when not the first item in the queue.
+#: gui/session/ResearchProgress.js:117 gui/session/selection_panels.js:616
+msgid "This item is paused."
+msgstr ".ﺎﺘًﻗﺆﻣ ﻒﻗﻮﺘﻣ ﺮﺼﻨﻌﻟﺍ ﺍﺬﻫ"
+
+#: gui/session/chat/ChatAddressees.js:103
+msgctxt "chat addressee"
+msgid "Everyone"
+msgstr "ﻊﻴﻤﺠﻟﺍ"
+
+#: gui/session/chat/ChatAddressees.js:109
+msgctxt "chat addressee"
+msgid "Allies"
+msgstr "ﺀﺎﻔﻠﺤﻟﺍ"
+
+#: gui/session/chat/ChatAddressees.js:110
+msgctxt "chat message context"
+msgid "Ally"
+msgstr "ﻒﻴﻠﺣ"
+
+#: gui/session/chat/ChatAddressees.js:119
+msgctxt "chat addressee"
+msgid "Enemies"
+msgstr "ﺀﺍﺪﻋﻷﺍ"
+
+#: gui/session/chat/ChatAddressees.js:120
+msgctxt "chat message context"
+msgid "Enemy"
+msgstr "ﻭﺪﻋ"
+
+#: gui/session/chat/ChatAddressees.js:129
+msgctxt "chat addressee"
+msgid "Observers"
+msgstr "ﻥﻮﺒﻗﺍﺮﻤﻟﺍ"
+
+#: gui/session/chat/ChatAddressees.js:130
+msgctxt "chat message context"
+msgid "Observer"
+msgstr "ﺐﻗﺍﺮﻣ"
+
+#: gui/session/chat/ChatAddressees.js:137
+msgctxt "chat message context"
+msgid "Private"
+msgstr "ﺹﺎﺧ"
+
+#: gui/session/chat/ChatHistory.js:54
+#, javascript-format
+msgid "%(time)s %(message)s"
+msgstr "%(time)s %(message)s"
+
+#: gui/session/chat/ChatHistory.js:66
+#, javascript-format
+msgid "\\[%(time)s]"
+msgstr "\\[%(time)s]"
+
+#: gui/session/chat/ChatHistory.js:67
+msgid "HH:mm"
+msgstr "HH:mm"
+
+#: gui/session/chat/ChatHistory.js:87
+msgctxt "chat history filter"
+msgid "Chat and notifications"
+msgstr "ﺕﺍﺭﺎﻌﺷﻹﺍﻭ ﺔﺷﺩﺭﺪﻟﺍ"
+
+#: gui/session/chat/ChatHistory.js:92
+msgctxt "chat history filter"
+msgid "Chat messages"
+msgstr "ﺔﺷﺩﺭﺪﻟﺍ ﻞﺋﺎﺳﺭ"
+
+#: gui/session/chat/ChatHistory.js:97
+msgctxt "chat history filter"
+msgid "Players chat"
+msgstr "ﻦﻴﺒﻋﻼﻟﺍ ﺔﺷﺩﺭﺩ"
+
+#: gui/session/chat/ChatHistory.js:104
+msgctxt "chat history filter"
+msgid "Ally chat"
+msgstr "ﺀﺎﻔﻠﺤﻟﺍ ﺔﺷﺩﺭﺩ"
+
+#: gui/session/chat/ChatHistory.js:111
+msgctxt "chat history filter"
+msgid "Enemy chat"
+msgstr "ﺀﺍﺪﻋﻷﺍ ﺔﺷﺩﺭﺩ"
+
+#: gui/session/chat/ChatHistory.js:118
+msgctxt "chat history filter"
+msgid "Observer chat"
+msgstr "ﻦﻴﺒﻗﺍﺮﻤﻟﺍ ﺔﺷﺩﺭﺩ"
+
+#: gui/session/chat/ChatHistory.js:125
+msgctxt "chat history filter"
+msgid "Private chat"
+msgstr "ﺔﺻﺎﺧ ﺔﺷﺩﺭﺩ"
+
+#: gui/session/chat/ChatHistory.js:130
+msgctxt "chat history filter"
+msgid "Game notifications"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﺕﺍﺭﺎﻌﺷﺇ"
+
+#: gui/session/chat/ChatHistory.js:135
+msgctxt "chat history filter"
+msgid "Network notifications"
+msgstr "ﺔﻜﺒﺸﻟﺍ ﺕﺍﺭﺎﻌﺷﺇ"
+
+#: gui/session/chat/ChatInput.js:36
+msgctxt "chat input"
+msgid "Type the message to send."
+msgstr ".ﺎﻬﻟﺎﺳﺭﺇ ﺪﻳﺮﺗ ﻲﺘﻟﺍ ﺔﻟﺎﺳﺮﻟﺍ ﺐﺘﻛﺍ"
+
+#: gui/session/chat/ChatInput.js:42
+#, javascript-format
+msgid "Press %(hotkey)s to open the public chat."
+msgstr ".ﺔﻣﺎﻌﻟﺍ ﺔﺷﺩﺭﺪﻟﺍ ﺢﺘﻔﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/chat/ChatInput.js:45
+#, javascript-format
+msgid "Press %(hotkey)s to open the observer chat."
+msgstr ".ﻦﻴﺒﻗﺍﺮﻤﻟﺍ ﺔﺷﺩﺭﺩ ﺢﺘﻔﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/chat/ChatInput.js:46
+#, javascript-format
+msgid "Press %(hotkey)s to open the ally chat."
+msgstr ".ﺀﺎﻔﻠﺤﻟﺍ ﺔﺷﺩﺭﺩ ﺢﺘﻔﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/session/chat/ChatInput.js:48
+#, javascript-format
+msgid "Press %(hotkey)s to open the previously selected private chat."
+msgstr ".ﺎﻘًﺑﺎﺳ ﺓﺭﺎﺘﺨﻤﻟﺍ ﺔﺻﺎﺨﻟﺍ ﺔﺷﺩﺭﺪﻟﺍ ﺢﺘﻔﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#. Translation: A player that left the game joins again
+#: gui/session/chat/ChatMessageFormatNetwork.js:24
+#, javascript-format
+msgid "%(player)s is starting to rejoin the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﺓﺩﺎﻋﺇ %(player)s ﺃﺪﺑ"
+
+#. Translation: A player joins the game for the first time
+#: gui/session/chat/ChatMessageFormatNetwork.js:26
+#, javascript-format
+msgid "%(player)s is starting to join the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ %(player)s ﺃﺪﺑ"
+
+#: gui/session/chat/ChatMessageFormatNetwork.js:37
+#, javascript-format
+msgid "%(player)s has left the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ %(player)s ﺭﺩﺎﻏ"
+
+#: gui/session/chat/ChatMessageFormatNetwork.js:51
+#, javascript-format
+msgid "%(username)s has been banned"
+msgstr "%(username)s ﺮﻈﺣ ﻢﺗ"
+
+#: gui/session/chat/ChatMessageFormatNetwork.js:52
+#, javascript-format
+msgid "%(username)s has been kicked"
+msgstr "%(username)s ﺩﺮﻃ ﻢﺗ"
+
+#. Translation: A player that left the game joins again
+#: gui/session/chat/ChatMessageFormatNetwork.js:71
+#, javascript-format
+msgid "%(player)s has rejoined the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ %(player)s ﺩﺎﻋ"
+
+#. Translation: A player joins the game for the first time
+#: gui/session/chat/ChatMessageFormatNetwork.js:73
+#, javascript-format
+msgid "%(player)s has joined the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ %(player)s ﻢﻀﻧﺍ"
+
+#: gui/session/chat/ChatMessageFormatPlayer.js:62
+#, javascript-format
+msgid "<%(user)s>"
+msgstr "<%(user)s>"
+
+#: gui/session/chat/ChatMessageFormatPlayer.js:174
+#, javascript-format
+msgid "(%(context)s) %(userTag)s %(message)s"
+msgstr "(%(context)s) %(userTag)s %(message)s"
+
+#: gui/session/chat/ChatMessageFormatPlayer.js:175
+#, javascript-format
+msgid "%(userTag)s %(message)s"
+msgstr "%(userTag)s %(message)s"
+
+#: gui/session/chat/ChatMessageFormatPlayer.js:178
+#, javascript-format
+msgid "(%(context)s) * %(user)s %(message)s"
+msgstr "(%(context)s) * %(user)s %(message)s"
+
+#: gui/session/chat/ChatMessageFormatPlayer.js:179
+#, javascript-format
+msgid "* %(user)s %(message)s"
+msgstr "* %(user)s %(message)s"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:16
+#, javascript-format
+msgid "%(icon)sYour livestock has been attacked by %(attacker)s!"
+msgstr "!ﻚﺘﻴﺷﺎﻣ %(attacker)s ﻢﺟﺎﻫ%(icon)s"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:17
+#, javascript-format
+msgid "%(icon)sYou have been attacked by %(attacker)s!"
+msgstr "!%(attacker)s ﻚﻤﺟﺎﻫ%(icon)s"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:27
+msgid "Click to focus on the attacked unit."
+msgstr ".ﺔﻤﺟَﺎﻬﻤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻰﻠﻋ ﺽﺮﻌﻟﺍ ﻂﻴﺳﻮﺘﻟ ﺮﻘﻧﺍ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:46
+#, javascript-format
+msgid "%(player)s bartered %(amountGiven)s for %(amountGained)s."
+msgstr ".%(amountGained)s ﻞﺑﺎﻘﻣ %(amountGiven)s %(player)s ﺾﻳﺎﻗ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:81
+#, javascript-format
+msgid "You are now allied with %(player)s."
+msgstr ".%(player)s ﻊﻣ ﻒﻟﺎﺤﺘﻣ ﻥﻵﺍ ﺖﻧﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:82
+#, javascript-format
+msgid "You are now at war with %(player)s."
+msgstr ".%(player)s ﻊﻣ ﺏﺮﺣ ﺔﻟﺎﺣ ﻲﻓ ﻥﻵﺍ ﺖﻧﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:83
+#, javascript-format
+msgid "You are now neutral with %(player)s."
+msgstr ".%(player)s ﻩﺎﺠﺗ ﺪﻳﺎﺤﻣ ﻥﻵﺍ ﺖﻧﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:86
+#, javascript-format
+msgid "%(player)s is now allied with you."
+msgstr ".ﻚﻌﻣ ﺎﻔًﻟﺎﺤﺘﻣ ﻥﻵﺍ %(player)s ﺢﺒﺻﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:87
+#, javascript-format
+msgid "%(player)s is now at war with you."
+msgstr ".ﻚﻌﻣ ﺏﺮﺣ ﺔﻟﺎﺣ ﻲﻓ ﻥﻵﺍ %(player)s ﺢﺒﺻﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:88
+#, javascript-format
+msgid "%(player)s is now neutral with you."
+msgstr ".ﻚﻫﺎﺠﺗ ﺍﺪًﻳﺎﺤﻣ ﻥﻵﺍ %(player)s ﺢﺒﺻﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:91
+#, javascript-format
+msgid "%(player)s is now allied with %(player2)s."
+msgstr ".%(player2)s ﻊﻣ ﺎﻔًﻟﺎﺤﺘﻣ ﻥﻵﺍ %(player)s ﺢﺒﺻﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:92
+#, javascript-format
+msgid "%(player)s is now at war with %(player2)s."
+msgstr ".%(player2)s ﻊﻣ ﺏﺮﺣ ﺔﻟﺎﺣ ﻲﻓ ﻥﻵﺍ %(player)s ﺢﺒﺻﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:93
+#, javascript-format
+msgid "%(player)s is now neutral with %(player2)s."
+msgstr ".%(player2)s ﻩﺎﺠﺗ ﺍﺪًﻳﺎﺤﻣ ﻥﻵﺍ %(player)s ﺢﺒﺻﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:109
+#, javascript-format
+msgid "%(player)s is advancing to the %(phaseName)s."
+msgstr ".%(phaseName)s ﻰﻟﺇ %(player)s ﻡﺪﻘﺘﻳ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:111
+#, javascript-format
+msgid "The %(phaseName)s of %(player)s has been aborted."
+msgstr ".%(player)s ﺐﻋﻼﻟ %(phaseName)s ﺖﻴﻐﻟﺃُ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:114
+#, javascript-format
+msgid "%(player)s has reached the %(phaseName)s."
+msgstr ".%(phaseName)s ﻰﻟﺇ %(player)s ﻞﺻﻭ"
+
+#. Translation: This comma is used for separating first to penultimate elements in an
+#. enumeration.
+#: gui/session/chat/ChatMessageFormatSimulation.js:142
+msgid ", "
+msgstr " ،"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:159
+#, javascript-format
+msgid "%(player)s has sent you %(amounts)s."
+msgstr ".%(amounts)s %(player)s ﻚﻴﻟﺇ ﻞﺳﺭﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:161
+#, javascript-format
+msgid "You have sent %(player2)s %(amounts)s."
+msgstr ".%(amounts)s %(player2)s ﻰﻟﺇ ﺖﻠﺳﺭﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:166
+#, javascript-format
+msgid "%(player)s has sent %(player2)s %(amounts)s."
+msgstr ".%(amounts)s %(player2)s ﻰﻟﺇ %(player)s ﻞﺳﺭﺃ"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:197
+#, javascript-format
+msgid "%(icon)s%(player)s has sent a flare."
+msgstr ".ﺓﺭﺎﺷﺇ ﺔﻠﻌﺷ %(player)s ﻞﺳﺭﺃ%(icon)s"
+
+#: gui/session/chat/ChatMessageFormatSimulation.js:204
+msgid "Click to focus on the flare's location."
+msgstr ".ﺓﺭﺎﺷﻹﺍ ﺔﻠﻌﺷ ﻊﻗﻮﻣ ﻰﻠﻋ ﺽﺮﻌﻟﺍ ﻂﻴﺳﻮﺘﻟ ﺮﻘﻧﺍ"
+
+#: gui/session/chat/chat_window.xml:19
+msgctxt "chat input"
+msgid "Filter:"
+msgstr ":ﺔﻴﻔﺼﺘﻟﺍ"
+
+#: gui/session/chat/chat_window.xml:29
+msgctxt "chat input"
+msgid "Filter the chat history."
+msgstr ".ﺔﺷﺩﺭﺪﻟﺍ ﻞﺠﺳ ﺔﻴﻔﺼﺗ"
+
+#: gui/session/chat/chat_window.xml:46
+msgctxt "chat input"
+msgid "To:"
+msgstr ":ﻰﻟﺇ"
+
+#: gui/session/chat/chat_window.xml:55
+msgctxt "chat input"
+msgid "Select chat addressee."
+msgstr ".ﺔﺷﺩﺭﺪﻟﺍ ﻢﻠِﺘﺴﻣ ﺮﺘﺧﺍ"
+
+#: gui/session/chat/chat_window.xml:60
+msgctxt "chat input"
+msgid "Text:"
+msgstr ":ﺺﻨﻟﺍ"
+
+#: gui/session/chat/chat_window.xml:72
+msgid "Cancel"
+msgstr "ﺀﺎﻐﻟﺇ"
+
+#: gui/session/chat/chat_window.xml:86
+msgctxt "chat"
+msgid "History"
+msgstr "ﻞﺠﺴﻟﺍ"
+
+#: gui/session/chat/chat_window.xml:91
+msgid "Send"
+msgstr "ﻝﺎﺳﺭﺇ"
+
+#: gui/session/developer_overlay/DeveloperOverlay.js:78
+msgid "The Developer Overlay was opened."
+msgstr ".ﺭﻮّﻄﻤﻟﺍ ﺔﺣﻮﻟ ﺖﺤﺘﻓُ"
+
+#: gui/session/developer_overlay/DeveloperOverlay.js:79
+msgid "The Developer Overlay was closed."
+msgstr ".ﺭﻮّﻄﻤﻟﺍ ﺔﺣﻮﻟ ﺖﻘﻠﻏﺃُ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:15
+msgid "Control all units"
+msgstr "ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﻢﻜﺤﺘﻟﺍ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:42
+msgid "Change perspective"
+msgstr "ﺭﻮﻈﻨﻤﻟﺍ ﺮﻴﻴﻐﺗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:60
+msgid "Display selection state"
+msgstr "ﺪﻳﺪﺤﺘﻟﺍ ﺔﻟﺎﺣ ﺽﺮﻋ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:73
+msgid "Pathfinder overlay"
+msgstr "ﺭﺎﺴﻤﻟﺍ ﺩﺎﺠﻳﺇ ﺔﻘﺒﻃ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:86
+msgid "Hierarchical pathfinder overlay"
+msgstr "ﻲﻣﺮﻬﻟﺍ ﺭﺎﺴﻤﻟﺍ ﺩﺎﺠﻳﺇ ﺔﻘﺒﻃ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:99
+msgid "Obstruction overlay"
+msgstr "ﻖﺋﺍﻮﻌﻟﺍ ﺔﻘﺒﻃ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:112
+msgid "Unit motion overlay"
+msgstr "ﺕﺍﺪﺣﻮﻟﺍ ﺔﻛﺮﺣ ﺔﻘﺒﻃ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:125
+msgid "Range overlay"
+msgstr "ﻯﺪﻤﻟﺍ ﺔﻘﺒﻃ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:138
+msgid "Bounding box overlay"
+msgstr "ﻂﻴﺤﻤﻟﺍ ﺭﺎﻃﻹﺍ ﺔﻘﺒﻃ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:151
+msgid "Restrict camera"
+msgstr "ﺍﺮﻴﻣﺎﻜﻟﺍ ﺪﻴﻴﻘﺗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:169
+msgid "Reveal map"
+msgstr "ﺔﻄﻳﺮﺨﻟﺍ ﻒﺸﻛ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:195
+msgid "Enable time warp"
+msgstr "ﻦﻣﺰﻟﺍ ﻊﻳﺮﺴﺗ ﻞﻴﻌﻔﺗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:214
+msgid "Activate Rejoin Test"
+msgstr "ﻡﺎﻤﻀﻧﻻﺍ ﺓﺩﺎﻋﺇ ﺭﺎﺒﺘﺧﺍ ﻞﻴﻌﻔﺗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:248
+msgid "Promote selected units"
+msgstr "ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺔﻴﻗﺮﺗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:269
+msgid "Enable culling"
+msgstr "ﺔﻴﺋﺮﻤﻟﺍ ﺮﻴﻏ ﻡﺎﺴﺟﻷﺍ ﺩﺎﻌﺒﺘﺳﺍ ﻞﻴﻌﻔﺗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:287
+msgid "Lock cull camera"
+msgstr "ﺩﺎﻌﺒﺘﺳﻻﺍ ﺍﺮﻴﻣﺎﻛ ﻞﻔﻗ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:305
+msgid "Display camera frustum"
+msgstr "ﺍﺮﻴﻣﺎﻜﻟﺍ ﺔﻳﺅﺭ ﻡﺮﻫ ﺽﺮﻋ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlCheckboxes.js:323
+msgid "Display shadows frustum"
+msgstr "ﻝﻼﻈﻟﺍ ﺔﻳﺅﺭ ﻡﺮﻫ ﺽﺮﻋ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlDropDowns.js:22
+msgid "Render Debug Mode Disabled"
+msgstr "ﻞﻄّﻌﻣ ﺮﻴﻴﺼﺘﻟﺍ ﺢﻴﺤﺼﺗ ﻊﺿﻭ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlDropDowns.js:23
+msgid "Render Debug Mode AO"
+msgstr "AO ﺮﻴﻴﺼﺘﻟﺍ ﺢﻴﺤﺼﺗ ﻊﺿﻭ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlDropDowns.js:24
+msgid "Render Debug Mode Alpha"
+msgstr "ﺎﻔﻟﺃ ﺮﻴﻴﺼﺘﻟﺍ ﺢﻴﺤﺼﺗ ﻊﺿﻭ"
+
+#: gui/session/developer_overlay/DeveloperOverlayControlDropDowns.js:25
+msgid "Render Debug Mode Custom"
+msgstr "ﺺﺼّﺨﻤﻟﺍ ﺮﻴﻴﺼﺘﻟﺍ ﺢﻴﺤﺼﺗ ﻊﺿﻭ"
+
+#: gui/session/developer_overlay/TimeWarp.js:6
+msgid "Time warp mode"
+msgstr "ﻦﻣﺰﻟﺍ ﻊﻳﺮﺴﺗ ﻊﺿﻭ"
+
+#: gui/session/developer_overlay/TimeWarp.js:7
+msgid ""
+"Note: time warp mode is a developer option, and not intended for use over long periods "
+"of time. Using it incorrectly may cause the game to run out of memory or crash."
+msgstr ".ﺎﻬﻠﻄﻌﺗ ﻭﺃ ﺔﺒﻌﻠﻟﺍ ﺓﺮﻛﺍﺫ ﺩﺎﻔﻧ ﻰﻟﺇ ﺢﻴﺤﺻ ﺮﻴﻏ ﻞﻜﺸﺑ ﻪﻣﺍﺪﺨﺘﺳﺍ ﻱﺩﺆﻳ ﺪﻗ .ﺔﻠﻳﻮﻃ ﺕﺍﺮﺘﻔﻟ ﻡﺍﺪﺨﺘﺳﻼﻟ ﺎﺼًﺼﺨﻣ ﺲﻴﻟﻭ ،ﻦﻳﺭﻮّﻄﻤﻟﺎﺑ ﺹﺎﺧ ﺭﺎﻴﺧ ﻦﻣﺰﻟﺍ ﻊﻳﺮﺴﺗ ﻊﺿﻭ :ﺔﻈﺣﻼﻣ"
+
+#: gui/session/dialogs/yes_no.xml:11
+msgid "Question"
+msgstr "ﻝﺍﺆﺳ"
+
+#: gui/session/dialogs/yes_no.xml:15
+msgid "Yes or no?"
+msgstr "؟ﻻ ﻡﺃ ﻢﻌﻧ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:15
+msgid "Name"
+msgstr "ﻢﺳﻻﺍ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:18
+msgid "Civilization"
+msgstr "ﺓﺭﺎﻀﺤﻟﺍ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:21
+msgid "Team"
+msgstr "ﻖﻳﺮﻔﻟﺍ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:24
+msgid "Theirs"
+msgstr "ﻢﻬﻔﻗﻮﻣ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:27
+msgid "A"
+msgstr "ﺡ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:31
+msgid "N"
+msgstr "ﻡ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:35
+msgid "E"
+msgstr "ﻉ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:39
+msgid "Tribute"
+msgstr "ﺓﻭﺎﺗﺇ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:90
+#: gui/session/match_settings/MatchSettingsDialog.xml:43 gui/session/trade/TradeDialog.xml:22
+msgid "Close"
+msgstr "ﻕﻼﻏﺇ"
+
+#: gui/session/diplomacy/DiplomacyDialogCeasefireCounter.js:27
+#, javascript-format
+msgctxt "ceasefire"
+msgid "Remaining ceasefire time: %(time)s."
+msgstr ".%(time)s :ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ ﻒﻗﻮﻟ ﻲﻘﺒﺘﻤﻟﺍ ﺖﻗﻮﻟﺍ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:85
+#: gui/session/diplomacy/DiplomacyDialogColorsButton.js:30
+#: gui/session/minimap/MiniMapDiplomacyColorsButton.js:36
+msgid "Toggle Diplomacy Colors"
+msgstr "ﺎﻫﺅﺎﻔﺧﺇ ﻭﺃ ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ ﻥﺍﻮﻟﺃ ﺭﺎﻬﻇﺇ"
+
+#: gui/session/diplomacy/playercontrols/AttackRequestButton.js:38
+msgid "Request your allies to attack this enemy"
+msgstr "ﻭﺪﻌﻟﺍ ﺍﺬﻫ ﺔﻤﺟﺎﻬﻣ ﻚﺋﺎﻔﻠﺣ ﻦﻣ ﺐﻠﻃﺍ"
+
+#: gui/session/diplomacy/playercontrols/DiplomacyPlayerText.js:73
+msgctxt "team"
+msgid "None"
+msgstr "ﻖﻳﺮﻓ ﻼﺑ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:28
+#: gui/session/diplomacy/playercontrols/DiplomacyPlayerText.js:76
+msgid "Ally"
+msgstr "ﻒﻴﻠﺣ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:32
+#: gui/session/diplomacy/playercontrols/DiplomacyPlayerText.js:79
+msgid "Neutral"
+msgstr "ﺪﻳﺎﺤﻣ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:36
+#: gui/session/diplomacy/playercontrols/DiplomacyPlayerText.js:82
+msgid "Enemy"
+msgstr "ﻭﺪﻋ"
+
+#: gui/session/diplomacy/playercontrols/SpyRequestButton.js:138
+msgid "Bribe a random unit from this player and share its vision during a limited period."
+msgstr ".ﺓﺩﻭﺪﺤﻣ ﺓﺮﺘﻔﻟ ﺔﻳﺅﺮﻟﺍ ﺎﻬﻛﺭﺎﺸﺘﻟ ﺐﻋﻼﻟﺍ ﺍﺬﻫ ﻦﻣ ﺔﻴﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﺵُﺭﺍ"
+
+#: gui/session/diplomacy/playercontrols/SpyRequestButton.js:141
+msgid "A failed bribe will cost you:"
+msgstr ":ﺔﻠﺷﺎﻔﻟﺍ ﺓﻮﺷﺮﻟﺍ ﺔﻔﻠﻛ"
+
+#: gui/session/diplomacy/playercontrols/StanceButton.js:60
+msgctxt "diplomatic stance selection"
+msgid "x"
+msgstr "x"
+
+#: gui/session/diplomacy/playercontrols/TributeButton.js:112
+#, javascript-format
+msgid ""
+"Tribute %(resourceAmount)s %(resourceType)s to %(playerName)s. Shift-click to tribute "
+"%(greaterAmount)s."
+msgstr ".%(greaterAmount)s ﻝﺎﺳﺭﻹ Shift ﻊﻣ ﺮﻘﻧﺍ .%(playerName)s ﻰﻟﺇ %(resourceType)s ﻦﻣ %(resourceAmount)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻞﺳﺭﺃ"
+
+#: gui/session/input.js:195
+#, javascript-format
+msgid "Basic range: %(range)s meter"
+msgid_plural "Basic range: %(range)s meters"
+msgstr[0] "ﺮﺘﻣ %(range)s :ﻲﺳﺎﺳﻷﺍ ﻯﺪﻤﻟﺍ"
+msgstr[1] "ﺮﺘﻣ %(range)s :ﻲﺳﺎﺳﻷﺍ ﻯﺪﻤﻟﺍ"
+msgstr[2] "ﻥﺍﺮﺘﻣ %(range)s :ﻲﺳﺎﺳﻷﺍ ﻯﺪﻤﻟﺍ"
+msgstr[3] "ﺭﺎﺘﻣﺃ %(range)s :ﻲﺳﺎﺳﻷﺍ ﻯﺪﻤﻟﺍ"
+msgstr[4] "ﺍﺮًﺘﻣ %(range)s :ﻲﺳﺎﺳﻷﺍ ﻯﺪﻤﻟﺍ"
+msgstr[5] "ﺮﺘﻣ %(range)s :ﻲﺳﺎﺳﻷﺍ ﻯﺪﻤﻟﺍ"
+
+#: gui/session/input.js:196
+#, javascript-format
+msgid "Average bonus range: %(range)s meter"
+msgid_plural "Average bonus range: %(range)s meters"
+msgstr[0] "ﺮﺘﻣ %(range)s :ﺓﺄﻓﺎﻜﻤﻟﺍ ﻯﺪﻣ ﻂﺳﻮﺘﻣ"
+msgstr[1] "ﺮﺘﻣ %(range)s :ﺓﺄﻓﺎﻜﻤﻟﺍ ﻯﺪﻣ ﻂﺳﻮﺘﻣ"
+msgstr[2] "ﻥﺍﺮﺘﻣ %(range)s :ﺓﺄﻓﺎﻜﻤﻟﺍ ﻯﺪﻣ ﻂﺳﻮﺘﻣ"
+msgstr[3] "ﺭﺎﺘﻣﺃ %(range)s :ﺓﺄﻓﺎﻜﻤﻟﺍ ﻯﺪﻣ ﻂﺳﻮﺘﻣ"
+msgstr[4] "ﺍﺮًﺘﻣ %(range)s :ﺓﺄﻓﺎﻜﻤﻟﺍ ﻯﺪﻣ ﻂﺳﻮﺘﻣ"
+msgstr[5] "ﺮﺘﻣ %(range)s :ﺓﺄﻓﺎﻜﻤﻟﺍ ﻯﺪﻣ ﻂﺳﻮﺘﻣ"
+
+#: gui/session/input.js:719
+msgid "Cannot build wall here!"
+msgstr "!ﺎﻨﻫ ﺭﻮﺳ ﺀﺎﻨﺑ ﻦﻜﻤﻳ ﻻ"
+
+#: gui/session/message_box/DeleteSelectionConfirmation.js:10
+msgid "Delete"
+msgstr "ﻑﺬﺣ"
+
+#: gui/session/message_box/DeleteSelectionConfirmation.js:11
+msgid "Destroy everything currently selected?"
+msgstr "؟ﺎﻴًﻟﺎﺣ ﺩﺪﺤﻣ ﻮﻫ ﺎﻣ ﻞﻛ ﺮﻴﻣﺪﺗ ﺪﻳﺮﺗ ﻞﻫ"
+
+#: gui/session/dialogs/yes_no.xml:24
+#: gui/session/message_box/DeleteSelectionConfirmation.js:14
+#: gui/session/message_box/QuitConfirmationMenu.js:72
+#: gui/session/message_box/ResignConfirmation.js:9
+msgid "No"
+msgstr "ﻻ"
+
+#: gui/session/dialogs/yes_no.xml:19
+#: gui/session/message_box/DeleteSelectionConfirmation.js:17
+#: gui/session/message_box/QuitConfirmationMenu.js:75
+#: gui/session/message_box/ResignConfirmation.js:12
+msgid "Yes"
+msgstr "ﻢﻌﻧ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:15
+#: gui/session/message_box/OutOfSyncReplay.js:26
+#, javascript-format
+msgid "Out-Of-Sync error on turn %(turn)s."
+msgstr ".%(turn)s ﺭﻭﺪﻟﺍ ﺪﻨﻋ ﻦﻣﺍﺰﺘﻟﺍ ﻲﻓ ﺄﻄﺧ ﺙﺪﺣ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:19
+#, javascript-format
+msgctxt "Out-Of-Sync"
+msgid "Players: %(players)s"
+msgstr "%(players)s :ﻥﻮﺒﻋﻼﻟﺍ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:24
+msgctxt "Out-Of-Sync"
+msgid "Your game state is identical to the hosts game state."
+msgstr ".ﻒﻴﻀﻤﻟﺍ ﻯﺪﻟ ﺎﻬﺘﻟﺎﺤﻟ ﺔﻘﺑﺎﻄﻣ ﻚﻳﺪﻟ ﺔﺒﻌﻠﻟﺍ ﺔﻟﺎﺣ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:25
+msgctxt "Out-Of-Sync"
+msgid "Your game state differs from the hosts game state."
+msgstr ".ﻒﻴﻀﻤﻟﺍ ﻯﺪﻟ ﺎﻬﺘﻟﺎﺣ ﻦﻋ ﺔﻔﻠﺘﺨﻣ ﻚﻳﺪﻟ ﺔﺒﻌﻠﻟﺍ ﺔﻟﺎﺣ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:31
+msgctxt "Out-Of-Sync"
+msgid "Rejoining Multiplayer games with AIs is not supported yet!"
+msgstr "!ﺪﻌﺑ ﺔﻣﻮﻋﺪﻣ ﺮﻴﻏ ﺎﻴًﻋﺎﻨﻄﺻﺍ ﺀًﺎﻛﺫ ﻢﻀﺗ ﻲﺘﻟﺍ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﺓﺩﺎﻋﺇ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:34
+msgctxt "Out-Of-Sync"
+msgid "Ensure all players use the same mods."
+msgstr ".ﺎﻬﺴﻔﻧ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻥﻮﻣﺪﺨﺘﺴﻳ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻥﺃ ﻦﻣ ﺪﻛﺄﺗ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:35
+msgctxt "Out-Of-Sync"
+msgid "Click on \"Report a Bug\" in the main menu to help fix this."
+msgstr ".ﺍﺬﻫ ﺡﻼﺻﺇ ﻲﻓ ﺓﺪﻋﺎﺴﻤﻠﻟ ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻲﻓ «ﺄﻄﺧ ﻦﻋ ﻍﻼﺑﻹﺍ» ﻰﻠﻋ ﺮﻘﻧﺍ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:36
+#, javascript-format
+msgctxt "Out-Of-Sync"
+msgid "Replay saved to %(filepath)s"
+msgstr "%(filepath)s ﻲﻓ ﺓﺩﺎﻋﻹﺍ ﺖﻈﻔﺣُ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:39
+#, javascript-format
+msgctxt "Out-Of-Sync"
+msgid "Dumping current state to %(filepath)s"
+msgstr "%(filepath)s ﻲﻓ ﺔﻴﻟﺎﺤﻟﺍ ﺔﻟﺎﺤﻟﺍ ﻆﻔﺣ ﺭٍﺎﺟ"
+
+#: gui/session/message_box/OutOfSyncNetwork.js:51
+#: gui/session/message_box/OutOfSyncReplay.js:23
+msgid "Out of Sync"
+msgstr "ﻦﻣﺍﺰﺘﻟﺍ ﻡﺪﻋ"
+
+#. Translation: This is shown if replay is out of sync
+#: gui/session/message_box/OutOfSyncReplay.js:28
+msgid "Out-Of-Sync"
+msgstr "ﻦﻣﺍﺰﺘﻟﺍ ﻡﺪﻋ"
+
+#: gui/session/message_box/QuitConfirmation.js:6
+#: gui/session/message_box/QuitConfirmationMenu.js:4
+#: gui/session/message_box/ResignConfirmation.js:5
+msgid "Confirmation"
+msgstr "ﺪﻴﻛﺄﺗ"
+
+#: gui/session/message_box/QuitConfirmation.js:9
+msgid "The game has finished, what do you want to do?"
+msgstr "؟ﻪﻠﻌﻓ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺎﻣ ،ﺔﺒﻌﻠﻟﺍ ﺖﻬﺘﻧﺍ"
+
+#. Translation: Shown in the Dialog that shows up when the game finishes
+#: gui/session/message_box/QuitConfirmation.js:15
+#: gui/session/message_box/QuitConfirmationReplay.js:23
+msgid "Stay"
+msgstr "ﺀﺎﻘﺒﻟﺍ"
+
+#. Translation: Shown in the Dialog that shows up when the game finishes
+#: gui/session/message_box/QuitConfirmation.js:20
+#: gui/session/message_box/QuitConfirmationReplay.js:28
+msgid "Quit and View Summary"
+msgstr "ﺺﺨﻠﻤﻟﺍ ﺽﺮﻋﻭ ﺝﻭﺮﺨﻟﺍ"
+
+#: gui/session/message_box/QuitConfirmationDefeat.js:54
+msgid "VICTORIOUS!"
+msgstr "!ﺮﺼﺘﻨﻣ"
+
+#: gui/session/message_box/QuitConfirmationDefeat.js:55
+msgid "DEFEATED!"
+msgstr "!ﻡﻭﺰﻬﻣ"
+
+#: gui/session/message_box/QuitConfirmationDefeat.js:57
+msgid "Do you want to quit?"
+msgstr "؟ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮﺗ ﻞﻫ"
+
+#: gui/session/message_box/QuitConfirmationMenu.js:5
+msgid "Do you want to resign or will you return soon?"
+msgstr "؟ﺎﺒًﻳﺮﻗ ﺩﻮﻌﺘﺳ ﻡﺃ ﻡﻼﺴﺘﺳﻻﺍ ﺪﻳﺮﺗ ﻞﻫ"
+
+#: gui/session/message_box/QuitConfirmationMenu.js:8
+msgid "I will return"
+msgstr "ﺩﻮﻋﺄﺳ"
+
+#: gui/session/message_box/QuitConfirmationMenu.js:12
+msgid "I resign"
+msgstr "ﻢﻠﺴﺘﺳﺃ"
+
+#: gui/session/message_box/QuitConfirmationMenu.js:53
+msgid "Are you sure you want to quit? Leaving will disconnect all other players."
+msgstr ".ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻞﺼﻓ ﻰﻟﺇ ﻚﺗﺭﺩﺎﻐﻣ ﻱﺩﺆﺘﺳ ؟ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮﺗ ﻚﻧﺃ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: gui/session/message_box/QuitConfirmationMenu.js:67
+msgid "Are you sure you want to quit?"
+msgstr "؟ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮﺗ ﻚﻧﺃ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: gui/session/message_box/QuitConfirmationReplay.js:14
+msgctxt "replayFinished"
+msgid "Confirmation"
+msgstr "ﺪﻴﻛﺄﺗ"
+
+#: gui/session/message_box/QuitConfirmationReplay.js:17
+msgctxt "replayFinished"
+msgid "The replay has finished. What do you want to do?"
+msgstr "؟ﻪﻠﻌﻓ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺎﻣ .ﺓﺩﺎﻋﻹﺍ ﺖﻬﺘﻧﺍ"
+
+#: gui/session/message_box/ResignConfirmation.js:6
+msgid "Are you sure you want to resign?"
+msgstr "؟ﻡﻼﺴﺘﺳﻻﺍ ﺪﻳﺮﺗ ﻚﻧﺃ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: gui/session/messages.js:107
+msgid "You have won!"
+msgstr "!ﺕﺰﻓ ﺪﻘﻟ"
+
+#: gui/session/messages.js:108
+msgid "You have been defeated!"
+msgstr "!ﺖﻣﺰﻫُ ﺪﻘﻟ"
+
+#: gui/session/messages.js:392
+msgid "Click to quit this tutorial."
+msgstr ".ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﺍﺬﻫ ﻦﻣ ﺝﻭﺮﺨﻠﻟ ﺮﻘﻧﺍ"
+
+#: gui/session/message_box/QuitConfirmation.js:25
+#: gui/session/message_box/QuitConfirmationReplay.js:33 gui/session/messages.js:393
+msgid "Quit"
+msgstr "ﺝﻭﺮﺧ"
+
+#: gui/session/messages.js:397
+msgid "Click when ready."
+msgstr ".ﺍﺰًﻫﺎﺟ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺮﻘﻧﺍ"
+
+#: gui/session/messages.js:401
+msgid "Follow the instructions."
+msgstr ".ﺕﺎﻤﻴﻠﻌﺘﻟﺍ ﻊﺒﺗﺍ"
+
+#: gui/session/messages.js:550
+msgid "Unknown Player"
+msgstr "ﻝﻮﻬﺠﻣ ﺐﻋﻻ"
+
+#: gui/session/minimap/MiniMapFlareButton.js:52
+msgid "Send a flare to your allies."
+msgstr ".ﻚﺋﺎﻔﻠﺣ ﻰﻟﺇ ﺓﺭﺎﺷﺇ ﺔﻠﻌﺷ ﻞﺳﺭﺃ"
+
+#: gui/session/minimap/MiniMapFlareButton.js:53
+msgid "Send a flare to other observers."
+msgstr ".ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻗﺍﺮﻤﻟﺍ ﻰﻟﺇ ﺓﺭﺎﺷﺇ ﺔﻠﻌﺷ ﻞﺳﺭﺃ"
+
+#: gui/session/minimap/MiniMapIdleWorkerButton.js:43
+msgid ""
+"Find idle worker\n"
+"Number of idle workers."
+msgstr ""
+"ﻞﻣﺎﺧ ﻞﻣﺎﻋ ﻦﻋ ﺚﺤﺑﺍ\n"
+".ﻦﻴﻠﻣﺎﺨﻟﺍ ﻝﺎﻤﻌﻟﺍ ﺩﺪﻋ"
+
+#: gui/session/selection_details.js:62
+#, javascript-format
+msgid "%(secondaryName)s — Packed"
+msgstr "ﻞﻘﻨﻠﻟ ﺔﻜﻜّﻔﻣ — %(secondaryName)s"
+
+#: gui/session/selection_details.js:64
+msgid "Packed"
+msgstr "ﻞﻘﻨﻠﻟ ﺔﻜﻜّﻔﻣ"
+
+#: gui/session/chat/ChatAddressees.js:79 gui/session/selection_details.js:75
+#, javascript-format
+msgid "\\[OFFLINE] %(player)s"
+msgstr "%(player)s [ﻞﺼﺘﻣ ﺮﻴﻏ]\\"
+
+#: gui/session/selection_details.js:81
+#, javascript-format
+msgid "%(rank)s Rank"
+msgstr "%(rank)s ﺔﺒﺗﺭ"
+
+#: gui/session/selection_details.js:133
+#, javascript-format
+msgid "%(hitpoints)s / %(maxHitpoints)s"
+msgstr "%(hitpoints)s / %(maxHitpoints)s"
+
+#: gui/session/selection_details.js:173
+#, javascript-format
+msgid "%(capturePoints)s / %(maxCapturePoints)s"
+msgstr "%(capturePoints)s / %(maxCapturePoints)s"
+
+#: gui/session/selection_details.js:180
+msgid "Capture Points"
+msgstr "ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ"
+
+#: gui/session/selection_details.js:190
+#, javascript-format
+msgid "%(experience)s %(current)s / %(required)s"
+msgstr "%(experience)s %(current)s / %(required)s"
+
+#: gui/session/selection_details.js:191 gui/session/selection_details.js:197
+msgid "Experience:"
+msgstr ":ﺓﺮﺒﺨﻟﺍ"
+
+#: gui/session/selection_details.js:196
+#, javascript-format
+msgid "%(experience)s %(current)s"
+msgstr "%(experience)s %(current)s"
+
+#: gui/session/selection_details.js:206
+msgid "∞"
+msgstr "∞"
+
+#: gui/session/selection_details.js:207 gui/session/selection_details.js:233
+#: gui/session/selection_details.js:263
+#, javascript-format
+msgid "%(amount)s / %(max)s"
+msgstr "%(amount)s / %(max)s"
+
+#: gui/session/selection_details.js:215
+#, javascript-format
+msgid "%(resource)s:"
+msgstr "%(resource)s:"
+
+#: gui/session/selection_details.js:246 gui/session/unit_actions.js:685
+#: gui/session/unit_actions.js:694 gui/session/unit_actions.js:712
+#: gui/session/unit_actions.js:1266
+#, javascript-format
+msgid "Gain: %(gain)s"
+msgstr "%(gain)s :ﺢﺑﺮﻟﺍ"
+
+#: gui/session/selection_details.js:255 gui/session/selection_details.js:273
+#, javascript-format
+msgid ""
+"(%(number)s)\n"
+"%(time)s"
+msgstr "(%(number)s)\n%(time)s"
+
+#: gui/session/selection_details.js:267
+msgid "Current/max gatherers"
+msgstr "ﻰﺼﻗﻷﺍ/ﻲﻟﺎﺤﻟﺍ :ﻥﻮﻌﻣﺎﺠﻟﺍ"
+
+#: gui/session/selection_details.js:297
+#, javascript-format
+msgid "(%(secondaryName)s)"
+msgstr "(%(secondaryName)s)"
+
+#: gui/session/selection_details.js:472
+msgid "Capture Points:"
+msgstr ":ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ"
+
+#: gui/session/selection_details.js:480
+#, javascript-format
+msgid "%(label)s: %(details)s\n"
+msgstr "%(label)s: %(details)s\n"
+
+#: gui/session/selection_details.js:481
+msgid "Garrison Size"
+msgstr "ﺔﻴﻣﺎﺤﻟﺍ ﺔﻌﺳ"
+
+#: gui/session/selection_details.js:486
+#, javascript-format
+msgid "%(label)s %(details)s\n"
+msgstr "%(label)s %(details)s\n"
+
+#: gui/session/selection_details.js:487
+msgid "Carrying:"
+msgstr ":ﻞﻤﺤﻳ"
+
+#: gui/session/selection_details.js:490 gui/session/selection_details.js:499
+#, javascript-format
+msgid "%(type)s %(amount)s"
+msgstr "%(type)s %(amount)s"
+
+#: gui/session/selection_details.js:495
+#, javascript-format
+msgid "%(label)s %(details)s"
+msgstr "%(label)s %(details)s"
+
+#: gui/session/selection_details.js:496
+msgid "Loot:"
+msgstr ":ﺔﻤﻴﻨﻐﻟﺍ"
+
+#. Translation: Used in the trading gain tooltip
+#: gui/session/selection_details.js:557
+#, javascript-format
+msgid "%(gain)s (%(player)s)"
+msgstr "%(gain)s (%(player)s)"
+
+#. Translation: Used in the trading gain tooltip to concatenate profits of different players
+#: gui/session/selection_details.js:581
+msgid "+"
+msgstr "+"
+
+#: gui/session/selection_details.js:588
+msgctxt "Separation mark in an enumeration"
+msgid ", "
+msgstr " ،"
+
+#: gui/session/selection_panels.js:67
+msgid "Raise an alert!"
+msgstr "!ﺭﺍﺬﻧﻹﺍ ﻖﻠﻃﺃ"
+
+#: gui/session/selection_panels.js:69
+msgid "Alert nearby Civilians to seek refuge."
+msgstr ".ﺍﻮﻤﺘﺤﻴﻟ ﻦﻴﺒﻳﺮﻘﻟﺍ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻪﺒّﻧ"
+
+#: gui/session/selection_panels.js:71
+msgid "Alert nearby Traders to seek refuge."
+msgstr ".ﺍﻮﻤﺘﺤﻴﻟ ﻦﻴﺒﻳﺮﻘﻟﺍ ﺭﺎﺠﺘﻟﺍ ﻪﺒّﻧ"
+
+#: gui/session/selection_panels.js:73
+msgid "Alert nearby vulnerable units to seek refuge."
+msgstr ".ﻲﻤﺘﺤﺘﻟ ﺔﺒﻳﺮﻘﻟﺍ ﺔﻔﻴﻌﻀﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻪﺒّﻧ"
+
+#: gui/session/selection_panels.js:77
+msgid "End the alert."
+msgstr ".ﺭﺍﺬﻧﻹﺍ ﻪِﻧﺃ"
+
+#: gui/session/selection_panels.js:79
+msgid "Unload nearby Civilians."
+msgstr ".ﻦﻴﺒﻳﺮﻘﻟﺍ ﻦﻴﻴﻧﺪﻤﻟﺍ ﺝﺮﺧﺃ"
+
+#: gui/session/selection_panels.js:81
+msgid "Unload nearby Traders."
+msgstr ".ﻦﻴﺒﻳﺮﻘﻟﺍ ﺭﺎﺠﺘﻟﺍ ﺝﺮﺧﺃ"
+
+#: gui/session/selection_panels.js:83
+msgid "Unload nearby vulnerable units."
+msgstr ".ﺔﺒﻳﺮﻘﻟﺍ ﺔﻔﻴﻌﻀﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺝﺮﺧﺃ"
+
+#: gui/session/selection_panels.js:297
+msgid "Default formation is disabled."
+msgstr ".ﻞﻄّﻌﻣ ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ"
+
+#: gui/session/selection_panels.js:298
+msgid "Right-click to disable the default formation feature."
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﺓﺰﻴﻣ ﻞﻴﻄﻌﺘﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: gui/session/selection_panels.js:301
+msgid "This is the default formation, used for movement orders."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺮﻣﺍﻭﻷ ﻡﺪﺨﺘﺴﻳُﻭ ،ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﻮﻫ ﺍﺬﻫ"
+
+#: gui/session/selection_panels.js:302
+msgid "Right-click to set this as the default formation."
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﻪﻠﻌﺠﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: gui/session/selection_panels.js:358
+#, javascript-format
+msgid "Unload %(name)s"
+msgstr "%(name)s ﻝﺍﺰﻧﺇ"
+
+#: gui/session/selection_panels.js:359
+msgid "Single-click to unload 1. Shift-click to unload all of this type."
+msgstr ".ﻉﻮﻨﻟﺍ ﺍﺬﻫ ﺕﺍﺪﺣﻭ ﻞﻛ ﻝﺍﺰﻧﻹ Shift ﻊﻣ ﺮﻘﻧﺍ .1 ﻝﺍﺰﻧﻹ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﺮﻘﻧﺍ"
+
+#: gui/session/selection_panels.js:361 gui/session/selection_panels.js:935
+#, javascript-format
+msgid "Player: %(playername)s"
+msgstr "%(playername)s :ﺐﻋﻼﻟﺍ"
+
+#: gui/session/selection_panels.js:397
+msgid "Lock Gate"
+msgstr "ﺔﺑﺍﻮﺒﻟﺍ ﻞﻔﻗ"
+
+#: gui/session/selection_panels.js:403
+msgid "Unlock Gate"
+msgstr "ﺔﺑﺍﻮﺒﻟﺍ ﻞﻔﻗ ﺢﺘﻓ"
+
+#: gui/session/selection_panels.js:454
+msgid "Pack"
+msgstr "ﻚﻜّﻓ"
+
+#: gui/session/selection_panels.js:462
+msgid "Unpack"
+msgstr "ﺰﻬّﺟ"
+
+#: gui/session/selection_panels.js:470
+msgid "Cancel Packing"
+msgstr "ﻚّﻔﻟﺍ ﺀﺎﻐﻟﺇ"
+
+#: gui/session/selection_panels.js:478
+msgid "Cancel Unpacking"
+msgstr "ﺰﻴﻬﺠﺘﻟﺍ ﺀﺎﻐﻟﺇ"
+
+#: gui/session/selection_panels.js:576
+msgid "The auto-queue will try to train this item later."
+msgstr ".ﺎﻘًﺣﻻ ﺮﺼﻨﻌﻟﺍ ﺍﺬﻫ ﺐﻳﺭﺪﺗ ﺔﻴﺋﺎﻘﻠﺘﻟﺍ ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻝﻭﺎﺤﺘﺳ"
+
+#: gui/session/selection_panels.js:579
+msgid "Insufficient population capacity:"
+msgstr ":ﺔﻴﻓﺎﻛ ﻥﺎﻜﺳ ﺔﻌﺳ ﺪﺟﻮﺗ ﻻ"
+
+#: gui/session/selection_panels.js:580
+#, javascript-format
+msgid "%(population)s %(neededSlots)s"
+msgstr "%(population)s %(neededSlots)s"
+
+#: gui/session/selection_panels.js:800
+#, javascript-format
+msgid "%(number)s entity of class %(class)s"
+msgid_plural "%(number)s entities of class %(class)s"
+msgstr[0] "%(class)s ﺔﺌﻓ ﻦﻣ ﻥﺎﻴﻛ %(number)s"
+msgstr[1] "%(class)s ﺔﺌﻓ ﻦﻣ ﻥﺎﻴﻛ %(number)s"
+msgstr[2] "%(class)s ﺔﺌﻓ ﻦﻣ ﻥﺎﻧﺎﻴﻛ %(number)s"
+msgstr[3] "%(class)s ﺔﺌﻓ ﻦﻣ ﺕﺎﻧﺎﻴﻛ %(number)s"
+msgstr[4] "%(class)s ﺔﺌﻓ ﻦﻣ ﺎﻧًﺎﻴﻛ %(number)s"
+msgstr[5] "%(class)s ﺔﺌﻓ ﻦﻣ ﻥﺎﻴﻛ %(number)s"
+
+#: gui/session/selection_panels.js:806
+#, javascript-format
+msgid "Remaining: %(entityCounts)s"
+msgstr "%(entityCounts)s :ﻲﻘﺒﺘﻤﻟﺍ"
+
+#: gui/session/selection_panels.js:807
+msgctxt "Separator for a list of entity counts"
+msgid ", "
+msgstr " ،"
+
+#: gui/session/selection_panels.js:859
+msgid "Cannot research while upgrading."
+msgstr ".ﺔﻴﻗﺮﺘﻟﺍ ﺀﺎﻨﺛﺃ ﺚﺤﺒﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: gui/session/selection_panels.js:1088
+msgid "Cannot train while upgrading."
+msgstr ".ﺔﻴﻗﺮﺘﻟﺍ ﺀﺎﻨﺛﺃ ﺐﻳﺭﺪﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: gui/session/selection_panels.js:1155
+#, javascript-format
+msgid "Upgrade to a %(primaryName)s (%(secondaryName)s). %(tooltip)s"
+msgstr "%(tooltip)s .(%(secondaryName)s) %(primaryName)s ﻰﻟﺇ ﻕِّﺭ"
+
+#: gui/session/selection_panels.js:1161
+#, javascript-format
+msgid "Upgrade to a %(primaryName)s (%(secondaryName)s)."
+msgstr ".(%(secondaryName)s) %(primaryName)s ﻰﻟﺇ ﻕِّﺭ"
+
+#: gui/session/selection_panels.js:1169
+#, javascript-format
+msgid "Upgrade to a %(primaryName)s. %(tooltip)s"
+msgstr "%(tooltip)s .%(primaryName)s ﻰﻟﺇ ﻕِّﺭ"
+
+#: gui/session/selection_panels.js:1174
+#, javascript-format
+msgid "Upgrade to a %(primaryName)s."
+msgstr ".%(primaryName)s ﻰﻟﺇ ﻕِّﺭ"
+
+#: gui/session/selection_panels.js:1212
+msgid "Cancel Upgrading"
+msgstr "ﺔﻴﻗﺮﺘﻟﺍ ﺀﺎﻐﻟﺇ"
+
+#: gui/session/selection_panels.js:1226
+msgid "Cannot upgrade when the entity is training, researching or already upgrading."
+msgid_plural "Cannot upgrade when all entities are training, researching or already upgrading."
+msgstr[0] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[1] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻴﻜﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[2] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[3] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[4] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[5] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: gui/session/selection_panels_helpers.js:53
+msgctxt "stance"
+msgid "Violent"
+msgstr "ﻒﻴﻨﻋ"
+
+#: gui/session/selection_panels_helpers.js:55
+msgctxt "stance"
+msgid "Aggressive"
+msgstr "ﻲﻧﺍﻭﺪﻋ"
+
+#: gui/session/selection_panels_helpers.js:57
+msgctxt "stance"
+msgid "Defensive"
+msgstr "ﻲﻋﺎﻓﺩ"
+
+#: gui/session/selection_panels_helpers.js:59
+msgctxt "stance"
+msgid "Passive"
+msgstr "ﻢﻟﺎﺴﻣ"
+
+#: gui/session/selection_panels_helpers.js:61
+msgctxt "stance"
+msgid "Standground"
+msgstr "ﻥﺎﻜﻤﻟﺍ ﻲﻓ ﺕﺎﺒﺜﻟﺍ"
+
+#: gui/session/selection_panels_helpers.js:73
+msgctxt "stance"
+msgid "Attack nearby opponents, focus on attackers and chase while visible"
+msgstr "ﻦﻴﻴﺋﺮﻣ ﺍﻮﻣﺍﺩ ﺎﻣ ﻢﻬﺗﺩﺭﺎﻄﻣﻭ ﻦﻴﻤﺟﺎﻬﻤﻟﺍ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍﻭ ،ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
+
+#: gui/session/selection_panels_helpers.js:75
+msgctxt "stance"
+msgid "Attack nearby opponents"
+msgstr "ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
+
+#: gui/session/selection_panels_helpers.js:77
+msgctxt "stance"
+msgid "Attack nearby opponents, chase a short distance and return to the original location"
+msgstr "ﻲﻠﺻﻷﺍ ﻊﻗﻮﻤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ ﺓﺮﻴﺼﻗ ﺔﻓﺎﺴﻤﻟ ﺓﺩﺭﺎﻄﻤﻟﺍﻭ ،ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
+
+#: gui/session/selection_panels_helpers.js:79
+msgctxt "stance"
+msgid "Flee if attacked"
+msgstr "ﻡﻮﺠﻬﻟﺍ ﺪﻨﻋ ﺏﺮﻬﻟﺍ"
+
+#: gui/session/selection_panels_helpers.js:81
+msgctxt "stance"
+msgid "Attack opponents in range, but don't move"
+msgstr "ﻥﺎﻜﻤﻟﺍ ﻦﻣ ﻙﺮّﺤﺘﻟﺍ ﻥﻭﺩ ،ﻯﺪﻤﻟﺍ ﻦﻤﺿ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
+
+#: gui/session/selection_panels_helpers.js:95
+#, javascript-format
+msgid "Current Count: %(count)s, Limit: %(limit)s."
+msgstr ".%(limit)s :ﺪّﺤﻟﺍ ،%(count)s :ﻲﻟﺎﺤﻟﺍ ﺩﺪﻌﻟﺍ"
+
+#: gui/session/selection_panels_helpers.js:109
+#, javascript-format
+msgid "%(changer)s enlarges the limit with %(change)s."
+msgstr ".%(change)s ﺭﺍﺪﻘﻤﺑ ﺪّﺤﻟﺍ %(changer)s ﺪﻳﺰﻳ"
+
+#: gui/session/selection_panels_helpers.js:110
+#, javascript-format
+msgid "%(changer)s lessens the limit with %(change)s."
+msgstr ".%(change)s ﺭﺍﺪﻘﻤﺑ ﺪّﺤﻟﺍ %(changer)s ﻞﻠّﻘﻳ"
+
+#: gui/session/selection_panels_helpers.js:140
+msgid "Can be constructed only once."
+msgstr ".ﻂﻘﻓ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:142
+#, javascript-format
+msgid "Could only be constructed %(limit)s time."
+msgid_plural "Could only be constructed %(limit)s times."
+msgstr[0] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[1] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[2] ".ﻂﻘﻓ ﻦﻴﺗﺮﻣ %(limit)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[3] ".ﻂﻘﻓ ﺕﺍﺮﻣ %(limit)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[4] ".ﻂﻘﻓ ﺓًﺮﻣ %(limit)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[5] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:148
+#, javascript-format
+msgid "Can be constructed %(count)s more time."
+msgid_plural "Can be constructed %(count)s more times."
+msgstr[0] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[1] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[2] ".ﻦﻴﺘﻴﻓﺎﺿﺇ ﻦﻴﺗﺮﻣ %(count)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[3] ".ﺔﻴﻓﺎﺿﺇ ﺕﺍﺮﻣ %(count)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[4] ".ﺔًﻴﻓﺎﺿﺇ ﺓًﺮﻣ %(count)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr[5] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:155
+msgid "Could only be trained once."
+msgid_plural "Could only be trained %(limit)s times."
+msgstr[0] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[1] ".ﻂﻘﻓ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[2] ".ﻂﻘﻓ ﻦﻴﺗﺮﻣ %(limit)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[3] ".ﻂﻘﻓ ﺕﺍﺮﻣ %(limit)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[4] ".ﻂﻘﻓ ﺓًﺮﻣ %(limit)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[5] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:159
+msgid "Can be trained only once."
+msgstr ".ﻂﻘﻓ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:161
+#, javascript-format
+msgid "Can be trained %(count)s more time."
+msgid_plural "Can be trained %(count)s more times."
+msgstr[0] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[1] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[2] ".ﻦﻴﺘﻴﻓﺎﺿﺇ ﻦﻴﺗﺮﻣ %(count)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[3] ".ﺔﻴﻓﺎﺿﺇ ﺕﺍﺮﻣ %(count)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[4] ".ﺔًﻴﻓﺎﺿﺇ ﺓًﺮﻣ %(count)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+msgstr[5] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻪﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:168
+msgid "Could only be created once."
+msgid_plural "Could only be created %(limit)s times."
+msgstr[0] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[1] ".ﻂﻘﻓ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[2] ".ﻂﻘﻓ ﻦﻴﺗﺮﻣ %(limit)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[3] ".ﻂﻘﻓ ﺕﺍﺮﻣ %(limit)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[4] ".ﻂﻘﻓ ﺓًﺮﻣ %(limit)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[5] ".ﻂﻘﻓ ﺓﺮﻣ %(limit)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:172
+msgid "Can be created only once."
+msgstr ".ﻂﻘﻓ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:174
+#, javascript-format
+msgid "Can be created %(count)s more time."
+msgid_plural "Can be created %(count)s more times."
+msgstr[0] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[1] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[2] ".ﻦﻴﺘﻴﻓﺎﺿﺇ ﻦﻴﺗﺮﻣ %(count)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[3] ".ﺔﻴﻓﺎﺿﺇ ﺕﺍﺮﻣ %(count)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[4] ".ﺔًﻴﻓﺎﺿﺇ ﺓًﺮﻣ %(count)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+msgstr[5] ".ﺔﻴﻓﺎﺿﺇ ﺓﺮﻣ %(count)s ﻩﺅﺎﺸﻧﺇ ﻦﻜﻤﻳ"
+
+#: gui/session/selection_panels_helpers.js:203
+#, javascript-format
+msgid "%(buildings)s*%(batchSize)s"
+msgstr "%(buildings)s*%(batchSize)s"
+
+#: gui/session/selection_panels_helpers.js:217
+#, javascript-format
+msgid "%(action)s to train %(number)s (%(fullBatch)s + %(remainderBatch)s)."
+msgstr ".(%(remainderBatch)s + %(fullBatch)s) %(number)s ﺐﻳﺭﺪﺘﻟ %(action)s"
+
+#: gui/session/selection_panels_helpers.js:219
+#, javascript-format
+msgid "%(action)s to train %(number)s (%(fullBatch)s)."
+msgstr ".(%(fullBatch)s) %(number)s ﺐﻳﺭﺪﺘﻟ %(action)s"
+
+#: gui/session/selection_panels_helpers.js:221
+#, javascript-format
+msgid "%(action)s to train %(number)s."
+msgstr ".%(number)s ﺐﻳﺭﺪﺘﻟ %(action)s"
+
+#: gui/session/selection_panels_helpers.js:226
+msgid "Shift-click"
+msgstr "Shift ﻊﻣ ﺮﻘﻨﻟﺍ"
+
+#: gui/session/selection_panels_left/garrison_panel.xml:16
+#: gui/session/selection_panels_middle/single_details_area.xml:66
+msgid "Health"
+msgstr "ﺔﺤﺼﻟﺍ"
+
+#: gui/session/selection_panels_middle/single_details_area.xml:43
+msgid "Capture points"
+msgstr "ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ"
+
+#: gui/session/selection_panels_middle/single_details_area.xml:86
+msgid "Attack and Resistance"
+msgstr "ﺔﻣﻭﺎﻘﻤﻟﺍﻭ ﻡﻮﺠﻬﻟﺍ"
+
+#: gui/session/selection_panels_middle/single_details_area.xml:101
+msgid "Experience"
+msgstr "ﺓﺮﺒﺨﻟﺍ"
+
+#: gui/session/selection_panels_middle/single_details_area.xml:109
+msgid "Rank"
+msgstr "ﺔﺒﺗﺮﻟﺍ"
+
+#: gui/session/selection_panels_right/queue_panel.xml:8
+msgid "Production queue"
+msgstr "ﺝﺎﺘﻧﻹﺍ ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ"
+
+#: gui/session/session_objects/selection_group_icons.xml:7
+msgid ""
+"Click to select grouped units, double-click to focus the grouped units and right-click "
+"to disband the group."
+msgstr ".ﺔﻋﻮﻤﺠﻤﻟﺍ ﻞّﺤﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ ،ﺎﻬﻴﻠﻋ ﺽﺮﻌﻟﺍ ﻂﻴﺳﻮﺘﻟ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍﻭ ،ﺔﻌﻤّﺠﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺮﻘﻧﺍ"
+
+#: gui/session/top_panel/BuildLabel.xml:6
+msgid "Release XXVIII: Boiorix"
+msgstr "Boiorix :XXVIII ﺭﺍﺪﺻﻹﺍ"
+
+#: gui/session/top_panel/CivIcon.js:68
+#, javascript-format
+msgid ""
+"%(civ)s\n"
+"%(hotkey_civinfo)s: View Civilization Overview\n"
+"%(hotkey_structree)s: View Structure Tree\n"
+"Last opened view will be reopened on click."
+msgstr ""
+"%(civ)s\n"
+"ﺓﺭﺎﻀﺤﻟﺍ ﻰﻠﻋ ﺔﻣﺎﻋ ﺓﺮﻈﻧ ﺽﺮﻋ :%(hotkey_civinfo)s\n"
+"ﻲﻧﺎﺒﻤﻟﺍ ﺓﺮﺠﺷ ﺽﺮﻋ :%(hotkey_structree)s\n"
+".ﺢﺘﻓُ ﺽﺮﻋ ﺮﺧﺁ ﺢﺘﻓ ﺩﺎﻌﻴُﺳ ،ﺮﻘﻨﻟﺍ ﺪﻨﻋ"
+
+#: gui/session/top_panel/CounterManager.js:100
+#, javascript-format
+msgid "%(order)s: %(hotkey)s to change order."
+msgstr ".ﺐﻴﺗﺮﺘﻟﺍ ﺮﻴﻴﻐﺘﻟ %(hotkey)s :%(order)s"
+
+#: gui/session/top_panel/CounterManager.js:104
+msgid "Unordered"
+msgstr "ﺐﺗّﺮﻣ ﺮﻴﻏ"
+
+#: gui/session/top_panel/CounterManager.js:106
+msgid "Descending"
+msgstr "ﻲﻟﺯﺎﻨﺗ"
+
+#: gui/session/top_panel/CounterManager.js:107
+msgid "Ascending"
+msgstr "ﻱﺪﻋﺎﺼﺗ"
+
+#: gui/session/top_panel/CounterManager.js:135
+#, javascript-format
+msgid "%(playername)s: %(statValue)s"
+msgstr "%(playername)s: %(statValue)s"
+
+#. Translation: Do not insert spaces around the slash symbol for this exact string. Keep only
+#. one space between popLimit and popMax.
+#: gui/session/top_panel/CounterPopulation.js:61
+#: gui/session/top_panel/CounterPopulation.js:65
+#, javascript-format
+msgid "%(popCount)s/%(popLimit)s (%(popMax)s)"
+msgstr "%(popCount)s/%(popLimit)s (%(popMax)s)"
+
+#: gui/session/top_panel/CounterPopulation.js:63
+msgid "Population: current/limit (max)"
+msgstr "(ﻰﺼﻗﻷﺍ) ﺪّﺤﻟﺍ/ﻲﻟﺎﺤﻟﺍ :ﻥﺎﻜﺴﻟﺍ"
+
+#: gui/session/top_panel/FollowPlayer.xml:11 gui/session/top_panel/FollowPlayer.xml:15
+msgctxt "observer mode"
+msgid "Follow Player"
+msgstr "ﺐﻋﻻ ﻊﺒّﺘﺗ"
+
+#: gui/session/diplomacy/DiplomacyDialog.xml:10
+#: gui/session/top_panel/IconButtons/DiplomacyDialogButton.js:29
+msgid "Diplomacy"
+msgstr "ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ"
+
+#: gui/session/top_panel/IconButtons/GameSpeedButton.xml:9
+msgid "Game Speed"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﺔﻋﺮﺳ"
+
+#: gui/session/match_settings/MatchSettingsDialog.xml:15
+#: gui/session/top_panel/IconButtons/MatchSettingsDialogButton.js:23
+msgid "Match Settings"
+msgstr "ﺓﺍﺭﺎﺒﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ"
+
+#: gui/session/top_panel/MenuButton.xml:15
+msgid "Menu"
+msgstr "ﺔﻤﺋﺎﻘﻟﺍ"
+
+#: gui/session/top_panel/PlayerViewControl.js:123
+msgid "Observer"
+msgstr "ﺐﻗﺍﺮﻣ"
+
+#: gui/session/top_panel/PlayerViewControl.xml:13
+msgid "Choose player to view"
+msgstr "ﻪﺗﺪﻫﺎﺸﻣ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺐﻋﻼﻟﺍ ﺮﺘﺧﺍ"
+
+#: gui/session/top_panel/PlayerViewControl.xml:17
+msgid "Observer Mode"
+msgstr "ﺐﻗﺍﺮﻤﻟﺍ ﻊﺿﻭ"
+
+#: gui/session/trade/BarterButton.js:108
+#, javascript-format
+msgid "Buy %(resource)s"
+msgstr "%(resource)s ﺀﺍﺮﺷ"
+
+#: gui/session/trade/BarterButton.js:109
+#, javascript-format
+msgid "Sell %(resource)s"
+msgstr "%(resource)s ﻊﻴﺑ"
+
+#: gui/session/trade/BarterButton.js:110
+#, javascript-format
+msgctxt "buy action"
+msgid "+%(amount)s"
+msgstr "+%(amount)s"
+
+#: gui/session/trade/BarterButton.js:111
+#, javascript-format
+msgctxt "sell action"
+msgid "-%(amount)s"
+msgstr "-%(amount)s"
+
+#: gui/session/trade/BarterPanel.xml:5
+msgid "Barter"
+msgstr "ﺔﻀﻳﺎﻘﻤﻟﺍ"
+
+#: gui/session/trade/BarterPanel.xml:13
+msgid "Sell:"
+msgstr ":ﻊﻴﺑ"
+
+#: gui/session/trade/BarterPanel.xml:17
+msgid "Buy:"
+msgstr ":ﺀﺍﺮﺷ"
+
+#: gui/session/trade/BarterPanel.xml:21
+msgid "No Markets Available"
+msgstr "ﺔﺣﺎﺘﻣ ﻕﺍﻮﺳﺃ ﺪﺟﻮﺗ ﻻ"
+
+#: gui/session/trade/TradeButton.js:56
+#, javascript-format
+msgctxt "trading good ratio"
+msgid "%(amount)s%%"
+msgstr "%(amount)s%%"
+
+#: gui/session/trade/TradeButtonManager.js:80
+#, javascript-format
+msgid ""
+"Select one type of goods you want to modify by clicking on it, and then use the arrows "
+"of the other types to modify their shares. You can also press %(hotkey)s while "
+"selecting one type of goods to bring its share to 100%%."
+msgstr ".100%% ﻪﺘﺼﺣ ﻞﻌﺠﻟ ﻊﻠﺴﻟﺍ ﻦﻣ ﺪﺣﺍﻭ ﻉﻮﻧ ﺪﻳﺪﺤﺗ ﺀﺎﻨﺛﺃ %(hotkey)s ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﺎﻀًﻳﺃ ﻚﻨﻜﻤﻳ .ﺎﻬﺼﺼﺣ ﻞﻳﺪﻌﺘﻟ ﻯﺮﺧﻷﺍ ﻉﺍﻮﻧﻷﺍ ﻢﻬﺳﺃ ﻡﺪﺨﺘﺳﺍ ﻢﺛ ،ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻪﻠﻳﺪﻌﺗ ﺪﻳﺮﺗ ﻊﻠﺴﻟﺍ ﻦﻣ ﺍﺪًﺣﺍﻭ ﺎﻋًﻮﻧ ﺮﺘﺧﺍ"
+
+#: gui/session/trade/TradeDialogBarterPanel.js:45
+#, javascript-format
+msgid ""
+"Start by selecting the resource you wish to sell from the upper row. For each time the "
+"lower buttons are pressed, %(quantity)s of the upper resource will be sold for the "
+"displayed quantity of the lower. Press and hold %(hotkey)s to temporarily multiply the "
+"traded amount by %(multiplier)s."
+msgstr ".%(multiplier)s ﻲﻓ ﺎﺘًﻗﺆﻣ ﺔﻟﻭﺍﺪﺘﻤﻟﺍ ﺔﻴﻤﻜﻟﺍ ﺏﺮﻀﻟ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﻻﺍ ﻊﻣ ﻂﻐﺿﺍ .ﻲﻠﻔﺴﻟﺍ ﺩﺭﻮﻤﻟﺍ ﻦﻣ ﺔﺿﻭﺮﻌﻤﻟﺍ ﺔﻴﻤﻜﻟﺍ ﻞﺑﺎﻘﻣ ﻱﻮﻠﻌﻟﺍ ﺩﺭﻮﻤﻟﺍ ﻦﻣ %(quantity)s ﻉﺎﺒﻴُﺳ ،ﺔﻴﻠﻔﺴﻟﺍ ﺭﺍﺭﺯﻷﺍ ﺎﻬﻴﻓ ﻂﻐﻀﺗ ﺓﺮﻣ ﻞﻛ ﻲﻓ .ﻱﻮﻠﻌﻟﺍ ﻒﺼﻟﺍ ﻦﻣ ﻪﻌﻴﺑ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺩﺭﻮﻤﻟﺍ ﺭﺎﻴﺘﺧﺎﺑ ﺃﺪﺑﺍ"
+
+#: gui/session/trade/TradePanel.xml:5
+msgid "Trade"
+msgstr "ﺓﺭﺎﺠﺘﻟﺍ"
+
+#: gui/session/trade/TradePanel.xml:14
+msgid "Resources:"
+msgstr ":ﺩﺭﺍﻮﻤﻟﺍ"
+
+#: gui/session/trade/TraderStatusTextLand.js:15
+#, javascript-format
+msgid "There is %(numberTrading)s land trader trading"
+msgid_plural "There are %(numberTrading)s land traders trading"
+msgstr[0] "ﺮﺟﺎﺘﻳ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberTrading)s ﺪﺟﻮﻳ"
+msgstr[1] "ﺮﺟﺎﺘﻳ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberTrading)s ﺪﺟﻮﻳ"
+msgstr[2] "ﻥﺍﺮﺟﺎﺘﻳ ﻥﺎﻳﺮﺑ ﻥﺍﺮﺟﺎﺗ %(numberTrading)s ﺪﺟﻮﻳ"
+msgstr[3] "ﻥﻭﺮﺟﺎﺘﻳ ﻦﻴﻳﺮﺑ ﺭﺎﺠﺗ %(numberTrading)s ﺪﺟﻮﻳ"
+msgstr[4] "ﻥﻭﺮﺟﺎﺘﻳ ﺎﻳًﺮﺑ ﺍﺮًﺟﺎﺗ %(numberTrading)s ﺪﺟﻮﻳ"
+msgstr[5] "ﻥﻭﺮﺟﺎﺘﻳ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberTrading)s ﺪﺟﻮﻳ"
+
+#: gui/session/trade/TraderStatusTextLand.js:25
+#, javascript-format
+msgid "%(numberOfLandTraders)s inactive"
+msgid_plural "%(numberOfLandTraders)s inactive"
+msgstr[0] "ﻂﺸﻧ ﺮﻴﻏ %(numberOfLandTraders)s"
+msgstr[1] "ﻂﺸﻧ ﺮﻴﻏ %(numberOfLandTraders)s"
+msgstr[2] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ %(numberOfLandTraders)s"
+msgstr[3] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ %(numberOfLandTraders)s"
+msgstr[4] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ %(numberOfLandTraders)s"
+msgstr[5] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ %(numberOfLandTraders)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:30
+#, javascript-format
+msgid "%(numberOfLandTraders)s land trader inactive"
+msgid_plural "%(numberOfLandTraders)s land traders inactive"
+msgstr[0] "ﻂﺸﻧ ﺮﻴﻏ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberOfLandTraders)s"
+msgstr[1] "ﻂﺸﻧ ﺮﻴﻏ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberOfLandTraders)s"
+msgstr[2] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ ﻥﺎﻳﺮﺑ ﻥﺍﺮﺟﺎﺗ %(numberOfLandTraders)s"
+msgstr[3] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ ﻦﻴﻳﺮﺑ ﺭﺎﺠﺗ %(numberOfLandTraders)s"
+msgstr[4] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ ﺎﻳًﺮﺑ ﺍﺮًﺟﺎﺗ %(numberOfLandTraders)s"
+msgstr[5] "ﻦﻴﻄﺸﻧ ﺮﻴﻏ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberOfLandTraders)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:40
+#, javascript-format
+msgid "%(numberGarrisoned)s garrisoned on a trading merchant ship"
+msgid_plural "%(numberGarrisoned)s garrisoned on a trading merchant ship"
+msgstr[0] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ %(numberGarrisoned)s"
+msgstr[1] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ %(numberGarrisoned)s"
+msgstr[2] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ %(numberGarrisoned)s"
+msgstr[3] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ %(numberGarrisoned)s"
+msgstr[4] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ %(numberGarrisoned)s"
+msgstr[5] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ %(numberGarrisoned)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:45
+#, javascript-format
+msgid "There is %(numberGarrisoned)s land trader garrisoned on a trading merchant ship"
+msgid_plural "There are %(numberGarrisoned)s land traders garrisoned on a trading merchant ship"
+msgstr[0] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[1] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[2] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻥﺎﻳﺮﺑ ﻥﺍﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[3] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻦﻴﻳﺮﺑ ﺭﺎﺠﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[4] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﺎﻳًﺮﺑ ﺍﺮًﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[5] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+
+#: gui/session/trade/TraderStatusTextLand.js:65
+#, javascript-format
+msgid "%(openingTradingString)s, and %(garrisonedString)s."
+msgstr ".%(garrisonedString)sﻭ ،%(openingTradingString)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:66
+#, javascript-format
+msgid "%(openingTradingString)s, %(garrisonedString)s, and %(inactiveString)s."
+msgstr ".%(inactiveString)sﻭ ،%(garrisonedString)sﻭ ،%(openingTradingString)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:69 gui/session/trade/TraderStatusTextShip.js:47
+#, javascript-format
+msgid "%(openingTradingString)s."
+msgstr "%(openingTradingString)s."
+
+#: gui/session/trade/TraderStatusTextLand.js:70 gui/session/trade/TraderStatusTextShip.js:46
+#, javascript-format
+msgid "%(openingTradingString)s, and %(inactiveString)s."
+msgstr ".%(inactiveString)sﻭ ،%(openingTradingString)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:75
+#, javascript-format
+msgid "%(openingGarrisonedString)s."
+msgstr "%(openingGarrisonedString)s."
+
+#: gui/session/trade/TraderStatusTextLand.js:76
+#, javascript-format
+msgid "%(openingGarrisonedString)s, and %(inactiveString)s."
+msgstr ".%(inactiveString)sﻭ ،%(openingGarrisonedString)s"
+
+#: gui/session/trade/TraderStatusTextLand.js:79 gui/session/trade/TraderStatusTextShip.js:50
+#, javascript-format
+msgid "There is %(inactiveString)s."
+msgid_plural "There are %(inactiveString)s."
+msgstr[0] ".%(inactiveString)s ﺪﺟﻮﻳ"
+msgstr[1] ".%(inactiveString)s ﺪﺟﻮﻳ"
+msgstr[2] ".%(inactiveString)s ﺪﺟﻮﻳ"
+msgstr[3] ".%(inactiveString)s ﺪﺟﻮﻳ"
+msgstr[4] ".%(inactiveString)s ﺪﺟﻮﻳ"
+msgstr[5] ".%(inactiveString)s ﺪﺟﻮﻳ"
+
+#: gui/session/trade/TraderStatusTextLand.js:80
+msgid "There are no land traders."
+msgstr ".ﻥﻮﻳﺮﺑ ﺭﺎﺠﺗ ﺪﺟﻮﻳ ﻻ"
+
+#: gui/session/trade/TraderStatusTextShip.js:14
+#, javascript-format
+msgid "There is %(numberTrading)s merchant ship trading"
+msgid_plural "There are %(numberTrading)s merchant ships trading"
+msgstr[0] "ﺮﺟﺎﺘﺗ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ %(numberTrading)s ﺪﺟﻮﺗ"
+msgstr[1] "ﺮﺟﺎﺘﺗ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ %(numberTrading)s ﺪﺟﻮﺗ"
+msgstr[2] "ﻥﺍﺮﺟﺎﺘﺗ ﻥﺎﺘﻳﺭﺎﺠﺗ ﻥﺎﺘﻨﻴﻔﺳ %(numberTrading)s ﺪﺟﻮﺗ"
+msgstr[3] "ﺮﺟﺎﺘﺗ ﺔﻳﺭﺎﺠﺗ ﻦﻔﺳ %(numberTrading)s ﺪﺟﻮﺗ"
+msgstr[4] "ﺮﺟﺎﺘﺗ ﺔًﻳﺭﺎﺠﺗ ﺔًﻨﻴﻔﺳ %(numberTrading)s ﺪﺟﻮﺗ"
+msgstr[5] "ﺮﺟﺎﺘﺗ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ %(numberTrading)s ﺪﺟﻮﺗ"
+
+#: gui/session/trade/TraderStatusTextShip.js:24
+#, javascript-format
+msgid "%(numberOfShipTraders)s inactive"
+msgid_plural "%(numberOfShipTraders)s inactive"
+msgstr[0] "ﺔﻄﺸﻧ ﺮﻴﻏ %(numberOfShipTraders)s"
+msgstr[1] "ﺔﻄﺸﻧ ﺮﻴﻏ %(numberOfShipTraders)s"
+msgstr[2] "ﻦﻴﺘﻄﺸﻧ ﺮﻴﻏ %(numberOfShipTraders)s"
+msgstr[3] "ﺔﻄﺸﻧ ﺮﻴﻏ %(numberOfShipTraders)s"
+msgstr[4] "ﺔﻄﺸﻧ ﺮﻴﻏ %(numberOfShipTraders)s"
+msgstr[5] "ﺔﻄﺸﻧ ﺮﻴﻏ %(numberOfShipTraders)s"
+
+#: gui/session/trade/TraderStatusTextShip.js:29
+#, javascript-format
+msgid "%(numberOfShipTraders)s merchant ship inactive"
+msgid_plural "%(numberOfShipTraders)s merchant ships inactive"
+msgstr[0] "ﺔﻄﺸﻧ ﺮﻴﻏ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ %(numberOfShipTraders)s"
+msgstr[1] "ﺔﻄﺸﻧ ﺮﻴﻏ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ %(numberOfShipTraders)s"
+msgstr[2] "ﻦﻴﺘﻄﺸﻧ ﺮﻴﻏ ﻥﺎﺘﻳﺭﺎﺠﺗ ﻥﺎﺘﻨﻴﻔﺳ %(numberOfShipTraders)s"
+msgstr[3] "ﺔﻄﺸﻧ ﺮﻴﻏ ﺔﻳﺭﺎﺠﺗ ﻦﻔﺳ %(numberOfShipTraders)s"
+msgstr[4] "ﺔﻄﺸﻧ ﺮﻴﻏ ﺔًﻳﺭﺎﺠﺗ ﺔًﻨﻴﻔﺳ %(numberOfShipTraders)s"
+msgstr[5] "ﺔﻄﺸﻧ ﺮﻴﻏ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ %(numberOfShipTraders)s"
+
+#: gui/session/trade/TraderStatusTextShip.js:51
+msgid "There are no merchant ships."
+msgstr ".ﺔﻳﺭﺎﺠﺗ ﻦﻔﺳ ﺪﺟﻮﺗ ﻻ"
+
+#: gui/session/tutorial_panel.xml:11
+msgid "Ready"
+msgstr "ﺰﻫﺎﺟ"
+
+#: gui/session/unit_actions.js:624
+msgid ""
+"This is the origin trade market.\n"
+"Right-click to cancel trade route."
+msgstr ""
+".ﺓﺭﺎﺠﺘﻠﻟ ﻕﻼﻄﻧﻻﺍ ﻕﻮﺳ ﻮﻫ ﺍﺬﻫ\n"
+".ﺓﺭﺎﺠﺘﻟﺍ ﺭﺎﺴﻣ ﺀﺎﻐﻟﻹ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: gui/session/unit_actions.js:683
+msgid "Origin trade market."
+msgstr ".ﺓﺭﺎﺠﺘﻠﻟ ﻕﻼﻄﻧﻻﺍ ﻕﻮﺳ"
+
+#: gui/session/unit_actions.js:693
+msgid "Destination trade market."
+msgstr ".ﺓﺭﺎﺠﺘﻠﻟ ﻝﻮﺻﻮﻟﺍ ﻕﻮﺳ"
+
+#: gui/session/unit_actions.js:700
+msgid "Right-click to set as origin trade market"
+msgstr "ﺓﺭﺎﺠﺘﻠﻟ ﻕﻼﻄﻧﺍ ﻕﻮﺳ ﻪﻨﻴﻴﻌﺘﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: gui/session/unit_actions.js:707 gui/session/unit_actions.js:1272
+msgid "This market is too close to the origin market."
+msgstr ".ﻕﻼﻄﻧﻻﺍ ﻕﻮﺳ ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ ﻕﻮﺴﻟﺍ ﺍﺬﻫ"
+
+#: gui/session/unit_actions.js:711
+msgid "Right-click to set as destination trade market."
+msgstr ".ﺓﺭﺎﺠﺘﻠﻟ ﻝﻮﺻﻭ ﻕﻮﺳ ﻪﻨﻴﻴﻌﺘﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: gui/session/unit_actions.js:778 gui/session/unit_actions.js:1204
+#, javascript-format
+msgid "Current turrets: %(occupied)s/%(capacity)s"
+msgstr "%(capacity)s/%(occupied)s :ﺔﻟﻮﻐﺸﻤﻟﺍ ﺝﺍﺮﺑﻷﺍ"
+
+#: gui/session/unit_actions.js:844 gui/session/unit_actions.js:1187
+#, javascript-format
+msgid "Current garrison: %(garrisoned)s/%(capacity)s"
+msgstr "%(capacity)s/%(garrisoned)s :ﺔﻴﻟﺎﺤﻟﺍ ﺔﻴﻣﺎﺤﻟﺍ"
+
+#: gui/session/unit_actions.js:1263
+msgid "Right-click to establish a default route for new traders."
+msgstr ".ﺩﺪﺠﻟﺍ ﺭﺎﺠﺘﻠﻟ ﻲﺿﺍﺮﺘﻓﺍ ﺭﺎﺴﻣ ﺀﺎﺸﻧﻹ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: gui/session/unit_actions.js:1267
+#, javascript-format
+msgid "Expected gain: %(gain)s"
+msgstr "%(gain)s :ﻊﻗﻮﺘﻤﻟﺍ ﺢﺑﺮﻟﺍ"
+
+#: gui/session/unit_actions.js:1401
+msgid "This entity cannot be controlled."
+msgid_plural "These entities cannot be controlled."
+msgstr[0] ".ﻥﺎﻴﻛ ﻱﺃ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[1] ".ﻥﺎﻴﻜﻟﺍ ﺍﺬﻫ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[2] ".ﻦﻴﻧﺎﻴﻜﻟﺍ ﻦﻳﺬﻫ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[3] ".ﺕﺎﻧﺎﻴﻜﻟﺍ ﻩﺬﻫ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[4] ".ﺕﺎﻧﺎﻴﻜﻟﺍ ﻩﺬﻫ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[5] ".ﺕﺎﻧﺎﻴﻜﻟﺍ ﻩﺬﻫ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: gui/session/unit_actions.js:1447
+msgid "Unload All"
+msgstr "ﻊﻴﻤﺠﻟﺍ ﻝﺍﺰﻧﺇ"
+
+#: gui/session/unit_actions.js:1448
+msgid "Order all units to leave the selected entities."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﺕﺎﻧﺎﻴﻜﻟﺍ ﺓﺭﺩﺎﻐﻤﺑ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1483
+msgid "Unload Turrets"
+msgstr "ﺝﺍﺮﺑﻷﺍ ﺀﻼﺧﺇ"
+
+#: gui/session/unit_actions.js:1484
+msgid "Order all units to leave the selected turret points."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﺝﺍﺮﺑﻷﺍ ﻁﺎﻘﻧ ﺓﺭﺩﺎﻐﻤﺑ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1504
+msgid "Self-Destruct"
+msgstr "ﻲﺗﺍﺬﻟﺍ ﺮﻴﻣﺪﺘﻟﺍ"
+
+#: gui/session/unit_actions.js:1505
+msgid "Destroy the selected entities."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﺕﺎﻧﺎﻴﻜﻟﺍ ﺮﻴﻣﺪﺗ"
+
+#: gui/session/unit_actions.js:1507
+#, javascript-format
+msgid "Use %(hotkey)s to avoid the confirmation dialog."
+msgstr ".ﺪﻴﻛﺄﺘﻟﺍ ﺓﺬﻓﺎﻧ ﺐﻨﺠﺘﻟ %(hotkey)s ﻡﺪﺨﺘﺳﺍ"
+
+#: gui/session/unit_actions.js:1559
+msgid "Abort"
+msgstr "ﺮﻣﻷﺍ ﺀﺎﻐﻟﺇ"
+
+#: gui/session/unit_actions.js:1560
+msgid "Cancel the current orders for the selected units."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻠﻟ ﺔﻴﻟﺎﺤﻟﺍ ﺮﻣﺍﻭﻷﺍ ﺀﺎﻐﻟﺇ"
+
+#: gui/session/unit_actions.js:1581
+msgid "Attack"
+msgstr "ﻢﺟﺎﻫ"
+
+#: gui/session/unit_actions.js:1582
+msgid ""
+"Send the selected units on attack move to the specified location after dropping "
+"resources."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﺪﻌﺑ ﺩﺪﺤﻤﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻮﺤﻧ ﻡﻮﺠﻬﻟﺍﻭ ﻙﺮّﺤﺘﻠﻟ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﺳﺭﺇ"
+
+#: gui/session/unit_actions.js:1604
+msgid "Garrison"
+msgstr "ﻢِﺘﺣﺍ"
+
+#: gui/session/unit_actions.js:1605
+msgid "Order the selected units to garrison in a structure or another unit."
+msgstr ".ﻯﺮﺧﺃ ﺓﺪﺣﻭ ﻭﺃ ﻰﻨﺒﻣ ﻲﻓ ﺀﺎﻤﺘﺣﻻﺎﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1627
+msgid "Occupy Turret"
+msgstr "ﺎﺟًﺮﺑ ﻞِﺘﻋﺍ"
+
+#: gui/session/unit_actions.js:1628
+msgid "Order the selected units to occupy a turret point."
+msgstr ".ﺝﺮﺑ ﺔﻄﻘﻧ ﺀﻼﺘﻋﺎﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1650
+msgid "Unload"
+msgstr "ﻝﺍﺰﻧﺇ"
+
+#: gui/session/unit_actions.js:1651
+msgid "Order the selected units to leave their turret points."
+msgstr ".ﺎﻬﺟﺍﺮﺑﺃ ﻁﺎﻘﻧ ﺓﺭﺩﺎﻐﻤﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1671
+msgid "Repair"
+msgstr "ﺡﻼﺻﺇ"
+
+#: gui/session/unit_actions.js:1672
+msgid "Order the selected units to repair a structure, ship, or siege engine."
+msgstr ".ﺭﺎﺼﺣ ﺔﻟﺁ ﻭﺃ ﺔﻨﻴﻔﺳ ﻭﺃ ﻰﻨﺒﻣ ﺡﻼﺻﺈﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1693
+msgid "Focus on Rally Point"
+msgstr "ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻧ ﻰﻠﻋ ﺽﺮﻌﻟﺍ ﻂﻴﺳﻮﺗ"
+
+#: gui/session/unit_actions.js:1694
+msgid "Center the view on the selected rally point."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻧ ﻰﻠﻋ ﺽﺮﻌﻟﺍ ﻂﻴﺳﻮﺗ"
+
+#: gui/session/unit_actions.js:1731
+msgid "Back to Work"
+msgstr "ﻞﻤﻌﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ"
+
+#: gui/session/unit_actions.js:1732
+msgid "Order the selected units to resume their work."
+msgstr ".ﺎﻬﻠﻤﻋ ﻑﺎﻨﺌﺘﺳﺎﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1753
+msgid "Guard"
+msgstr "ﺔﺳﺍﺮﺣ"
+
+#: gui/session/unit_actions.js:1754
+msgid "Order the selected units to guard a structure or unit."
+msgstr ".ﺓﺪﺣﻭ ﻭﺃ ﻰﻨﺒﻣ ﺔﺳﺍﺮﺤﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1774
+msgid "Abort Guard"
+msgstr "ﺔﺳﺍﺮﺤﻟﺍ ﺀﺎﻐﻟﺇ"
+
+#: gui/session/unit_actions.js:1775
+msgid "Order the selected units to stop guarding."
+msgstr ".ﺔﺳﺍﺮﺤﻟﺍ ﻦﻋ ﻒﻗﻮﺘﻟﺎﺑ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺃ"
+
+#: gui/session/top_panel/IconButtons/TradeDialogButton.js:31
+#: gui/session/trade/TradeDialog.xml:9 gui/session/unit_actions.js:1795
+msgid "Barter & Trade"
+msgstr "ﺓﺭﺎﺠﺘﻟﺍﻭ ﺔﻀﻳﺎﻘﻤﻟﺍ"
+
+#: gui/session/unit_actions.js:1796
+msgid "Open the dialog for managing resource trading and bartering."
+msgstr ".ﺔﻀﻳﺎﻘﻤﻟﺍﻭ ﺩﺭﺍﻮﻤﻟﺍ ﺓﺭﺎﺠﺗ ﺓﺭﺍﺩﺇ ﺓﺬﻓﺎﻧ ﺢﺘﻓ"
+
+#: gui/session/unit_actions.js:1816
+msgid "Patrol"
+msgstr "ﺔﻳﺭﻭﺩ"
+
+#: gui/session/unit_actions.js:1817
+msgid "Order to repeatedly go to a point and come back, attacking all enemies along the way."
+msgstr ".ﻖﻳﺮﻄﻟﺍ ﻲﻓ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺔﻤﺟﺎﻬﻣ ﻊﻣ ،ﺍﺭًﺍﺮﻣ ﺎﻬﻨﻣ ﺓﺩﻮﻌﻟﺍﻭ ﺔﻄﻘﻧ ﻰﻟﺇ ﺏﺎﻫﺬﻟﺎﺑ ﺮﻣﺃ"
+
+#: gui/session/unit_actions.js:1845
+msgid "Share Dropsite"
+msgstr "ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﺔﻛﺭﺎﺸﻣ"
+
+#: gui/session/unit_actions.js:1846
+msgid "Allow allies to use this dropsite, now locked."
+msgstr ".ﺎﻴًﻟﺎﺣ ﻞﻔﻘﻣ ﻮﻫﻭ ،ﺍﺬﻫ ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺀﺎﻔﻠﺤﻠﻟ ﺡﺎﻤﺴﻟﺍ"
+
+#: gui/session/unit_actions.js:1851
+msgid "Lock Dropsite"
+msgstr "ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻞﻔﻗ"
+
+#: gui/session/unit_actions.js:1852
+msgid "Prevent allies from using this dropsite, now shared."
+msgstr ".ﺎﻴًﻟﺎﺣ ﻙﺮﺘﺸﻣ ﻮﻫﻭ ،ﺍﺬﻫ ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻣ ﺀﺎﻔﻠﺤﻟﺍ ﻊﻨﻣ"
+
+#: gui/session/unit_actions.js:1887
+msgid "Locked Dropsite"
+msgstr "ﻞﻔﻘﻣ ﺩﺭﺍﻮﻣ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ"
+
+#: gui/session/unit_actions.js:1888
+msgid "The use of this dropsite is prohibited."
+msgstr ".ﺭﻮﻈﺤﻣ ﺍﺬﻫ ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻡﺍﺪﺨﺘﺳﺍ"
+
+#: gui/session/unit_actions.js:1894
+msgid "Shared Dropsite"
+msgstr "ﻙﺮﺘﺸﻣ ﺩﺭﺍﻮﻣ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ"
+
+#: gui/session/unit_actions.js:1895
+msgid "Allies are allowed to use this dropsite."
+msgstr ".ﺍﺬﻫ ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺀﺎﻔﻠﺤﻠﻟ ﺢﻤﺴﻳُ"
+
+#: gui/session/unit_actions.js:1896
+msgid "You are allowed to use this dropsite."
+msgstr ".ﺍﺬﻫ ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ ﻚﻟ ﺢﻤﺴﻳُ"
+
+#: gui/session/unit_actions.js:1915
+msgid "Activate Auto-Queue"
+msgstr "ﺔﻴﺋﺎﻘﻠﺘﻟﺍ ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻞﻴﻌﻔﺗ"
+
+#: gui/session/unit_actions.js:1916
+msgid "Activate the production auto-queue for the selected structures."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﻲﻧﺎﺒﻤﻠﻟ ﺔﻴﺋﺎﻘﻠﺘﻟﺍ ﺝﺎﺘﻧﻹﺍ ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ ﻞﻴﻌﻔﺗ"
+
+#: gui/session/unit_actions.js:1936
+msgid "Deactivate Auto-Queue"
+msgstr "ﺔﻴﺋﺎﻘﻠﺘﻟﺍ ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻞﻴﻄﻌﺗ"
+
+#: gui/session/unit_actions.js:1937
+msgid "Deactivate the production auto-queue for the selected structures."
+msgstr ".ﺓﺩﺪﺤﻤﻟﺍ ﻲﻧﺎﺒﻤﻠﻟ ﺔﻴﺋﺎﻘﻠﺘﻟﺍ ﺝﺎﺘﻧﻹﺍ ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ ﻞﻴﻄﻌﺗ"
+
+#: gui/session/unit_actions.js:2002
+msgid "The entity has to be killed before it can be gathered from"
+msgstr "ﻪﻨﻣ ﻊﻤﺠﻳُ ﻥﺃ ﻞﺒﻗ ﻥﺎﻴﻜﻟﺍ ﺍﺬﻫ ﻞﺘﻗ ﺐﺠﻳ"
+
+#: gui/session/unit_actions.js:2005
+msgid "You cannot destroy this entity as you own less than half the capture points"
+msgstr "ﻒﺼﻨﻟﺍ ﻦﻣ ﻞﻗﺃ ﺎﻬﻜﻠﻤﺗ ﻲﺘﻟﺍ ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ ﻥﻷ ﻥﺎﻴﻜﻟﺍ ﺍﺬﻫ ﺮﻴﻣﺪﺗ ﻚﻨﻜﻤﻳ ﻻ"
+
+#: gui/session/unit_actions.js:2008
+msgid "This entity is undeletable"
+msgstr "ﻥﺎﻴﻜﻟﺍ ﺍﺬﻫ ﻑﺬﺣ ﻦﻜﻤﻳ ﻻ"

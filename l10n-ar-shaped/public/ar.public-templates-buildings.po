@@ -1,0 +1,2494 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-11-12 01:27+0000\n"
+"PO-Revision-Date: 2025-11-12 01:27+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/templates/structures/athen/arsenal.xml:5
+#: simulation/templates/structures/mace/arsenal.xml:5
+#: simulation/templates/structures/ptol/arsenal.xml:5
+#: simulation/templates/structures/sele/arsenal.xml:5
+#: simulation/templates/structures/spart/arsenal.xml:5
+msgid "Hoplothēkē"
+msgstr "ﻲﻜﻴﺛﻮﻠﺑﻮﻫ"
+
+#: simulation/templates/structures/athen/barracks.xml:12
+#: simulation/templates/structures/mace/barracks.xml:12
+#: simulation/templates/structures/ptol/barracks.xml:11
+#: simulation/templates/structures/sele/barracks.xml:12
+#: simulation/templates/structures/spart/barracks.xml:12
+msgid "Stratopedon"
+msgstr "ﻥﻭﺪﻴﺑﻮﺗﺍﺮﺘﺳ"
+
+#: simulation/templates/structures/athen/civil_centre.xml:8
+#: simulation/templates/structures/mace/civil_centre.xml:8
+#: simulation/templates/structures/ptol/civil_centre.xml:9
+#: simulation/templates/structures/sele/civil_centre.xml:5
+#: simulation/templates/structures/spart/civil_centre.xml:8
+msgid "Agora"
+msgstr "ﺍﺭﻮﻏﺃ"
+
+#: simulation/templates/structures/athen/corral.xml:5
+#: simulation/templates/structures/mace/corral.xml:5
+#: simulation/templates/structures/ptol/corral.xml:8
+#: simulation/templates/structures/sele/corral.xml:5
+#: simulation/templates/structures/spart/corral.xml:5
+msgid "Epaulos"
+msgstr "ﺱﻮﻟﻭﺎﺒﻳﺇ"
+
+#: simulation/templates/structures/athen/defense_tower.xml:9
+#: simulation/templates/structures/mace/defense_tower.xml:9
+#: simulation/templates/structures/ptol/defense_tower.xml:9
+#: simulation/templates/structures/sele/defense_tower.xml:9
+#: simulation/templates/structures/spart/defense_tower.xml:9
+msgid "Pyrgion"
+msgstr "ﻥﻮﻴﻏﺮﻴﺑ"
+
+#: simulation/templates/structures/athen/dock.xml:12
+#: simulation/templates/structures/mace/dock.xml:12
+#: simulation/templates/structures/ptol/dock.xml:9
+#: simulation/templates/structures/sele/dock.xml:9
+#: simulation/templates/structures/spart/dock.xml:12
+msgid "Limēn"
+msgstr "ﻦﻴﻤﻴﻟ"
+
+#: simulation/templates/structures/athen/field.xml:5
+#: simulation/templates/structures/mace/field.xml:5
+#: simulation/templates/structures/ptol/field.xml:5
+#: simulation/templates/structures/sele/field.xml:5
+#: simulation/templates/structures/spart/field.xml:5
+msgid "Agros"
+msgstr "ﺱﻭﺮﻏﺃ"
+
+#: simulation/templates/structures/athen/forge.xml:5
+#: simulation/templates/structures/mace/forge.xml:5
+#: simulation/templates/structures/ptol/forge.xml:5
+#: simulation/templates/structures/sele/forge.xml:5
+#: simulation/templates/structures/spart/forge.xml:5
+msgid "Chalkeōn"
+msgstr "ﻥﻮﻴﻜﻟﺎﺧ"
+
+#: simulation/templates/structures/athen/fortress.xml:9
+#: simulation/templates/structures/mace/fortress.xml:9
+#: simulation/templates/structures/ptol/fortress.xml:9
+#: simulation/templates/structures/sele/fortress.xml:9
+#: simulation/templates/structures/spart/fortress.xml:9
+msgid "Phrourion"
+msgstr "ﻥﻮﻳﺭﻭﺮﻓ"
+
+#: simulation/templates/structures/athen/gymnasium.xml:22
+#: simulation/templates/structures/athen/gymnasium.xml:26
+msgid "Gymnasium"
+msgstr "ﺐﻳﺭﺪﺘﻟﺍ ﺔﺣﺎﺳ"
+
+#: simulation/templates/structures/athen/gymnasium.xml:23
+msgid "Gymnasion"
+msgstr "ﻥﻮﻴﺳﺎﻨﻤﻴﺟ"
+
+#: simulation/templates/structures/athen/gymnasium.xml:24
+#: simulation/templates/structures/han/academy.xml:30
+#: simulation/templates/structures/spart/syssiton.xml:25
+msgid "Train Champions."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/athen/house.xml:5
+#: simulation/templates/structures/mace/house.xml:5
+#: simulation/templates/structures/ptol/house.xml:11
+#: simulation/templates/structures/sele/house.xml:8
+#: simulation/templates/structures/spart/house.xml:5
+msgid "Oikos"
+msgstr "ﺱﻮﻜﻳﻭﺃ"
+
+#: simulation/templates/structures/athen/market.xml:5
+#: simulation/templates/structures/mace/market.xml:5
+#: simulation/templates/structures/ptol/market.xml:9
+#: simulation/templates/structures/sele/market.xml:5
+#: simulation/templates/structures/spart/market.xml:5
+msgid "Emporion"
+msgstr "ﻥﻮﻳﺭﻮﺒﻣﺇ"
+
+#: simulation/templates/structures/athen/outpost.xml:5
+#: simulation/templates/structures/mace/outpost.xml:5
+#: simulation/templates/structures/ptol/outpost.xml:5
+#: simulation/templates/structures/sele/outpost.xml:5
+#: simulation/templates/structures/spart/outpost.xml:5
+msgid "Prophylagma"
+msgstr "ﺎﻤﻏﻼﻴﻓﻭﺮﺑ"
+
+#: simulation/templates/structures/athen/prytaneion.xml:25
+msgid "Council Chamber"
+msgstr "ﺲﻠﺠﻤﻟﺍ ﺔﻋﺎﻗ"
+
+#: simulation/templates/structures/athen/prytaneion.xml:26
+msgid "Prytaneion"
+msgstr "ﻥﻮﻴﻧﺎﺘﻳﺮﺑ"
+
+#: simulation/templates/structures/athen/prytaneion.xml:27
+msgid "Train Heroes and research technologies."
+msgstr ".ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍﻭ ﻝﺎﻄﺑﻷﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/athen/prytaneion.xml:29
+#: simulation/templates/structures/gaul/assembly.xml:31
+#: simulation/templates/structures/spart/gerousia.xml:26
+msgid "Council"
+msgstr "ﺲﻠﺠﻣ"
+
+#: simulation/templates/structures/athen/range.xml:8
+#: simulation/templates/structures/mace/range.xml:8
+#: simulation/templates/structures/ptol/range.xml:8
+#: simulation/templates/structures/sele/range.xml:8
+#: simulation/templates/structures/spart/range.xml:5
+msgid "Stratopedon tōn Psilōn"
+msgstr "ﻥﻮﻠﻴﺴﺑ ﻥﻮﺗ ﻥﻭﺪﻴﺑﻮﺗﺍﺮﺘﺳ"
+
+#: simulation/templates/structures/athen/sentry_tower.xml:5
+#: simulation/templates/structures/mace/sentry_tower.xml:5
+#: simulation/templates/structures/ptol/sentry_tower.xml:5
+#: simulation/templates/structures/sele/sentry_tower.xml:5
+#: simulation/templates/structures/spart/sentry_tower.xml:5
+msgid "Pyrgidion"
+msgstr "ﻥﻮﻳﺪﻴﻏﺮﻴﺑ"
+
+#: simulation/templates/structures/athen/stable.xml:5
+#: simulation/templates/structures/mace/stable.xml:5
+#: simulation/templates/structures/ptol/stable.xml:5
+#: simulation/templates/structures/sele/stable.xml:5
+#: simulation/templates/structures/spart/stable.xml:5
+msgid "Hippōn"
+msgstr "ﻥﻮﺒﻴﻫ"
+
+#: simulation/templates/structures/athen/storehouse.xml:8
+#: simulation/templates/structures/mace/storehouse.xml:8
+#: simulation/templates/structures/ptol/storehouse.xml:11
+#: simulation/templates/structures/sele/storehouse.xml:8
+#: simulation/templates/structures/spart/storehouse.xml:8
+msgid "Apothēkē"
+msgstr "ﻲﻜﻴﺛﻮﺑﺃ"
+
+#: simulation/templates/structures/athen/theater.xml:5
+#: simulation/templates/structures/mace/theater.xml:5
+#: simulation/templates/structures/ptol/theater.xml:5
+#: simulation/templates/structures/sele/theater.xml:5
+#: simulation/templates/structures/spart/theater.xml:5
+msgid "Theatron"
+msgstr "ﻥﻭﺮﺗﺎﻴﺛ"
+
+#: simulation/templates/structures/athen/tower_artillery.xml:9
+#: simulation/templates/structures/athen/tower_bolt.xml:9
+#: simulation/templates/structures/mace/tower_artillery.xml:9
+#: simulation/templates/structures/mace/tower_bolt.xml:9
+#: simulation/templates/structures/ptol/tower_bolt.xml:9
+#: simulation/templates/structures/sele/tower_artillery.xml:9
+#: simulation/templates/structures/spart/tower_bolt.xml:9
+msgid "Pyrgíon"
+msgstr "ﻥﻮﻴﻏﺮﻴﺑ"
+
+#: simulation/templates/structures/athen/wall_gate.xml:9
+#: simulation/templates/structures/mace/wall_gate.xml:9
+#: simulation/templates/structures/ptol/wall_gate.xml:9
+#: simulation/templates/structures/sele/wall_gate.xml:9
+#: simulation/templates/structures/spart/wall_gate.xml:9
+msgid "Pylai"
+msgstr "ﻱﻼﻴﺑ"
+
+#: simulation/templates/structures/athen/wall_long.xml:9
+#: simulation/templates/structures/athen/wall_medium.xml:9
+#: simulation/templates/structures/athen/wall_short.xml:9
+#: simulation/templates/structures/athen/wallset_stone.xml:5
+#: simulation/templates/structures/mace/wall_long.xml:9
+#: simulation/templates/structures/mace/wall_medium.xml:9
+#: simulation/templates/structures/mace/wall_short.xml:9
+#: simulation/templates/structures/mace/wallset_stone.xml:5
+#: simulation/templates/structures/ptol/wall_long.xml:9
+#: simulation/templates/structures/ptol/wall_medium.xml:9
+#: simulation/templates/structures/ptol/wall_short.xml:9
+#: simulation/templates/structures/ptol/wallset_stone.xml:5
+#: simulation/templates/structures/sele/wall_long.xml:9
+#: simulation/templates/structures/sele/wall_medium.xml:9
+#: simulation/templates/structures/sele/wall_short.xml:9
+#: simulation/templates/structures/sele/wallset_stone.xml:5
+#: simulation/templates/structures/spart/wall_long.xml:9
+#: simulation/templates/structures/spart/wall_medium.xml:9
+#: simulation/templates/structures/spart/wall_short.xml:9
+#: simulation/templates/structures/spart/wallset_stone.xml:5
+msgid "Teichos"
+msgstr "ﺱﻮﺨﻴﺗ"
+
+#: simulation/templates/structures/athen/wall_tower.xml:9
+#: simulation/templates/structures/mace/wall_tower.xml:9
+#: simulation/templates/structures/ptol/wall_tower.xml:9
+#: simulation/templates/structures/sele/wall_tower.xml:9
+#: simulation/templates/structures/spart/wall_tower.xml:9
+msgid "Pyrgos"
+msgstr "ﺱﻮﻏﺮﻴﺑ"
+
+#: simulation/templates/structures/athen/wonder.xml:9
+msgid "Parthenōn"
+msgstr "ﻥﻮﻨﻴﺛﺭﺎﺒﻟﺍ"
+
+#: simulation/templates/structures/bench.xml:11
+msgid "Bench"
+msgstr "ﺪﻌﻘﻣ"
+
+#: simulation/templates/structures/bench.xml:12
+msgid "Wooden Bench"
+msgstr "ﻲﺒﺸﺧ ﺪﻌﻘﻣ"
+
+#: simulation/templates/structures/brit/arsenal.xml:5
+#: simulation/templates/structures/gaul/arsenal.xml:5
+msgid "Miletucerdon"
+msgstr "ﻥﻭﺩﺮﻴﻛﻮﺘﻴﻠﻴﻣ"
+
+#: simulation/templates/structures/brit/barracks.xml:18
+msgid "Coriosessa"
+msgstr "ﺎﺴﻴﺳﻮﻳﺭﻮﻛ"
+
+#: simulation/templates/structures/brit/civil_centre.xml:12
+msgid "Tigernotreba"
+msgstr "ﺎﺒﻳﺮﺗﻮﻧﺮﻴﻐﻴﺗ"
+
+#: simulation/templates/structures/brit/corral.xml:8
+#: simulation/templates/structures/gaul/corral.xml:8
+msgid "Cagion"
+msgstr "ﻥﻮﻴﻏﺎﻛ"
+
+#: simulation/templates/structures/brit/crannog.xml:13
+msgid "Island Settlement"
+msgstr "ﺔﻳﺮﻳﺰﺟ ﺔﻨﻃﻮﺘﺴﻣ"
+
+#: simulation/templates/structures/brit/crannog.xml:14
+msgid "Cranogion"
+msgstr "ﻥﻮﻴﻏﻮﻧﺍﺮﻛ"
+
+#: simulation/templates/structures/brit/crannog.xml:15
+msgid ""
+"Build upon a shoreline in own, neutral, or allied territory. Acquire large tracts of "
+"territory. Territory root. Train Civilians, construct Ships, and research civil "
+"technologies. Garrison Soldiers for additional arrows."
+msgstr ".ﺔﻴﻓﺎﺿﺇ ﻡﺎﻬﺳ ﻕﻼﻃﻹ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺍﺩًﻮﻨﺟ ﻊﺿ .ﺔﻴﻧﺪﻤﻟﺍ ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍﻭ ،ﻦﻔﺴﻟﺍ ﻦِﺑﺍﻭ ،ﻦﻴﻴﻧﺪﻤﻟﺍ ﺏﺭّﺩ .ﺫﻮﻔﻧ ﺭﺪﺼﻣ ﻮﻫﻭ ،ﺔﻌﺳﺍﻭ ﺕﺎﺣﺎﺴﻣ ﻰﻠﻋ ﻙﺫﻮﻔﻧ ﺩﻭﺪﺣ ﻊﺳّﻮﻳ .ﻒﻴﻠﺣ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﺊﻃﺎﺷ ﻰﻠﻋ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/brit/defense_tower.xml:9
+#: simulation/templates/structures/brit/sentry_tower.xml:5
+#: simulation/templates/structures/brit/wall_tower.xml:9
+#: simulation/templates/structures/gaul/defense_tower.xml:9
+#: simulation/templates/structures/gaul/sentry_tower.xml:5
+#: simulation/templates/structures/gaul/wall_tower.xml:9
+msgid "Uxelon"
+msgstr "ﻥﻮﻠﻴﺴﻛﻭﺃ"
+
+#: simulation/templates/structures/brit/dock.xml:12
+#: simulation/templates/structures/gaul/dock.xml:12
+msgid "Counos"
+msgstr "ﺱﻮﻧﻮﻛ"
+
+#: simulation/templates/structures/brit/farmstead.xml:11
+#: simulation/templates/structures/gaul/farmstead.xml:8
+msgid "Buta"
+msgstr "ﺎﺗﻮﺑ"
+
+#: simulation/templates/structures/brit/field.xml:5
+#: simulation/templates/structures/gaul/field.xml:5
+msgid "Olca"
+msgstr "ﺎﻜﻟﻭﺃ"
+
+#: simulation/templates/structures/brit/forge.xml:5
+#: simulation/templates/structures/gaul/forge.xml:5
+msgid "Gobanion"
+msgstr "ﻥﻮﻴﻧﺎﺑﻮﻏ"
+
+#: simulation/templates/structures/brit/fortress.xml:12
+#: simulation/templates/structures/gaul/fortress.xml:5
+msgid "Dunon"
+msgstr "ﻥﻮﻧﻭﺩ"
+
+#: simulation/templates/structures/brit/fortress.xml:13
+#: simulation/templates/structures/cart/fortress.xml:10
+#: simulation/templates/structures/iber/fortress.xml:6
+#: simulation/templates/structures/kush/fortress.xml:10
+#: simulation/templates/structures/mace/fortress.xml:10
+#: simulation/templates/structures/ptol/fortress.xml:10
+#: simulation/templates/structures/rome/fortress.xml:6
+msgid "Train Heroes. Garrison Soldiers for additional arrows."
+msgstr ".ﺔﻴﻓﺎﺿﺇ ﻡﺎﻬﺳ ﻕﻼﻃﻹ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺍﺩًﻮﻨﺟ ﻊﺿ .ﻝﺎﻄﺑﻷﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/brit/house.xml:9
+#: simulation/templates/structures/gaul/house.xml:5
+msgid "Tegia"
+msgstr "ﺎﻴﻐﻴﺗ"
+
+#: simulation/templates/structures/brit/kennel.xml:5
+msgid "Cunattegia"
+msgstr "ﺎﻴﻐﻴﺗﺎﻧﻮﻛ"
+
+#: simulation/templates/structures/brit/market.xml:12
+#: simulation/templates/structures/gaul/market.xml:12
+msgid "Magos"
+msgstr "ﺱﻮﻏﺎﻣ"
+
+#: simulation/templates/structures/brit/outpost.xml:5
+#: simulation/templates/structures/gaul/outpost.xml:5
+msgid "Antosolicon"
+msgstr "ﻥﻮﻜﻴﻟﻮﺳﻮﺘﻧﺃ"
+
+#: simulation/templates/structures/brit/range.xml:5
+#: simulation/templates/structures/gaul/range.xml:8
+msgid "Budinadon"
+msgstr "ﻥﻭﺩﺎﻨﻳﺩﻮﺑ"
+
+#: simulation/templates/structures/brit/stable.xml:11
+#: simulation/templates/structures/gaul/stable.xml:11
+msgid "Eposton"
+msgstr "ﻥﻮﺘﺳﻮﺑﺇ"
+
+#: simulation/templates/structures/brit/storehouse.xml:8
+#: simulation/templates/structures/gaul/storehouse.xml:8
+msgid "Capanon"
+msgstr "ﻥﻮﻧﺎﺑﺎﻛ"
+
+#: simulation/templates/structures/brit/temple.xml:18
+#: simulation/templates/structures/gaul/temple.xml:18
+msgid "Nemeton"
+msgstr "ﻥﻮﺘﻴﻤﻴﻧ"
+
+#: simulation/templates/structures/brit/wall_gate.xml:9
+#: simulation/templates/structures/gaul/wall_gate.xml:9
+msgid "Duoricos"
+msgstr "ﺱﻮﻜﻳﺭﻭﺩ"
+
+#: simulation/templates/structures/brit/wall_long.xml:9
+#: simulation/templates/structures/brit/wall_medium.xml:9
+#: simulation/templates/structures/brit/wall_short.xml:9
+#: simulation/templates/structures/brit/wallset_stone.xml:5
+#: simulation/templates/structures/gaul/wall_long.xml:9
+#: simulation/templates/structures/gaul/wall_medium.xml:9
+#: simulation/templates/structures/gaul/wall_short.xml:9
+#: simulation/templates/structures/gaul/wallset_stone.xml:5
+msgid "Rate"
+msgstr "ﻲﺗﺍﺭ"
+
+#: simulation/templates/structures/brit/wonder.xml:9
+msgid "Emain Macha"
+msgstr "ﺎﺧﺎﻣ ﻦﻳﺎﻤﻳﺇ"
+
+#: simulation/templates/structures/cart/apartment.xml:24
+msgid "Apartment Building"
+msgstr "ﻲﻨﻜﺳ ﻰﻨﺒﻣ"
+
+#: simulation/templates/structures/cart/apartment.xml:25
+#: simulation/templates/structures/cart/house.xml:8
+msgid "Bet"
+msgstr "ﺖﻴﺑ"
+
+#: simulation/templates/structures/cart/barracks.xml:12
+msgid "Maḥanēt"
+msgstr "ﺖﻴﻧﺎﺤﻣ"
+
+#: simulation/templates/structures/cart/civil_centre.xml:8
+msgid "Merkāz"
+msgstr "ﺯﺎﻛﺮﻣ"
+
+#: simulation/templates/structures/cart/corral.xml:8
+msgid "Rēfet"
+msgstr "ﺖﻴﻔﻳﺭ"
+
+#: simulation/templates/structures/cart/defense_tower.xml:9
+#: simulation/templates/structures/cart/tower_artillery.xml:9
+#: simulation/templates/structures/cart/tower_bolt.xml:9
+#: simulation/templates/structures/cart/wall_tower.xml:12
+msgid "Mijdil"
+msgstr "ﻝﺪﺠﻣ"
+
+#: simulation/templates/structures/cart/dock.xml:17
+msgid "Commercial Port"
+msgstr "ﻱﺭﺎﺠﺗ ﺀﺎﻨﻴﻣ"
+
+#: simulation/templates/structures/cart/dock.xml:18
+msgid "Namel"
+msgstr "ﻞﻴﻣﺎﻧ"
+
+#: simulation/templates/structures/cart/embassy.xml:19
+msgid "Train Mercenaries."
+msgstr ".ﺔﻗﺰﺗﺮﻤﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/cart/embassy_celtic.xml:17
+msgid "Celtic Embassy"
+msgstr "ﺖﻠﻜﻟﺍ ﺓﺭﺎﻔﺳ"
+
+#: simulation/templates/structures/cart/embassy_celtic.xml:18
+msgid "Train Celtic Mercenaries."
+msgstr ".ﺖﻠﻜﻟﺍ ﺔﻗﺰﺗﺮﻣ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/cart/embassy_iberian.xml:11
+msgid "Iberian Embassy"
+msgstr "ﻦﻴﻳﺮﻴﺒﻳﻹﺍ ﺓﺭﺎﻔﺳ"
+
+#: simulation/templates/structures/cart/embassy_iberian.xml:12
+msgid "Train Iberian Mercenaries."
+msgstr ".ﻦﻴﻳﺮﻴﺒﻳﻹﺍ ﺔﻗﺰﺗﺮﻣ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/cart/embassy_italic.xml:18
+msgid "Italic Embassy"
+msgstr "ﻦﻴﻴﻟﺎﻄﻳﻹﺍ ﺓﺭﺎﻔﺳ"
+
+#: simulation/templates/structures/cart/embassy_italic.xml:19
+msgid "Train Italic Mercenaries."
+msgstr ".ﻦﻴﻴﻟﺎﻄﻳﻹﺍ ﺔﻗﺰﺗﺮﻣ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/cart/farmstead.xml:8
+msgid "Aḥuzāh"
+msgstr "ﻩﺍﺯﻮﺣﺃ"
+
+#: simulation/templates/structures/cart/field.xml:5
+msgid "Šadd"
+msgstr "ﺩّﺎﺷ"
+
+#: simulation/templates/structures/cart/fortress.xml:9
+msgid "Ḥamet"
+msgstr "ﺖﻴﻣﺎﺣ"
+
+#: simulation/templates/structures/cart/house.xml:16
+msgid "Add a second story to make an Apartment with a greater population bonus."
+msgstr ".ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﻲﻓ ﺮﺒﻛﺃ ﺓﺩﺎﻳﺯ ﺢﻨﻤﻳ ﻖﻘﺷ ﻰﻨﺒﻣ ﻰﻟﺇ ﻪﻠﻳﻮﺤﺘﻟ ﺎﻴًﻧﺎﺛ ﺎﻘًﺑﺎﻃ ﻒﺿﺃ"
+
+#: simulation/templates/structures/cart/market.xml:12
+msgid "Šūq"
+msgstr "ﻕﻮﺷ"
+
+#: simulation/templates/structures/cart/s_wall_long.xml:10
+#: simulation/templates/structures/cart/s_wall_medium.xml:10
+#: simulation/templates/structures/cart/s_wall_short.xml:10
+#: simulation/templates/structures/cart/s_wall_tower.xml:10
+#: simulation/templates/structures/cart/wallset_short.xml:5
+msgid "Low Wall"
+msgstr "ﺾﻔﺨﻨﻣ ﺭﻮﺳ"
+
+#: simulation/templates/structures/cart/s_wall_long.xml:11
+#: simulation/templates/structures/cart/s_wall_medium.xml:11
+#: simulation/templates/structures/cart/s_wall_short.xml:11
+#: simulation/templates/structures/cart/s_wall_tower.xml:11
+msgid "Stone Wall"
+msgstr "ﻱﺮﺠﺣ ﺭﻮﺳ"
+
+#: simulation/templates/structures/cart/storehouse.xml:8
+msgid "Maḥṣabah"
+msgstr "ﺔﺒﺼﺤﻣ"
+
+#: simulation/templates/structures/cart/super_dock.xml:39
+msgid "Naval Shipyard"
+msgstr "ﺔﻴﺑﺮﺣ ﻦﻔﺳ ﺀﺎﻨﺑ ﺽﻮﺣ"
+
+#: simulation/templates/structures/cart/super_dock.xml:40
+msgid "Cothon"
+msgstr "ﻥﻮﺛﻮﻛ"
+
+#: simulation/templates/structures/cart/super_dock.xml:41
+msgid ""
+"Build upon a shoreline in own, neutral, or allied territory. Acquire large tracts of "
+"territory. Territory root. Construct Warships and research technologies."
+msgstr ".ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍﻭ ﺔﻴﺑﺮﺤﻟﺍ ﻦﻔﺴﻟﺍ ﻦِﺑﺍ .ﺫﻮﻔﻧ ﺭﺪﺼﻣ ﻮﻫﻭ ،ﺔﻌﺳﺍﻭ ﺕﺎﺣﺎﺴﻣ ﻰﻠﻋ ﻙﺫﻮﻔﻧ ﺩﻭﺪﺣ ﻊﺳّﻮﻳ .ﻒﻴﻠﺣ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﺊﻃﺎﺷ ﻰﻠﻋ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/cart/super_dock.xml:43
+msgid "Shipyard"
+msgstr "ﻦﻔﺴﻟﺍ ﺀﺎﻨﺑ ﺽﻮﺣ"
+
+#: simulation/templates/structures/cart/temple.xml:9
+msgid "Maqdaš"
+msgstr "ﺵﺪﻘﻣ"
+
+#: simulation/templates/structures/cart/temple.xml:10
+msgid "Train Healers and Champions, and research healing technologies."
+msgstr ".ﺝﻼﻌﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ،ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭﻭ ﻦﻴﺠﻟﺎﻌﻤﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/cart/tophet.xml:18
+msgid "Sacrificial Temple"
+msgstr "ﻦﻴﺑﺍﺮﻘﻟﺍ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/cart/tophet.xml:19
+msgid "Tophet"
+msgstr "ﺖﻓِﻮﺗ"
+
+#: simulation/templates/structures/cart/wall_gate.xml:9
+msgid "Mijdil-šaʿar"
+msgstr "ﺮﻋﺎﺷ ﻝﺪﺠﻣ"
+
+#: simulation/templates/structures/cart/wall_long.xml:9
+#: simulation/templates/structures/cart/wall_medium.xml:9
+#: simulation/templates/structures/cart/wall_short.xml:9
+msgid "Homah"
+msgstr "ﻩﺎﻣﻮﺣ"
+
+#: simulation/templates/structures/cart/wallset_stone.xml:5
+msgid "Jdar"
+msgstr "ﺭﺍﺪﺟ"
+
+#: simulation/templates/structures/cart/wonder.xml:9
+msgid "Temple of Ba'al Hammon"
+msgstr "ﻥﻮﻤّﺣ ﻞﻌﺑ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/celt_hut.xml:20
+msgid "Hut"
+msgstr "ﺥﻮﻛ"
+
+#: simulation/templates/structures/celt_longhouse.xml:20
+msgid "Longhouse"
+msgstr "ﻞﻳﻮﻃ ﺖﻴﺑ"
+
+#: simulation/templates/structures/column_doric.xml:12
+#: simulation/templates/structures/column_doric_fallen.xml:12
+#: simulation/templates/structures/column_doric_fallen_b.xml:12
+msgid "Column"
+msgstr "ﺩﻮﻤﻋ"
+
+#: simulation/templates/structures/column_doric.xml:13
+msgid "Doric Column"
+msgstr "ﻱﺭﻭﺩ ﺩﻮﻤﻋ"
+
+#: simulation/templates/structures/column_doric_fallen.xml:13
+#: simulation/templates/structures/column_doric_fallen_b.xml:13
+msgid "Fallen Doric Column"
+msgstr "ﻂﻗﺎﺳ ﻱﺭﻭﺩ ﺩﻮﻤﻋ"
+
+#: simulation/templates/structures/fence_long.xml:14
+#: simulation/templates/structures/fence_short.xml:14
+msgid "Fence"
+msgstr "ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/fence_long.xml:15
+msgid "Long Wooden Fence"
+msgstr "ﻞﻳﻮﻃ ﻲﺒﺸﺧ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/fence_rock_long.xml:12
+#: simulation/templates/structures/fence_rock_long.xml:13
+#: simulation/templates/structures/fence_rock_medium.xml:12
+#: simulation/templates/structures/fence_rock_medium.xml:13
+#: simulation/templates/structures/fence_rock_short.xml:12
+#: simulation/templates/structures/fence_rock_short.xml:13
+#: simulation/templates/structures/fence_rock_stub.xml:12
+#: simulation/templates/structures/fence_rock_stub.xml:13
+msgid "Rock Fence"
+msgstr "ﻱﺮﺨﺻ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/fence_short.xml:15
+msgid "Short Wooden Fence"
+msgstr "ﺮﻴﺼﻗ ﻲﺒﺸﺧ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/fence_stone.xml:14
+#: simulation/templates/structures/fence_stone.xml:15
+#: simulation/templates/structures/fence_stone_long.xml:12
+#: simulation/templates/structures/fence_stone_long.xml:13
+#: simulation/templates/structures/fence_stone_medium.xml:12
+#: simulation/templates/structures/fence_stone_medium.xml:13
+#: simulation/templates/structures/fence_stone_short.xml:12
+#: simulation/templates/structures/fence_stone_short.xml:13
+#: simulation/templates/structures/fence_stone_stub.xml:12
+#: simulation/templates/structures/fence_stone_stub.xml:13
+msgid "Stone Fence"
+msgstr "ﻱﺮﺠﺣ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/fence_wicker_long.xml:12
+#: simulation/templates/structures/fence_wicker_long.xml:13
+#: simulation/templates/structures/fence_wicker_medium.xml:12
+#: simulation/templates/structures/fence_wicker_medium.xml:13
+#: simulation/templates/structures/fence_wicker_short.xml:12
+#: simulation/templates/structures/fence_wicker_short.xml:13
+msgid "Wicker Fence"
+msgstr "ﺓﺭﻮﻔﻀﻤﻟﺍ ﻥﺎﺼﻏﻷﺍ ﻦﻣ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/gaul/assembly.xml:27
+msgid "Assembly of Princes"
+msgstr "ﺀﺍﺮﻣﻷﺍ ﺲﻠﺠﻣ"
+
+#: simulation/templates/structures/gaul/assembly.xml:28
+msgid "Remogantion"
+msgstr "ﻥﻮﻴﺘﻧﺎﻏﻮﻤﻳﺭ"
+
+#: simulation/templates/structures/gaul/assembly.xml:29
+msgid "Train Champion Trumpeters and Heroes."
+msgstr ".ﻝﺎﻄﺑﻷﺍﻭ ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻕﺍﻮﺑﻷﺍ ﻲﻓﺯﺎﻋ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/gaul/barracks.xml:18
+msgid "Coriosedlon"
+msgstr "ﻥﻮﻟﺪﻴﺳﻮﻳﺭﻮﻛ"
+
+#: simulation/templates/structures/gaul/civil_centre.xml:12
+msgid "Lissos"
+msgstr "ﺱﻮﺴﻴﻟ"
+
+#: simulation/templates/structures/gaul/rotarymill.xml:5
+msgid "Brauon"
+msgstr "ﻥﻭﻭﺍﺮﺑ"
+
+#: simulation/templates/structures/gaul/tavern.xml:20
+msgid "Tavern"
+msgstr "ﺔﻧﺎﺣ"
+
+#: simulation/templates/structures/gaul/tavern.xml:21
+msgid "Taberna"
+msgstr "ﺎﻧﺮﻴﺑﺎﺗ"
+
+#: simulation/templates/structures/gaul/wonder.xml:9
+msgid "Sanctuary of Corent"
+msgstr "ﺖﻨﻳﺭﻮﻛ ﻡﺮﺣ"
+
+#: simulation/templates/structures/gaul/wonder.xml:10
+msgid "Celicnon"
+msgstr "ﻥﻮﻨﻜﻴﻠﻴﻛ"
+
+#: simulation/templates/structures/generic_field.xml:8
+#: simulation/templates/structures/mill_field_wheat.xml:6
+msgid "Wheat Field"
+msgstr "ﺢﻤﻗ ﻞﻘﺣ"
+
+#: simulation/templates/structures/germ/arsenal.xml:5
+#: simulation/templates/structures/germ/blacksmith.xml:9
+msgid "Wēpnasfriþuz"
+msgstr "ﺯﻮﺜﻳﺮﻔﺳﺎﻨﺒﻳﻭ"
+
+#: simulation/templates/structures/germ/barracks.xml:18
+msgid "Druthislegra"
+msgstr "ﺍﺮﻐﻴﻠﺴﻴﺛﻭﺭﺩ"
+
+#: simulation/templates/structures/germ/civil_centre.xml:11
+msgid "Fulkasrēdaz"
+msgstr "ﺯﺍﺪﻳﺮﺳﺎﻜﻟﻮﻓ"
+
+#: simulation/templates/structures/germ/corral.xml:8
+#: simulation/templates/structures/germ/farmstead.xml:12
+msgid "Kurnahūsą"
+msgstr "ﺎﺳﻮﻫﺎﻧﺭﻮﻛ"
+
+#: simulation/templates/structures/germ/defense_tower.xml:5
+#: simulation/templates/structures/germ/sentry_tower.xml:5
+msgid "Warīnīz Staupilaz"
+msgstr "ﺯﻼﻴﺑﻭﺎﺘﺳ ﺰﻴﻨﻳﺭﺍﻭ"
+
+#: simulation/templates/structures/germ/dock.xml:12
+msgid "Habanō"
+msgstr "ﻮﻧﺎﺑﺎﻫ"
+
+#: simulation/templates/structures/germ/encampment.xml:30
+msgid "Wagon Encampment"
+msgstr "ﺕﺎﺑﺮﻌﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/germ/encampment.xml:31
+msgid ""
+"Buildable in own or neutral territory. Train Citizens and Wagons and research "
+"technologies."
+msgstr ".ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍﻭ ﺕﺎﺑﺮﻌﻟﺍﻭ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺏﺭّﺩ .ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/germ/encampment.xml:33
+msgid "Encampment"
+msgstr "ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/germ/encampment.xml:71
+msgid ""
+"Reinforce the Wagon Encampment with a spiked log palisade. This increases the "
+"Encampment's health by +50% and adds +5 hack resistance and allows the Encampment to "
+"train log rams."
+msgstr ".ﻉﻭﺬﺠﻟﺍ ﺵﺎﺒﻛ ﺐﻳﺭﺪﺗ ﺮﻜﺴﻌﻤﻠﻟ ﺢﻴﺘﻳﻭ ،ﻊﻄﻘﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +5 ﻒﻴﻀﻳﻭ ،+50% ﺔﺒﺴﻨﺑ ﺮﻜﺴﻌﻤﻟﺍ ﺔﺤﺻ ﻚﻟﺫ ﺪﻳﺰﻳ .ﺔﺒﺑّﺪﻣ ﻉﻭﺬﺟ ﻦﻣ ﻲﺒﺸﺧ ﺝﺎﻴﺴﺑ ﺕﺎﺑﺮﻌﻟﺍ ﺮﻜﺴﻌﻣ ﻦﺼّﺣ"
+
+#: simulation/templates/structures/germ/encampment_fortified.xml:10
+msgid "Fortified Wagon Encampment"
+msgstr "ﻦﺼّﺤﻣ ﺕﺎﺑﺮﻋ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/germ/encampment_fortified.xml:11
+msgid "Fortified"
+msgstr "ﻦﺼّﺤﻣ"
+
+#: simulation/templates/structures/germ/field.xml:5
+msgid "Fuldō"
+msgstr "ﻭﺪﻟﻮﻓ"
+
+#: simulation/templates/structures/germ/forge.xml:5
+msgid "Smiþjǭ"
+msgstr "ﻮﻴﺜﻴﻤﺳ"
+
+#: simulation/templates/structures/germ/fortress.xml:12
+msgid "Burgz"
+msgstr "ﺰﻏﺭﻮﺑ"
+
+#: simulation/templates/structures/germ/great_hall.xml:23
+msgid "Great Hall"
+msgstr "ﻯﺮﺒﻜﻟﺍ ﺔﻋﺎﻘﻟﺍ"
+
+#: simulation/templates/structures/germ/great_hall.xml:24
+msgid "Kuningashallō"
+msgstr "ﻮﻟﺎﻬﺳﺎﻐﻨﻴﻧﻮﻛ"
+
+#: simulation/templates/structures/germ/great_hall.xml:25
+msgid "Train Champions and Light Siege."
+msgstr ".ﺔﻔﻴﻔﺨﻟﺍ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/germ/house.xml:12
+msgid "Hūsą"
+msgstr "ﺎﺳﻮﻫ"
+
+#: simulation/templates/structures/germ/market.xml:12
+msgid "Kaupôsbōþlą"
+msgstr "ﻼﺛﻮﺒﺳﻮﺑﻭﺎﻛ"
+
+#: simulation/templates/structures/germ/outpost.xml:5
+msgid "Staupilaz"
+msgstr "ﺯﻼﻴﺑﻭﺎﺘﺳ"
+
+#: simulation/templates/structures/germ/stable.xml:5
+msgid "Stallaz"
+msgstr "ﺯﻻﺎﺘﺳ"
+
+#: simulation/templates/structures/germ/storehouse.xml:8
+msgid "Skattasfriþuz"
+msgstr "ﺯﻮﺜﻳﺮﻔﺳﺎﺗﺎﻜﺳ"
+
+#: simulation/templates/structures/germ/temple.xml:17
+msgid "Hailagastadiz"
+msgstr "ﺰﻳﺩﺎﺘﺳﺎﻏﻼﻳﺎﻫ"
+
+#: simulation/templates/structures/germ/totem.xml:9
+#: simulation/templates/structures/germ/totem.xml:34
+#: simulation/templates/structures/iber/monument.xml:9
+#: simulation/templates/structures/iber/monument.xml:34
+msgid "Monument"
+msgstr "ﻱﺭﺎﻛﺬﺗ ﺐﺼﻧ"
+
+#: simulation/templates/structures/germ/totem.xml:31
+msgid "Cerannus Totem"
+msgstr "ﺱﻮﻧﺍﺮﻴﻛ ﻢﻃﻮﻃ"
+
+#: simulation/templates/structures/germ/totem.xml:32
+msgid "Irminsu"
+msgstr "ﻮﺴﻨﻴﻣﺮﻳﺇ"
+
+#: simulation/templates/structures/germ/wall_long.xml:9
+#: simulation/templates/structures/germ/wall_medium.xml:9
+#: simulation/templates/structures/germ/wall_short.xml:9
+#: simulation/templates/structures/germ/wallset_stone.xml:5
+msgid "Wallaz"
+msgstr "ﺯﻻﺍﻭ"
+
+#: simulation/templates/structures/germ/wall_tower.xml:9
+msgid "Wallaz Staupilaz"
+msgstr "ﺯﻼﻴﺑﻭﺎﺘﺳ ﺯﻻﺍﻭ"
+
+#: simulation/templates/structures/germ/wonder.xml:9
+msgid "Germania Triumphant"
+msgstr "ﺓﺮﺼﺘﻨﻤﻟﺍ ﺎﻴﻧﺎﻣﺮﺟ"
+
+#: simulation/templates/structures/han/academy.xml:27
+msgid "Imperial Academy"
+msgstr "ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺔﻴﻤﻳﺩﺎﻛﻷﺍ"
+
+#: simulation/templates/structures/han/academy.xml:28
+msgid "Tàixué"
+msgstr "ﻪﻳﻮﺸﻳﺎﺗ"
+
+#: simulation/templates/structures/han/academy.xml:31
+msgid "Academy"
+msgstr "ﺔﻴﻤﻳﺩﺎﻛﺃ"
+
+#: simulation/templates/structures/han/arsenal.xml:8
+msgid "Bīnggōng Chǎng"
+msgstr "ﻎﻧﺎﺸﺗ ﻎﻧﻮﻐﻨﻴﺑ"
+
+#: simulation/templates/structures/han/barracks.xml:12
+msgid "Jūn Yíng"
+msgstr "ﻎﻨﻴﻳ ﻥﻮﺟ"
+
+#: simulation/templates/structures/han/civil_centre.xml:12
+msgid "Guān Shǔ"
+msgstr "ﻮﺷ ﻥﺍﻮﻏ"
+
+#: simulation/templates/structures/han/civil_centre.xml:33
+msgid ""
+"Enable training of heroes, reduce the batch training times and greatly increase the "
+"health, capture resistance and garrison capacity of this specific Civic Center."
+msgstr ".ﻪﺘﻴﻣﺎﺣ ﺔﻌﺳﻭ ﺀﻼﻴﺘﺳﻼﻟ ﻪﺘﻣﻭﺎﻘﻣﻭ ﻪﻨﻴﻌﺑ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺍﺬﻫ ﺔﺤﺻ ﺍﺮًﻴﺜﻛ ﺪﻳﺰﻳﻭ ،ﺕﺎﻌﻓﺪﻟﺎﺑ ﺐﻳﺭﺪﺘﻟﺍ ﺔﻨﻣﺯﺃ ﻞﻠّﻘﻳﻭ ،ﻝﺎﻄﺑﻷﺍ ﺐﻳﺭﺪﺗ ﺢﻴﺘﻳ"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:17
+msgid "Imperial Court"
+msgstr "ﻱﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻁﻼﺒﻟﺍ"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:18
+msgid "Cháotíng"
+msgstr "ﻎﻨﻴﺗﻭﺎﺸﺗ"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:19
+msgid "ImperialCourt"
+msgstr "ﻱﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻁﻼﺒﻟﺍ"
+
+#: simulation/templates/structures/han/corral.xml:12
+msgid "Xù Lán"
+msgstr "ﻥﻻ ﻮﺷ"
+
+#: simulation/templates/structures/han/defense_tower.xml:12
+msgid "Fángyù Tǎ"
+msgstr "ﺎﺗ ﻮﻴﻐﻧﺎﻓ"
+
+#: simulation/templates/structures/han/defense_tower.xml:23
+msgid ""
+"This tower has greater range, greater attack, greater health, and is twice as difficult"
+" to capture."
+msgstr ".ﻦﻴﺗﺮّﻤﺑ ﺐﻌﺻﺃ ﻪﻴﻠﻋ ﺀﻼﻴﺘﺳﻻﺍﻭ ،ﻰﻠﻋﺃ ﺔﺤﺻﻭ ﻯﻮﻗﺃ ﻡﻮﺠﻫﻭ ﺮﺒﻛﺃ ﻯﺪﻣ ﺝﺮﺒﻟﺍ ﺍﺬﻬﻟ"
+
+#: simulation/templates/structures/han/defense_tower_great.xml:30
+msgid "Great Tower"
+msgstr "ﻢﻴﻈﻌﻟﺍ ﺝﺮﺒﻟﺍ"
+
+#: simulation/templates/structures/han/defense_tower_great.xml:31
+msgid "Dà Fángyù Tǎ"
+msgstr "ﺎﺗ ﻮﻴﻐﻧﺎﻓ ﺍﺩ"
+
+#: simulation/templates/structures/han/defense_tower_great.xml:33
+msgid "GreatTower"
+msgstr "ﻢﻴﻈﻌﻟﺍ ﺝﺮﺒﻟﺍ"
+
+#: simulation/templates/structures/han/dock.xml:9
+msgid "Mǎtóu"
+msgstr "ﻮﺗﺎﻣ"
+
+#: simulation/templates/structures/han/farmstead.xml:17
+msgid "Nóng Shè"
+msgstr "ﻪﺷ ﻎﻧﻮﻧ"
+
+#: simulation/templates/structures/han/field.xml:18
+msgid "Dàotián"
+msgstr "ﻥﺎﻴﺗﻭﺍﺩ"
+
+#: simulation/templates/structures/han/field.xml:19
+msgid "Rice Paddy"
+msgstr "ﺭﻮﻤﻐﻣ ﺯﺭﺃ ﻞﻘﺣ"
+
+#: simulation/templates/structures/han/field_grain.xml:5
+msgid "Tián"
+msgstr "ﻥﺎﻴﺗ"
+
+#: simulation/templates/structures/han/forge.xml:12
+msgid "Duànzào Chǎng"
+msgstr "ﻎﻧﺎﺸﺗ ﻭﺍﺰﻧﺍﻭﺩ"
+
+#: simulation/templates/structures/han/fortress.xml:12
+#: simulation/templates/structures/han/fortress_old.xml:12
+msgid "Bǎolěi"
+msgstr "ﻱﻻﻭﺎﺑ"
+
+#: simulation/templates/structures/han/house.xml:12
+msgid "Mín Jū"
+msgstr "ﻮﺟ ﻦﻴﻣ"
+
+#: simulation/templates/structures/han/laozigate.xml:21
+#: simulation/templates/structures/han/laozigate.xml:24
+msgid "LaoziGate"
+msgstr "ﻲﺴﺗﻭﻻ ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/structures/han/laozigate.xml:22
+msgid "Lǎozǐ Mén"
+msgstr "ﻦﻣ ﻲﺴﺗﻭﻻ"
+
+#: simulation/templates/structures/han/market.xml:9
+msgid "Jíshì"
+msgstr "ﻲﺸﻴﺟ"
+
+#: simulation/templates/structures/han/ministry.xml:35
+msgid "Imperial Ministry"
+msgstr "ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺓﺭﺍﺯﻮﻟﺍ"
+
+#: simulation/templates/structures/han/ministry.xml:36
+msgid "Gōngdiàn"
+msgstr "ﻥﺎﻳﺪﻐﻧﻮﻏ"
+
+#: simulation/templates/structures/han/ministry.xml:38
+msgid "ImperialMinistry"
+msgstr "ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺓﺭﺍﺯﻮﻟﺍ"
+
+#: simulation/templates/structures/han/ministry.xml:39
+msgid ""
+"Train the Nine Ministers. Territory root. Research a powerful suite of Administrative "
+"technologies."
+msgstr ".ﺔﻳﺭﺍﺩﻹﺍ ﺕﺎﻴﻨﻘﺘﻟﺍ ﻦﻣ ﺔﻳﻮﻗ ﺔﻋﻮﻤﺠﻣ ﺚﺤﺑﺍ .ﺫﻮﻔﻧ ﺭﺪﺼﻣ .ﺔﻌﺴﺘﻟﺍ ﺀﺍﺭﺯﻮﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/han/outpost.xml:5
+msgid "Wànglóu"
+msgstr "ﻮﻠﻐﻧﺍﻭ"
+
+#: simulation/templates/structures/han/palisades_curve.xml:11
+#: simulation/templates/structures/han/palisades_long.xml:5
+#: simulation/templates/structures/han/palisades_medium.xml:5
+#: simulation/templates/structures/han/palisades_short.xml:5
+#: simulation/templates/structures/han/wallset_palisade.xml:5
+msgid "Bamboo Stockade"
+msgstr "ﻥﺍﺭﺰﻴﺧ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/han/palisades_gate.xml:5
+msgid "Bamboo Stockade Gate"
+msgstr "ﻥﺍﺭﺰﻴﺨﻟﺍ ﺝﺎﻴﺳ ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/structures/han/palisades_tower.xml:5
+msgid "Bamboo Stockade Tower"
+msgstr "ﻥﺍﺭﺰﻴﺨﻟﺍ ﺝﺎﻴﺳ ﺝﺮﺑ"
+
+#: simulation/templates/structures/han/range.xml:12
+msgid "Bǎ Chǎng"
+msgstr "ﻎﻧﺎﺸﺗ ﺎﺑ"
+
+#: simulation/templates/structures/han/sentry_tower.xml:5
+msgid "Shào Tǎ"
+msgstr "ﺎﺗ ﻭﺎﺷ"
+
+#: simulation/templates/structures/han/stable.xml:12
+msgid "Mǎ Yuàn"
+msgstr "ﻥﺍﻮﻳ ﺎﻣ"
+
+#: simulation/templates/structures/han/storehouse.xml:17
+msgid "Cāngkù"
+msgstr "ﻮﻜﻐﻧﺎﺴﺗ"
+
+#: simulation/templates/structures/han/temple.xml:12
+msgid "Sìmiào"
+msgstr "ﻭﺎﻴﻤﻴﺳ"
+
+#: simulation/templates/structures/han/wall_gate.xml:9
+msgid "Chéng Mén"
+msgstr "ﻦﻣ ﻎﻨﻴﺸﺗ"
+
+#: simulation/templates/structures/han/wall_long.xml:9
+#: simulation/templates/structures/han/wall_medium.xml:9
+#: simulation/templates/structures/han/wall_short.xml:9
+msgid "Chéng Yuán"
+msgstr "ﻥﺍﻮﻳ ﻎﻨﻴﺸﺗ"
+
+#: simulation/templates/structures/han/wall_tower.xml:9
+msgid "Chéng Lóu"
+msgstr "ﻮﻟ ﻎﻨﻴﺸﺗ"
+
+#: simulation/templates/structures/han/wallset_stone.xml:5
+msgid "Yōng"
+msgstr "ﻎﻧﻮﻳ"
+
+#: simulation/templates/structures/han/wonder.xml:12
+msgid "Míngtáng Bìyōng"
+msgstr "ﻎﻧﻮﻴﻴﺑ ﻎﻧﺎﺘﻐﻨﻴﻣ"
+
+#: simulation/templates/structures/hellenic_epic_temple.xml:23
+msgid "Epic Temple"
+msgstr "ﻲﻤﺤﻠﻣ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/hellenic_epic_temple.xml:24
+msgid "Naos Parthenos"
+msgstr "ﺱﻮﻨﻴﺛﺭﺎﺑ ﺱﻭﺎﻧ"
+
+#: simulation/templates/structures/hellenic_epic_temple.xml:25
+msgid "Garrison units to heal them at a quick rate."
+msgstr ".ﺔﻋﺮﺴﺑ ﺎﻬﺟﻼﻌﻟ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ"
+
+#: simulation/templates/structures/hellenic_propylaea.xml:20
+msgid "Portico"
+msgstr "ﺪﻤّﻌﻣ ﻕﺍﻭﺭ"
+
+#: simulation/templates/structures/hellenic_propylaea.xml:21
+msgid "Propylaea"
+msgstr "ﺎﻳﻼﻴﺑﻭﺮﺒﻟﺍ"
+
+#: simulation/templates/structures/hellenic_stoa.xml:24
+msgid "Hellenic Stoa"
+msgstr "ﻲﻨﻴﻠﻫ ﻕﺍﻭﺭ"
+
+#: simulation/templates/structures/iber/barracks.xml:5
+msgid "Kaserna"
+msgstr "ﺎﻧﺮﻴﺳﺎﻛ"
+
+#: simulation/templates/structures/iber/civil_centre.xml:8
+msgid "Iltun"
+msgstr "ﻥﻮﺘﻠﻳﺇ"
+
+#: simulation/templates/structures/iber/corral.xml:8
+msgid "Saroe"
+msgstr "ﻱﻭﺭﺎﺳ"
+
+#: simulation/templates/structures/iber/defense_tower.xml:31
+#: simulation/templates/structures/iber/wall_tower.xml:9
+msgid "Dorre"
+msgstr "ﻱﺭﻭﺩ"
+
+#: simulation/templates/structures/iber/dock.xml:12
+msgid "Kai"
+msgstr "ﻱﺎﻛ"
+
+#: simulation/templates/structures/iber/farmstead.xml:11
+msgid "Baserri"
+msgstr "ﻱﺮﻴﺳﺎﺑ"
+
+#: simulation/templates/structures/iber/field.xml:5
+msgid "Soro"
+msgstr "ﻭﺭﻮﺳ"
+
+#: simulation/templates/structures/iber/forge.xml:5
+msgid "Harotz"
+msgstr "ﺲﺗﻭﺭﺎﻫ"
+
+#: simulation/templates/structures/iber/fortress.xml:5
+msgid "Castro"
+msgstr "ﻭﺮﺘﺳﺎﻛ"
+
+#: simulation/templates/structures/iber/house.xml:5
+msgid "Etxe"
+msgstr "ﻲﺸﺗﺇ"
+
+#: simulation/templates/structures/iber/market.xml:12
+msgid "Arruga"
+msgstr "ﺎﻏﻭﺭﺃ"
+
+#: simulation/templates/structures/iber/monument.xml:31
+msgid "Revered Monument"
+msgstr "ﻞﺠّﺒﻣ ﺐﺼﻧ"
+
+#: simulation/templates/structures/iber/monument.xml:32
+msgid "Gur Oroigarri"
+msgstr "ﻱﺭﺎﻏﻭﺭﻭﺃ ﺭﻮﻏ"
+
+#: simulation/templates/structures/iber/storehouse.xml:5
+msgid "Ola"
+msgstr "ﻻﻭﺃ"
+
+#: simulation/templates/structures/iber/temple.xml:12
+msgid "Loki"
+msgstr "ﻲﻛﻮﻟ"
+
+#: simulation/templates/structures/iber/wall_gate.xml:9
+msgid "Biko Sarbide"
+msgstr "ﻱﺪﻴﺑﺭﺎﺳ ﻮﻜﻴﺑ"
+
+#: simulation/templates/structures/iber/wall_long.xml:9
+#: simulation/templates/structures/iber/wall_medium.xml:9
+#: simulation/templates/structures/iber/wall_short.xml:9
+#: simulation/templates/structures/iber/wallset_stone.xml:5
+msgid "Zabal Horma"
+msgstr "ﺎﻣﺭﻮﻫ ﻝﺎﺑﺍﺯ"
+
+#: simulation/templates/structures/iber/wonder.xml:9
+msgid "Cancho Roano"
+msgstr "ﻮﻧُﺍﻭﺭ ﻮﺸﺘﻧﺎﻛ"
+
+#: simulation/templates/structures/ishtar_gate.xml:25
+msgid "Ishtar Gate of Babylon"
+msgstr "ﻞﺑﺎﺑ ﻲﻓ ﺭﺎﺘﺸﻋ ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/structures/ishtar_gate.xml:26
+msgid "Territory root."
+msgstr ".ﺫﻮﻔﻧ ﺭﺪﺼﻣ"
+
+#: simulation/templates/structures/kush/arsenal.xml:5
+msgid "Pr-ỉwn n ms"
+msgstr "ﺲﻣ ﻥ ﻥﻮﻳﺇ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/barracks.xml:9
+msgid "Pr-msʿyw"
+msgstr "ﻮﻴﻌﺴﻣ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/camp_blemmye.xml:22
+msgid "Blemmye Camp"
+msgstr "ﻦﻴﻴﻤﻴﻠﺒﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/kush/camp_blemmye.xml:23
+msgid "Train Blemmye Mercenaries."
+msgstr ".ﻦﻴﻴﻤﻴﻠﺒﻟﺍ ﺔﻗﺰﺗﺮﻣ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/kush/camp_noba.xml:22
+msgid "Noba Village"
+msgstr "ﺎﺑﻮﻨﻟﺍ ﺔﻳﺮﻗ"
+
+#: simulation/templates/structures/kush/camp_noba.xml:23
+msgid "Train Noba Mercenaries."
+msgstr ".ﺎﺑﻮﻨﻟﺍ ﺔﻗﺰﺗﺮﻣ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/kush/civil_centre.xml:9
+msgid "Pr-nsw"
+msgstr "ﻮﺴﻧ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/corral.xml:9
+msgid "Ihy"
+msgstr "ﻲﻬﻳﺇ"
+
+#: simulation/templates/structures/kush/defense_tower.xml:5
+msgid "Tsmt ʿȝ"
+msgstr "ﺎﻋ ﺖﻤﺴﺗ"
+
+#: simulation/templates/structures/kush/dock.xml:9
+msgid "Mryt"
+msgstr "ﺖﻳﺮﻣ"
+
+#: simulation/templates/structures/kush/elephant_stable.xml:5
+msgid "Ỉḥ Abu"
+msgstr "ﻮﺑﺃ ﺡﺇ"
+
+#: simulation/templates/structures/kush/field.xml:5
+msgid "Sht"
+msgstr "ﺖﻬﺳ"
+
+#: simulation/templates/structures/kush/forge.xml:5
+msgid "Hmw hʿy n rȝ-ʿ"
+msgstr "ﻉ-ﺍﺭ ﻥ ﻲﻌﺣ ﻮﻤﺣ"
+
+#: simulation/templates/structures/kush/fortress.xml:9
+msgid "Htm"
+msgstr "ﻢﺘﺣ"
+
+#: simulation/templates/structures/kush/house.xml:5
+msgid "Pr"
+msgstr "ﺮﺑ"
+
+#: simulation/templates/structures/kush/market.xml:9
+msgid "Pr-sbt"
+msgstr "ﺖﺒﺳ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/outpost.xml:5
+msgid "Trtr"
+msgstr "ﺮﺗﺮﺗ"
+
+#: simulation/templates/structures/kush/pyramid_large.xml:26
+msgid "Large Pyramid"
+msgstr "ﺮﻴﺒﻛ ﻡﺮﻫ"
+
+#: simulation/templates/structures/kush/pyramid_large.xml:27
+msgid "mr ʿȝ"
+msgstr "ﺎﻋ ﺮﻣ"
+
+#: simulation/templates/structures/kush/pyramid_large.xml:29
+#: simulation/templates/structures/kush/pyramid_small.xml:26
+msgid "Pyramid"
+msgstr "ﻡﺮﻫ"
+
+#: simulation/templates/structures/kush/pyramid_small.xml:23
+msgid "Small Pyramid"
+msgstr "ﺮﻴﻐﺻ ﻡﺮﻫ"
+
+#: simulation/templates/structures/kush/pyramid_small.xml:24
+msgid "mr"
+msgstr "ﺮﻣ"
+
+#: simulation/templates/structures/kush/range.xml:8
+msgid "Pr-Pdt"
+msgstr "ﺕﺪﺑ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/sentry_tower.xml:5
+msgid "Tsmt"
+msgstr "ﺖﻤﺴﺗ"
+
+#: simulation/templates/structures/kush/shrine.xml:12
+msgid "Shrine"
+msgstr "ﺭﺍﺰﻣ"
+
+#: simulation/templates/structures/kush/shrine.xml:13
+msgid "Ḥwt-nṯr"
+msgstr "ﺮﺜﻧ-ﺕﻮﺣ"
+
+#: simulation/templates/structures/kush/stable.xml:9
+msgid "Ỉḥ Ssmt"
+msgstr "ﺖﻤﺴﺳ ﺡﺇ"
+
+#: simulation/templates/structures/kush/storehouse.xml:5
+msgid "Wdȝt"
+msgstr "ﺕﺎﻋﺩﻭ"
+
+#: simulation/templates/structures/kush/temple.xml:8
+msgid "Temple of Apedemak"
+msgstr "ﻙﺎﻣﺪﻴﺑﺃ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/kush/temple.xml:9
+msgid "Pr-ʿIprmk"
+msgstr "ﻚﻣﺮﺑﺇ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/temple.xml:10
+msgid "Train Healers and Apedemak Champions and research healing technologies."
+msgstr ".ﺝﻼﻌﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ،ﻙﺎﻣﺪﻴﺑﺃ ﺔﺒﺨﻧ ﺕﺍﺪﺣﻭﻭ ﻦﻴﺠﻟﺎﻌﻤﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/kush/temple.xml:11
+msgid "TempleOfApedemak"
+msgstr "ﻙﺎﻣﺪﻴﺑﺃ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/kush/temple_amun.xml:32
+msgid "Grand Temple of Amun"
+msgstr "ﺮﻴﺒﻜﻟﺍ ﻥﻮﻣﺁ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/kush/temple_amun.xml:33
+msgid "Pr-ʿImn"
+msgstr "ﻦﻣﺇ-ﺮﺑ"
+
+#: simulation/templates/structures/kush/temple_amun.xml:34
+msgid "Train Amun Champions and Elite Healers. Research healing technologies."
+msgstr ".ﺝﻼﻌﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍ .ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻦﻴﺠﻟﺎﻌﻣﻭ ﻥﻮﻣﺁ ﺔﺒﺨﻧ ﺕﺍﺪﺣﻭ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/kush/temple_amun.xml:36
+msgid "TempleOfAmun"
+msgstr "ﻥﻮﻣﺁ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/kush/wall_gate.xml:9
+msgid "ʿryt"
+msgstr "ﺖﻳﺮﻋ"
+
+#: simulation/templates/structures/kush/wall_long.xml:9
+#: simulation/templates/structures/kush/wall_medium.xml:9
+#: simulation/templates/structures/kush/wall_short.xml:9
+#: simulation/templates/structures/kush/wallset_stone.xml:5
+msgid "Sbty"
+msgstr "ﻲﺘﺒﺳ"
+
+#: simulation/templates/structures/kush/wall_tower.xml:9
+msgid "Sȝwt"
+msgstr "ﺕﻭﻭﺎﺳ"
+
+#: simulation/templates/structures/kush/wonder.xml:9
+msgid "Mnw nht"
+msgstr "ﺖﺤﻧ ﻮﻨﻣ"
+
+#: simulation/templates/structures/mace/library.xml:5
+#: simulation/templates/structures/ptol/library.xml:5
+#: simulation/templates/structures/sele/library.xml:9
+msgid "Bibliothēkē"
+msgstr "ﻲﻜﻴﺛﻮﻴﻠﺒﻴﺑ"
+
+#: simulation/templates/structures/mace/wonder.xml:9
+msgid "Anaktoron ton Aigai"
+msgstr "ﻱﺎﻐﻳﺃ ﻥﻮﺗ ﻥﻭﺭﻮﺘﻛﺎﻧﺃ"
+
+#: simulation/templates/structures/maur/barracks.xml:15
+msgid "Sainyavasa"
+msgstr "ﺎﺳﺎﻓﺎﻴﻨﻳﺎﺳ"
+
+#: simulation/templates/structures/maur/civil_centre.xml:12
+msgid "Rajadhanika"
+msgstr "ﺎﻜﻴﻧﺎﻫﺩﺎﺟﺍﺭ"
+
+#: simulation/templates/structures/maur/corral.xml:8
+msgid "Gotra"
+msgstr "ﺍﺮﺗﻮﻏ"
+
+#: simulation/templates/structures/maur/defense_tower.xml:5
+#: simulation/templates/structures/maur/tower_double.xml:20
+msgid "Udarka"
+msgstr "ﺎﻛﺭﺍﺩﻭﺃ"
+
+#: simulation/templates/structures/maur/dock.xml:9
+msgid "Naukasthanaka"
+msgstr "ﺎﻛﺎﻧﺎﺘﺳﺎﻛﻭﺎﻧ"
+
+#: simulation/templates/structures/maur/elephant_stable.xml:5
+msgid "Vāraṇaśālā"
+msgstr "ﻻﺎﺷﺎﻧﺍﺭﺎﻓ"
+
+#: simulation/templates/structures/maur/field.xml:5
+msgid "Kshetra"
+msgstr "ﺍﺮﺘﻴﺸﻛ"
+
+#: simulation/templates/structures/maur/forge.xml:5
+msgid "Lohakāra"
+msgstr "ﺍﺭﺎﻛﺎﻫﻮﻟ"
+
+#: simulation/templates/structures/maur/fortress.xml:5
+msgid "Durg"
+msgstr "ﻍﺭﻭﺩ"
+
+#: simulation/templates/structures/maur/house.xml:8
+msgid "Griham"
+msgstr "ﻡﺎﻬﻳﺮﻏ"
+
+#: simulation/templates/structures/maur/market.xml:12
+msgid "Vipana"
+msgstr "ﺎﻧﺎﺒﻴﻓ"
+
+#: simulation/templates/structures/maur/outpost.xml:5
+msgid "Uparaksana"
+msgstr "ﺎﻧﺎﺴﻛﺍﺭﺎﺑﻭﺃ"
+
+#: simulation/templates/structures/maur/palace.xml:20
+#: simulation/templates/structures/maur/palace.xml:26
+#: simulation/templates/structures/pers/tachara.xml:33
+msgid "Palace"
+msgstr "ﺮﺼﻗ"
+
+#: simulation/templates/structures/maur/palace.xml:21
+msgid "Harmya"
+msgstr "ﺎﻴﻣﺭﺎﻫ"
+
+#: simulation/templates/structures/maur/palace.xml:30
+msgid "Train Heroes and their Poison Maiden Guards. Territory root."
+msgstr ".ﺫﻮﻔﻧ ﺭﺪﺼﻣ .«ﻢﺴﻟﺍ ﺕﺎﻴﺘﻓ» ﻢﻬﺗﺎﺳﺭﺎﺣﻭ ﻝﺎﻄﺑﻷﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/maur/pillar_ashoka.xml:9
+#: simulation/templates/structures/maur/pillar_ashoka.xml:35
+msgid "Pillar"
+msgstr "ﻱﺮﺠﺣ ﺩﻮﻤﻋ"
+
+#: simulation/templates/structures/maur/pillar_ashoka.xml:32
+msgid "Edict Pillar of Ashoka"
+msgstr "ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ ﺩﻮﻤﻋ"
+
+#: simulation/templates/structures/maur/pillar_ashoka.xml:33
+msgid "Śāsana Stambha Aśokā"
+msgstr "ﺎﻛﻮﺷﺃ ﺎﻬﺒﻣﺎﺘﺳ ﺎﻧﺎﺳﺎﺷ"
+
+#: simulation/templates/structures/maur/storehouse.xml:5
+msgid "Khalla"
+msgstr "ﻻﺎﺧ"
+
+#: simulation/templates/structures/maur/temple.xml:12
+msgid "Devalaya"
+msgstr "ﺎﻳﻻﺎﻔﻳﺩ"
+
+#: simulation/templates/structures/maur/tower_double.xml:16
+msgid "Rampart Tower"
+msgstr "ﺱﺍﺮﺘﻣ ﻭﺫ ﺝﺮﺑ"
+
+#: simulation/templates/structures/maur/tower_double.xml:18
+msgid ""
+"Higher health tower with ramparts for up to 16 archers. Visibly garrisoned archers "
+"receive a range and armor bonus. Only archers can garrison. Needs the murder holes tech"
+" to protect its foot."
+msgstr ".ﻪﺗﺪﻋﺎﻗ ﺔﻳﺎﻤﺤﻟ «ﻞﺘﻘﻟﺍ ﺕﺎﺤﺘﻓ» ﺔﻴﻨﻘﺗ ﻰﻟﺇ ﺝﺎﺘﺤﻳ .ﺓﺎﻣﺮﻟﺍ ﻻﺇ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺪﻳ ﻻ .ﻉﺭﺪﻟﺍﻭ ﻯﺪﻤﻟﺍ ﻲﻓ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﻥﻭﺮﻫﺎﻈﻟﺍ ﺓﺎﻣﺮﻟﺍ ﻞﺼﺤﻳ .ﺎﻴًﻣﺍﺭ 16 ﻰﻟﺇ ﻞﺼﻳ ﺎﻤﻟ ﻊﺴﺘّﻳ ﺱﺍﺮﺘﻣﻭ ﻰﻠﻋﺃ ﺔﺤﺼﺑ ﺝﺮﺑ"
+
+#: simulation/templates/structures/maur/wall_gate.xml:15
+msgid "Dwara"
+msgstr "ﺍﺭﺍﻭﺩ"
+
+#: simulation/templates/structures/maur/wall_long.xml:15
+#: simulation/templates/structures/maur/wall_medium.xml:15
+#: simulation/templates/structures/maur/wall_short.xml:15
+#: simulation/templates/structures/maur/wallset_stone.xml:5
+msgid "Shilabanda"
+msgstr "ﺍﺪﻧﺎﺑﻼﻴﺷ"
+
+#: simulation/templates/structures/maur/wall_tower.xml:18
+msgid "Puratta"
+msgstr "ﺎﺗﺍﺭﻮﺑ"
+
+#: simulation/templates/structures/maur/wonder.xml:9
+msgid "Sānchi Mahāstūpa"
+msgstr "ﺎﺑﻮﺘﺳﺎﻫﺎﻣ ﻲﺸﻧﺎﺳ"
+
+#: simulation/templates/structures/mausoleum.xml:8
+msgid "Mausoleum at Halicarnassus"
+msgstr "ﺱﻮﺳﺎﻧﺭﺎﻜﻴﻟﺎﻫ ﺢﻳﺮﺿ"
+
+#: simulation/templates/structures/mausoleum.xml:9
+msgid "Mausōleion"
+msgstr "ﻥﻮﻴﻟﻮﺳﻭﺎﻣ"
+
+#: simulation/templates/structures/merc_camp_egyptian.xml:6
+#: simulation/templates/structures/ptol/mercenary_camp.xml:6
+msgid "MercenaryCamp"
+msgstr "ﺔﻗﺰﺗﺮﻤﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/merc_camp_egyptian.xml:28
+msgid "Egyptian Mercenary Camp"
+msgstr "ﻦﻴﻳﺮﺼﻤﻟﺍ ﺔﻗﺰﺗﺮﻤﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/merc_camp_egyptian.xml:29
+#: simulation/templates/structures/ptol/mercenary_camp.xml:28
+msgid "Stratopedeia Misthophorōn"
+msgstr "ﻥﻭﺭﻮﻓﻮﺜﺴﻴﻣ ﺎﻳﺪﻴﺑﻮﺗﺍﺮﺘﺳ"
+
+#: simulation/templates/structures/merc_camp_egyptian.xml:32
+msgid "Capture this structure to train mercenaries from Hellenistic Egypt."
+msgstr ".ﺔﻴﺘﺴﻨﻴﻠﻬﻟﺍ ﺮﺼﻣ ﻦﻣ ﺔﻗﺰﺗﺮﻣ ﺐﻳﺭﺪﺘﻟ ﻰﻨﺒﻤﻟﺍ ﺍﺬﻫ ﻰﻠﻋ ﻝِﻮﺘﺳﺍ"
+
+#: simulation/templates/structures/kush/farmstead.xml:9
+#: simulation/templates/structures/mill_desert.xml:8
+#: simulation/templates/structures/mill_saharan.xml:8
+msgid "Snwt"
+msgstr "ﺕﻮﻨﺳ"
+
+#: simulation/templates/structures/athen/farmstead.xml:11
+#: simulation/templates/structures/mace/farmstead.xml:11
+#: simulation/templates/structures/mill_greek.xml:8
+#: simulation/templates/structures/ptol/farmstead.xml:8
+#: simulation/templates/structures/sele/farmstead.xml:8
+#: simulation/templates/structures/spart/farmstead.xml:11
+msgid "Epoikion"
+msgstr "ﻥﻮﻴﻜﻳﻮﺑﺇ"
+
+#: simulation/templates/structures/maur/farmstead.xml:11
+#: simulation/templates/structures/mill_indian.xml:8
+msgid "Kantu"
+msgstr "ﻮﺘﻧﺎﻛ"
+
+#: simulation/templates/structures/mill_italian.xml:8
+msgid "Villa"
+msgstr "ﻼﻴﻓ"
+
+#: simulation/templates/structures/mill_middle_eastern.xml:8
+#: simulation/templates/structures/pers/farmstead.xml:8
+msgid "Kaštašta"
+msgstr "ﺎﺘﺷﺎﺘﺷﺎﻛ"
+
+#: simulation/templates/structures/brit/rotarymill.xml:5
+#: simulation/templates/structures/mill_temperate_europe.xml:4
+msgid "Melonas"
+msgstr "ﺱﺎﻧﻮﻠﻴﻣ"
+
+#: simulation/templates/structures/obelisk.xml:11
+msgid "Obelisk"
+msgstr "ﺔﻠّﺴﻣ"
+
+#: simulation/templates/structures/obelisk.xml:12
+msgid "Egyptian Obelisk"
+msgstr "ﺔﻳﺮﺼﻣ ﺔﻠّﺴﻣ"
+
+#: simulation/templates/structures/palisades_fort.xml:9
+msgid "Wooden Tower"
+msgstr "ﻲﺒﺸﺧ ﺝﺮﺑ"
+
+#: simulation/templates/structures/palisades_gate.xml:20
+msgid "Palisade Gate"
+msgstr "ﻲﺒﺸﺨﻟﺍ ﺝﺎﻴﺴﻟﺍ ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/structures/han/palisades_long.xml:10
+#: simulation/templates/structures/palisades_gate.xml:22
+#: simulation/templates/structures/palisades_long.xml:31
+msgid "Allow units access through Palisades. Can be locked to prevent access."
+msgstr ".ﺭﻮﺒﻌﻟﺍ ﻊﻨﻤﻟ ﺎﻬﻟﺎﻔﻗﺇ ﻦﻜﻤﻳﻭ ،ﻲﺒﺸﺨﻟﺍ ﺝﺎﻴﺴﻟﺍ ﺮﺒﻋ ﺭﻮﺒﻌﻟﺍ ﺕﺍﺪﺣﻮﻠﻟ ﺢﻴﺘﺗ"
+
+#: simulation/templates/structures/palisades_long.xml:17
+msgid "Can be converted into a Palisade Gate."
+msgstr ".ﻲﺒﺸﺧ ﺝﺎﻴﺳ ﺔﺑﺍﻮﺑ ﻰﻟﺇ ﻪﻠﻳﻮﺤﺗ ﻦﻜﻤﻳ"
+
+#: simulation/templates/structures/palisades_spike_angle.xml:17
+msgid "Angle Spike"
+msgstr "ﺐﺑّﺪﻣ ﺔﻳﻭﺍﺯ ﺪﺗﻭ"
+
+#: simulation/templates/structures/palisades_spikes_small.xml:17
+msgid "Small Spikes"
+msgstr "ﺓﺮﻴﻐﺻ ﺔﺒﺑّﺪﻣ ﺩﺎﺗﻭﺃ"
+
+#: simulation/templates/structures/palisades_spikes_tall.xml:17
+msgid "Tall Spikes"
+msgstr "ﺔﻠﻳﻮﻃ ﺔﺒﺑّﺪﻣ ﺩﺎﺗﻭﺃ"
+
+#: simulation/templates/structures/palisades_watchtower.xml:14
+msgid "Watchtower"
+msgstr "ﺔﺒﻗﺍﺮﻣ ﺝﺮﺑ"
+
+#: simulation/templates/structures/pers/apartment_block.xml:12
+msgid "Apartment Block"
+msgstr "ﺔﻴﻨﻜﺳ ﻖﻘﺷ ﻰﻨﺒﻣ"
+
+#: simulation/templates/structures/pers/barracks.xml:5
+msgid "Padgan"
+msgstr "ﻥﺎﻏﺩﺎﺑ"
+
+#: simulation/templates/structures/pers/civil_centre.xml:12
+msgid "Provincial Governor"
+msgstr "ﺔﻳﻻﻮﻟﺍ ﻢﻛﺎﺣ"
+
+#: simulation/templates/structures/pers/civil_centre.xml:13
+msgid "Xšaçapāvan"
+msgstr "ﻥﺎﻓﺎﺑﺍﺮﺛﺎﺸﺧ"
+
+#: simulation/templates/structures/pers/corral.xml:11
+msgid "Gaiāšta"
+msgstr "ﺎﺘﺷﺎﻳﺎﻏ"
+
+#: simulation/templates/structures/pers/defense_tower.xml:5
+#: simulation/templates/structures/pers/tower_babylon.xml:5
+#: simulation/templates/structures/pers/wall_tower.xml:9
+msgid "Pāyaud"
+msgstr "ﺩﻭﺎﻳﺎﺑ"
+
+#: simulation/templates/structures/pers/dock.xml:12
+msgid "Nāvašta"
+msgstr "ﺎﺘﺷﺎﻓﺎﻧ"
+
+#: simulation/templates/structures/pers/field.xml:5
+msgid "Kaštrya"
+msgstr "ﺎﻳﺮﺘﺷﺎﻛ"
+
+#: simulation/templates/structures/pers/forge.xml:5
+msgid "Arštišta"
+msgstr "ﺎﺘﺸﻴﺘﺷﺭﺃ"
+
+#: simulation/templates/structures/pers/fortress.xml:5
+msgid "Didā"
+msgstr "ﺍﺪﻳﺩ"
+
+#: simulation/templates/structures/pers/hall.xml:23
+msgid "Gate of All Nations"
+msgstr "ﻢﻣﻷﺍ ﻞﻛ ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/structures/pers/hall.xml:24
+msgid "Duvarθi Visadahyu"
+msgstr "ﻮﻴﻫﺩﺎﺴﻴﻓ ﻲﺛﺭﺎﻓﻭﺩ"
+
+#: simulation/templates/structures/pers/hall.xml:25
+msgid "Hall"
+msgstr "ﺔﻋﺎﻗ"
+
+#: simulation/templates/structures/pers/house.xml:8
+msgid "Huvādā"
+msgstr "ﺍﺩﺎﻓﻮﻫ"
+
+#: simulation/templates/structures/pers/house_b.xml:12
+#: simulation/templates/structures/pers/inn.xml:12
+msgid "Inn"
+msgstr "ﻝﺰُﻧُ"
+
+#: simulation/templates/structures/pers/ice_house.xml:25
+msgid "Ice House"
+msgstr "ﺞﻠﺜﻟﺍ ﺖﻴﺑ"
+
+#: simulation/templates/structures/pers/ice_house.xml:26
+msgid "Yakhchāl"
+msgstr "ﻝﺎﺠﺨﻳ"
+
+#: simulation/templates/structures/pers/ice_house.xml:27
+msgid "IceHouse"
+msgstr "ﺞﻠﺜﻟﺍ ﺖﻴﺑ"
+
+#: simulation/templates/structures/pers/market.xml:12
+msgid "Ardatašta"
+msgstr "ﺎﺘﺷﺎﺗﺍﺩﺭﺃ"
+
+#: simulation/templates/structures/pers/outpost.xml:5
+msgid "Didebani"
+msgstr "ﻲﻧﺎﺒﻳﺪﻳﺩ"
+
+#: simulation/templates/structures/pers/stable.xml:9
+msgid "Paraspa"
+msgstr "ﺎﺒﺳﺍﺭﺎﺑ"
+
+#: simulation/templates/structures/pers/storehouse.xml:5
+msgid "Asiyah"
+msgstr "ﻩﺎﻴﺳﺁ"
+
+#: simulation/templates/structures/pers/tachara.xml:29
+msgid "Winter Palace"
+msgstr "ﻱﻮﺘﺸﻟﺍ ﺮﺼﻘﻟﺍ"
+
+#: simulation/templates/structures/pers/tachara.xml:30
+msgid "Taçara"
+msgstr "ﺍﺭﺎﺸﺗﺎﺗ"
+
+#: simulation/templates/structures/pers/tachara.xml:31
+msgid "Train Heroes and make use of the “Satrapy Tribute” feature."
+msgstr ".«ﺕﺎﻴﻧﺎﺑﺯﺮﻤﻟﺍ ﺓﻭﺎﺗﺇ» ﺔﻴﺻﺎﺧ ﻦﻣ ﺪﻔﺘﺳﺍﻭ ﻝﺎﻄﺑﻷﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/pers/tachara.xml:81
+msgid "Receive free Food tribute to your treasury from your subject peoples."
+msgstr ".ﺔﻌﺿﺎﺨﻟﺍ ﻚﺑﻮﻌﺷ ﻦﻣ ﻚﺘﻧﺍﺰﺨﻟ ﺔﻴﻧﺎﺠﻣ ﺀﺍﺬﻏ ﺓﻭﺎﺗﺇ ﻰﻠﻋ ﻞﺼﺣﺍ"
+
+#: simulation/templates/structures/pers/tachara.xml:86
+msgid "Receive free Wood tribute to your treasury from your subject peoples."
+msgstr ".ﺔﻌﺿﺎﺨﻟﺍ ﻚﺑﻮﻌﺷ ﻦﻣ ﻚﺘﻧﺍﺰﺨﻟ ﺔﻴﻧﺎﺠﻣ ﺐﺸﺧ ﺓﻭﺎﺗﺇ ﻰﻠﻋ ﻞﺼﺣﺍ"
+
+#: simulation/templates/structures/pers/tachara.xml:91
+msgid "Receive free Stone tribute to your treasury from your subject peoples."
+msgstr ".ﺔﻌﺿﺎﺨﻟﺍ ﻚﺑﻮﻌﺷ ﻦﻣ ﻚﺘﻧﺍﺰﺨﻟ ﺔﻴﻧﺎﺠﻣ ﺮﺠﺣ ﺓﻭﺎﺗﺇ ﻰﻠﻋ ﻞﺼﺣﺍ"
+
+#: simulation/templates/structures/pers/tachara.xml:96
+msgid "Receive free Metal tribute to your treasury from your subject peoples."
+msgstr ".ﺔﻌﺿﺎﺨﻟﺍ ﻚﺑﻮﻌﺷ ﻦﻣ ﻚﺘﻧﺍﺰﺨﻟ ﺔﻴﻧﺎﺠﻣ ﻥﺪﻌﻣ ﺓﻭﺎﺗﺇ ﻰﻠﻋ ﻞﺼﺣﺍ"
+
+#: simulation/templates/structures/pers/temple.xml:12
+msgid "Āyadanam"
+msgstr "ﻡﺎﻧﺍﺩﺎﻳﺁ"
+
+#: simulation/templates/structures/pers/wall_gate.xml:9
+msgid "Duvarθiš"
+msgstr "ﺶﻴﺛﺭﺎﻓﻭﺩ"
+
+#: simulation/templates/structures/pers/wall_long.xml:9
+#: simulation/templates/structures/pers/wall_medium.xml:9
+#: simulation/templates/structures/pers/wall_short.xml:9
+#: simulation/templates/structures/pers/wallset_stone.xml:5
+msgid "Para"
+msgstr "ﺍﺭﺎﺑ"
+
+#: simulation/templates/structures/pers/warehouse.xml:12
+msgid "Warehouse"
+msgstr "ﻉﺩﻮﺘﺴﻣ"
+
+#: simulation/templates/structures/pers/wonder.xml:9
+msgid "Hanging Gardens of Babylon"
+msgstr "ﺔﻘﻠّﻌﻤﻟﺍ ﻞﺑﺎﺑ ﻖﺋﺍﺪﺣ"
+
+#: simulation/templates/structures/pirates/dock.xml:8
+msgid "Pirate Port"
+msgstr "ﺔﻨﺻﺍﺮﻘﻟﺍ ﺀﺎﻨﻴﻣ"
+
+#: simulation/templates/structures/ptol/elephant_stable.xml:5
+#: simulation/templates/structures/sele/elephant_stable.xml:5
+msgid "Stathmos tōn Elepantōn"
+msgstr "ﻥﻮﺘﻧﺎﻔﻴﻟﺇ ﻥﻮﺗ ﺱﻮﻤﺛﺎﺘﺳ"
+
+#: simulation/templates/structures/ptol/lighthouse.xml:25
+#: simulation/templates/structures/ptol/lighthouse.xml:29
+msgid "Lighthouse"
+msgstr "ﺓﺭﺎﻨﻣ"
+
+#: simulation/templates/structures/ptol/lighthouse.xml:26
+msgid "Pharos"
+msgstr "ﺱﻭﺭﺎﻓ"
+
+#: simulation/templates/structures/ptol/lighthouse.xml:27
+msgid "Build upon a shoreline in own, neutral, or allied territory. Very large vision range."
+msgstr ".ﺍﺪًﺟ ﻊﺳﺍﻭ ﻪﺘﻳﺅﺭ ﻯﺪﻣ .ﻒﻴﻠﺣ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﺊﻃﺎﺷ ﻰﻠﻋ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/ptol/mercenary_camp.xml:27
+msgid "Mercenary Camp"
+msgstr "ﺔﻗﺰﺗﺮﻤﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/ptol/mercenary_camp.xml:30
+msgid ""
+"Cheap Barracks-like structure that is buildable in neutral territory, but casts no "
+"territory influence. Train Mercenaries."
+msgstr ".ﺔﻗﺰﺗﺮﻤﻟﺍ ﺏﺭّﺩ .ﺽﺭﻷﺍ ﻰﻠﻋ ﺫﻮﻔﻧ ﻱﺃ ﻂﺴﺒﻳ ﻻ ﻪﻨﻜﻟ ﺓﺪﻳﺎﺤﻤﻟﺍ ﺽﺭﻷﺍ ﻲﻓ ﻰﻨﺒﻳُ ،ﺕﺎﻨﻜﺜﻟﺎﺑ ﻪﺒﺷﺃ ﺺﻴﺧﺭ ﻰﻨﺒﻣ"
+
+#: simulation/templates/structures/ptol/military_colony.xml:9
+#: simulation/templates/structures/sele/military_colony.xml:9
+msgid "Klērouchia"
+msgstr "ﺎﻴﺧﻭﺮﻴﻠﻛ"
+
+#: simulation/templates/structures/ptol/temple_2.xml:24
+msgid "Temple of Isis"
+msgstr "ﺲﻳﺰﻳﺇ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/ptol/temple_2.xml:26
+msgid "Train Heroes and Healers. Research special technologies."
+msgstr ".ﺔﺻﺎﺧ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍ .ﻦﻴﺠﻟﺎﻌﻤﻟﺍﻭ ﻝﺎﻄﺑﻷﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/ptol/temple_2.xml:28
+msgid "TempleOfIsis"
+msgstr "ﺲﻳﺰﻳﺇ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/ptol/tower_artillery.xml:9
+msgid "Mktr-n-ḏw"
+msgstr "ﻭﺩ-ﻥ-ﺮﺘﻜﻣ"
+
+#: simulation/templates/structures/ptol/wonder.xml:9
+msgid "Hieron tou Hōrou"
+msgstr "ﻭﺭﻮﻫ ﻮﺗ ﻥﻭﺮﻴﻫ"
+
+#: simulation/templates/structures/rome/amphitheater_pompeii.xml:6
+msgid "Amphitheātrum"
+msgstr "ﻡﻭﺮﺗﺎﻴﺜﻴﻔﻣﺃ"
+
+#: simulation/templates/structures/rome/arch.xml:22
+msgid "Triumphal Arch"
+msgstr "ﺮﺼﻨﻟﺍ ﺱﻮﻗ"
+
+#: simulation/templates/structures/rome/arch.xml:23
+msgid "Arcus Triumphālis"
+msgstr "ﺲﻴﻟﺎﻔﻣﻮﻳﺮﺗ ﺱﻮﻛﺭﺃ"
+
+#: simulation/templates/structures/rome/arch.xml:24
+msgid "TriumphalArch"
+msgstr "ﺮﺼﻨﻟﺍ ﺱﻮﻗ"
+
+#: simulation/templates/structures/rome/army_camp.xml:31
+#: simulation/templates/structures/rome/army_camp.xml:75
+msgid "ArmyCamp"
+msgstr "ﺶﻴﺠﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/rome/army_camp.xml:71
+msgid "Army Camp"
+msgstr "ﺶﻴﺠﻟﺍ ﺮﻜﺴﻌﻣ"
+
+#: simulation/templates/structures/rome/army_camp.xml:72
+msgid "Castra"
+msgstr "ﺍﺮﺘﺳﺎﻛ"
+
+#: simulation/templates/structures/rome/army_camp.xml:73
+msgid ""
+"Build in neutral or enemy territory. Train Advanced Melee Infantry and Marian "
+"Legionaries. Construct Rams. Garrison Soldiers for additional arrows."
+msgstr ".ﺔﻴﻓﺎﺿﺇ ﻡﺎﻬﺳ ﻕﻼﻃﻹ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺍﺩًﻮﻨﺟ ﻊﺿ .ﺵﺎﺒﻜﻟﺍ ﻦِﺑﺍﻭ ،ﺱﻮﻳﺭﺎﻣ ﻲﻴﻘﻠﻴﻓﻭ ﻦﻴﻣﺪﻘﺘﻤﻟﺍ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﺓﺎﺸﻣ ﺏﺭّﺩ .ﻭﺪﻌﻟﺍ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/rome/arsenal.xml:5
+msgid "Ballistārium"
+msgstr "ﻡﻮﻳﺭﺎﺘﺴﻴﻟﺎﺑ"
+
+#: simulation/templates/structures/rome/barracks.xml:12
+msgid "Castrum"
+msgstr "ﻡﻭﺮﺘﺳﺎﻛ"
+
+#: simulation/templates/structures/rome/civil_centre.xml:12
+msgid "Forum"
+msgstr "ﻡﻭﺭﻮﻓ"
+
+#: simulation/templates/structures/rome/corral.xml:8
+msgid "Saeptum"
+msgstr "ﻡﻮﺘﺒﻳﺎﺳ"
+
+#: simulation/templates/structures/rome/defense_tower.xml:9
+#: simulation/templates/structures/rome/tower_artillery.xml:9
+#: simulation/templates/structures/rome/tower_bolt.xml:9
+msgid "Turris Laterīcia"
+msgstr "ﺎﻴﺴﻳﺮﻴﺗﻻ ﺲﻳﺭﻮﺗ"
+
+#: simulation/templates/structures/rome/dock.xml:12
+msgid "Portus"
+msgstr "ﺱﻮﺗﺭﻮﺑ"
+
+#: simulation/templates/structures/rome/farmstead.xml:8
+msgid "Vīlla"
+msgstr "ﻼﻴﻓ"
+
+#: simulation/templates/structures/rome/field.xml:5
+msgid "Ager"
+msgstr "ﺮﻴﻏﺃ"
+
+#: simulation/templates/structures/rome/forge.xml:5
+msgid "Armāmentārium"
+msgstr "ﻡﻮﻳﺭﺎﺘﻨﻴﻣﺎﻣﺭﺃ"
+
+#: simulation/templates/structures/rome/fortress.xml:5
+msgid "Castellum"
+msgstr "ﻡﻮﻠﻴﺘﺳﺎﻛ"
+
+#: simulation/templates/structures/rome/house.xml:5
+msgid "Domus"
+msgstr "ﺱﻮﻣﻭﺩ"
+
+#: simulation/templates/structures/rome/market.xml:12
+msgid "Mercātus"
+msgstr "ﺱﻮﺗﺎﻛﺮﻴﻣ"
+
+#: simulation/templates/structures/rome/outpost.xml:5
+msgid "Vigilārium"
+msgstr "ﻡﻮﻳﺭﻼﻴﻐﻴﻓ"
+
+#: simulation/templates/structures/rome/sentry_tower.xml:5
+msgid "Turris Līgnea"
+msgstr "ﺎﻴﻨﻐﻴﻟ ﺲﻳﺭﻮﺗ"
+
+#: simulation/templates/structures/rome/siege_wall_gate.xml:22
+msgid "Siege Wall Gate"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺭﻮﺳ ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/structures/rome/siege_wall_gate.xml:23
+msgid "Porta Circummūnītiōnis"
+msgstr "ﺲﻴﻧﻮﻴﺘﻴﻧﻮﻣﻮﻛﺮﻴﻛ ﺎﺗﺭﻮﺑ"
+
+#: simulation/templates/structures/rome/siege_wall_gate.xml:24
+#: simulation/templates/structures/rome/siege_wall_long.xml:25
+#: simulation/templates/structures/rome/siege_wall_medium.xml:25
+#: simulation/templates/structures/rome/siege_wall_short.xml:25
+#: simulation/templates/structures/rome/siege_wall_tower.xml:29
+#: simulation/templates/structures/rome/wallset_siege.xml:9
+msgid "SiegeWall"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺭﻮﺳ"
+
+#: simulation/templates/structures/rome/siege_wall_long.xml:23
+#: simulation/templates/structures/rome/siege_wall_medium.xml:23
+#: simulation/templates/structures/rome/siege_wall_short.xml:23
+#: simulation/templates/structures/rome/wallset_siege.xml:5
+msgid "Siege Wall"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺭﻮﺳ"
+
+#: simulation/templates/structures/rome/siege_wall_long.xml:24
+#: simulation/templates/structures/rome/siege_wall_medium.xml:24
+#: simulation/templates/structures/rome/siege_wall_short.xml:24
+#: simulation/templates/structures/rome/wallset_siege.xml:6
+msgid "Mūrus Circummūnītiōnis"
+msgstr "ﺲﻴﻧﻮﻴﺘﻴﻧﻮﻣﻮﻛﺮﻴﻛ ﺱﻭﺭﻮﻣ"
+
+#: simulation/templates/structures/rome/siege_wall_tower.xml:26
+msgid "Siege Wall Tower"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺭﻮﺳ ﺝﺮﺑ"
+
+#: simulation/templates/structures/rome/siege_wall_tower.xml:27
+msgid "Turris Circummūnītiōnis"
+msgstr "ﺲﻴﻧﻮﻴﺘﻴﻧﻮﻣﻮﻛﺮﻴﻛ ﺲﻳﺭﻮﺗ"
+
+#: simulation/templates/structures/rome/stable.xml:5
+msgid "Equīle"
+msgstr "ﻲﻠﻳﻮﻛﺇ"
+
+#: simulation/templates/structures/rome/storehouse.xml:8
+msgid "Receptāculum"
+msgstr "ﻡﻮﻟﻮﻛﺎﺘﺒﻴﻜﻳﺭ"
+
+#: simulation/templates/structures/rome/temple.xml:9
+msgid "Aedēs"
+msgstr "ﺲﻳﺪﻳﺃ"
+
+#: simulation/templates/structures/rome/temple_mars.xml:12
+msgid "Temple of Mars"
+msgstr "ﺱﺭﺎﻣ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/rome/temple_mars.xml:13
+msgid "Aedēs Mārtiālis"
+msgstr "ﺲﻴﻟﺎﻴﺗﺭﺎﻣ ﺲﻳﺪﻳﺃ"
+
+#: simulation/templates/structures/rome/temple_mars.xml:14
+msgid "TempleOfMars"
+msgstr "ﺱﺭﺎﻣ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/rome/temple_vesta.xml:18
+msgid "Temple of Vesta"
+msgstr "ﺎﺘﺴﻴﻓ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/rome/temple_vesta.xml:19
+msgid "Aedēs Vestālis"
+msgstr "ﺲﻴﻟﺎﺘﺴﻴﻓ ﺲﻳﺪﻳﺃ"
+
+#: simulation/templates/structures/rome/temple_vesta.xml:21
+msgid "TempleOfVesta"
+msgstr "ﺎﺘﺴﻴﻓ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/rome/tent.xml:25
+msgid "Tabernāculum"
+msgstr "ﻡﻮﻟﻮﻛﺎﻧﺮﻴﺑﺎﺗ"
+
+#: simulation/templates/structures/rome/tent.xml:27
+msgid "A temporary shelter for soldiers."
+msgstr ".ﺩﻮﻨﺠﻠﻟ ﺖﻗﺆﻣ ﻯﻭﺄﻣ"
+
+#: simulation/templates/structures/rome/wall_gate.xml:9
+msgid "Porta"
+msgstr "ﺎﺗﺭﻮﺑ"
+
+#: simulation/templates/structures/rome/wall_long.xml:9
+#: simulation/templates/structures/rome/wall_medium.xml:9
+#: simulation/templates/structures/rome/wall_short.xml:9
+#: simulation/templates/structures/rome/wallset_stone.xml:5
+msgid "Moenia"
+msgstr "ﺎﻴﻨﻳﻮﻣ"
+
+#: simulation/templates/structures/rome/wall_tower.xml:9
+msgid "Turris Lapidea"
+msgstr "ﺎﻳﺪﻴﺑﻻ ﺲﻳﺭﻮﺗ"
+
+#: simulation/templates/structures/rome/wallset_siege.xml:7
+msgid "Wall off an area. Build in own, neutral, or enemy territory."
+msgstr ".ﻭﺪﻌﻟﺍ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﻰﻨﺒﻳُ .ﺔﻘﻄﻨﻣ ﺭﻮّﺳ"
+
+#: simulation/templates/structures/rome/wonder.xml:9
+msgid "Aedēs Iovis Optimi Maximi"
+msgstr "ﻲﻤﻴﺴﻛﺎﻣ ﻲﻤﻴﺘﺑﻭﺃ ﺲﻴﻓﻮﻳ ﺲﻳﺪﻳﺃ"
+
+#: simulation/templates/structures/sele/wonder.xml:9
+msgid "Hieron tou Apollōnos Pythiou"
+msgstr "ﻮﻴﺜﻴﺑ ﺱﻮﻧﻮﻟﻮﺑﺃ ﻮﺗ ﻥﻭﺮﻴﻫ"
+
+#: simulation/templates/structures/sele_colonnade.xml:12
+msgid "Colonnade"
+msgstr "ﺓﺪﻤﻋﺃ ﻕﺍﻭﺭ"
+
+#: simulation/templates/structures/sele_colonnade.xml:13
+msgid "Corinthian Colonnade"
+msgstr "ﻲﺜﻧﺭﻮﻛ ﺓﺪﻤﻋﺃ ﻕﺍﻭﺭ"
+
+#: simulation/templates/structures/shrine_celtic.xml:9
+msgid "Henge"
+msgstr "ﺔﻳﺮﺠﺣ ﺓﺮﺋﺍﺩ"
+
+#: simulation/templates/structures/shrine_chinese.xml:9
+msgid "Bǎotǎ"
+msgstr "ﺎﺗﻭﺎﺑ"
+
+#: simulation/templates/structures/shrine_egyptian.xml:5
+#: simulation/templates/structures/shrine_kushite.xml:5
+msgid "Sanctuary Kiosk"
+msgstr "ﻡﺮﺤﻟﺍ ﺓﺭﻮﺼﻘﻣ"
+
+#: simulation/templates/structures/athen/temple.xml:9
+#: simulation/templates/structures/mace/temple.xml:9
+#: simulation/templates/structures/ptol/temple.xml:12
+#: simulation/templates/structures/ptol/temple_2.xml:25
+#: simulation/templates/structures/sele/temple.xml:9
+#: simulation/templates/structures/shrine_greek_01.xml:9
+#: simulation/templates/structures/shrine_greek_02.xml:9
+#: simulation/templates/structures/spart/temple.xml:9
+msgid "Naos"
+msgstr "ﺱﻭﺎﻧ"
+
+#: simulation/templates/structures/shrine_italian.xml:9
+msgid "Aedēs Sanitatem"
+msgstr "ﻢﻴﺗﺎﺘﻴﻧﺎﺳ ﺲﻳﺪﻳﺃ"
+
+#: simulation/templates/structures/shrine_persian.xml:9
+msgid "Fire Temple"
+msgstr "ﺭﺎﻨﻟﺍ ﺪﺒﻌﻣ"
+
+#: simulation/templates/structures/spart/gerousia.xml:22
+msgid "Spartan Senate"
+msgstr "ﺔﻃﺮﺒﺳﺇ ﺥﻮﻴﺷ ﺲﻠﺠﻣ"
+
+#: simulation/templates/structures/spart/gerousia.xml:23
+msgid "Gerousia"
+msgstr "ﺎﻴﺳﻭﺮﻴﻏ"
+
+#: simulation/templates/structures/spart/gerousia.xml:24
+msgid "Research technologies and train Heroes."
+msgstr ".ﻝﺎﻄﺑﻷﺍ ﺏﺭّﺩﻭ ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍ"
+
+#: simulation/templates/structures/spart/persian_stoa.xml:9
+msgid "\\\"Persian\\\" Stoa"
+msgstr "«ﻲﺳﺭﺎﻔﻟﺍ» ﻕﺍﻭﺮﻟﺍ"
+
+#: simulation/templates/structures/spart/persian_stoa.xml:10
+msgid "Stoa Persikē"
+msgstr "ﻲﻜﻴﺳﺮﻴﺑ ﺍﻮﺘﺳ"
+
+#: simulation/templates/structures/spart/syssiton.xml:23
+msgid "Military Mess Hall"
+msgstr "ﺩﻮﻨﺠﻟﺍ ﻡﺎﻌﻃ ﺔﻋﺎﻗ"
+
+#: simulation/templates/structures/spart/syssiton.xml:24
+msgid "Syssition"
+msgstr "ﻥﻮﻴﺘﻴﺴﻴﺳ"
+
+#: simulation/templates/structures/spart/syssiton.xml:27
+msgid "Syssiton"
+msgstr "ﻥﻮﺘﻴﺴﻴﺳ"
+
+#: simulation/templates/structures/spart/wonder.xml:9
+msgid "Hieron tēs Artemidos Orthias"
+msgstr "ﺱﺎﻴﺛﺭﻭﺃ ﺱﻭﺪﻴﻤﻴﺗﺭﺃ ﺲﻴﺗ ﻥﻭﺮﻴﻫ"
+
+#: simulation/templates/structures/stall_big.xml:11
+msgid "Big stall"
+msgstr "ﺮﻴﺒﻛ ﻚﺸﻛ"
+
+#: simulation/templates/structures/stall_med.xml:11
+msgid "Medium stall"
+msgstr "ﻂﺳﻮﺘﻣ ﻚﺸﻛ"
+
+#: simulation/templates/structures/stall_small_a.xml:11
+#: simulation/templates/structures/stall_small_b.xml:11
+msgid "Small stall"
+msgstr "ﺮﻴﻐﺻ ﻚﺸﻛ"
+
+#: simulation/templates/structures/stonehenge.xml:8
+msgid "Stonehenge"
+msgstr "ﺞﻨﻴﻬﻧﻮﺘﺳ"
+
+#: simulation/templates/structures/table_rectangle.xml:11
+#: simulation/templates/structures/table_square.xml:11
+msgid "Table"
+msgstr "ﺔﻟﻭﺎﻃ"
+
+#: simulation/templates/structures/table_rectangle.xml:12
+msgid "Rectangle Table"
+msgstr "ﺔﻠﻴﻄﺘﺴﻣ ﺔﻟﻭﺎﻃ"
+
+#: simulation/templates/structures/table_square.xml:12
+msgid "Square Table"
+msgstr "ﺔﻌﺑﺮﻣ ﺔﻟﻭﺎﻃ"
+
+#: simulation/templates/structures/tent_arab.xml:35
+msgid "Arab Army Tent"
+msgstr "ﺔﻴﺑﺮﻋ ﺶﻴﺟ ﺔﻤﻴﺧ"
+
+#: simulation/templates/structures/rome/tent.xml:24
+#: simulation/templates/structures/tent_arab.xml:36
+#: simulation/templates/structures/tent_arab.xml:38
+#: simulation/templates/structures/tent_bedouin.xml:36
+#: simulation/templates/structures/tent_bedouin.xml:38
+#: simulation/templates/structures/tent_desert.xml:36
+#: simulation/templates/structures/tent_desert.xml:38
+#: simulation/templates/structures/tent_mace.xml:36
+#: simulation/templates/structures/tent_mace.xml:38
+#: simulation/templates/structures/tent_rome.xml:36
+#: simulation/templates/structures/tent_rome.xml:38
+msgid "Tent"
+msgstr "ﺔﻤﻴﺧ"
+
+#: simulation/templates/structures/tent_arab.xml:39
+#: simulation/templates/structures/tent_bedouin.xml:39
+#: simulation/templates/structures/tent_desert.xml:39
+#: simulation/templates/structures/tent_mace.xml:39
+#: simulation/templates/structures/tent_rome.xml:39
+msgid "A temporary shelter for soldiers. +5 population bonus."
+msgstr ".ﻥﺎﻜﺴﻟﺍ ﺪّﺤﻟ +5 .ﺩﻮﻨﺠﻠﻟ ﺖﻗﺆﻣ ﻯﻭﺄﻣ"
+
+#: simulation/templates/structures/tent_bedouin.xml:35
+msgid "Bedouin Tent"
+msgstr "ﺔﻳﻭﺪﺑ ﺔﻤﻴﺧ"
+
+#: simulation/templates/structures/tent_desert.xml:35
+msgid "Desert Army Tent"
+msgstr "ﺔﻳﻭﺍﺮﺤﺻ ﺶﻴﺟ ﺔﻤﻴﺧ"
+
+#: simulation/templates/structures/tent_mace.xml:35
+msgid "Macedonian Army Tent"
+msgstr "ﺔﻴﻧﻭﺪﻘﻣ ﺶﻴﺟ ﺔﻤﻴﺧ"
+
+#: simulation/templates/structures/tent_rome.xml:35
+msgid "Roman Army Tent"
+msgstr "ﺔﻴﻧﺎﻣﻭﺭ ﺶﻴﺟ ﺔﻤﻴﺧ"
+
+#: simulation/templates/structures/trading_post_celtic.xml:9
+msgid "Celtic Tavern"
+msgstr "ﺔﻴﺘﻠﻛ ﺔﻧﺎﺣ"
+
+#: simulation/templates/structures/trading_post_desert.xml:9
+msgid "Desert Bazaar"
+msgstr "ﻱﻭﺍﺮﺤﺻ ﺭﺍﺯﺎﺑ"
+
+#: simulation/templates/structures/uffington_horse.xml:10
+msgid "Uffington White Horse"
+msgstr "ﺾﻴﺑﻷﺍ ﻥﻮﺘﻐﻨﻴﻓﻭﺃ ﻥﺎﺼﺣ"
+
+#: simulation/templates/structures/wonders/colossus_of_rhodes.xml:8
+msgid "Colossus of Rhodes"
+msgstr "ﻕﻼﻤﻌﻟﺍ ﺱﺩﻭﺭ ﻝﺎﺜﻤﺗ"
+
+#: simulation/templates/structures/wonders/colossus_of_rhodes.xml:9
+msgid "Ho Kolossòs Rhódios"
+msgstr "ﺱﻮﻳﺩﻭﺭ ﺱﻮﺳﻮﻟﻮﻛ ﻮﻫ"
+
+#: simulation/templates/template_structure_civic.xml:5
+msgid "Civic Structure"
+msgstr "ﻲﻧﺪﻣ ﻰﻨﺒﻣ"
+
+#: simulation/templates/template_structure_civic.xml:6
+msgid "Civic"
+msgstr "ﻲﻧﺪﻣ"
+
+#: simulation/templates/structures/rome/army_camp.xml:5
+#: simulation/templates/template_structure_civic_civil_centre.xml:11
+#: simulation/templates/template_structure_defensive_tower.xml:5
+#: simulation/templates/template_structure_military_fortress.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Bow"
+msgstr "ﺱﻮﻗ"
+
+#: simulation/templates/structures/germ/encampment.xml:9
+#: simulation/templates/template_structure_civic_civil_centre.xml:37
+#: simulation/templates/template_structure_civic_civil_centre.xml:79
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:7
+msgid "CivilCentre"
+msgstr "ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ"
+
+#: simulation/templates/template_structure_civic_civil_centre.xml:75
+msgid "Civic Center"
+msgstr "ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ"
+
+#: simulation/templates/template_structure_civic_civil_centre.xml:77
+msgid ""
+"Build in own or neutral territory. Acquire large tracts of territory. Territory root. "
+"Train Civilians and research technologies. Garrison Soldiers for additional arrows."
+msgstr ".ﺔﻴﻓﺎﺿﺇ ﻡﺎﻬﺳ ﻕﻼﻃﻹ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺍﺩًﻮﻨﺟ ﻊﺿ .ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍﻭ ﻦﻴﻴﻧﺪﻤﻟﺍ ﺏﺭّﺩ .ﺫﻮﻔﻧ ﺭﺪﺼﻣ ﻮﻫﻭ ،ﺔﻌﺳﺍﻭ ﺕﺎﺣﺎﺴﻣ ﻰﻠﻋ ﻙﺫﻮﻔﻧ ﺩﻭﺪﺣ ﻊﺳّﻮﻳ .ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:19
+#: simulation/templates/template_structure_civic_civil_centre.xml:79
+#: simulation/templates/template_structure_defensive.xml:5
+#: simulation/templates/template_structure_military_fortress.xml:70
+msgid "Defensive"
+msgstr "ﻲﻋﺎﻓﺩ"
+
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:27
+msgid "Military Colony"
+msgstr "ﺔﻳﺮﻜﺴﻋ ﺓﺮﻤﻌﺘﺴﻣ"
+
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:29
+msgid "Colony"
+msgstr "ﺓﺮﻤﻌﺘﺴﻣ"
+
+#: simulation/templates/structures/pers/house_a.xml:12
+#: simulation/templates/template_structure_civic_house.xml:26
+#: simulation/templates/template_structure_civic_house.xml:28
+msgid "House"
+msgstr "ﻝﺰﻨﻣ"
+
+#: simulation/templates/structures/han/ministry.xml:38
+#: simulation/templates/structures/kush/pyramid_small.xml:26
+#: simulation/templates/structures/pers/ice_house.xml:27
+#: simulation/templates/structures/spart/syssiton.xml:27
+#: simulation/templates/template_structure_civic_house.xml:28
+#: simulation/templates/template_structure_economic_farmstead.xml:30
+#: simulation/templates/template_structure_economic_storehouse.xml:28
+#: simulation/templates/template_structure_military_barracks.xml:29
+#: simulation/templates/template_structure_military_dock.xml:27
+#: simulation/templates/template_structure_military_kennel.xml:30
+#: simulation/templates/template_structure_military_range.xml:25
+#: simulation/templates/template_structure_military_stable.xml:29
+#: simulation/templates/template_structure_resource_corral.xml:29
+msgid "Village"
+msgstr "ﺔﻳﺮﻗ"
+
+#: simulation/templates/structures/athen/royal_stoa.xml:5
+#: simulation/templates/structures/hellenic_stoa.xml:23
+#: simulation/templates/structures/mace/royal_stoa.xml:5
+#: simulation/templates/structures/spart/royal_stoa.xml:12
+#: simulation/templates/template_structure_civic_stoa.xml:27
+#: simulation/templates/template_structure_civic_stoa.xml:30
+msgid "Stoa"
+msgstr "ﻕﺍﻭﺭ"
+
+#: simulation/templates/structures/athen/gymnasium.xml:26
+#: simulation/templates/structures/cart/super_dock.xml:43
+#: simulation/templates/structures/gaul/tavern.xml:22
+#: simulation/templates/structures/germ/totem.xml:34
+#: simulation/templates/structures/han/laozigate.xml:24
+#: simulation/templates/structures/iber/monument.xml:34
+#: simulation/templates/structures/mace/arsenal.xml:6
+#: simulation/templates/structures/maur/elephant_stable.xml:7
+#: simulation/templates/structures/merc_camp_egyptian.xml:31
+#: simulation/templates/structures/rome/army_camp.xml:75
+#: simulation/templates/structures/spart/gerousia.xml:26
+#: simulation/templates/template_structure_civic_stoa.xml:30
+#: simulation/templates/template_structure_civic_temple.xml:35
+#: simulation/templates/template_structure_economic_market.xml:28
+#: simulation/templates/template_structure_military_embassy.xml:24
+#: simulation/templates/template_structure_military_forge.xml:26
+msgid "Town"
+msgstr "ﺓﺪﻠﺑ"
+
+#: simulation/templates/template_structure_civic_temple.xml:32
+#: simulation/templates/template_structure_civic_temple.xml:35
+msgid "Temple"
+msgstr "ﺪﺒﻌﻣ"
+
+#: simulation/templates/template_structure_civic_temple.xml:34
+msgid "Train Healers and research healing technologies."
+msgstr ".ﺝﻼﻌﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ﻦﻴﺠﻟﺎﻌﻤﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/template_structure_defensive.xml:4
+msgid "Defensive Structure"
+msgstr "ﻲﻋﺎﻓﺩ ﻰﻨﺒﻣ"
+
+#: simulation/templates/structures/palisades_outpost.xml:17
+#: simulation/templates/template_structure_defensive_outpost.xml:9
+#: simulation/templates/template_structure_defensive_outpost.xml:28
+#: simulation/templates/template_structure_defensive_outpost.xml:31
+msgid "Outpost"
+msgstr "ﻲﻣﺎﻣﺃ ﺮﻔﺨﻣ"
+
+#: simulation/templates/template_structure_defensive_outpost.xml:30
+msgid "Build in own or neutral territory."
+msgstr ".ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/han/wallset_palisade.xml:7
+#: simulation/templates/structures/wallset_palisade.xml:4
+#: simulation/templates/structures/wallset_palisade.xml:6
+#: simulation/templates/template_structure_defensive_palisade.xml:13
+#: simulation/templates/template_structure_defensive_palisade.xml:16
+msgid "Palisade"
+msgstr "ﻲﺒﺸﺧ ﺝﺎﻴﺳ"
+
+#: simulation/templates/structures/han/wallset_palisade.xml:6
+#: simulation/templates/structures/wallset_palisade.xml:5
+#: simulation/templates/template_structure_defensive_palisade.xml:15
+msgid "Wall off an area. Build in own or neutral territory."
+msgstr ".ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﻰﻨﺒﻳُ .ﺔﻘﻄﻨﻣ ﺭﻮّﺳ"
+
+#: simulation/templates/template_structure_defensive_tower.xml:36
+#: simulation/templates/template_structure_defensive_tower.xml:55
+#: simulation/templates/template_structure_defensive_tower.xml:56
+msgid "Tower"
+msgstr "ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_artillery.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Stone"
+msgstr "ﺮﺠﺣ"
+
+#: simulation/templates/template_structure_defensive_tower_artillery.xml:54
+msgid "Artillery Tower"
+msgstr "ﺔﻴﻌﻓﺪﻣ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_artillery.xml:56
+msgid "ArtilleryTower"
+msgstr "ﺔﻴﻌﻓﺪﻣ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_bolt.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Bolt"
+msgstr "ﻑﻭﺬﻘﻣ"
+
+#: simulation/templates/template_structure_defensive_tower_bolt.xml:51
+msgid "Bolt Tower"
+msgstr "ﺕﺎﻓﻭﺬﻘﻤﻟﺍ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_bolt.xml:53
+msgid "BoltTower"
+msgstr "ﺕﺎﻓﻭﺬﻘﻤﻟﺍ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:32
+msgid "Sentry Tower"
+msgstr "ﺔﺳﺍﺮﺣ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:34
+#: simulation/templates/template_structure_defensive_tower_stone.xml:35
+msgid ""
+"Garrison Infantry for additional arrows. Needs the “Murder Holes” technology to protect"
+" its foot."
+msgstr ".ﻪﺗﺪﻋﺎﻗ ﺔﻳﺎﻤﺤﻟ «ﻞﺘﻘﻟﺍ ﺕﺎﺤﺘﻓ» ﺔﻴﻨﻘﺗ ﻰﻟﺇ ﺝﺎﺘﺤﻳ .ﺔﻴﻓﺎﺿﺇ ﻡﺎﻬﺳ ﻕﻼﻃﻹ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺓﺎﺸﻣ ﻊﺿ"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:35
+msgid "SentryTower"
+msgstr "ﺔﺳﺍﺮﺣ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:61
+msgid "Reinforce with stone and upgrade to a defense tower."
+msgstr ".ﻲﻋﺎﻓﺩ ﺝﺮﺑ ﻰﻟﺇ ﻪﻗِّﺭﻭ ﺮﺠﺤﻟﺎﺑ ﻪﻨﺼّﺣ"
+
+#: simulation/templates/template_structure_defensive_tower_stone.xml:33
+msgid "Stone Tower"
+msgstr "ﻱﺮﺠﺣ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_tower_stone.xml:36
+msgid "StoneTower"
+msgstr "ﻱﺮﺠﺣ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_defensive_wall.xml:12
+#: simulation/templates/template_structure_defensive_wall.xml:15
+msgid "Wall"
+msgstr "ﺭﻮﺳ"
+
+#: simulation/templates/template_structure_defensive_wall.xml:14
+msgid "Wall off your town for a stout defense."
+msgstr ".ﺎﻬﻨﻋ ﺎﻨًﻴﺘﻣ ﺎﻋًﺎﻓﺩ ﻚﺗﺪﻠﺑ ﺭﻮّﺳ"
+
+#: simulation/templates/structures/palisades_gate.xml:23
+#: simulation/templates/template_structure_defensive_wall_gate.xml:22
+#: simulation/templates/template_structure_defensive_wall_gate.xml:25
+msgid "Gate"
+msgstr "ﺔﺑﺍﻮﺑ"
+
+#: simulation/templates/template_structure_defensive_wall_gate.xml:24
+#: simulation/templates/template_structure_defensive_wall_long.xml:26
+msgid "Allow units access through Walls. Can be locked to prevent access."
+msgstr ".ﺭﻮﺒﻌﻟﺍ ﻊﻨﻤﻟ ﺎﻬﻟﺎﻔﻗﺇ ﻦﻜﻤﻳﻭ ،ﺭﺍﻮﺳﻷﺍ ﺮﺒﻋ ﺭﻮﺒﻌﻟﺍ ﺕﺍﺪﺣﻮﻠﻟ ﺢﻴﺘﺗ"
+
+#: simulation/templates/template_structure_defensive_wall_long.xml:17
+msgid "Can be converted into a Gate."
+msgstr ".ﺔﺑﺍﻮﺑ ﻰﻟﺇ ﻪﻠﻳﻮﺤﺗ ﻦﻜﻤﻳ"
+
+#: simulation/templates/template_structure_defensive_wall_tower.xml:22
+msgid "Wall Turret"
+msgstr "ﺭﻮﺳ ﺝﺮﺑ"
+
+#: simulation/templates/template_structure_economic.xml:4
+msgid "Economic Structure"
+msgstr "ﻱﺩﺎﺼﺘﻗﺍ ﻰﻨﺒﻣ"
+
+#: simulation/templates/template_structure_economic.xml:5
+#: simulation/templates/template_structure_military_dock.xml:27
+#: simulation/templates/template_structure_resource_corral.xml:29
+msgid "Economic"
+msgstr "ﻱﺩﺎﺼﺘﻗﺍ"
+
+#: simulation/templates/template_structure_economic_farmstead.xml:26
+#: simulation/templates/template_structure_economic_farmstead.xml:30
+msgid "Farmstead"
+msgstr "ﺔﻋﺭﺰﻣ"
+
+#: simulation/templates/template_structure_economic_farmstead.xml:28
+msgid "Research food gathering technologies."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻊﻤﺟ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍ"
+
+#: simulation/templates/template_structure_economic_market.xml:24
+#: simulation/templates/template_structure_economic_market.xml:28
+msgid "Market"
+msgstr "ﻕﻮﺳ"
+
+#: simulation/templates/template_structure_economic_market.xml:26
+msgid ""
+"Barter resources. Establish trade routes. Train Traders and research trade and barter "
+"technologies."
+msgstr ".ﺔﻀﻳﺎﻘﻤﻟﺍﻭ ﺓﺭﺎﺠﺘﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ﺭﺎﺠﺘﻟﺍ ﺏﺭّﺩ .ﺔﻳﺭﺎﺠﺗ ﺎﻗًﺮﻃ ﺊﺸﻧﺃﻭ ،ﺩﺭﺍﻮﻤﻟﺍ ﺾﻳﺎﻗ"
+
+#: simulation/templates/template_structure_economic_market.xml:28
+#: simulation/templates/template_structure_military_dock.xml:27
+msgid "Trade"
+msgstr "ﺓﺭﺎﺠﺗ"
+
+#: simulation/templates/template_structure_economic_storehouse.xml:24
+#: simulation/templates/template_structure_economic_storehouse.xml:28
+msgid "Storehouse"
+msgstr "ﻥﺰﺨﻣ"
+
+#: simulation/templates/template_structure_economic_storehouse.xml:26
+msgid "Research gathering technologies."
+msgstr ".ﻊﻤﺠﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍ"
+
+#: simulation/templates/template_structure_military.xml:13
+msgid "Military Structure"
+msgstr "ﻱﺮﻜﺴﻋ ﻰﻨﺒﻣ"
+
+#: simulation/templates/template_structure_military.xml:15
+msgid "Military"
+msgstr "ﻱﺮﻜﺴﻋ"
+
+#: simulation/templates/template_structure_military_arsenal.xml:25
+#: simulation/templates/template_structure_military_arsenal.xml:28
+msgid "Arsenal"
+msgstr "ﺔﻧﺎﺳﺮﺗ"
+
+#: simulation/templates/template_structure_military_arsenal.xml:27
+msgid ""
+"Train Champion Infantry Crossbowmen, construct Siege Engines, and research Siege Engine"
+" technologies."
+msgstr ".ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ،ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁ ﻦِﺑﺍﻭ ،ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﺏﺎﺸّﻨﻟﺍﻭ ﺱﻮﻘﻟﺍ ﺓﺎﻣﺭ ﺏﺭّﺩ"
+
+#: simulation/templates/structures/gaul/assembly.xml:31
+#: simulation/templates/structures/han/academy.xml:31
+#: simulation/templates/structures/han/civil_centre_court.xml:19
+#: simulation/templates/structures/kush/pyramid_large.xml:29
+#: simulation/templates/structures/kush/temple_amun.xml:36
+#: simulation/templates/structures/ptol/temple_2.xml:28
+#: simulation/templates/structures/rome/temple_mars.xml:14
+#: simulation/templates/template_structure_military_arsenal.xml:28
+#: simulation/templates/template_structure_military_elephant_stable.xml:29
+#: simulation/templates/template_structure_special.xml:20
+#: simulation/templates/template_structure_wonder.xml:41
+msgid "City"
+msgstr "ﺔﻨﻳﺪﻣ"
+
+#: simulation/templates/template_structure_military_barracks.xml:26
+#: simulation/templates/template_structure_military_barracks.xml:29
+msgid "Barracks"
+msgstr "ﺕﺎﻨﻜﺛ"
+
+#: simulation/templates/template_structure_military_barracks.xml:28
+msgid "Train Infantry and research Infantry technologies."
+msgstr ".ﺓﺎﺸﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ﺓﺎﺸﻤﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/template_structure_military_dock.xml:24
+#: simulation/templates/template_structure_military_dock.xml:27
+msgid "Dock"
+msgstr "ﺀﺎﻨﻴﻣ"
+
+#: simulation/templates/template_structure_military_dock.xml:26
+msgid ""
+"Build upon a shoreline in own, neutral, or allied territory. Establish trade routes. "
+"Construct Ships and research Ship technologies."
+msgstr ".ﻦﻔﺴﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ،ﻦﻔﺴﻟﺍ ﻦِﺑﺍﻭ ،ﺔﻳﺭﺎﺠﺗ ﺎﻗًﺮﻃ ﺊﺸﻧﺃ .ﻒﻴﻠﺣ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻭﺃ ﻚﺿﺭﺃ ﻲﻓ ﺊﻃﺎﺷ ﻰﻠﻋ ﻰﻨﺒﻳُ"
+
+#: simulation/templates/structures/brit/crannog.xml:17
+#: simulation/templates/structures/cart/super_dock.xml:43
+#: simulation/templates/template_structure_military_dock.xml:27
+msgid "Naval"
+msgstr "ﻱﺮﺤﺑ"
+
+#: simulation/templates/template_structure_military_elephant_stable.xml:26
+msgid "Elephant Stable"
+msgstr "ﺔﻠﻴﻔﻟﺍ ﻞﺒﻄﺳﺇ"
+
+#: simulation/templates/template_structure_military_elephant_stable.xml:28
+msgid "Train Elephants and research Elephant technologies."
+msgstr ".ﺔﻠﻴﻔﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ﺔﻠﻴﻔﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/template_structure_military_elephant_stable.xml:29
+msgid "ElephantStable"
+msgstr "ﺔﻠﻴﻔﻟﺍ ﻞﺒﻄﺳﺇ"
+
+#: simulation/templates/structures/cart/embassy.xml:18
+#: simulation/templates/template_structure_military_embassy.xml:22
+#: simulation/templates/template_structure_military_embassy.xml:24
+msgid "Embassy"
+msgstr "ﺓﺭﺎﻔﺳ"
+
+#: simulation/templates/template_structure_military_forge.xml:22
+#: simulation/templates/template_structure_military_forge.xml:26
+msgid "Forge"
+msgstr "ﺓﺩﺍﺪﺤﻟﺍ ﺔﺷﺭﻭ"
+
+#: simulation/templates/template_structure_military_forge.xml:24
+msgid "Research attack damage and damage resistance technologies."
+msgstr ".ﺭﺮﻀﻟﺍ ﺔﻣﻭﺎﻘﻣﻭ ﻡﻮﺠﻬﻟﺍ ﺭﺮﺿ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍ"
+
+#: simulation/templates/template_structure_military_fortress.xml:31
+#: simulation/templates/template_structure_military_fortress.xml:66
+#: simulation/templates/template_structure_military_fortress.xml:70
+msgid "Fortress"
+msgstr "ﻦﺼﺣ"
+
+#: simulation/templates/template_structure_military_fortress.xml:68
+msgid "Garrison Soldiers for additional arrows."
+msgstr ".ﺔﻴﻓﺎﺿﺇ ﻡﺎﻬﺳ ﻕﻼﻃﻹ ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺍﺩًﻮﻨﺟ ﻊﺿ"
+
+#: simulation/templates/template_structure_military_kennel.xml:28
+#: simulation/templates/template_structure_military_kennel.xml:29
+#: simulation/templates/template_structure_military_kennel.xml:30
+msgid "Kennel"
+msgstr "ﺏﻼﻜﻟﺍ ﺖﻴﺑ"
+
+#: simulation/templates/template_structure_military_kennel.xml:38
+msgid "Train War Dogs."
+msgstr ".ﺏﺮﺤﻟﺍ ﺏﻼﻛ ﺏﺭّﺩ"
+
+#: simulation/templates/template_structure_military_range.xml:22
+msgid "Practice Range"
+msgstr "ﺔﻳﺎﻣﺮﻟﺍ ﺐﻳﺭﺪﺗ ﻥﺍﺪﻴﻣ"
+
+#: simulation/templates/template_structure_military_range.xml:24
+msgid "Train Ranged Infantry and research technologies."
+msgstr ".ﺕﺎﻴﻨﻘﺘﻟﺍ ﺚﺤﺑﺍﻭ ﺔﻳﺎﻣﺮﻟﺍ ﺓﺎﺸﻣ ﺏﺭّﺩ"
+
+#: simulation/templates/template_structure_military_range.xml:25
+msgid "Range"
+msgstr "ﺔﻳﺎﻣﺭ ﻥﺍﺪﻴﻣ"
+
+#: simulation/templates/template_structure_military_stable.xml:26
+#: simulation/templates/template_structure_military_stable.xml:29
+msgid "Stable"
+msgstr "ﻞﺒﻄﺳﺇ"
+
+#: simulation/templates/template_structure_military_stable.xml:28
+msgid "Train Cavalry and research Cavalry technologies."
+msgstr ".ﻥﺎﺳﺮﻔﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ﻥﺎﺳﺮﻔﻟﺍ ﺏﺭّﺩ"
+
+#: simulation/templates/template_structure_resource.xml:4
+msgid "Resource Structure"
+msgstr "ﺩﺭﺍﻮﻣ ﻰﻨﺒﻣ"
+
+#: simulation/templates/template_structure_resource.xml:5
+msgid "Resource"
+msgstr "ﺩﺭﺍﻮﻣ"
+
+#: simulation/templates/template_structure_resource_corral.xml:26
+#: simulation/templates/template_structure_resource_corral.xml:29
+msgid "Corral"
+msgstr "ﺓﺮﻴﻈﺣ"
+
+#: simulation/templates/template_structure_resource_corral.xml:28
+msgid "Raise Domestic Animals for food. Garrison animals to gain a trickle of food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻦﻣ ﺮﻴﺴﻳ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺓﺮﻴﻈﺤﻟﺍ ﻲﻓ ﺕﺎﻧﺍﻮﻴﺤﻟﺍ ﻊﺿ .ﺀﺍﺬﻐﻠﻟ ﺔﻔﻴﻟﻷﺍ ﺕﺎﻧﺍﻮﻴﺤﻟﺍ ﺏِّﺭ"
+
+#: simulation/templates/template_structure_resource_field.xml:18
+#: simulation/templates/template_structure_resource_field.xml:20
+msgid "Field"
+msgstr "ﻞﻘﺣ"
+
+#: simulation/templates/template_structure_resource_field.xml:21
+msgid "Harvest grain for food. Each subsequent gatherer works less efficiently."
+msgstr ".ﻞﻗﺃ ﺓﺀﺎﻔﻜﺑ ﻞﻤﻌﻳ ﻲﻓﺎﺿﺇ ﻊﻣﺎﺟ ﻞﻛ .ﺀﺍﺬﻐﻠﻟ ﺏﻮﺒﺤﻟﺍ ﺪﺼﺣﺍ"
+
+#: simulation/templates/template_structure_special.xml:19
+msgid "Special Structure"
+msgstr "ﺹﺎﺧ ﻰﻨﺒﻣ"
+
+#: simulation/templates/structures/rome/amphitheater_pompeii.xml:5
+#: simulation/templates/template_structure_special_amphitheater.xml:18
+#: simulation/templates/template_structure_special_amphitheater.xml:20
+msgid "Amphitheater"
+msgstr "ﺝﺭّﺪﻣ"
+
+#: simulation/templates/template_structure_special_library.xml:25
+#: simulation/templates/template_structure_special_library.xml:27
+msgid "Library"
+msgstr "ﺔﺒﺘﻜﻣ"
+
+#: simulation/templates/template_structure_special_theater.xml:25
+#: simulation/templates/template_structure_special_theater.xml:27
+msgid "Theater"
+msgstr "ﺡﺮﺴﻣ"
+
+#: simulation/templates/template_structure_wonder.xml:37
+#: simulation/templates/template_structure_wonder.xml:41
+msgid "Wonder"
+msgstr "ﺔﺑﻮﺠﻋﺃُ"
+
+#: simulation/templates/template_structure_wonder.xml:39
+msgid "Bring glory to your civilization and add large tracts of land to your empire."
+msgstr ".ﻚﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﻰﻟﺇ ﺽﺭﻷﺍ ﻦﻣ ﺔﻌﺳﺍﻭ ﺕﺎﺣﺎﺴﻣ ﻒﺿﺃﻭ ﻚﺗﺭﺎﻀﺤﻟ ﺪﺠﻤﻟﺍ ﺐﻠﺟﺍ"

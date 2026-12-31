@@ -1,0 +1,10 @@
+*.apk
+*.jks
+*.keystore
+*.part-*
+apk_inspect/
+repack_work/
+v2_parts/
+__pycache__/
+*.pyc
+empty.bin

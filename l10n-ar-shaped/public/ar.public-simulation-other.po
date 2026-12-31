@@ -1,0 +1,1023 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2026 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2026-01-16 01:16+0000\n"
+"PO-Revision-Date: 2026-01-16 01:16+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/ai/petra/chatHelper.js:5
+#, javascript-format
+msgid "I am starting a massive military campaign against %(_player_)s, come and join me."
+msgstr ".ﻲّﻟﺇ ﻢﻀﻧﺍﻭ ﻝﺎﻌﺗ ،%(_player_)s ﺪﺿ ﺔﻤﺨﺿ ﺔﻳﺮﻜﺴﻋ ﺔﻠﻤﺣ ﺃﺪﺑﺃ"
+
+#: simulation/ai/petra/chatHelper.js:6
+#, javascript-format
+msgid ""
+"I have set up a huge army to crush %(_player_)s. Join me and you will have your share "
+"of the loot."
+msgstr ".ﺔﻤﻴﻨﻐﻟﺍ ﻦﻣ ﻚﺒﻴﺼﻧ ﻚﻟ ﻥﻮﻜﻴﺳﻭ ﻲّﻟﺇ ﻢﻀﻧﺍ .%(_player_)s ﻖﺤﺴﻟ ﺎﻤًﺨﺿ ﺎﺸًﻴﺟ ﺕﺰﻬّﺟ"
+
+#: simulation/ai/petra/chatHelper.js:7
+#, javascript-format
+msgid ""
+"I am launching an unprecedented attack against %(_player_)s. Bring your armies and we "
+"may soon win this war."
+msgstr ".ﺎﺒًﻳﺮﻗ ﺏﺮﺤﻟﺍ ﻩﺬﻫ ﺐﺴﻜﻧ ﺪﻗﻭ ﻚﺷﻮﻴﺟ ﺮﻀﺣﺃ .%(_player_)s ﻰﻠﻋ ﻕﻮﺒﺴﻣ ﺮﻴﻏ ﺎﻣًﻮﺠﻫ ﻦّﺷﺃ"
+
+#: simulation/ai/petra/chatHelper.js:10
+#, javascript-format
+msgid "I am launching an attack against %(_player_)s."
+msgstr ".%(_player_)s ﻰﻠﻋ ﺎﻣًﻮﺠﻫ ﻦّﺷﺃ"
+
+#: simulation/ai/petra/chatHelper.js:11
+#, javascript-format
+msgid "I have just sent an army against %(_player_)s."
+msgstr ".%(_player_)s ﺪﺿ ﺎﺸًﻴﺟ ﻮﺘﻠﻟ ﺖﻠﺳﺭﺃ"
+
+#: simulation/ai/petra/chatHelper.js:12
+#, javascript-format
+msgid "I am sending an army against %(_player_)s."
+msgstr ".%(_player_)s ﺪﺿ ﺎﺸًﻴﺟ ﻞﺳﺭﺃ"
+
+#: simulation/ai/petra/chatHelper.js:18
+#, javascript-format
+msgid "Let me regroup my army and I will then join you against %(_player_)s."
+msgstr ".%(_player_)s ﺪﺿ ﻚﻴﻟﺇ ﻢﻀﻧﺄﺳ ﻢﺛ ﻲﺸﻴﺟ ﻊﻴﻤﺠﺗ ﺪﻴﻋﺃ ﻲﻨﻋﺩ"
+
+#: simulation/ai/petra/chatHelper.js:19
+#, javascript-format
+msgid "I am finishing preparations to attack %(_player_)s."
+msgstr ".%(_player_)s ﺔﻤﺟﺎﻬﻤﻟ ﺕﺍﺩﺍﺪﻌﺘﺳﻻﺍ ﻲﻬﻧﺃ"
+
+#: simulation/ai/petra/chatHelper.js:22
+#, javascript-format
+msgid ""
+"Sorry, I do not have enough soldiers currently; but my next attack will target "
+"%(_player_)s."
+msgstr ".%(_player_)s ﻑﺪﻬﺘﺴﻴﺳ ﻞﺒﻘﻤﻟﺍ ﻲﻣﻮﺠﻫ ﻦﻜﻟ ؛ﺎﻴًﻟﺎﺣ ﻥﻮﻓﺎﻛ ﺩﻮﻨﺟ ﻱﺪﻟ ﺲﻴﻟ ،ﺍﺭًﺬﻋ"
+
+#: simulation/ai/petra/chatHelper.js:23
+#, javascript-format
+msgid "Sorry, I still need to strengthen my army. However, I will attack %(_player_)s next."
+msgstr ".ﻚﻟﺫ ﺪﻌﺑ %(_player_)s ﻢﺟﺎﻫﺄﺳ ﻲﻨﻨﻜﻟ .ﻲﺸﻴﺟ ﺔﻳﻮﻘﺗ ﻰﻟﺇ ﺔﺟﺎﺤﺑ ﺖﻟﺯ ﺎﻣ ،ﺍﺭًﺬﻋ"
+
+#: simulation/ai/petra/chatHelper.js:26
+#, javascript-format
+msgid ""
+"I cannot help you against %(_player_)s for the time being, I am planning to attack "
+"%(_player_2)s first."
+msgstr ".ﻻًﻭﺃ %(_player_2)s ﺔﻤﺟﺎﻬﻤﻟ ﻂﻄﺧﺃ ﺎﻧﺄﻓ ،ﻲﻟﺎﺤﻟﺍ ﺖﻗﻮﻟﺍ ﻲﻓ %(_player_)s ﺪﺿ ﻚﺗﺪﻋﺎﺴﻣ ﻊﻴﻄﺘﺳﺃ ﻻ"
+
+#: simulation/ai/petra/chatHelper.js:31
+#, javascript-format
+msgid "Here is a gift for you, %(_player_)s. Make good use of it."
+msgstr ".ﺎﻬﻣﺍﺪﺨﺘﺳﺍ ﻦﺴﺣﺃ .%(_player_)s ﺎﻳ ،ﺔﻳﺪﻫ ﻚﻴﻟﺇ"
+
+#: simulation/ai/petra/chatHelper.js:32
+#, javascript-format
+msgid "I see you are in a bad situation, %(_player_)s. I hope this helps."
+msgstr ".ﺍﺬﻫ ﻙﺪﻋﺎﺴﻳ ﻥﺃ ﻞﻣﺁ .%(_player_)s ﺎﻳ ،ﺊﻴﺳ ﻊﺿﻭ ﻲﻓ ﻚﻧﺃ ﻯﺭﺃ"
+
+#: simulation/ai/petra/chatHelper.js:33
+#, javascript-format
+msgid ""
+"I can help you this time, %(_player_)s, but you should manage your resources more "
+"carefully in the future."
+msgstr ".ﻞﺒﻘﺘﺴﻤﻟﺍ ﻲﻓ ﺮﺒﻛﺃ ﺔﻳﺎﻨﻌﺑ ﻙﺩﺭﺍﻮﻣ ﺓﺭﺍﺩﺇ ﻚﻴﻠﻋ ﻦﻜﻟ ،%(_player_)s ﺎﻳ ،ﺓﺮﻤﻟﺍ ﻩﺬﻫ ﻚﺗﺪﻋﺎﺴﻣ ﻊﻴﻄﺘﺳﺃ"
+
+#: simulation/ai/petra/chatHelper.js:37
+#, javascript-format
+msgid "I am in need of %(resource)s, can you help? I will make it up to you."
+msgstr ".ﻚﻟﺫ ﻦﻋ ﻚﺿﻮّﻋﺄﺳ ؟ﺓﺪﻋﺎﺴﻤﻟﺍ ﻚﻨﻜﻤﻳ ﻞﻫ ،%(resource)s ﻰﻟﺇ ﺔﺟﺎﺤﺑ ﺎﻧﺃ"
+
+#: simulation/ai/petra/chatHelper.js:38
+#, javascript-format
+msgid ""
+"I would participate more efficiently in our common war effort if you could provide me "
+"some %(resource)s."
+msgstr ".%(resource)s ﺾﻌﺒﺑ ﻲﻨﺗﺩﻭّﺯ ﺍﺫﺇ ﻙﺮﺘﺸﻤﻟﺍ ﻲﺑﺮﺤﻟﺍ ﺎﻧﺪﻬﺟ ﻲﻓ ﺮﺒﻛﺃ ﺓﺀﺎﻔﻜﺑ ﻙﺭﺎﺷﺄﺳ"
+
+#: simulation/ai/petra/chatHelper.js:39
+#, javascript-format
+msgid "If you can spare me some %(resource)s, I will be able to strengthen my army."
+msgstr ".ﻲﺸﻴﺟ ﺔﻳﻮﻘﺗ ﻦﻣ ﻦﻜﻤﺗﺄﺴﻓ ،%(resource)s ﺾﻌﺑ ﻲﻨﺤﻨﻤﺗ ﻥﺃ ﺖﻌﻄﺘﺳﺍ ﺍﺫﺇ"
+
+#: simulation/ai/petra/chatHelper.js:43
+#, javascript-format
+msgid "I have set up a new route with %(_player_)s. Trading will be profitable for all of us."
+msgstr ".ﺎﻌًﻴﻤﺟ ﺎﻨﻟ ﺔﺤﺑﺮﻣ ﺓﺭﺎﺠﺘﻟﺍ ﻥﻮﻜﺘﺳ .%(_player_)s ﻊﻣ ﺍﺪًﻳﺪﺟ ﺎﻘًﻳﺮﻃ ﺕﺄﺸﻧﺃ"
+
+#: simulation/ai/petra/chatHelper.js:44
+#, javascript-format
+msgid "A new trade route is set up with %(_player_)s. Take your share of the profits."
+msgstr ".ﺡﺎﺑﺭﻷﺍ ﻦﻣ ﻚﺒﻴﺼﻧ ﺬﺧ .%(_player_)s ﻊﻣ ﺪﻳﺪﺟ ﻱﺭﺎﺠﺗ ﻖﻳﺮﻃ ﺊﺸﻧﺃُ"
+
+#: simulation/ai/petra/chatHelper.js:49
+#, javascript-format
+msgid "%(_player_)s and I are now allies."
+msgstr ".ﻥﻵﺍ ﻦﻴﻔﻴﻠﺣ %(_player_)sﻭ ﺎﻧﺃ ﺖﺤﺒﺻﺃ"
+
+#: simulation/ai/petra/chatHelper.js:52
+#, javascript-format
+msgid "%(_player_)s and I are now neutral."
+msgstr ".ﻥﻵﺍ ﺎﻨﻀﻌﺑ ﻩﺎﺠﺗ ﻦﻳﺪﻳﺎﺤﻣ %(_player_)sﻭ ﺎﻧﺃ ﺖﺤﺒﺻﺃ"
+
+#: simulation/ai/petra/chatHelper.js:55
+#, javascript-format
+msgid "%(_player_)s and I are now enemies."
+msgstr ".ﻥﻵﺍ ﻦﻳﻭﺪﻋ %(_player_)sﻭ ﺎﻧﺃ ﺖﺤﺒﺻﺃ"
+
+#: simulation/ai/petra/chatHelper.js:62
+#, javascript-format
+msgid "I cannot accept your offer to become allies, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﻦﻴﻔﻴﻠﺣ ﺢﺒﺼﻧ ﻥﺃ ﻚﺿﺮﻋ ﻝﻮﺒﻗ ﻊﻴﻄﺘﺳﺃ ﻻ"
+
+#: simulation/ai/petra/chatHelper.js:63
+#, javascript-format
+msgid "I must decline your offer of alliance, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﻒﻟﺎﺤﺘﻠﻟ ﻚﺿﺮﻋ ﺾﻓﺭﺃ ﻥﺃ ﻲّﻠﻋ"
+
+#: simulation/ai/petra/chatHelper.js:64
+#, javascript-format
+msgid "An alliance with you is not in my best interest, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﻲﺘﺤﻠﺼﻣ ﻲﻓ ﺲﻴﻟ ﻚﻌﻣ ﻒﻟﺎﺤﺘﻟﺍ"
+
+#: simulation/ai/petra/chatHelper.js:67
+#, javascript-format
+msgid "I will not be your ally, %(_player_)s. However, I will consider a neutrality pact."
+msgstr ".ﺩﺎﻴﺣ ﻕﺎﻔﺗﺍ ﻲﻓ ﺮﻈﻧﺄﺳ ﻲﻨﻨﻜﻟ .%(_player_)s ﺎﻳ ،ﻚﻔﻴﻠﺣ ﻥﻮﻛﺃ ﻦﻟ"
+
+#: simulation/ai/petra/chatHelper.js:68
+#, javascript-format
+msgid "I reject your request for alliance, %(_player_)s, but we could become neutral."
+msgstr ".ﻦﻳﺪﻳﺎﺤﻣ ﺢﺒﺼﻧ ﻥﺃ ﺎﻨﻨﻜﻤﻳ ﻦﻜﻟ ،%(_player_)s ﺎﻳ ،ﻒﻟﺎﺤﺘﻠﻟ ﻚﺒﻠﻃ ﺾﻓﺭﺃ"
+
+#: simulation/ai/petra/chatHelper.js:69
+#, javascript-format
+msgid "%(_player_)s, only a neutrality agreement is conceivable to me."
+msgstr ".ﻲّﻟﺇ ﺔﺒﺴﻨﻟﺎﺑ ﻦﻜﻤﻤﻟﺍ ﻩﺪﺣﻭ ﻮﻫ ﺩﺎﻴﺤﻟﺍ ﻕﺎﻔﺗﺍ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:72
+#, javascript-format
+msgid "Our previous alliance did not work out, %(_player_)s. I must decline your offer."
+msgstr ".ﻚﺿﺮﻋ ﺾﻓﺭﺃ ﻥﺃ ﻲّﻠﻋ .%(_player_)s ﺎﻳ ،ﻖﺑﺎﺴﻟﺍ ﺎﻨﻔﻟﺎﺤﺗ ﺢﺠﻨﻳ ﻢﻟ"
+
+#: simulation/ai/petra/chatHelper.js:73
+#, javascript-format
+msgid "I won’t ally you again, %(_player_)s!"
+msgstr "!%(_player_)s ﺎﻳ ،ﺍﺩًﺪﺠﻣ ﻚﻌﻣ ﻒﻟﺎﺤﺗﺃ ﻦﻟ"
+
+#: simulation/ai/petra/chatHelper.js:74
+#, javascript-format
+msgid "No more alliances between us, %(_player_)s!"
+msgstr "!%(_player_)s ﺎﻳ ،ﺎﻨﻨﻴﺑ ﻯﺮﺧﺃ ﺕﺎﻔﻟﺎﺤﺗ ﻻ"
+
+#: simulation/ai/petra/chatHelper.js:75
+#, javascript-format
+msgid "Your request for peace means nothing to me anymore, %(_player_)s!"
+msgstr "!%(_player_)s ﺎﻳ ،ﻱﺪﻨﻋ ﻰﻨﻌﻣ ﻱﺃ ﻡﻼﺴﻟﺍ ﻚﺒﻠﻄﻟ ﺪﻌﻳ ﻢﻟ"
+
+#: simulation/ai/petra/chatHelper.js:76
+#, javascript-format
+msgid "My answer to your repeated peace proposal will remain war, %(_player_)s!"
+msgstr "!%(_player_)s ﺎﻳ ،ﺏﺮﺤﻟﺍ ﻮﻫ ﻡﻼﺴﻠﻟ ﺭﺮﻜﺘﻤﻟﺍ ﻚﺣﺍﺮﺘﻗﺍ ﻦﻋ ﻲﺑﺍﻮﺟ ﻰﻘﺒﻴﺳ"
+
+#: simulation/ai/petra/chatHelper.js:79
+#, javascript-format
+msgid ""
+"I will accept your offer to become allies, %(_player_)s. We will both benefit from this"
+" partnership."
+msgstr ".ﺔﻛﺍﺮﺸﻟﺍ ﻩﺬﻫ ﻦﻣ ﺎﻧﻼﻛ ﺪﻴﻔﺘﺴﻨﺳ .%(_player_)s ﺎﻳ ،ﻦﻴﻔﻴﻠﺣ ﺢﺒﺼﻧ ﻥﺃ ﻚﺿﺮﻋ ﻞﺒﻗﺄﺳ"
+
+#: simulation/ai/petra/chatHelper.js:80
+#, javascript-format
+msgid "An alliance between us is a good idea, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﺓﺪﻴﺟ ﺓﺮﻜﻓ ﺎﻨﻨﻴﺑ ﻒﻟﺎﺤﺘﻟﺍ"
+
+#: simulation/ai/petra/chatHelper.js:81
+#, javascript-format
+msgid "Let both of our people prosper from a peaceful association, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﺔﻴﻤﻠﺳ ﺔﻗﻼﻋ ﻞﻀﻔﺑ ﻥﺍﺮﻫﺩﺰﻳ ﺎﻨﻴْﺒﻌﺷ ﻉﺩ"
+
+#: simulation/ai/petra/chatHelper.js:82
+#, javascript-format
+msgid "We have found common ground, %(_player_)s. I accept the alliance."
+msgstr ".ﻒﻟﺎﺤﺘﻟﺍ ﻞﺒﻗﺃ .%(_player_)s ﺎﻳ ،ﺔﻛﺮﺘﺸﻣ ﺔﻴﺿﺭﺃ ﺎﻧﺪﺟﻭ"
+
+#: simulation/ai/petra/chatHelper.js:83
+#, javascript-format
+msgid "%(_player_)s, consider us allies from now on."
+msgstr ".ﺍﺪًﻋﺎﺼﻓ ﻥﻵﺍ ﻦﻣ ﻦﻴﻔﻴﻠﺣ ﺎﻧﺮﺒﺘﻋﺍ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:86
+#, javascript-format
+msgid ""
+"I will ally with you, %(_player_)s, but only if you send me a tribute of %(_amount_)s "
+"%(_resource_)s."
+msgstr ".%(_resource_)s ﻦﻣ %(_amount_)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻲّﻟﺇ ﺖﻠﺳﺭﺃ ﺍﺫﺇ ﻂﻘﻓ ﻦﻜﻟ ،%(_player_)s ﺎﻳ ،ﻚﻌﻣ ﻒﻟﺎﺤﺗﺄﺳ"
+
+#: simulation/ai/petra/chatHelper.js:87
+#, javascript-format
+msgid ""
+"%(_player_)s, you must send me a tribute of %(_amount_)s %(_resource_)s before I accept"
+" an alliance with you."
+msgstr ".ﻚﻌﻣ ﻒﻟﺎﺤﺘﻟﺍ ﻞﺒﻗﺃ ﻥﺃ ﻞﺒﻗ %(_resource_)s ﻦﻣ %(_amount_)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻲّﻟﺇ ﻞﺳﺮﺗ ﻥﺃ ﻚﻴﻠﻋ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:88
+#, javascript-format
+msgid ""
+"Unless you send me %(_amount_)s %(_resource_)s, an alliance won’t be formed, "
+"%(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﻒﻟﺎﺤﺗ ﻡﻮﻘﻳ ﻦﻠﻓ ،%(_resource_)s ﻦﻣ %(_amount_)s ﻲّﻟﺇ ﻞﺳﺮﺗ ﻢﻟ ﺎﻣ"
+
+#: simulation/ai/petra/chatHelper.js:91
+#, javascript-format
+msgid ""
+"%(_player_)s, my offer still stands. I will ally with you only if you send me a tribute"
+" of %(_amount_)s %(_resource_)s."
+msgstr ".%(_resource_)s ﻦﻣ %(_amount_)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻲّﻟﺇ ﺖﻠﺳﺭﺃ ﺍﺫﺇ ﻂﻘﻓ ﻚﻌﻣ ﻒﻟﺎﺤﺗﺄﺳ .ﺎﻤًﺋﺎﻗ ﻲﺿﺮﻋ ﻝﺍﺯ ﺎﻣ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:92
+#, javascript-format
+msgid ""
+"I’m still waiting for %(_amount_)s %(_resource_)s before accepting your alliance, "
+"%(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﻚﻔﻟﺎﺤﺗ ﻝﻮﺒﻗ ﻞﺒﻗ %(_resource_)s ﻦﻣ %(_amount_)s ﺮﻈﺘﻧﺃ ﺖﻟﺯ ﺎﻣ"
+
+#: simulation/ai/petra/chatHelper.js:93 simulation/ai/petra/chatHelper.js:114
+#, javascript-format
+msgid ""
+"%(_player_)s, if you do not send me part of the %(_amount_)s %(_resource_)s tribute "
+"soon, I will break off our negotiations."
+msgstr ".ﺎﻨﺗﺎﺿﻭﺎﻔﻣ ﻊﻄﻗﺄﺴﻓ ،%(_resource_)s ﻦﻣ %(_amount_)s ﺓﻭﺎﺗﺇ ﻦﻣ ﺍﺀًﺰﺟ ﺎﺒًﻳﺮﻗ ﻲّﻟﺇ ﻞﺳﺮﺗ ﻢﻟ ﺍﺫﺇ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:98
+#, javascript-format
+msgid "I will not become neutral with you, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﻚﻫﺎﺠﺗ ﺍﺪًﻳﺎﺤﻣ ﺢﺒﺻﺃ ﻦﻟ"
+
+#: simulation/ai/petra/chatHelper.js:99
+#, javascript-format
+msgid "%(_player_)s, I must decline your request for a neutrality pact."
+msgstr ".ﺩﺎﻴﺣ ﻕﺎﻔﺗﺍ ﻚﺒﻠﻃ ﺾﻓﺭﺃ ﻥﺃ ﻲّﻠﻋ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:102
+#, javascript-format
+msgid ""
+"Our previous neutrality agreement ended in failure, %(_player_)s; I will not consider "
+"another one."
+msgstr ".ﺮﺧﺁ ﻕﺎﻔﺗﺍ ﻲﻓ ﺮﻈﻧﺃ ﻦﻟ ؛%(_player_)s ﺎﻳ ،ﻞﺸﻔﻟﺎﺑ ﺎﻨﻨﻴﺑ ﻖﺑﺎﺴﻟﺍ ﺩﺎﻴﺤﻟﺍ ﻕﺎﻔﺗﺍ ﻰﻬﺘﻧﺍ"
+
+#: simulation/ai/petra/chatHelper.js:105
+#, javascript-format
+msgid "I welcome your request for peace between our civilizations, %(_player_)s. I will accept."
+msgstr ".ﻞﺒﻗﺄﺳ .%(_player_)s ﺎﻳ ،ﺎﻨﻴﺗﺭﺎﻀﺣ ﻦﻴﺑ ﻡﻼﺴﻟﺍ ﻚﺒﻠﻄﺑ ﺐﺣّﺭﺃ"
+
+#: simulation/ai/petra/chatHelper.js:106
+#, javascript-format
+msgid "%(_player_)s, I will accept your neutrality request. May both our civilizations benefit."
+msgstr ".ﺎﻤﻫﺎﺘﻠﻛ ﺎﻧﺎﺗﺭﺎﻀﺣ ﺪﻴﻔﺘﺴﺗ ﻥﺃ ﻰﺴﻋ .ﺩﺎﻴﺤﻟﺍ ﻚﺒﻠﻃ ﻞﺒﻗﺄﺳ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:109
+#, javascript-format
+msgid ""
+"If you send me a tribute of %(_amount_)s %(_resource_)s, I will accept your neutrality "
+"request, %(_player_)s."
+msgstr ".%(_player_)s ﺎﻳ ،ﺩﺎﻴﺤﻟﺍ ﻚﺒﻠﻃ ﻞﺒﻗﺄﺴﻓ ،%(_resource_)s ﻦﻣ %(_amount_)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻲّﻟﺇ ﺖﻠﺳﺭﺃ ﺍﺫﺇ"
+
+#: simulation/ai/petra/chatHelper.js:110
+#, javascript-format
+msgid ""
+"%(_player_)s, if you send me %(_amount_)s %(_resource_)s, I will accept a neutrality "
+"pact."
+msgstr ".ﺩﺎﻴﺣ ﻕﺎﻔﺗﺍ ﻞﺒﻗﺄﺴﻓ ،%(_resource_)s ﻦﻣ %(_amount_)s ﻲّﻟﺇ ﺖﻠﺳﺭﺃ ﺍﺫﺇ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:113
+#, javascript-format
+msgid ""
+"%(_player_)s, I will not accept your neutrality request unless you tribute me "
+"%(_amount_)s %(_resource_)s soon."
+msgstr ".%(_resource_)s ﻦﻣ %(_amount_)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﺎﺒًﻳﺮﻗ ﻲﻟ ﻊﻓﺪﺗ ﻢﻟ ﺎﻣ ﺩﺎﻴﺤﻟﺍ ﻚﺒﻠﻃ ﻞﺒﻗﺃ ﻦﻟ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:122
+#, javascript-format
+msgid ""
+"%(_player_)s, it would help both of our civilizations if we formed an alliance. If you "
+"become allies with me, I will respond in kind."
+msgstr ".ﻞﺜﻤﻟﺎﺑ ﺩّﺭﺄﺴﻓ ،ﻲﻌﻣ ﺖﻔﻟﺎﺤﺗ ﺍﺫﺇ .ﺎﻔًﻟﺎﺤﺗ ﺪﻘﻌﻧ ﻥﺃ ﺎﻤﻬﻴﺘﻠﻛ ﺎﻨﻴﺗﺭﺎﻀﺣ ﺪﻴﻔﻴﺳ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:125
+#, javascript-format
+msgid "%(_player_)s, my offer for an alliance has expired."
+msgstr ".ﻒﻟﺎﺤﺘﻠﻟ ﻲﺿﺮﻋ ﺔﻴﺣﻼﺻ ﺖﻬﺘﻧﺍ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:126
+#, javascript-format
+msgid "%(_player_)s, I have rescinded my previous offer for an alliance between us."
+msgstr ".ﺎﻨﻨﻴﺑ ﻒﻟﺎﺤﺘﻠﻟ ﻖﺑﺎﺴﻟﺍ ﻲﺿﺮﻋ ﺖﺒﺤﺳ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:131
+#, javascript-format
+msgid ""
+"%(_player_)s, I would like to request a neutrality pact between our civilizations. If "
+"you become neutral with me, I will respond in kind."
+msgstr ".ﻞﺜﻤﻟﺎﺑ ﺩّﺭﺄﺴﻓ ،ﻲﻫﺎﺠﺗ ﺍﺪًﻳﺎﺤﻣ ﺖﺤﺒﺻﺃ ﺍﺫﺇ .ﺎﻨﻴﺗﺭﺎﻀﺣ ﻦﻴﺑ ﺩﺎﻴﺣ ﻕﺎﻔﺗﺍ ﺐﻠﻃﺃ ﻥﺃ ﺩّﻭﺃ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:132
+#, javascript-format
+msgid ""
+"%(_player_)s, it would be both to our benefit if we negotiated a neutrality pact. I "
+"will become neutral with you if you do the same."
+msgstr ".ﻪﺴﻔﻧ ﺀﻲﺸﻟﺍ ﺖﻠﻌﻓ ﺍﺫﺇ ﻚﻫﺎﺠﺗ ﺍﺪًﻳﺎﺤﻣ ﺢﺒﺻﺄﺳ .ﺩﺎﻴﺣ ﻕﺎﻔﺗﺍ ﻰﻠﻋ ﺽﻭﺎﻔﺘﻧ ﻥﺃ ﺎﻌًﻣ ﺎﻨﺘﺤﻠﺼﻣ ﻦﻣ ﻥﻮﻜﻴﺳ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:135
+#, javascript-format
+msgid "%(_player_)s, I have decided to revoke my offer for a neutrality pact."
+msgstr ".ﺩﺎﻴﺣ ﻕﺎﻔﺗﻻ ﻲﺿﺮﻋ ﺀﺎﻐﻟﺇ ﺕﺭﺮﻗ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:136
+#, javascript-format
+msgid ""
+"%(_player_)s, as you have failed to respond to my request for peace between us, I have "
+"abrogated my offer."
+msgstr ".ﻲﺿﺮﻋ ﺖﻴﻐﻟﺃ ﺪﻘﻓ ،ﺎﻨﻨﻴﺑ ﻡﻼﺴﻟﺍ ﻲﺒﻠﻃ ﻰﻠﻋ ﺩّﺮﺗ ﻢﻟ ﻚﻧﺃ ﺎﻤﺑ ،%(_player_)s ﺎﻳ"
+
+#: simulation/ai/petra/chatHelper.js:143
+msgid "My armies failed while defending my empire. Please honor our alliance and send help!"
+msgstr "!ﺓﺪﻋﺎﺴﻤﻟﺍ ﻞﺳﺮﺗﻭ ﺎﻨﻔﻟﺎﺤﺘﺑ ﻲﻔﺗ ﻥﺃ ﻮﺟﺭﺃ .ﻲﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﻦﻋ ﻉﺎﻓﺪﻟﺍ ﺀﺎﻨﺛﺃ ﻲﺷﻮﻴﺟ ﺖﻠﺸﻓ"
+
+#: simulation/ai/petra/chatHelper.js:144
+msgid ""
+"My humble armies feel weak and tired. My civilization depends on our alliance, please "
+"send help!"
+msgstr "!ﺓﺪﻋﺎﺴﻤﻟﺍ ﻞﺳﺮﺗ ﻥﺃ ﻮﺟﺭﺃ ،ﺎﻨﻔﻟﺎﺤﺗ ﻰﻠﻋ ﻲﺗﺭﺎﻀﺣ ﺪﻤﺘﻌﺗ .ﺐﻌﺘﻟﺍﻭ ﻒﻌﻀﻟﺎﺑ ﺔﻌﺿﺍﻮﺘﻤﻟﺍ ﻲﺷﻮﻴﺟ ﺮﻌﺸﺗ"
+
+#: simulation/ai/petra/chatHelper.js:145
+msgid "I need your help. Please do not let my armies fall!"
+msgstr "!ﻂﻘﺴﺗ ﻲﺷﻮﻴﺟ ﻉﺪﺗ ﻻﺃ ﻮﺟﺭﺃ .ﻚﺗﺪﻋﺎﺴﻣ ﻰﻟﺇ ﺝﺎﺘﺣﺃ"
+
+#: simulation/ai/petra/chatHelper.js:148
+msgid "My empire regained its old strength, now it is time to seek revenge together!"
+msgstr "!ﺎﻌًﻣ ﻡﺎﻘﺘﻧﻼﻟ ﻥﻵﺍ ﺖﻗﻮﻟﺍ ﻥﺎﺣﻭ ،ﺔﻤﻳﺪﻘﻟﺍ ﺎﻬﺗﻮﻗ ﻲﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺕﺩﺎﻌﺘﺳﺍ"
+
+#: simulation/ai/petra/chatHelper.js:149
+msgid ""
+"My civilization raised from the ashes. Now my armies feel stronger and eager to fight "
+"for our alliance."
+msgstr ".ﺎﻨﻔﻟﺎﺤﺗ ﻞﺟﺃ ﻦﻣ ﻝﺎﺘﻘﻠﻟ ﺱﺎﻤﺣﻭ ﺮﺒﻛﺃ ﺓﻮﻘﺑ ﻲﺷﻮﻴﺟ ﺮﻌﺸﺗ ﻥﻵﺍﻭ .ﺩﺎﻣﺮﻟﺍ ﻦﻣ ﻲﺗﺭﺎﻀﺣ ﺖﻀﻬﻧ"
+
+#: simulation/ai/petra/data.json
+msgid "Petra Bot"
+msgstr "ﺍﺮﺘﻴﺑ ﺕﻮﺑ"
+
+#: simulation/ai/petra/data.json
+msgid ""
+"Petra is the default 0 A.D. AI bot. Please report issues to Wildfire Games (see the "
+"link in the main menu).\n"
+"\n"
+"The AI's resource gathering rate and trade gain depend on the difficulty level (Sandbox"
+" −58%, Very Easy −44%, Easy −25%, Medium ±0%, Hard +25%, Very Hard +56%). The easiest "
+"levels also have a slower research, training, and building rate. In addition, the "
+"Sandbox level does not expand nor attack."
+msgstr ""
+".(ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻲﻓ ﻂﺑﺍﺮﻟﺍ ﺮﻈﻧﺍ) Wildfire Games ﻰﻟﺇ ﺕﻼﻜﺸﻤﻟﺍ ﻦﻋ ﻍﻼﺑﻹﺍ ﻮﺟﺭﺃ A.D. 0 ﻲﻓ ﻲﺿﺍﺮﺘﻓﻻﺍ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﺕﻮﺑ ﻲﻫ ﺍﺮﺘﻴﺑ\n"
+"\n"
+".ﻢﺟﺎﻬﻳ ﻻﻭ ﻲﺒﻳﺮﺠﺘﻟﺍ ﻯﻮﺘﺴﻤﻟﺍ ﻊﺳﻮﺘﻳ ﻻ ،ﻚﻟﺫ ﻰﻟﺇ ﺔﻓﺎﺿﺇ .ﺄﻄﺑﺃ ﺀﺎﻨﺑﻭ ﺐﻳﺭﺪﺗﻭ ﺚﺤﺑ ﻝﺪّﻌﻣ ﺎﻬﻟ ﺕﺎﻳﻮﺘﺴﻤﻟﺍ ﻞﻬﺳﺃ ﻥﺃ ﺎﻤﻛ .(+56% ﺍﺪًﺟ ﺐﻌﺻ ،+25% ﺐﻌﺻ ،0%± ﻂﺳﻮﺘﻣ ،−25% ﻞﻬﺳ ،−44% ﺍﺪًﺟ ﻞﻬﺳ ،−58% ﻲﺒﻳﺮﺠﺘﻟﺍ) ﺔﺑﻮﻌﺼﻟﺍ ﻯﻮﺘﺴﻣ ﻰﻠﻋ ﺓﺭﺎﺠﺘﻟﺍ ﻦﻣ ﻪﺒﺴﻜﻣﻭ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﺩﺭﺍﻮﻣ ﻊﻤﺟ ﻝﺪّﻌﻣ ﺪﻤﺘﻌﻳ"
+
+#: simulation/components/BuildRestrictions.js:101
+#, javascript-format
+msgid "%(name)s cannot be built due to unknown error"
+msgstr "ﻑﻭﺮﻌﻣ ﺮﻴﻏ ﺄﻄﺧ ﺐﺒﺴﺑ %(name)s ﺀﺎﻨﺑ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/components/BuildRestrictions.js:125
+#, javascript-format
+msgid "%(name)s cannot be built in unexplored area"
+msgstr "ﺔﻔﺸﻜﺘﺴﻣ ﺮﻴﻏ ﺔﻘﻄﻨﻣ ﻲﻓ %(name)s ﺀﺎﻨﺑ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/components/BuildRestrictions.js:170
+#, javascript-format
+msgid "%(name)s cannot be built on another building or resource"
+msgstr "ﺮﺧﺁ ﺩﺭﻮﻣ ﻭﺃ ﻰﻨﺒﻣ ﻕﻮﻓ %(name)s ﺀﺎﻨﺑ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/components/BuildRestrictions.js:174
+#, javascript-format
+msgid "%(name)s cannot be built on invalid terrain"
+msgstr "ﺔﺤﻟﺎﺻ ﺮﻴﻏ ﺲﻳﺭﺎﻀﺗ ﻰﻠﻋ %(name)s ﺀﺎﻨﺑ ﻦﻜﻤﻳ ﻻ"
+
+#. Translation: territoryType being displayed in a translated sentence in the form: "House
+#. cannot be built in %(territoryType)s territory.".
+#: simulation/components/BuildRestrictions.js:209
+msgctxt "Territory type"
+msgid "own"
+msgstr "ﻚﺑ ﺔﺻﺎﺨﻟﺍ"
+
+#. Translation: territoryType being displayed in a translated sentence in the form: "House
+#. cannot be built in %(territoryType)s territory.".
+#: simulation/components/BuildRestrictions.js:212
+msgctxt "Territory type"
+msgid "unconnected own"
+msgstr "ﺔﻠﺼﺘﻤﻟﺍ ﺮﻴﻏ ﻚﺑ ﺔﺻﺎﺨﻟﺍ"
+
+#. Translation: territoryType being displayed in a translated sentence in the form: "House
+#. cannot be built in %(territoryType)s territory.".
+#: simulation/components/BuildRestrictions.js:218
+msgctxt "Territory type"
+msgid "allied"
+msgstr "ﺔﻔﻴﻠﺤﻟﺍ"
+
+#. Translation: territoryType being displayed in a translated sentence in the form: "House
+#. cannot be built in %(territoryType)s territory.".
+#: simulation/components/BuildRestrictions.js:221
+msgctxt "Territory type"
+msgid "unconnected allied"
+msgstr "ﺔﻠﺼﺘﻤﻟﺍ ﺮﻴﻏ ﺔﻔﻴﻠﺤﻟﺍ"
+
+#. Translation: territoryType being displayed in a translated sentence in the form: "House
+#. cannot be built in %(territoryType)s territory.".
+#: simulation/components/BuildRestrictions.js:227
+msgctxt "Territory type"
+msgid "neutral"
+msgstr "ﺓﺪﻳﺎﺤﻤﻟﺍ"
+
+#. Translation: territoryType being displayed in a translated sentence in the form: "House
+#. cannot be built in %(territoryType)s territory.".
+#: simulation/components/BuildRestrictions.js:234
+msgctxt "Territory type"
+msgid "enemy"
+msgstr "ﺔﻳﺩﺎﻌﻤﻟﺍ"
+
+#: simulation/components/BuildRestrictions.js:239
+#, javascript-format
+msgid ""
+"%(name)s cannot be built in %(territoryType)s territory. Valid territories: "
+"%(validTerritories)s"
+msgstr "%(validTerritories)s :ﺔﺤﻟﺎﺼﻟﺍ ﻲﺿﺍﺭﻷﺍ .%(territoryType)s ﺽﺭﻷﺍ ﻲﻓ %(name)s ﺀﺎﻨﺑ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/components/BuildRestrictions.js:253
+#, javascript-format
+msgid "%(name)s must be built on a valid shoreline"
+msgstr "ﺢﻟﺎﺻ ﺊﻃﺎﺷ ﻰﻠﻋ %(name)s ﺀﺎﻨﺑ ﺐﺠﻳ"
+
+#: simulation/components/BuildRestrictions.js:279
+#, javascript-format
+msgid "%(name)s too close to a %(category)s, must be at least %(distance)s meter away"
+msgid_plural "%(name)s too close to a %(category)s, must be at least %(distance)s meters away"
+msgstr[0] "ﻞﻗﻷﺍ ﻰﻠﻋ ﺭﺎﺘﻣﺃ %(distance)s ﻪﻨﻋ ﺪﻌﺒﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ %(name)s"
+msgstr[1] "ﻞﻗﻷﺍ ﻰﻠﻋ ﺮﺘﻣ %(distance)s ﻪﻨﻋ ﺪﻌﺒﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ %(name)s"
+msgstr[2] "ﻞﻗﻷﺍ ﻰﻠﻋ ﻥﺍﺮﺘﻣ %(distance)s ﻪﻨﻋ ﺪﻌﺒﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ %(name)s"
+msgstr[3] "ﻞﻗﻷﺍ ﻰﻠﻋ ﺭﺎﺘﻣﺃ %(distance)s ﻪﻨﻋ ﺪﻌﺒﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ %(name)s"
+msgstr[4] "ﻞﻗﻷﺍ ﻰﻠﻋ ﺍﺮًﺘﻣ %(distance)s ﻪﻨﻋ ﺪﻌﺒﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ %(name)s"
+msgstr[5] "ﻞﻗﻷﺍ ﻰﻠﻋ ﺮﺘﻣ %(distance)s ﻪﻨﻋ ﺪﻌﺒﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ %(name)s"
+
+#: simulation/components/BuildRestrictions.js:300
+#, javascript-format
+msgid "%(name)s too far from a %(category)s, must be within %(distance)s meter"
+msgid_plural "%(name)s too far from a %(category)s, must be within %(distance)s meters"
+msgstr[0] "ﺭﺎﺘﻣﺃ %(distance)s ﻦﻤﺿ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻋ ﺍﺪًﺟ ﺪﻴﻌﺑ %(name)s"
+msgstr[1] "ﺮﺘﻣ %(distance)s ﻦﻤﺿ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻋ ﺍﺪًﺟ ﺪﻴﻌﺑ %(name)s"
+msgstr[2] "ﻥﺍﺮﺘﻣ %(distance)s ﻦﻤﺿ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻋ ﺍﺪًﺟ ﺪﻴﻌﺑ %(name)s"
+msgstr[3] "ﺭﺎﺘﻣﺃ %(distance)s ﻦﻤﺿ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻋ ﺍﺪًﺟ ﺪﻴﻌﺑ %(name)s"
+msgstr[4] "ﺍﺮًﺘﻣ %(distance)s ﻦﻤﺿ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻋ ﺍﺪًﺟ ﺪﻴﻌﺑ %(name)s"
+msgstr[5] "ﺮﺘﻣ %(distance)s ﻦﻤﺿ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ،%(category)s ﻦﻋ ﺍﺪًﺟ ﺪﻴﻌﺑ %(name)s"
+
+#. Translation: Territory types being displayed as part of a list like "Valid territories:
+#. own, ally".
+#: simulation/components/BuildRestrictions.js:340
+msgctxt "Territory type list"
+msgid "own"
+msgstr "ﻚﺑ ﺔﺻﺎﺨﻟﺍ"
+
+#. Translation: Territory types being displayed as part of a list like "Valid territories:
+#. own, ally".
+#: simulation/components/BuildRestrictions.js:342
+msgctxt "Territory type list"
+msgid "ally"
+msgstr "ﺔﻔﻴﻠﺤﻟﺍ"
+
+#. Translation: Territory types being displayed as part of a list like "Valid territories:
+#. own, ally".
+#: simulation/components/BuildRestrictions.js:344
+msgctxt "Territory type list"
+msgid "neutral"
+msgstr "ﺓﺪﻳﺎﺤﻤﻟﺍ"
+
+#. Translation: Territory types being displayed as part of a list like "Valid territories:
+#. own, ally".
+#: simulation/components/BuildRestrictions.js:346
+msgctxt "Territory type list"
+msgid "enemy"
+msgstr "ﺔﻳﺩﺎﻌﻤﻟﺍ"
+
+#: simulation/components/CeasefireManager.js:99
+#, javascript-format
+msgid "You can attack in %(time)s"
+msgstr "%(time)s ﺪﻌﺑ ﻡﻮﺠﻬﻟﺍ ﻚﻨﻜﻤﻳ"
+
+#: simulation/components/CeasefireManager.js:112
+msgid "You can attack now!"
+msgstr "!ﻥﻵﺍ ﻡﻮﺠﻬﻟﺍ ﻚﻨﻜﻤﻳ"
+
+#: simulation/components/EndGameManager.js:169
+#, javascript-format
+msgid "%(lastPlayer)s has won (last player alive)."
+msgid_plural "%(players)s and %(lastPlayer)s have won (last players alive)."
+msgstr[0] ".(ﺀﺎﻴﺣﻷﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺮﺧﺁ) %(lastPlayer)sﻭ %(players)s ﺯﺎﻓ"
+msgstr[1] ".(ﻲﺣ ﺐﻋﻻ ﺮﺧﺁ) %(lastPlayer)s ﺯﺎﻓ"
+msgstr[2] ".(ﻦﻴﻴَّﺣ ﻦﻴﺒﻋﻻ ﺮﺧﺁ) %(lastPlayer)sﻭ %(players)s ﺯﺎﻓ"
+msgstr[3] ".(ﺀﺎﻴﺣﻷﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺮﺧﺁ) %(lastPlayer)sﻭ %(players)s ﺯﺎﻓ"
+msgstr[4] ".(ﺀﺎﻴﺣﻷﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺮﺧﺁ) %(lastPlayer)sﻭ %(players)s ﺯﺎﻓ"
+msgstr[5] ".(ﺀﺎﻴﺣﻷﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺮﺧﺁ) %(lastPlayer)sﻭ %(players)s ﺯﺎﻓ"
+
+#: simulation/components/EndGameManager.js:177
+msgid "Last remaining player wins."
+msgstr ".ﺯﻮﻔﻳ ﻕٍﺎﺑ ﺐﻋﻻ ﺮﺧﺁ"
+
+#: simulation/components/EntityLimits.js:195
+#, javascript-format
+msgid "%(category)s build limit of %(limit)s reached"
+msgstr "%(limit)s ﻮﻫﻭ %(category)s ﺀﺎﻨﺑ ﺪّﺣ ﻍﻮﻠﺑ ﻢﺗ"
+
+#: simulation/components/EntityLimits.js:197
+#, javascript-format
+msgid "%(category)s training limit of %(limit)s reached"
+msgstr "%(limit)s ﻮﻫﻭ %(category)s ﺐﻳﺭﺪﺗ ﺪّﺣ ﻍﻮﻠﺑ ﻢﺗ"
+
+#: simulation/components/EntityLimits.js:201
+#, javascript-format
+msgid "%(category)s limit of %(limit)s reached"
+msgstr "%(limit)s ﻮﻫﻭ %(category)s ﺪّﺣ ﻍﻮﻠﺑ ﻢﺗ"
+
+#: simulation/components/Player.js:308
+#, javascript-format
+msgid "Insufficient resources - %(resourceAmount1)s %(resourceType1)s"
+msgstr "%(resourceType1)s %(resourceAmount1)s - ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺩﺭﺍﻮﻣ"
+
+#: simulation/components/Player.js:310
+#, javascript-format
+msgid ""
+"Insufficient resources - %(resourceAmount1)s %(resourceType1)s, %(resourceAmount2)s "
+"%(resourceType2)s"
+msgstr "%(resourceType2)s %(resourceAmount2)s ،%(resourceType1)s %(resourceAmount1)s - ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺩﺭﺍﻮﻣ"
+
+#: simulation/components/Player.js:312
+#, javascript-format
+msgid ""
+"Insufficient resources - %(resourceAmount1)s %(resourceType1)s, %(resourceAmount2)s "
+"%(resourceType2)s, %(resourceAmount3)s %(resourceType3)s"
+msgstr "%(resourceType3)s %(resourceAmount3)s ،%(resourceType2)s %(resourceAmount2)s ،%(resourceType1)s %(resourceAmount1)s - ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺩﺭﺍﻮﻣ"
+
+#: simulation/components/Player.js:314
+#, javascript-format
+msgid ""
+"Insufficient resources - %(resourceAmount1)s %(resourceType1)s, %(resourceAmount2)s "
+"%(resourceType2)s, %(resourceAmount3)s %(resourceType3)s, %(resourceAmount4)s "
+"%(resourceType4)s"
+msgstr "%(resourceType4)s %(resourceAmount4)s ،%(resourceType3)s %(resourceAmount3)s ،%(resourceType2)s %(resourceAmount2)s ،%(resourceType1)s %(resourceAmount1)s - ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺩﺭﺍﻮﻣ"
+
+#: simulation/components/ProductionQueue.js:312
+msgid "Entity is being upgraded. Cannot start production."
+msgstr ".ﺝﺎﺘﻧﻹﺍ ﺀﺪﺑ ﻦﻜﻤﻳ ﻻ .ﺔﻴﻗﺮﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻴﻜﻟﺍ"
+
+#: simulation/components/ProductionQueue.js:327
+msgid "The production queue is full."
+msgstr ".ﺔﺌﻠﺘﻤﻣ ﺝﺎﺘﻧﻹﺍ ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ"
+
+#: simulation/components/ProductionQueue.js:455
+msgid "Could not auto-queue unit, de-activating."
+msgstr ".ﻞﻴﻌﻔﺘﻟﺍ ﺀﺎﻐﻟﺇ ﺭٍﺎﺟ ،ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺓﺪﺣﻮﻟﺍ ﺔﻓﺎﺿﺇ ﺕﺭﺬّﻌﺗ"
+
+#: simulation/components/Trainer.js:321
+msgid "Can't find free space to spawn trained units."
+msgstr ".ﺔﺑﺭَّﺪﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺭﺎﻬﻇﻹ ﺔﻴﻟﺎﺧ ﺔﺣﺎﺴﻣ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/components/Upgrade.js:242
+msgid "Entity is producing. Cannot start upgrading."
+msgstr ".ﺔﻴﻗﺮﺘﻟﺍ ﺀﺪﺑ ﻦﻜﻤﻳ ﻻ .ﺎﻴًﻟﺎﺣ ﺞﺘﻨﻳُ ﻥﺎﻴﻜﻟﺍ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Turtle (0.1×)"
+msgstr "(×0.1) ﺓﺎﻔﺤﻠﺳ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Slow (0.25×)"
+msgstr "(×0.25) ﺀﻲﻄﺑ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Leisurely (0.5×)"
+msgstr "(×0.5) ﻞﻬﻣ ﻰﻠﻋ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Relaxed (0.75×)"
+msgstr "(×0.75) ﺢﻳﺮﻣ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Normal (1×)"
+msgstr "(×1) ﻱﺩﺎﻋ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast (1.25×)"
+msgstr "(×1.25) ﻊﻳﺮﺳ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Very Fast (1.5×)"
+msgstr "(×1.5) ﺍﺪًﺟ ﻊﻳﺮﺳ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Insane (2×)"
+msgstr "(×2) ﻲﻧﻮﻨﺟ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast Forward (5×)"
+msgstr "(×5) ﻊﻳﺮﺳ ﻢﻳﺪﻘﺗ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast Forward (10×)"
+msgstr "(×10) ﻊﻳﺮﺳ ﻢﻳﺪﻘﺗ"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast Forward (20×)"
+msgstr "(×20) ﻊﻳﺮﺳ ﻢﻳﺪﻘﺗ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "Tiny"
+msgstr "ﻞﻴﺌﺿ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "This map size has barely any room for even the most basic resources."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻂﺴﺑﻷ ﻰﺘﺣ ﻊﺴﺘﻳ ﺍﺬﻫ ﺔﻄﻳﺮﺨﻟﺍ ﻢﺠﺣ ﺩﺎﻜﻳ ﻻ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "Small"
+msgstr "ﺮﻴﻐﺻ"
+
+#: simulation/data/settings/map_sizes.json
+msgid ""
+"Small maps are suitable for 1v1 matches, as players can reach the enemy quickly while "
+"still having some room to expand."
+msgstr ".ﻊﺳﻮﺘﻠﻟ ﺔﺣﺎﺴﻤﻟﺍ ﺾﻌﺑ ﺀﺎﻘﺑ ﻊﻣ ﺔﻋﺮﺴﺑ ﻭﺪﻌﻟﺍ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻦﻴﺒﻋﻼﻟ ﻦﻜﻤﻳ ﺫﺇ ،1 ﺪﺿ 1 ﺕﺎﻳﺭﺎﺒﻤﻟ ﺔﺒﺳﺎﻨﻣ ﺓﺮﻴﻐﺼﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "Normal"
+msgstr "ﻱﺩﺎﻋ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "This map size provides plenty of space for two players, but even eight players fit."
+msgstr ".ﻦﻴﺒﻋﻻ ﺔﻴﻧﺎﻤﺜﻟ ﻰﺘﺣ ﻊﺴﺘﻳ ﻞﺑ ،ﻦﻴﻨﺛﺍ ﻦﻴﺒﻋﻼﻟ ﺓﺮﻴﻓﻭ ﺔﺣﺎﺴﻣ ﺍﺬﻫ ﺔﻄﻳﺮﺨﻟﺍ ﻢﺠﺣ ﺮﻓﻮﻳ"
+
+#: simulation/data/settings/map_sizes.json
+msgid ""
+"This is the ideal mapsize for 4 to 8 players, because there is plenty of space to "
+"expand while the neighbors are quickly reachable."
+msgstr ".ﺔﻋﺮﺴﺑ ﻥﺍﺮﻴﺠﻟﺍ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻦﻜﻤﻳ ﺎﻤﻨﻴﺑ ﻊﺳﻮﺘﻠﻟ ﺓﺮﻴﻓﻭ ﺔﺣﺎﺴﻣ ﻙﺎﻨﻫ ﻥﻷ ،ﻦﻴﺒﻋﻻ 8 ﻰﻟﺇ 4ـﻟ ﻲﻟﺎﺜﻤﻟﺍ ﺔﻄﻳﺮﺨﻟﺍ ﻢﺠﺣ ﻮﻫ ﺍﺬﻫ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "Large"
+msgstr "ﺮﻴﺒﻛ"
+
+#: simulation/data/settings/map_sizes.json
+msgid ""
+"The large mapsize is recommended when great portions of the map are covered with water "
+"or inaccessible mountains."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻦﻣ ﺓﺮﻴﺒﻛ ﺀﺍﺰﺟﺃ ﺎﻬﻴﻟﺇ ﻝﻮﺻﻮﻟﺍ ﺭﺬﻌﺘﻳ ﻲﺘﻟﺍ ﻝﺎﺒﺠﻟﺍ ﻭﺃ ﻩﺎﻴﻤﻟﺍ ﻲﻄﻐﺗ ﺎﻣﺪﻨﻋ ﺮﻴﺒﻜﻟﺍ ﺔﻄﻳﺮﺨﻟﺍ ﻢﺠﺤﺑ ﺢﺼﻨﻳُ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "Very Large"
+msgstr "ﺍﺪًﺟ ﺮﻴﺒﻛ"
+
+#: simulation/data/settings/map_sizes.json
+msgid ""
+"Very large maps are not recommended as it takes very long to reach the enemy and the "
+"game performance can be reduced."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺍﺩﺃ ﺾﻔﺨﻨﻳ ﺪﻗﻭ ﺍﺪًﺟ ﻼًﻳﻮﻃ ﺎﺘًﻗﻭ ﻭﺪﻌﻟﺍ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻕﺮﻐﺘﺴﻳ ﺫﺇ ﺍﺪًﺟ ﺓﺮﻴﺒﻜﻟﺍ ﻂﺋﺍﺮﺨﻟﺎﺑ ﺢﺼﻨﻳُ ﻻ"
+
+#: simulation/data/settings/map_sizes.json
+msgid "Giant"
+msgstr "ﻕﻼﻤﻋ"
+
+#: simulation/data/settings/map_sizes.json
+msgid ""
+"Giant maps are not recommended as it takes very long to reach the enemy and the game "
+"performance can be reduced."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺍﺩﺃ ﺾﻔﺨﻨﻳ ﺪﻗﻭ ﺍﺪًﺟ ﻼًﻳﻮﻃ ﺎﺘًﻗﻭ ﻭﺪﻌﻟﺍ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻕﺮﻐﺘﺴﻳ ﺫﺇ ﺔﻗﻼﻤﻌﻟﺍ ﻂﺋﺍﺮﺨﻟﺎﺑ ﺢﺼﻨﻳُ ﻻ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Gaia"
+msgstr "ﺎﻳﺎﻏ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 1"
+msgstr "1 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 2"
+msgstr "2 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 3"
+msgstr "3 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 4"
+msgstr "4 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 5"
+msgstr "5 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 6"
+msgstr "6 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 7"
+msgstr "7 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 8"
+msgstr "8 ﺐﻋﻼﻟﺍ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Circle"
+msgstr "ﺓﺮﺋﺍﺩ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Players are placed in a circle spanning the map."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﺮﺒﻋ ﺪﺘﻤﺗ ﺓﺮﺋﺍﺩ ﻲﻓ ﻥﻮﺒﻋﻼﻟﺍ ﻊﺿﻮﻳُ"
+
+#: simulation/data/settings/player_placements.json
+msgid "River"
+msgstr "ﺮﻬﻧ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Allied players are placed on two parallel lines."
+msgstr ".ﻦﻴﻳﺯﺍﻮﺘﻣ ﻦﻴﻄﺧ ﻰﻠﻋ ﺀﺎﻔﻠﺤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻊﺿﻮﻳُ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Grouped Lines"
+msgstr "ﺔﻌﻤّﺠﻣ ﻁﻮﻄﺧ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Allied players are placed along opposing radial lines."
+msgstr ".ﺔﻠﺑﺎﻘﺘﻣ ﺔﻴﻋﺎﻌﺷ ﻁﻮﻄﺧ ﻰﻠﻋ ﺀﺎﻔﻠﺤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻊﺿﻮﻳُ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Random Group"
+msgstr "ﺔﻴﺋﺍﻮﺸﻋ ﺔﻋﻮﻤﺠﻣ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Allied players are grouped, but otherwise placed randomly on the map."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﺎﻴًﺋﺍﻮﺸﻋ ﻚﻟﺫ ﺍﺪﻋ ﺎﻤﻴﻓ ﻥﻮﻌﺿﻮﻳُ ﻢﻬﻨﻜﻟ ،ﺎﻌًﻣ ﺀﺎﻔﻠﺤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻊﻤَّﺠﻳُ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Stronghold"
+msgstr "ﻞﻘﻌﻣ"
+
+#: simulation/data/settings/player_placements.json
+msgid "Allied players are tightly grouped together."
+msgstr ".ﻡﺎﻜﺣﺈﺑ ﺎﻌًﻣ ﺀﺎﻔﻠﺤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻊﻤَّﺠﻳُ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Player Population"
+msgstr "ﺐﻋﻼﻟﺍ ﻥﺎﻜﺳ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Player Population Cap"
+msgstr "ﺐﻋﻼﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Locked population cap for all players."
+msgstr ".ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺠﻟ ﻞﻔﻘﻣ ﻥﺎﻜﺳ ﺪّﺣ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Choose the player population cap."
+msgstr ".ﺐﻋﻼﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Team Population"
+msgstr "ﻖﻳﺮﻔﻟﺍ ﻥﺎﻜﺳ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Team Population Cap"
+msgstr "ﻖﻳﺮﻔﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ"
+
+#: simulation/data/settings/population_capacities.json
+msgid ""
+"Distributes a team's total population cap evenly over all its living members. Enables "
+"the setting 'Locked teams'."
+msgstr ".«ﻕﺮﻔﻟﺍ ﻞﻔﻗ» ﺩﺍﺪﻋﺇ ﻞﻌّﻔﻳ .ﺀﺎﻴﺣﻷﺍ ﻪﺋﺎﻀﻋﺃ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﻭﺎﺴﺘﻟﺎﺑ ﻲﻟﺎﻤﺟﻹﺍ ﻖﻳﺮﻔﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ ﻉﺯّﻮﻳ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Choose the team population cap."
+msgstr ".ﻖﻳﺮﻔﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "World Population"
+msgstr "ﻢﻟﺎﻌﻟﺍ ﻥﺎﻜﺳ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "World Population Cap"
+msgstr "ﻢﻟﺎﻌﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Distributes the total population cap evenly over all living players."
+msgstr ".ﺀﺎﻴﺣﻷﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﻭﺎﺴﺘﻟﺎﺑ ﻲﻟﺎﻤﺟﻹﺍ ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﻉﺯّﻮﻳ"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Choose the world population cap."
+msgstr ".ﻢﻟﺎﻌﻟﺍ ﻥﺎﻜﺳ ﺪّﺣ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Very Low"
+msgstr "ﺍﺪًﺟ ﺾﻔﺨﻨﻣ"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Low"
+msgstr "ﺾﻔﺨﻨﻣ"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Medium"
+msgstr "ﻂﺳﻮﺘﻣ"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "High"
+msgstr "ﻝٍﺎﻋ"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Very High"
+msgstr "ﺍﺪًﺟ ﻝٍﺎﻋ"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Deathmatch"
+msgstr "ﺕﻮﻤﻟﺍ ﻰﺘﺣ ﻝﺎﺘﻗ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Very Easy"
+msgstr "ﺍﺪًﺟ ﻞﻬﺳ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Choose this difficulty if you are discovering 0 A.D."
+msgstr "A.D. 0 ﻒﺸﺘﻜﺗ ﺖﻨﻛ ﺍﺫﺇ ﺔﺑﻮﻌﺼﻟﺍ ﻩﺬﻫ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Easy"
+msgstr "ﻞﻬﺳ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Choose this difficulty if you do not like being knocked down."
+msgstr ".ﻡﺰَﻬﺗُ ﻥﺃ ﺐﺤﺗ ﻻ ﺖﻨﻛ ﺍﺫﺇ ﺔﺑﻮﻌﺼﻟﺍ ﻩﺬﻫ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Choose this difficulty if you have already a good experience with 0 A.D."
+msgstr "A.D. 0 ﻲﻓ ﻼًﺻﺃ ﺓﺪﻴﺟ ﺓﺮﺒﺧ ﻚﻳﺪﻟ ﺖﻧﺎﻛ ﺍﺫﺇ ﺔﺑﻮﻌﺼﻟﺍ ﻩﺬﻫ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Hard"
+msgstr "ﺐﻌﺻ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Choose this difficulty if you want to be really challenged."
+msgstr ".ﺎﻴًﻘﻴﻘﺣ ﺎﻳًﺪﺤﺗ ﺕﺩﺭﺃ ﺍﺫﺇ ﺔﺑﻮﻌﺼﻟﺍ ﻩﺬﻫ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Very Hard"
+msgstr "ﺍﺪًﺟ ﺐﻌﺻ"
+
+#: simulation/data/settings/trigger_difficulties.json
+msgid "Choose this difficulty if you do not mind being swept out."
+msgstr ".ﺢﺴَﺘﻜﺗُ ﻥﺃ ﻚﺠﻋﺰﻳ ﻢﻟ ﺍﺫﺇ ﺔﺑﻮﻌﺼﻟﺍ ﻩﺬﻫ ﺮﺘﺧﺍ"
+
+#: simulation/data/settings/map_sizes.json simulation/data/settings/trigger_difficulties.json
+msgid "Medium"
+msgstr "ﻂﺳﻮﺘﻣ"
+
+#: simulation/data/settings/victory_conditions/capture_the_relic.json
+msgid "Capture the Relic"
+msgstr "ﺱﺪّﻘﻤﻟﺍ ﺮﺛﻷﺍ ﻰﻠﻋ ﺀﻼﻴﺘﺳﻻﺍ"
+
+#: simulation/data/settings/victory_conditions/capture_the_relic.json
+msgid ""
+"Capture all relics spread across the map and keep them for a certain time to win the "
+"game."
+msgstr ".ﺔﺒﻌﻠﻟﺎﺑ ﺯﻮﻔﻠﻟ ﺔﻨﻴﻌﻣ ﺓﺪﻣ ﺎﻬﺑ ﻆﻔﺘﺣﺍﻭ ﺔﻄﻳﺮﺨﻟﺍ ﺮﺒﻋ ﺓﺮﺸﺘﻨﻤﻟﺍ ﺔﺳﺪّﻘﻤﻟﺍ ﺭﺎﺛﻵﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻝِﻮﺘﺳﺍ"
+
+#: simulation/data/settings/victory_conditions/conquest.json
+msgid "Conquest"
+msgstr "ﻭﺰﻐﻟﺍ"
+
+#: simulation/data/settings/victory_conditions/conquest.json
+msgid "Defeat opponents by killing all their units and destroying all their structures."
+msgstr ".ﻢﻬﻴﻧﺎﺒﻣ ﻊﻴﻤﺟ ﺮﻴﻣﺪﺗﻭ ﻢﻬﺗﺍﺪﺣﻭ ﻊﻴﻤﺟ ﻞﺘﻘﺑ ﻡﻮﺼﺨﻟﺍ ﻡﺰﻫﺍ"
+
+#: simulation/data/settings/victory_conditions/conquest_civic_centers.json
+msgid "Conquest Civic Centers"
+msgstr "ﺔﻴﻧﺪﻤﻟﺍ ﺰﻛﺍﺮﻤﻟﺍ ﻭﺰﻏ"
+
+#: simulation/data/settings/victory_conditions/conquest_civic_centers.json
+msgid "Defeat opponents by destroying all their fully built civic centers."
+msgstr ".ﻞﻣﺎﻜﻟﺎﺑ ﺔﻴﻨﺒﻤﻟﺍ ﺔﻴﻧﺪﻤﻟﺍ ﻢﻫﺰﻛﺍﺮﻣ ﻊﻴﻤﺟ ﺮﻴﻣﺪﺘﺑ ﻡﻮﺼﺨﻟﺍ ﻡﺰﻫﺍ"
+
+#: simulation/data/settings/victory_conditions/conquest_structures.json
+msgid "Conquest Structures"
+msgstr "ﻲﻧﺎﺒﻤﻟﺍ ﻭﺰﻏ"
+
+#: simulation/data/settings/victory_conditions/conquest_structures.json
+msgid "Defeat opponents by destroying all their structures."
+msgstr ".ﻢﻬﻴﻧﺎﺒﻣ ﻊﻴﻤﺟ ﺮﻴﻣﺪﺘﺑ ﻡﻮﺼﺨﻟﺍ ﻡﺰﻫﺍ"
+
+#: simulation/data/settings/victory_conditions/conquest_units.json
+msgid "Conquest Units"
+msgstr "ﺕﺍﺪﺣﻮﻟﺍ ﻭﺰﻏ"
+
+#: simulation/data/settings/victory_conditions/conquest_units.json
+msgid "Defeat opponents by killing all their units."
+msgstr ".ﻢﻬﺗﺍﺪﺣﻭ ﻊﻴﻤﺟ ﻞﺘﻘﺑ ﻡﻮﺼﺨﻟﺍ ﻡﺰﻫﺍ"
+
+#: simulation/data/settings/victory_conditions/regicide.json
+msgid "Regicide"
+msgstr "ﻚﻠﻤﻟﺍ ﻞﺘﻗ"
+
+#: simulation/data/settings/victory_conditions/regicide.json
+msgid "Defeat opponents by killing their hero."
+msgstr ".ﻢﻬﻠﻄﺑ ﻞﺘﻘﺑ ﻡﻮﺼﺨﻟﺍ ﻡﺰﻫﺍ"
+
+#: simulation/data/settings/victory_conditions/wonder.json
+msgid "Wonder"
+msgstr "ﺔﺑﻮﺠﻋﺃُ"
+
+#: simulation/data/settings/victory_conditions/wonder.json
+msgid ""
+"Be the first to build or capture a Wonder and keep it for a certain time to win the "
+"game. The timer will be reset when the Wonder is destroyed or captured. If the allied "
+"victory mode is enabled, the timer will also be reset when the alliances of the owner "
+"change."
+msgstr ".ﻚﻟﺎﻤﻟﺍ ﺕﺎﻔﻟﺎﺤﺗ ﺮﻴّﻐﺗ ﺪﻨﻋ ﺎﻀًﻳﺃ ﺖﻗّﺆﻤﻟﺍ ﺮﻔَّﺼﻴُﺴﻓ ،ﻒﻟﺎﺤﺘﻤﻟﺍ ﺮﺼﻨﻟﺍ ﻊﺿﻭ ﻞﻌِّﻓُ ﺍﺫﺇﻭ .ﺎﻬﻴﻠﻋ ﺀﻼﻴﺘﺳﻻﺍ ﻭﺃ ﺔﺑﻮﺠﻋﻷُﺍ ﺮﻴﻣﺪﺗ ﺪﻨﻋ ﺖﻗّﺆﻤﻟﺍ ﺮﻔَّﺼﻴُﺳ .ﺔﺒﻌﻠﻟﺎﺑ ﺯﻮﻔﻠﻟ ﺔﻨﻴﻌﻣ ﺓﺪﻣ ﺎﻬﺑ ﻆﻔﺘﺤﻳﻭ ﺎﻬﻴﻠﻋ ﻲﻟﻮﺘﺴﻳ ﻭﺃ ﺔﺑﻮﺠﻋﺃُ ﻲﻨﺒﻳ ﻦﻣ ﻝﻭﺃ ﻦﻛ"
+
+#: simulation/helpers/Cheat.js:60
+#, javascript-format
+msgid "%(player)s has been defeated (cheat)."
+msgstr ".(ﺶﻏ) %(player)s ﻡﺰﻫُ"
+
+#: simulation/helpers/Cheat.js:74
+msgid "You need to select a building that trains units."
+msgstr ".ﺕﺍﺪﺣﻮﻟﺍ ﺏﺭّﺪﻳ ﻰﻨﺒﻣ ﺪﻳﺪﺤﺗ ﻚﻴﻠﻋ"
+
+#: simulation/helpers/Commands.js:81
+msgid "(Cheat - control all units)"
+msgstr "(ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﻢﻜﺤﺘﻟﺍ - ﺶﻏ)"
+
+#: simulation/helpers/Commands.js:96
+msgid "(Cheat - reveal map)"
+msgstr "(ﺔﻄﻳﺮﺨﻟﺍ ﻒﺸﻛ - ﺶﻏ)"
+
+#: simulation/helpers/Commands.js:446
+#, javascript-format
+msgid "%(player)s has resigned."
+msgstr ".%(player)s ﻢﻠﺴﺘﺳﺍ"
+
+#: simulation/helpers/Commands.js:624
+msgid "(Cheat - promoted units)"
+msgstr "(ﺓﺎﻗّﺮﻣ ﺕﺍﺪﺣﻭ - ﺶﻏ)"
+
+#: simulation/helpers/Commands.js:745
+msgid "Cannot upgrade as distance requirements are not verified or terrain is obstructed."
+msgstr ".ﺔﻗﺎﻌﻣ ﺲﻳﺭﺎﻀﺘﻟﺍ ﻭﺃ ﺔﻓﺎﺴﻤﻟﺍ ﺕﺎﺒﻠﻄﺘﻣ ﻦﻣ ﻖﻘﺤﺘﻳُ ﻢﻟ ﺫﺇ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/helpers/Commands.js:787
+#, javascript-format
+msgid "Attack against %(_player_)s requested."
+msgstr ".%(_player_)s ﻰﻠﻋ ﻡﻮﺠﻫ ﺐﻠﻃُ"
+
+#: simulation/helpers/Commands.js:826
+msgid "There are no bribable units"
+msgstr "ﺓﻮﺷﺮﻠﻟ ﺔﻠﺑﺎﻗ ﺕﺍﺪﺣﻭ ﺪﺟﻮﺗ ﻻ"
+
+#: simulation/helpers/Commands.js:947
+msgid "Unable to unload unit(s)."
+msgstr ".(ﺕﺍﺪﺣﻮﻟﺍ) ﺓﺪﺣﻮﻟﺍ ﻝﺍﺰﻧﺇ ﺭﺬّﻌﺗ"
+
+#: simulation/helpers/Commands.js:961
+msgid "Some unit(s) can't go back to work"
+msgstr "ﻞﻤﻌﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﻊﻴﻄﺘﺴﺗ ﻻ ﺕﺍﺪﺣﻮﻟﺍ ﺾﻌﺑ"
+
+#: simulation/helpers/Commands.js:980
+#, javascript-format
+msgid "%(unit)s can't be controlled."
+msgstr ".%(unit)s ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/helpers/Commands.js:1231
+msgid "The building's technology requirements are not met."
+msgstr ".ﻰﻨﺒﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ ﺕﺎﺒﻠﻄﺘﻣ ﻑَﻮﺘﺴﺗُ ﻢﻟ"

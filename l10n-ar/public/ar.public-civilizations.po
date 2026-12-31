@@ -1,0 +1,1414 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-11-12 01:27+0000\n"
+"PO-Revision-Date: 2025-11-12 01:27+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/data/civs/athen.json
+msgid "Silver Owls"
+msgstr "البوم الفضي"
+
+#: simulation/data/civs/athen.json
+msgid ""
+"The mines at Laureion in Attica provided Athens with a wealth of silver from which to "
+"mint her famous and highly prized coin, The Athenian Owl."
+msgstr "وفّرت مناجم لاوريون في أتيكا لأثينا ثروة من الفضة سكّت منها عملتها الشهيرة المرغوبة، بومة أثينا."
+
+#: simulation/data/civs/athen.json
+msgid "Workers +10% metal gather rate per phase advance."
+msgstr "العمال: +10% لمعدّل جمع المعدن مع كل تقدّم في المرحلة."
+
+#: simulation/data/civs/athen.json
+msgid "Epilektoi Infantry"
+msgstr "مشاة الإبيليكتوي"
+
+#: simulation/data/civs/athen.json
+msgid "The best of the hoplites were chosen to form a group of elite professional soldiers."
+msgstr "اختير أفضل الهوبليت لتشكيل جماعة من الجنود المحترفين من النخبة."
+
+#: simulation/data/civs/athen.json
+msgid "Elite Hoplites can promote to Champion Spearmen."
+msgstr "يمكن ترقية هوبليت النخبة إلى رمّاحين من النخبة."
+
+#: simulation/data/civs/athen.json
+msgid "Alcibiades"
+msgstr "ألكيبيادس"
+
+#: simulation/data/civs/athen.json
+msgid "Aristides"
+msgstr "أريستيدس"
+
+#: simulation/data/civs/athen.json
+msgid "Callias"
+msgstr "كالياس"
+
+#: simulation/data/civs/athen.json
+msgid "Chabrias"
+msgstr "خابرياس"
+
+#: simulation/data/civs/athen.json
+msgid "Cimon"
+msgstr "كيمون"
+
+#: simulation/data/civs/athen.json
+msgid "Cleisthenes"
+msgstr "كليسثينس"
+
+#: simulation/data/civs/athen.json
+msgid "Cleon"
+msgstr "كليون"
+
+#: simulation/data/civs/athen.json
+msgid "Cleophon"
+msgstr "كليوفون"
+
+#: simulation/data/civs/athen.json
+msgid "Conon"
+msgstr "كونون"
+
+#: simulation/data/civs/athen.json
+msgid "Demosthenes"
+msgstr "ديموستينس"
+
+#: simulation/data/civs/athen.json
+msgid "Ephialtes"
+msgstr "إفيالتس"
+
+#: simulation/data/civs/athen.json
+msgid "Hippias"
+msgstr "هيبياس"
+
+#: simulation/data/civs/athen.json
+msgid "Miltiades"
+msgstr "ميلتيادس"
+
+#: simulation/data/civs/athen.json
+msgid "Nicias"
+msgstr "نيكياس"
+
+#: simulation/data/civs/athen.json
+msgid "Phocion"
+msgstr "فوكيون"
+
+#: simulation/data/civs/athen.json
+msgid "Pisistratus"
+msgstr "بيسيستراتوس"
+
+#: simulation/data/civs/athen.json
+msgid "Thrasybulus"
+msgstr "ثراسيبولوس"
+
+#: simulation/data/civs/athen.json
+msgid "Thucydides"
+msgstr "ثوقيديدس"
+
+#: simulation/data/civs/athen.json
+msgid "Xenophon"
+msgstr "زينوفون"
+
+#: simulation/data/civs/brit.json
+msgid "Adminius"
+msgstr "أدمينيوس"
+
+#: simulation/data/civs/brit.json
+msgid "Cassivellaunus"
+msgstr "كاسيفيلاونوس"
+
+#: simulation/data/civs/brit.json
+msgid "Cogidubnus"
+msgstr "كوغيدوبنوس"
+
+#: simulation/data/civs/brit.json
+msgid "Commius"
+msgstr "كوميوس"
+
+#: simulation/data/civs/brit.json
+msgid "Comux"
+msgstr "كوموكس"
+
+#: simulation/data/civs/brit.json
+msgid "Dubnovellaunus"
+msgstr "دوبنوفيلاونوس"
+
+#: simulation/data/civs/brit.json
+msgid "Imanuentius"
+msgstr "إيمانوينتيوس"
+
+#: simulation/data/civs/brit.json
+msgid "Mandubracius"
+msgstr "ماندوبراكيوس"
+
+#: simulation/data/civs/brit.json
+msgid "Prasutagus"
+msgstr "براسوتاغوس"
+
+#: simulation/data/civs/brit.json
+msgid "Venutius"
+msgstr "فينوتيوس"
+
+#: simulation/data/civs/brit.json
+msgid "Vosenius"
+msgstr "فوسينيوس"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gaul.json
+msgid "Deas Celtica"
+msgstr "الربّات الكلتيات"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gaul.json
+msgid "Celtic religion and druidry inspired their warlike mindset."
+msgstr "ألهمت الديانة الكلتية والدرويدية عقليتهم المحاربة."
+
+#: simulation/data/civs/brit.json simulation/data/civs/gaul.json
+msgid "Druids increase attack rates of soldiers near them by 5%."
+msgstr "يزيد الدرويد معدّل هجوم الجنود القريبين منهم بنسبة 5%."
+
+#: simulation/data/civs/cart.json
+msgid "Trademasters"
+msgstr "أسياد التجارة"
+
+#: simulation/data/civs/cart.json
+msgid ""
+"The Carthaginians were broadly known for their extensive trade over the Mediterranean "
+"Sea."
+msgstr "اشتهر القرطاجيون على نطاق واسع بتجارتهم الواسعة عبر البحر المتوسط."
+
+#: simulation/data/civs/cart.json
+msgid "Trade ships are available in the Village Phase."
+msgstr "سفن التجارة متاحة في مرحلة القرية."
+
+#: simulation/data/civs/cart.json
+msgid "Mining Economy"
+msgstr "اقتصاد التعدين"
+
+#: simulation/data/civs/cart.json
+msgid ""
+"The Carthaginian economy was centered around mining, with stone comprising much of "
+"Carthage's structures."
+msgstr "تمحور اقتصاد قرطاج حول التعدين، إذ شكّل الحجر جانبًا كبيرًا من مبانيها."
+
+#: simulation/data/civs/cart.json
+msgid "Stone mining technologies are free and instant."
+msgstr "تقنيات تعدين الحجر مجانية وفورية."
+
+#: simulation/data/civs/cart.json
+msgid "Numidian Cavalry"
+msgstr "فرسان نوميديا"
+
+#: simulation/data/civs/cart.json
+msgid ""
+"The Numidian cavalry's horses, ancestors of the Berber horse, were small compared with "
+"other horses of the era, and were well adapted for faster movement over long distances."
+msgstr "كانت خيول فرسان نوميديا، أسلاف الحصان البربري، صغيرة مقارنة بخيول عصرها الأخرى، ومهيّأة جيدًا لحركة أسرع عبر مسافات طويلة."
+
+#: simulation/data/civs/cart.json
+msgid "Cavalry Javelineers +10% walk speed."
+msgstr "رماة المزاريق من الفرسان: +10% لسرعة المشي."
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal Barca"
+msgstr "صدربعل برقا"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal Gisco"
+msgstr "صدربعل جيسكو"
+
+#: simulation/data/civs/cart.json
+msgid "Hanno the Elder"
+msgstr "حنّون الأكبر"
+
+#: simulation/data/civs/cart.json
+msgid "Mago Barca"
+msgstr "ماغون برقا"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal the Fair"
+msgstr "صدربعل الوسيم"
+
+#: simulation/data/civs/cart.json
+msgid "Hanno the Great"
+msgstr "حنّون العظيم"
+
+#: simulation/data/civs/cart.json
+msgid "Himilco"
+msgstr "هيميلكو"
+
+#: simulation/data/civs/cart.json
+msgid "Hampsicora"
+msgstr "هامبسيكورا"
+
+#: simulation/data/civs/cart.json
+msgid "Hannibal Gisco"
+msgstr "حنبعل جيسكو"
+
+#: simulation/data/civs/cart.json
+msgid "Dido"
+msgstr "عليسة (ديدو)"
+
+#: simulation/data/civs/cart.json
+msgid "Xanthippus"
+msgstr "كسانثيبوس"
+
+#: simulation/data/civs/cart.json
+msgid "Himilco Phameas"
+msgstr "هيميلكو فامياس"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal the Boetharch"
+msgstr "صدربعل البوثارخ"
+
+#: simulation/data/civs/gaul.json
+msgid "Cativolcus"
+msgstr "كاتيفولكوس"
+
+#: simulation/data/civs/gaul.json
+msgid "Cingetorix"
+msgstr "كينغيتوريكس"
+
+#: simulation/data/civs/gaul.json
+msgid "Ambiorix"
+msgstr "أمبيوريكس"
+
+#: simulation/data/civs/gaul.json
+msgid "Liscus"
+msgstr "ليسكوس"
+
+#: simulation/data/civs/gaul.json
+msgid "Orgetorix"
+msgstr "أورغيتوريكس"
+
+#: simulation/data/civs/gaul.json
+msgid "Valetiacus"
+msgstr "فاليتياكوس"
+
+#: simulation/data/civs/gaul.json
+msgid "Viridovix"
+msgstr "فيريدوفيكس"
+
+#: simulation/data/civs/gaul.json simulation/data/civs/germ.json
+msgid "Divico"
+msgstr "ديفيكو"
+
+#: simulation/data/civs/germ.json
+msgid "Seeresses"
+msgstr "العرّافات"
+
+#: simulation/data/civs/germ.json
+msgid ""
+"Seeresses accompanied the Germanic armies and envisioned prophecies of victory from "
+"sacrifices."
+msgstr "رافقت العرّافات الجيوش الجرمانية واستشرفن نبوءات النصر من القرابين."
+
+#: simulation/data/civs/germ.json
+msgid "A unique Champion Healer unit is available in City Phase."
+msgstr "وحدة معالج من النخبة فريدة متاحة في مرحلة المدينة."
+
+#: simulation/data/civs/germ.json
+msgid "Claodicus"
+msgstr "كلاوديكوس"
+
+#: simulation/data/civs/germ.json
+msgid "Caesorix"
+msgstr "كايسوريكس"
+
+#: simulation/data/civs/han.json
+msgid "Liu Ying"
+msgstr "ليو يينغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Gong"
+msgstr "ليو غونغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Heng"
+msgstr "ليو هنغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Qi"
+msgstr "ليو تشي"
+
+#: simulation/data/civs/han.json
+msgid "Liu Che"
+msgstr "ليو تشه"
+
+#: simulation/data/civs/han.json
+msgid "Liu Fuling"
+msgstr "ليو فولينغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu He"
+msgstr "ليو خه"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bingyi"
+msgstr "ليو بينغيي"
+
+#: simulation/data/civs/han.json
+msgid "Liu Shi"
+msgstr "ليو شي"
+
+#: simulation/data/civs/han.json
+msgid "Liu Ao"
+msgstr "ليو آو"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xin"
+msgstr "ليو شين"
+
+#: simulation/data/civs/han.json
+msgid "Liu Kan"
+msgstr "ليو كان"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xuan"
+msgstr "ليو شوان"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xiu"
+msgstr "ليو شيو"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhuang"
+msgstr "ليو تشوانغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Da"
+msgstr "ليو دا"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhao"
+msgstr "ليو تشاو"
+
+#: simulation/data/civs/han.json
+msgid "Liu Long"
+msgstr "ليو لونغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Hu"
+msgstr "ليو هو"
+
+#: simulation/data/civs/han.json
+msgid "Liu Yi"
+msgstr "ليو يي"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bao"
+msgstr "ليو باو"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bing"
+msgstr "ليو بينغ"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zuan"
+msgstr "ليو تسوان"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhi"
+msgstr "ليو تشي"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bian"
+msgstr "ليو بيان"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xie"
+msgstr "ليو شيه"
+
+#: simulation/data/civs/han.json
+msgid "Liu Hong"
+msgstr "ليو هونغ"
+
+#: simulation/data/civs/iber.json
+msgid "Starting Walls"
+msgstr "أسوار البداية"
+
+#: simulation/data/civs/iber.json
+msgid ""
+"With exception to alluvial plains and river valleys, stone is abundant in the Iberian "
+"Peninsula and was greatly used in construction of structures of all types."
+msgstr "باستثناء السهول الرسوبية ووديان الأنهار، يتوافر الحجر بكثرة في شبه الجزيرة الأيبيرية، واستُخدم على نطاق واسع في بناء المنشآت على اختلاف أنواعها."
+
+#: simulation/data/civs/iber.json
+msgid "Iberians start with City Walls around their base on most maps."
+msgstr "يبدأ الأيبيريون بأسوار مدينة حول قاعدتهم في معظم الخرائط."
+
+#: simulation/data/civs/iber.json
+msgid "Massive Towers"
+msgstr "أبراج ضخمة"
+
+#: simulation/data/civs/iber.json
+msgid ""
+"Stone Towers −50% wood cost, +150% stone cost, +33% build time, +60% health, +3 "
+"garrison capacity, and +1 default arrow count."
+msgstr "الأبراج الحجرية: −50% لتكلفة الخشب، و+150% لتكلفة الحجر، و+33% لوقت البناء، و+60% للصحة، و+3 لسعة الحامية، و+1 لعدد السهام الافتراضي."
+
+#: simulation/data/civs/iber.json
+msgid "Audax"
+msgstr "أوداكس"
+
+#: simulation/data/civs/iber.json
+msgid "Calcus"
+msgstr "كالكوس"
+
+#: simulation/data/civs/iber.json
+msgid "Ditalcus"
+msgstr "ديتالكوس"
+
+#: simulation/data/civs/iber.json
+msgid "Litennon"
+msgstr "ليتنّون"
+
+#: simulation/data/civs/iber.json
+msgid "Minurus"
+msgstr "مينوروس"
+
+#: simulation/data/civs/iber.json
+msgid "Olyndicus"
+msgstr "أولينديكوس"
+
+#: simulation/data/civs/iber.json
+msgid "Orison"
+msgstr "أوريسون"
+
+#: simulation/data/civs/iber.json
+msgid "Tanginus"
+msgstr "تانغينوس"
+
+#: simulation/data/civs/iber.json
+msgid "Tautalus"
+msgstr "تاوتالوس"
+
+#: simulation/data/civs/kush.json
+msgid "Kashta"
+msgstr "كاشتا"
+
+#: simulation/data/civs/kush.json
+msgid "Alara"
+msgstr "ألارا"
+
+#: simulation/data/civs/kush.json
+msgid "Pebatjma"
+msgstr "بيباتجما"
+
+#: simulation/data/civs/kush.json
+msgid "Shabaka"
+msgstr "شباكا"
+
+#: simulation/data/civs/kush.json
+msgid "Shebitku"
+msgstr "شيبيتكو"
+
+#: simulation/data/civs/kush.json
+msgid "Qalhata"
+msgstr "قالهاتا"
+
+#: simulation/data/civs/kush.json
+msgid "Takahatenamun"
+msgstr "تاكاهاتينامون"
+
+#: simulation/data/civs/kush.json
+msgid "Tantamani"
+msgstr "تانوت آمون"
+
+#: simulation/data/civs/kush.json
+msgid "Atlanersa"
+msgstr "أتلانيرسا"
+
+#: simulation/data/civs/kush.json
+msgid "Nasalsa"
+msgstr "ناسالسا"
+
+#: simulation/data/civs/kush.json
+msgid "Malewiebamani"
+msgstr "ماليويباماني"
+
+#: simulation/data/civs/kush.json
+msgid "Shanakdakhete"
+msgstr "شاناكداخيتي"
+
+#: simulation/data/civs/kush.json
+msgid "Amanishakheto"
+msgstr "أمانيشاخيتو"
+
+#: simulation/data/civs/kush.json simulation/data/civs/pers.json
+msgid "Large Rams"
+msgstr "كباش كبيرة"
+
+#: simulation/data/civs/kush.json simulation/data/civs/pers.json
+msgid "Battering Rams +20% attack damage and +2 garrison capacity."
+msgstr "الكباش: +20% لضرر الهجوم و+2 لسعة الحامية."
+
+#: simulation/data/civs/mace.json
+msgid "Antipater"
+msgstr "أنتيباتر"
+
+#: simulation/data/civs/mace.json
+msgid "Philip IV"
+msgstr "فيليب الرابع"
+
+#: simulation/data/civs/mace.json
+msgid "Lysimachus"
+msgstr "ليسيماخوس"
+
+#: simulation/data/civs/mace.json
+msgid "Pyrrhus of Epirus"
+msgstr "بيروس ملك إبيروس"
+
+#: simulation/data/civs/mace.json
+msgid "Antigonus II Gonatas"
+msgstr "أنتيغونوس الثاني غوناتاس"
+
+#: simulation/data/civs/mace.json
+msgid "Demetrius II Aetolicus"
+msgstr "ديمتريوس الثاني الأيتولي"
+
+#: simulation/data/civs/mace.json
+msgid "Philip V"
+msgstr "فيليب الخامس"
+
+#: simulation/data/civs/mace.json
+msgid "Perseus"
+msgstr "بيرسيوس"
+
+#: simulation/data/civs/mace.json
+msgid "Craterus"
+msgstr "كراتيروس"
+
+#: simulation/data/civs/mace.json
+msgid "Meleager"
+msgstr "ميلياغر"
+
+#: simulation/data/civs/mace.json simulation/data/civs/spart.json
+msgid "Lysander"
+msgstr "ليساندر"
+
+#: simulation/data/civs/maur.json
+msgid "Bindusara Maurya"
+msgstr "بيندوسارا ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Brihadratha Maurya"
+msgstr "بريهادراتا ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Dasharatha Maurya"
+msgstr "داشاراتا ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Devavarman Maurya"
+msgstr "ديفافارمان ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Kunala Maurya"
+msgstr "كونالا ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Samprati Maurya"
+msgstr "سامبراتي ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Shalishuka Maurya"
+msgstr "شاليشوكا ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Shatadhanvan Maurya"
+msgstr "شاتادهانفان ماوريا"
+
+#: simulation/data/civs/maur.json
+msgid "Tivala Maurya"
+msgstr "تيفالا ماوريا"
+
+#: simulation/data/civs/pers.json
+msgid "Darics"
+msgstr "عملات الداريك"
+
+#: simulation/data/civs/pers.json
+msgid "Land Traders +25% trade gain."
+msgstr "تجار البر: +25% لمكاسب التجارة."
+
+#: simulation/data/civs/pers.json
+msgid "Times of War"
+msgstr "أزمنة الحرب"
+
+#: simulation/data/civs/pers.json
+msgid "The Persians were known for their large cavalry contingent."
+msgstr "اشتهر الفرس بقوة فرسانهم الكبيرة."
+
+#: simulation/data/civs/pers.json
+msgid "The batch training time of units trained in Stables decreases each phase advance."
+msgstr "ينخفض وقت التدريب بالدفعات للوحدات المدرَّبة في الإسطبلات مع كل تقدّم في المرحلة."
+
+#: simulation/data/civs/pers.json
+msgid "Satrapy Tribute"
+msgstr "إتاوة المرزبانيات"
+
+#: simulation/data/civs/pers.json
+msgid ""
+"The empire was divided into provinces, called “Satrapies,” that sent yearly tribute to "
+"the ruling Persian dynasty in Persepolis as a form of tax."
+msgstr "قُسّمت الإمبراطورية إلى ولايات تُدعى «المرزبانيات»، كانت ترسل إتاوة سنوية إلى الأسرة الفارسية الحاكمة في برسيبوليس بوصفها ضربًا من الضريبة."
+
+#: simulation/data/civs/pers.json
+msgid "Upgrade the Throne Hall to receive a free trickle of a desired resource."
+msgstr "رقِّ قاعة العرش لتحصل على تدفّق مجاني مستمر من مورد من اختيارك."
+
+#: simulation/data/civs/pers.json
+msgid "Cambyses II"
+msgstr "قمبيز الثاني"
+
+#: simulation/data/civs/pers.json
+msgid "Bardiya"
+msgstr "بارديا"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha I"
+msgstr "أرتحشستا الأول"
+
+#: simulation/data/civs/pers.json
+msgid "Darayavahush II"
+msgstr "دارا الثاني"
+
+#: simulation/data/civs/pers.json
+msgid "Darayavahush III"
+msgstr "دارا الثالث"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha II"
+msgstr "أرتحشستا الثاني"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha III"
+msgstr "أرتحشستا الثالث"
+
+#: simulation/data/civs/pers.json
+msgid "Haxamanish"
+msgstr "هخامنش"
+
+#: simulation/data/civs/pers.json
+msgid "Xsayarsa II"
+msgstr "خشايارشا الثاني"
+
+#: simulation/data/civs/ptol.json
+msgid "Polybolos"
+msgstr "البوليبولوس"
+
+#: simulation/data/civs/ptol.json
+msgid "Bolt Shooters −45% attack damage and −50% attack time."
+msgstr "قاذفات السهام الكبيرة: −45% لضرر الهجوم و−50% لوقت الهجوم."
+
+#: simulation/data/civs/ptol.json
+msgid "Nile Delta"
+msgstr "دلتا النيل"
+
+#: simulation/data/civs/ptol.json
+msgid ""
+"The Nile Delta is a region where the Nile River divides into several branches to flow "
+"into the Mediterranean Sea, in northern Egypt."
+msgstr "دلتا النيل منطقة يتفرّع فيها نهر النيل إلى عدّة فروع ليصبّ في البحر المتوسط، في شمال مصر."
+
+#: simulation/data/civs/ptol.json
+msgid "The three farming technologies are available in Village Phase."
+msgstr "تقنيات الزراعة الثلاث متاحة في مرحلة القرية."
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Philadelphus"
+msgstr "بطليموس فيلادلفوس"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Epigone"
+msgstr "بطليموس إبيغونوس"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Eurgetes"
+msgstr "بطليموس يورغيتيس"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Epiphanes"
+msgstr "بطليموس إبيفانيس"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Philometor"
+msgstr "بطليموس فيلوميتور"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Eupator"
+msgstr "بطليموس يوباتور"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Alexander"
+msgstr "بطليموس الإسكندر"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Neos Dionysos"
+msgstr "بطليموس نيوس ديونيسوس"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Neos Philopater"
+msgstr "بطليموس نيوس فيلوباتور"
+
+#: simulation/data/civs/ptol.json
+msgid "Berenice Philopater"
+msgstr "برنيكي فيلوباتور"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Tryphaena"
+msgstr "كليوباترا تريفاينا"
+
+#: simulation/data/civs/ptol.json
+msgid "Berenice Epiphaneia"
+msgstr "برنيكي إبيفانيا"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Philopater"
+msgstr "كليوباترا فيلوباتور"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Selene"
+msgstr "كليوباترا سيليني"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra II Philometora Soteira"
+msgstr "كليوباترا الثانية فيلوميتورا سوتيرا"
+
+#: simulation/data/civs/ptol.json
+msgid "Arsinoe IV"
+msgstr "أرسينوي الرابعة"
+
+#: simulation/data/civs/ptol.json
+msgid "Arsinoe II"
+msgstr "أرسينوي الثانية"
+
+#: simulation/data/civs/rome.json
+msgid "Fertility"
+msgstr "الخصوبة"
+
+#: simulation/data/civs/rome.json
+msgid "Rome was one of the most populous cities in the ancient world."
+msgstr "كانت روما من أكثر مدن العالم القديم سكانًا."
+
+#: simulation/data/civs/rome.json
+msgid "Women train from houses without the need to research Fertility Festival."
+msgstr "تتدرّب النساء من البيوت دون حاجة إلى بحث مهرجان الخصوبة."
+
+#: simulation/data/civs/rome.json
+msgid "Testudo Formation"
+msgstr "تشكيل التيستودو (السلحفاة)"
+
+#: simulation/data/civs/rome.json
+msgid ""
+"The Romans commonly used the Testudo or 'turtle' formation for defense: Legionaries "
+"were formed into hollow squares with twelve men on each side, standing so close "
+"together that their shields overlapped like fish scales."
+msgstr "شاع لدى الرومان استخدام تشكيل التيستودو، أي «السلحفاة»، للدفاع: إذ اصطفّ جنود الفيالق في مربعات مجوّفة، في كل جانب منها اثنا عشر رجلًا، يقفون متقاربين حتى تتراكب تروسهم كقشور السمك."
+
+#: simulation/data/civs/rome.json
+msgid "Roman Legionaries can form a Testudo."
+msgstr "يمكن لجنود الفيالق الرومانية تشكيل التيستودو."
+
+#: simulation/data/civs/rome.json
+msgid "Centurions"
+msgstr "قادة المائة"
+
+#: simulation/data/civs/rome.json
+msgid "Centurions were the officers responsible for a centuria, a group of 100 soldiers."
+msgstr "كان قادة المائة الضباط المسؤولين عن السنتوريا، وهي وحدة من 100 جندي."
+
+#: simulation/data/civs/rome.json
+msgid "Promote Elite Rank Spearmen or Swordsmen to Champion Centurions."
+msgstr "رقِّ الرمّاحين أو السيّافين من رتبة النخبة إلى قادة مائة من النخبة."
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Junius Brutus"
+msgstr "لوسيوس يونيوس بروتوس"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Tarquinius Collatinus"
+msgstr "لوسيوس تاركوينيوس كولاتينوس"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Julius Caesar Octavianus"
+msgstr "غايوس يوليوس قيصر أوكتافيانوس"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Vipsanius Agrippa"
+msgstr "ماركوس فيبسانيوس أغريبا"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Iulius Iullus"
+msgstr "غايوس يوليوس يولوس"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Servilius Structus Ahala"
+msgstr "غايوس سيرفيليوس ستروكتوس أهالا"
+
+#: simulation/data/civs/rome.json
+msgid "Publius Cornelius Rufinus"
+msgstr "بوبليوس كورنيليوس روفينوس"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Papirius Cursor"
+msgstr "لوسيوس بابيريوس كورسور"
+
+#: simulation/data/civs/rome.json
+msgid "Aulus Manlius Capitolinus"
+msgstr "أولوس مانليوس كابيتولينوس"
+
+#: simulation/data/civs/rome.json
+msgid "Publius Sempronius Tuditanus"
+msgstr "بوبليوس سيمبرونيوس توديتانوس"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Cornelius Cethegus"
+msgstr "ماركوس كورنيليوس كيثيغوس"
+
+#: simulation/data/civs/rome.json
+msgid "Quintus Caecilius Metellus Pius"
+msgstr "كوينتوس كايكيليوس ميتيلوس بيوس"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Licinius Crassus"
+msgstr "ماركوس ليسينيوس كراسوس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus I Soter"
+msgstr "أنطيوخوس الأول سوتير"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus II Theos"
+msgstr "أنطيوخوس الثاني ثيوس"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus II Callinicus"
+msgstr "سلوقس الثاني كالينيكوس"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus III Ceraunus"
+msgstr "سلوقس الثالث كيراونوس"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus IV Philopator"
+msgstr "سلوقس الرابع فيلوباتور"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus V Eupator"
+msgstr "أنطيوخوس الخامس يوباتور"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius I Soter"
+msgstr "ديمتريوس الأول سوتير"
+
+#: simulation/data/civs/sele.json
+msgid "Alexander I Balas"
+msgstr "الإسكندر الأول بالاس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VI Dionysus"
+msgstr "أنطيوخوس السادس ديونيسوس"
+
+#: simulation/data/civs/sele.json
+msgid "Diodotus Tryphon"
+msgstr "ديودوتوس تريفون"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VII Sidetes"
+msgstr "أنطيوخوس السابع سيديتيس"
+
+#: simulation/data/civs/sele.json
+msgid "Alexander II Zabinas"
+msgstr "الإسكندر الثاني زابيناس"
+
+#: simulation/data/civs/sele.json
+msgid "Cleopatra Thea"
+msgstr "كليوباترا ثيا"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus V Philometor"
+msgstr "سلوقس الخامس فيلوميتور"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VIII Grypus"
+msgstr "أنطيوخوس الثامن غريبوس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus IX Cyzicenus"
+msgstr "أنطيوخوس التاسع كيزيكينوس"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus VI Epiphanes"
+msgstr "سلوقس السادس إبيفانيس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus X Eusebes"
+msgstr "أنطيوخوس العاشر يوسيبس"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius III Eucaerus"
+msgstr "ديمتريوس الثالث يوكايروس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XI Epiphanes"
+msgstr "أنطيوخوس الحادي عشر إبيفانيس"
+
+#: simulation/data/civs/sele.json
+msgid "Philip I Philadelphus"
+msgstr "فيليب الأول فيلادلفوس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XII Dionysus"
+msgstr "أنطيوخوس الثاني عشر ديونيسوس"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus VII Kybiosaktes"
+msgstr "سلوقس السابع كيبيوساكتيس"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XIII Asiaticus"
+msgstr "أنطيوخوس الثالث عشر الآسيوي"
+
+#: simulation/data/civs/sele.json
+msgid "Philip II Philoromaeus"
+msgstr "فيليب الثاني فيلورومايوس"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius II Nicator"
+msgstr "ديمتريوس الثاني نيكاتور"
+
+#: simulation/data/civs/spart.json
+msgid "Ritualistic Exercise"
+msgstr "التدريب الطقسي"
+
+#: simulation/data/civs/spart.json
+msgid "Citizen-Soldiers +40% health and +50% melee attack hack damage."
+msgstr "الجنود المواطنون: +40% للصحة و+50% لضرر هجوم القطع في القتال القريب."
+
+#: simulation/data/civs/spart.json
+msgid "Laws of Lycurgus"
+msgstr "قوانين ليكورغوس"
+
+#: simulation/data/civs/spart.json
+msgid ""
+"Under the constitution written by the mythical lawgiver Lycurgus, society was shaped "
+"around the training and development of superior warriors in defense of the Spartan "
+"state."
+msgstr "في ظل الدستور الذي كتبه المشرّع الأسطوري ليكورغوس، تشكّل المجتمع حول تدريب محاربين متفوّقين وتطويرهم دفاعًا عن دولة إسبرطة."
+
+#: simulation/data/civs/spart.json
+msgid ""
+"Champion Hoplites are available in village phase, and can promote to highly experienced"
+" Olympic Champions."
+msgstr "هوبليت النخبة متاحون في مرحلة القرية، ويمكن ترقيتهم إلى أبطال أولمبيين ذوي خبرة عالية."
+
+#: simulation/data/civs/spart.json
+msgid "Agoge"
+msgstr "الأغوغي"
+
+#: simulation/data/civs/spart.json
+msgid ""
+"The institution of the Agoge was established to rigorously train Spartan boys from the "
+"age of 6 to be fearsome warriors."
+msgstr "أُنشئ نظام الأغوغي لتدريب فتيان إسبرطة تدريبًا صارمًا منذ سن 6 ليصبحوا محاربين مرهوبين."
+
+#: simulation/data/civs/spart.json
+msgid "Champion Hoplites -10% attack time."
+msgstr "هوبليت النخبة: -10% لوقت الهجوم."
+
+#: simulation/data/civs/spart.json
+msgid "Agesilaus"
+msgstr "أجيسيلاوس"
+
+#: simulation/data/civs/spart.json
+msgid "Agesipolis"
+msgstr "أجيسيبوليس"
+
+#: simulation/data/civs/spart.json
+msgid "Agis II"
+msgstr "أجيس الثاني"
+
+#: simulation/data/civs/spart.json
+msgid "Anaxandridas"
+msgstr "أناكسانريداس"
+
+#: simulation/data/civs/spart.json
+msgid "Archidamus"
+msgstr "أرخيداموس"
+
+#: simulation/data/civs/spart.json
+msgid "Cleomenes"
+msgstr "كليومينس"
+
+#: simulation/data/civs/spart.json
+msgid "Dienekes"
+msgstr "ديينيكيس"
+
+#: simulation/data/civs/spart.json
+msgid "Echestratus"
+msgstr "إخيستراتوس"
+
+#: simulation/data/civs/spart.json
+msgid "Eucleidas"
+msgstr "يوكليداس"
+
+#: simulation/data/civs/spart.json
+msgid "Eurybiades"
+msgstr "يوريبيادس"
+
+#: simulation/data/civs/spart.json
+msgid "Eurycrates"
+msgstr "يوريكراتس"
+
+#: simulation/data/civs/spart.json
+msgid "Gylippus"
+msgstr "غيليبوس"
+
+#: simulation/data/civs/spart.json
+msgid "Leotychidas"
+msgstr "ليوتخيداس"
+
+#: simulation/data/civs/spart.json
+msgid "Pausanias"
+msgstr "باوسانياس"
+
+#: simulation/templates/special/players/athen.xml:8
+msgid "Athenians"
+msgstr "الأثينيون"
+
+#: simulation/templates/special/players/athen.xml:9
+msgid ""
+"The Greek city-state of Athens is remembered as a famed center for the arts, learning, "
+"and philosophy, as well as one of the earliest forms of democracy. That wasn't to say "
+"that they weren't warriors. Athens at its height had one of the most powerful navies in"
+" the ancient world and through conquering and colonizing built a vast empire.\\nAncient"
+" Athens rose to an imperial power after defeating the invading Persians twice in the "
+"early fifth century BC and fell in 330 BC, when they lost the Battle of Chaeronea to "
+"King Phillip II of Macedonia. While after that it never rose again to power, Athens "
+"still was renowned for its learning and its scholars were well sought out as teachers."
+msgstr "تُذكَر أثينا، المدينة-الدولة اليونانية، بوصفها مركزًا ذائع الصيت للفنون والعلم والفلسفة، وواحدة من أقدم صور الديمقراطية. ولم يعنِ ذلك أن أهلها لم يكونوا محاربين؛ فقد امتلكت أثينا في ذروتها واحدًا من أقوى أساطيل العالم القديم، وبنت بالغزو والاستعمار إمبراطورية واسعة.\\nنهضت أثينا القديمة إلى قوة إمبراطورية بعد أن هزمت الفرس الغزاة مرتين في مطلع القرن الخامس ق.م.، وسقطت عام 330 ق.م. حين خسرت معركة خيرونيا أمام الملك فيليب الثاني ملك مقدونيا. ومع أنها لم تنهض بعد ذلك إلى القوة أبدًا، ظلّت مشهورة بعلمها، وكان علماؤها مطلوبين بشدّة معلّمين."
+
+#: simulation/templates/special/players/brit.xml:8
+msgid "Britons"
+msgstr "البريطونيون"
+
+#: simulation/templates/special/players/brit.xml:9
+msgid ""
+"The Britons were the Celtic tribes of the British Isles. Using chariots, longswordsmen "
+"and powerful melee soldiers, they staged fearsome revolts against Rome to protect their"
+" customs and interests. Also, they built thousands of unique structures such as hill "
+"forts, crannogs and brochs."
+msgstr "كان البريطونيون قبائل الكلت في الجزر البريطانية. وباستخدام العربات الحربية والسيّافين ذوي السيوف الطويلة وجنود أقوياء في القتال القريب، شنّوا ثورات مرهوبة ضد روما حمايةً لعاداتهم ومصالحهم. وبنوا أيضًا آلاف المنشآت الفريدة، مثل حصون التلال والكرانوغات والبروخات."
+
+#: simulation/templates/special/players/cart.xml:8
+msgid "Carthaginians"
+msgstr "القرطاجيون"
+
+#: simulation/templates/special/players/cart.xml:9
+msgid ""
+"Carthage, a city-state in modern-day Tunisia, was a formidable force in the western "
+"Mediterranean, eventually taking over much of North Africa and modern-day Spain in the "
+"third century BC. The sailors of Carthage were among the fiercest contenders on the "
+"high seas, and masters of naval trade. They deployed towered War Elephants on the "
+"battlefield to fearsome effect, and had defensive walls so strong, they were never "
+"breached."
+msgstr "كانت قرطاج، وهي مدينة-دولة في تونس الحديثة، قوة هائلة في غرب البحر المتوسط، إذ سيطرت في نهاية المطاف على جانب كبير من شمال أفريقيا وإسبانيا الحديثة في القرن الثالث ق.م. وكان بحّارتها من أشرس المنافسين في أعالي البحار، وسادة التجارة البحرية. ونشرت في ساحة المعركة أفيال حرب تعلوها الأبراج فأحدثت أثرًا مرهوبًا، وكانت أسوارها الدفاعية من القوة بحيث لم تُخترق قط."
+
+#: simulation/templates/special/players/gaia.xml:9
+msgid "Gaia"
+msgstr "غايا"
+
+#: simulation/templates/special/players/gaul.xml:8
+msgid "Gauls"
+msgstr "الغال"
+
+#: simulation/templates/special/players/gaul.xml:9
+msgid ""
+"The Gauls were the Celtic tribes of continental Europe. Dominated by a priestly class "
+"of Druids, they featured a sophisticated culture of advanced metalworking, agriculture,"
+" trade and even road engineering. With heavy infantry and cavalry, Gallic warriors "
+"valiantly resisted Caesar's campaign of conquest and Rome's authoritarian rule."
+msgstr "كان الغال قبائل الكلت في أوروبا القارية. وقد هيمنت عليهم طبقة كهنوتية من الدرويد، وتميّزوا بثقافة متقدّمة في تشغيل المعادن والزراعة والتجارة وحتى هندسة الطرق. وبمشاة وفرسان ثقال، قاوم محاربو الغال ببسالة حملة قيصر للغزو وحكم روما الاستبدادي."
+
+#. Translation: This string does NOT refer to modern-day Germans, but rather to the ancient
+#. Germanic tribes such as the Cimbri.
+#: simulation/templates/special/players/germ.xml:8
+msgid "Germans"
+msgstr "الجرمان"
+
+#: simulation/templates/special/players/germ.xml:9
+msgid ""
+"The largest migration in Europe of this period was that of the Cimbri people. The "
+"Cimbri were a large group of Germanic peoples originally from the Jutland region, in "
+"the north of modern-day Denmark. In the late 2nd century BC, their migration south into"
+" Italy and France would spark the decade-long Cimbrian War against the Roman Republic, "
+"bringing \"Terror Germanicus\" to the hearts of the Roman people."
+msgstr "كانت أكبر هجرة في أوروبا في هذه الفترة هجرة شعب الكيمبري، وهم جماعة كبيرة من الشعوب الجرمانية أصلها من منطقة يوتلاند في شمال الدنمارك الحديثة. وفي أواخر القرن الثاني ق.م.، أشعلت هجرتهم جنوبًا إلى إيطاليا وفرنسا حرب الكيمبري التي دامت عقدًا ضد الجمهورية الرومانية، وبثّت «الرعب الجرماني» في قلوب الشعب الروماني."
+
+#: simulation/templates/special/players/han.xml:16
+msgid "Han"
+msgstr "الهان"
+
+#: simulation/templates/special/players/han.xml:17
+msgid ""
+"The Han dynasty was the second imperial dynasty of China. Founded by the commoner Liu "
+"Bang, the empire lasted from 202 BC to AD 220 with a short break from AD 9 to AD 23 "
+"when Wang Mang took the throne, making it the longest imperial dynasty in Chinese "
+"history. The Han dynasty was a period of relative peace, as well as cultural and "
+"technological growth, and for that reason is considered the first \"Golden Age of "
+"China\". The name of today's largest ethnic group in the world, the Han Chinese, "
+"derives from this very period."
+msgstr "كانت أسرة هان ثاني أسرة إمبراطورية في الصين. أسّسها ليو بانغ، وهو من عامة الشعب، ودامت الإمبراطورية من 202 ق.م. إلى 220 م، مع انقطاع قصير من 9 م إلى 23 م حين اعتلى وانغ مانغ العرش، ما يجعلها أطول الأسر الإمبراطورية عمرًا في تاريخ الصين. وكان عصر هان فترة سلام نسبي ونمو ثقافي وتقني، ولذلك يُعدّ أول «عصر ذهبي» للصين. ومن هذه الفترة بالذات اشتُقّ اسم أكبر جماعة عرقية في العالم اليوم، وهم صينيو الهان."
+
+#: simulation/templates/special/players/iber.xml:8
+msgid "Iberians"
+msgstr "الإيبيريون"
+
+#: simulation/templates/special/players/iber.xml:9
+msgid ""
+"The Iberians were a people of mysterious origins and language, with a strong tradition "
+"of horsemanship and metalworking. A relatively peaceful culture, they usually fought in"
+" other's battles only as mercenaries. However, they proved tenacious when Rome sought "
+"to take their land and freedom from them, and employed pioneering guerrilla tactics and"
+" flaming javelins as they fought back."
+msgstr "كان الإيبيريون شعبًا غامض الأصول واللغة، ذا تقليد راسخ في الفروسية وتشغيل المعادن. وكانت ثقافتهم مسالمة نسبيًا، فلم يقاتلوا عادة في معارك غيرهم إلا مرتزقة. غير أنهم أثبتوا عنادًا شديدًا حين سعت روما إلى انتزاع أرضهم وحريتهم منهم، واستخدموا أساليب حرب عصابات رائدة ومزاريق مشتعلة وهم يردّون الهجوم."
+
+#: simulation/templates/special/players/kush.xml:8
+msgid "Kushites"
+msgstr "الكوشيون"
+
+#: simulation/templates/special/players/kush.xml:9
+msgid ""
+"The Kingdom of Kush was an African kingdom located at the confluences of the Blue Nile,"
+" White Nile, and River Atbara, in present-day Sudan. It rose following the collapse of "
+"Egypt's New Kingdom, with its early capital at Napata. In the 8th century BC, the "
+"Kushites invaded Egypt and established the Twenty-fifth dynasty, ruling as Pharaohs "
+"until expelled by the Assyrians. The capital moved to Meroe, the center of the Meroitic"
+" kingdom known as Aethiopia in Greek geography. Weakened due to internal rebellion, The"
+" kingdom lasted until the 4th century AD and was overtaken by the Kingdom of Axum. "
+"Influenced by Egyptian culture, the Kushites built throughout their reign pyramids and "
+"temples and worshipped gods like Amun."
+msgstr "كانت مملكة كوش مملكة أفريقية تقع عند ملتقى النيل الأزرق والنيل الأبيض ونهر عطبرة، في السودان الحالي. نهضت عقب انهيار الدولة الحديثة في مصر، وكانت عاصمتها الأولى نبتة. وفي القرن الثامن ق.م. غزا الكوشيون مصر وأسّسوا الأسرة الخامسة والعشرين، وحكموا فراعنة حتى طردهم الآشوريون. ثم انتقلت العاصمة إلى مروي، مركز مملكة مروي المعروفة باسم إثيوبيا في الجغرافيا اليونانية. وظلّت المملكة، وقد أضعفتها الثورات الداخلية، قائمة حتى القرن الرابع الميلادي، ثم استولت عليها مملكة أكسوم. وبفضل تأثرهم بالثقافة المصرية، بنى الكوشيون طوال حكمهم الأهرام والمعابد وعبدوا آلهة مثل آمون."
+
+#: simulation/templates/special/players/mace.xml:8
+msgid "Macedonians"
+msgstr "المقدونيون"
+
+#: simulation/templates/special/players/mace.xml:9
+msgid ""
+"Macedonia was an ancient Greek kingdom, centered in the northeastern part of the Greek "
+"peninsula. Under the leadership of Alexander the Great, Macedonian forces and allies "
+"took over most of the world they knew, including Egypt, Persia and parts of the Indian "
+"subcontinent, allowing a diffusion of Hellenic and eastern cultures for years to come."
+msgstr "كانت مقدونيا مملكة يونانية قديمة، مركزها الجزء الشمالي الشرقي من شبه الجزيرة اليونانية. وبقيادة الإسكندر الأكبر، سيطرت قوات مقدونيا وحلفاؤها على معظم العالم الذي عرفوه، بما فيه مصر وفارس وأجزاء من شبه القارة الهندية، ما أتاح انتشار الثقافتين الهيلينية والشرقية وتلاقحهما لسنوات مقبلة."
+
+#: simulation/templates/special/players/maur.xml:8
+msgid "Mauryas"
+msgstr "الماوريون"
+
+#: simulation/templates/special/players/maur.xml:9
+msgid ""
+"Founded in 322 BC by Chandragupta Maurya, the Mauryan Empire was the first to rule most"
+" of the Indian subcontinent, and was one of the largest and most populous empires of "
+"antiquity. Its military featured bowmen who used the long-range bamboo longbow, fierce "
+"female warriors, chariots, and thousands of armored war elephants. Its philosophers, "
+"especially the famous Acharya Chanakya, contributed to such varied fields such as "
+"economics, religion, diplomacy, warfare, and good governance. Under the rule of Ashoka "
+"the Great, the empire saw 40 years of peace, harmony, and prosperity."
+msgstr "تأسست الإمبراطورية الماورية عام 322 ق.م. على يد تشاندراغوبتا ماوريا، وكانت أول إمبراطورية تحكم معظم شبه القارة الهندية، وواحدة من أكبر إمبراطوريات العصور القديمة وأكثرها سكانًا. وضمّ جيشها رماة يستخدمون قوس الخيزران الطويل بعيد المدى، ومحاربات شرسات، وعربات حربية، وآلافًا من أفيال الحرب المدرّعة. وأسهم فلاسفتها، ولا سيما آتشاريا تشاناكيا الشهير، في مجالات متنوعة كالاقتصاد والدين والدبلوماسية والحرب والحكم الرشيد. وفي عهد أشوكا العظيم، شهدت الإمبراطورية 40 عامًا من السلام والوئام والازدهار."
+
+#: simulation/templates/special/players/pers.xml:8
+msgid "Persians"
+msgstr "الفرس"
+
+#: simulation/templates/special/players/pers.xml:9
+msgid ""
+"The Persian Empire, when ruled by the Achaemenid dynasty, was one of the greatest "
+"empires of antiquity, stretching at its zenith from the Indus Valley in the east to "
+"Greece in the west. The Persians were the pioneers of empire-building of the ancient "
+"world, successfully imposing a centralized rule over various peoples with different "
+"customs, laws, religions and languages, and building a cosmopolitan army made up of "
+"contingents from each of these nations."
+msgstr "كانت الإمبراطورية الفارسية، حين حكمتها الأسرة الأخمينية، واحدة من أعظم إمبراطوريات العصور القديمة، إذ امتدت في ذروتها من وادي السند شرقًا إلى اليونان غربًا. وكان الفرس روّاد بناء الإمبراطوريات في العالم القديم، ففرضوا بنجاح حكمًا مركزيًا على شعوب شتى تختلف عاداتها وقوانينها وأديانها ولغاتها، وبنوا جيشًا متعدد الأمم مؤلفًا من فرق من كل من هذه الأمم."
+
+#: simulation/templates/special/players/ptol.xml:16
+msgid "Ptolemies"
+msgstr "البطالمة"
+
+#: simulation/templates/special/players/ptol.xml:17
+msgid ""
+"The Ptolemaic dynasty was a Macedonian Greek royal family which ruled the Ptolemaic "
+"Empire in Egypt during the Hellenistic period. Their rule lasted for 275 years, from "
+"305 BC to 30 BC. They were the last dynasty of ancient Egypt."
+msgstr "كانت الأسرة البطلمية أسرة ملكية مقدونية يونانية حكمت الإمبراطورية البطلمية في مصر خلال العصر الهلينستي. ودام حكمها 275 عامًا، من 305 ق.م. إلى 30 ق.م. وكانت آخر أسر مصر القديمة."
+
+#: simulation/templates/special/players/rome.xml:8
+msgid "Romans"
+msgstr "الرومان"
+
+#: simulation/templates/special/players/rome.xml:9
+msgid ""
+"The Romans controlled one of the largest empires of the ancient world, stretching at "
+"its peak from southern Scotland to the Sahara Desert, and containing between 60 million"
+" and 80 million inhabitants, one quarter of the Earth's population at that time. Rome "
+"also remained one of the strongest nations on earth for almost 800 years. The Romans "
+"were the supreme builders of the ancient world, excelled at siege warfare and had an "
+"exquisite infantry and navy."
+msgstr "سيطر الرومان على واحدة من أكبر إمبراطوريات العالم القديم، إذ امتدت في ذروتها من جنوب اسكتلندا إلى الصحراء الكبرى، وضمّت ما بين 60 و80 مليون نسمة، أي ربع سكان الأرض آنذاك. وظلّت روما أيضًا واحدة من أقوى أمم الأرض قرابة 800 عام. وكان الرومان بنّائي العالم القديم الأبرع، وتفوّقوا في حرب الحصار، وامتلكوا مشاة وأسطولًا رائعين."
+
+#: simulation/templates/special/players/sele.xml:16
+msgid "Seleucids"
+msgstr "السلوقيون"
+
+#: simulation/templates/special/players/sele.xml:17
+msgid "The Macedonian-Greek dynasty that ruled most of Alexander's former empire."
+msgstr "الأسرة المقدونية اليونانية التي حكمت معظم إمبراطورية الإسكندر السابقة."
+
+#: simulation/templates/special/players/spart.xml:6
+msgid "Spartans"
+msgstr "الإسبرطيون"
+
+#: simulation/templates/special/players/spart.xml:7
+msgid ""
+"Sparta was a prominent city-state in Ancient Greece, and its dominant military power "
+"started in the 7th century BC. It peaked after the Peloponnesian Wars in the late fifth"
+" century BC but declined soon after, ending when they lost to Thebes in the battle of "
+"Leuctra in 371 BC.\\nSpartan culture was obsessed with military training; all Spartan "
+"boys were drafted into strict training at age seven, and their military service lasted "
+"until they were sixty. All trades were done by their serfs, the Helots. Spartans lived "
+"a strict and minimalistic lifestyle, separate from many of the other civilizations, due"
+" to reforms such as iron money, which were given by Lycurgus, the legendary lawgiver."
+msgstr "كانت إسبرطة مدينة-دولة بارزة في اليونان القديمة، وبدأت قوتها العسكرية المهيمنة في القرن السابع ق.م. وبلغت ذروتها بعد الحروب البيلوبونيزية في أواخر القرن الخامس ق.م.، ثم أخذت في التراجع بعد ذلك بوقت قصير، وانتهى أمرها حين خسرت أمام طيبة في معركة ليوكترا عام 371 ق.م.\\nكانت ثقافة إسبرطة مهووسة بالتدريب العسكري؛ إذ جُنّد جميع فتيان إسبرطة في تدريب صارم في سن السابعة، ودامت خدمتهم العسكرية حتى بلغوا الستين. وقام أقنانهم، الهيلوت، بجميع الحرف. وعاش الإسبرطيون حياة صارمة متقشّفة، منفصلين عن كثير من الحضارات الأخرى، بفضل إصلاحات كالنقود الحديدية، وضعها ليكورغوس، المشرّع الأسطوري."
+
+#: crown-of-dust/arab-civ
+msgid "Arabs (Nabataeans)"
+msgstr "العرب (الأنباط)"
+
+#: crown-of-dust/arab-civ
+msgid "The Nabataean Arabs rose from the sandstone canyons of Petra to control the legendary Incense Road linking Southern Arabia, Egypt, and the Mediterranean from the 4th century BCE to the 2nd century CE. Masters of desert hydraulics, rock-cut architecture, and long-distance camel caravans, they built thriving oasis cities like Petra and Hegra under kings such as Aretas IV."
+msgstr "نهض العرب الأنباط من خوانق البتراء الصخرية ليسيطروا على طريق البخور الأسطوري الذي ربط جنوب الجزيرة العربية ومصر والمتوسط من القرن الرابع قبل الميلاد حتى القرن الثاني الميلادي. أتقنوا هندسة المياه الصحراوية والعمارة المنحوتة في الصخر وقوافل الإبل البعيدة، فبنوا مدن الواحات المزدهرة كالبتراء والحجر في عهد ملوك أمثال الحارث الرابع."
+
+#: crown-of-dust/arab-civ
+msgid "Incense Road Allies"
+msgstr "حلفاء طريق البخور"
+
+#: crown-of-dust/arab-civ
+msgid "Traders +15% trade profit and +10% movement speed."
+msgstr "التجار +15% ربح تجاري و+10% سرعة حركة."
+
+#: crown-of-dust/arab-civ
+msgid "Incense Trade"
+msgstr "تجارة البخور"
+
+#: crown-of-dust/arab-civ
+msgid "Traders +20% trade gain and +15% movement speed."
+msgstr "التجار +20% عائد تجاري و+15% سرعة حركة."
+
+#: crown-of-dust/arab-civ
+msgid "Rock-Cut Cisterns"
+msgstr "صهاريج الصخر"
+
+#: crown-of-dust/arab-civ
+msgid "Civilians +15% farming gather rate and structures +10% health."
+msgstr "المدنيون +15% سرعة جمع الحبوب من المزارع."
+
+#: crown-of-dust/arab-civ
+msgid "Desert Camelry"
+msgstr "هجانة الصحراء"
+
+#: crown-of-dust/arab-civ
+msgid "Cavalry and Camel units +15% health and +10% speed."
+msgstr "الفرسان والهجانة +15% صحة و+10% سرعة."
+
+#: crown-of-dust/arab-civ
+msgid "Al-Qasr (Civic Center)"
+msgstr "القصر (المركز المدني)"
+
+#: crown-of-dust/arab-civ
+msgid "Bayt (House)"
+msgstr "بيت"
+
+#: crown-of-dust/arab-civ
+msgid "Souq (Market)"
+msgstr "سوق"
+
+#: crown-of-dust/arab-civ
+msgid "Muaskar (Barracks)"
+msgstr "معسكر (ثكنات)"
+
+#: crown-of-dust/arab-civ
+msgid "Istabl (Stable)"
+msgstr "إسطبل"
+
+#: crown-of-dust/arab-civ
+msgid "Maydan (Archery Range)"
+msgstr "ميدان رماية"
+
+#: crown-of-dust/arab-civ
+msgid "Temple of Dushara"
+msgstr "معبد ذي الشرى"
+
+#: crown-of-dust/arab-civ
+msgid "Qalaa (Fortress)"
+msgstr "قلعة (حصن)"
+
+#: crown-of-dust/arab-civ
+msgid "Al-Khazneh (Treasury of Petra)"
+msgstr "الخزنة (أعجوبة البتراء)"
+
+#: crown-of-dust/arab-civ
+msgid "Sur (Stone Wall)"
+msgstr "سور حجري"
+
+#: crown-of-dust/arab-civ
+msgid "Makhzan (Storehouse)"
+msgstr "مخزن"
+
+#: crown-of-dust/arab-civ
+msgid "Waha (Farmstead)"
+msgstr "واحة (مزرعة)"
+
+#: crown-of-dust/arab-civ
+msgid "Mina (Dock)"
+msgstr "ميناء"
+
+#: crown-of-dust/arab-civ
+msgid "Aretas IV (Nabataean King)"
+msgstr "الحارث الرابع (ملك الأنباط)"
+
+#: crown-of-dust/arab-civ
+msgid "Aretas IV (On Foot)"
+msgstr "الحارث الرابع (راجل)"
+
+#: crown-of-dust/arab-civ
+msgid "Obodas III"
+msgstr "عبادة الثالث"
+
+#: crown-of-dust/arab-civ
+msgid "Malichus II"
+msgstr "مالك الثاني"
+
+#: crown-of-dust/arab-civ
+msgid "Queen Shaqilat"
+msgstr "الملكة شقيلة"
+
+#: crown-of-dust/arab-civ
+msgid "Caravans of Petra"
+msgstr "قوافل البتراء"
+
+#: crown-of-dust/arab-civ
+msgid "Allied and Arab Traders gain +15% trade profit and +10% movement speed."
+msgstr "يحصل التجار العرب والحلفاء على +15% ربح تجاري و+10% سرعة حركة."
+
+#: crown-of-dust/arab-civ
+msgid "Rock-Cut Engineering"
+msgstr "الهندسة المنحوتة في الصخر"
+
+#: crown-of-dust/arab-civ
+msgid "Access to Rock-Cut Cisterns, Incense Trade, and Desert Camelry technologies."
+msgstr "الوصول إلى تقنيات صهاريج الصخر وتجارة البخور وهجانة الصحراء."

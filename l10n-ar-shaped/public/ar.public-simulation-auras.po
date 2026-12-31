@@ -1,0 +1,1333 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-10-09 00:40+0000\n"
+"PO-Revision-Date: 2025-10-09 00:40+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/data/auras/structures/arsenal_repair.json
+msgid "Arsenal Repairs"
+msgstr "ﺔﻧﺎﺳﺮﺘﻟﺍ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/structures/arsenal_repair.json
+msgid "Garrisoned Siege Engines +3 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +3 :ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁ"
+
+#: simulation/data/auras/structures/athen_prytaneion_hero_heal.json
+msgid "Officer Accommodation"
+msgstr "ﻁﺎﺒﻀﻟﺍ ﺔﻣﺎﻗﺇ"
+
+#: simulation/data/auras/structures/athen_prytaneion_hero_heal.json
+msgid "Garrisoned Heroes +6 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +6 :ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻝﺎﻄﺑﻷﺍ"
+
+#: simulation/data/auras/structures/cart_super_dock_repair.json
+msgid "Dockyard Repairs"
+msgstr "ﻦﻔﺴﻟﺍ ﺽﻮﺣ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/structures/cart_super_dock_repair.json
+msgid "Garrisoned Ships +10 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +10 :ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻦﻔﺴﻟﺍ"
+
+#: simulation/data/auras/structures/corral_garrison_large.json
+msgid "Garrison within the Corral to gain a slow trickle of +3 food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻦﻣ +3 ﻩﺭﺪﻗ ﺮﻴﺴﻳ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺓﺮﻴﻈﺤﻟﺍ ﻞﺧﺍﺩ ﺔﻴﻣﺎﺣ ﻊﺿ"
+
+#: simulation/data/auras/structures/corral_garrison_large.json
+#: simulation/data/auras/structures/corral_garrison_medium.json
+#: simulation/data/auras/structures/corral_garrison_small.json
+msgid "Ranching and Corralling"
+msgstr "ﺮﺋﺎﻈﺤﻟﺍ ﻲﻓ ﺎﻫﺮﺼﺣﻭ ﻲﺷﺍﻮﻤﻟﺍ ﺔﻴﺑﺮﺗ"
+
+#: simulation/data/auras/structures/corral_garrison_medium.json
+msgid "Garrison within the Corral to gain a slow trickle of +2 food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻦﻣ +2 ﻩﺭﺪﻗ ﺮﻴﺴﻳ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺓﺮﻴﻈﺤﻟﺍ ﻞﺧﺍﺩ ﺔﻴﻣﺎﺣ ﻊﺿ"
+
+#: simulation/data/auras/structures/corral_garrison_small.json
+msgid "Garrison within the Corral to gain a slow trickle of +1 food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻦﻣ +1 ﻩﺭﺪﻗ ﺮﻴﺴﻳ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺓﺮﻴﻈﺤﻟﺍ ﻞﺧﺍﺩ ﺔﻴﻣﺎﺣ ﻊﺿ"
+
+#: simulation/data/auras/structures/eternal_fire.json
+msgid "Eternal Fire"
+msgstr "ﺔﻳﺪﺑﻷﺍ ﺭﺎﻨﻟﺍ"
+
+#: simulation/data/auras/structures/eternal_fire.json
+msgid "Structures +50% capture points."
+msgstr ".ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻨﻟ +50% :ﻲﻧﺎﺒﻤﻟﺍ"
+
+#: simulation/data/auras/structures/farmstead_60.json
+msgid "Farmland"
+msgstr "ﺔﻴﻋﺍﺭﺯ ﺽﺭﺃ"
+
+#: simulation/data/auras/structures/farmstead_60.json
+msgid "Workers +75% grain gather rate around a captured Rotary Mill."
+msgstr ".ﺎﻬﻴﻠﻋ ﻰﻟﻮﺘﺴﻣ ﺓﺭﺍﻭّﺩ ﺔﻨﺤﻄﻣ ﻝﻮﺣ ﺏﻮﺒﺤﻟﺍ ﻊﻤﺟ ﻝﺪّﻌﻤﻟ +75% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/structures/iber_monument.json
+msgid "Religious Fervor"
+msgstr "ﺔﻴﻨﻳﺪﻟﺍ ﺔﺳﺎﻤﺤﻟﺍ"
+
+#: simulation/data/auras/structures/iber_monument.json
+msgid "Soldiers +20% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/structures/kush_pyramids_economic.json
+msgid "Patriotism"
+msgstr "ﺔﻴﻨﻃﻮﻟﺍ"
+
+#: simulation/data/auras/structures/kush_pyramids_economic.json
+#: simulation/data/auras/units/heroes/gaul_hero_viridomarus.json
+msgid "Workers +15% gather speed."
+msgstr ".ﻊﻤﺠﻟﺍ ﺔﻋﺮﺴﻟ +15% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/structures/kush_pyramids_military.json
+msgid "Exhortative Presence"
+msgstr "ﺰﻔِّﺤﻣ ﺭﻮﻀﺣ"
+
+#: simulation/data/auras/structures/kush_pyramids_military.json
+msgid "Soldiers +1 crush, hack, pierce resistance and +10% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +10%ﻭ ،ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/structures/kush_temple_amun.json
+msgid "Powerful Priesthood"
+msgstr "ﻱﻮﻗ ﺕﻮﻨﻬﻛ"
+
+#: simulation/data/auras/structures/kush_temple_amun.json
+msgid "Heroes −5% health."
+msgstr ".ﺔﺤﺼﻠﻟ −5% :ﻝﺎﻄﺑﻷﺍ"
+
+#: simulation/data/auras/structures/kush_temple_amun_heal.json
+#: simulation/data/auras/structures/temple_heal.json
+msgid "Medical Treatment"
+msgstr "ﻲﺒﻃ ﺝﻼﻋ"
+
+#: simulation/data/auras/structures/kush_temple_amun_heal.json
+#: simulation/data/auras/structures/temple_heal.json
+msgid "Humans +1 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +1 :ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/structures/library.json
+msgid "Structures −15% technology resource costs and research time."
+msgstr ".ﺎﻬﺜﺤﺑ ﺖﻗﻭﻭ ﺕﺎﻴﻨﻘﺘﻟﺍ ﺩﺭﺍﻮﻣ ﻒﻴﻟﺎﻜﺘﻟ −15% :ﻲﻧﺎﺒﻤﻟﺍ"
+
+#: simulation/data/auras/structures/library.json
+msgid "Center of Scholarship"
+msgstr "ﻢﻠﻌﻟﺍ ﺰﻛﺮﻣ"
+
+#: simulation/data/auras/structures/loyalty_regen.json
+msgid "Loyalty"
+msgstr "ﺀﻻﻮﻟﺍ"
+
+#: simulation/data/auras/structures/loyalty_regen.json
+msgid "Structures +50% capture points garrison regeneration rate."
+msgstr ".ﺔﻴﻣﺎﺤﻟﺎﺑ ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +50% :ﻲﻧﺎﺒﻤﻟﺍ"
+
+#: simulation/data/auras/structures/maur_pillar.json
+msgid "Edict of Ashoka"
+msgstr "ﺎﻛﻮﺷﺃ ﻡﻮﺳﺮﻣ"
+
+#: simulation/data/auras/structures/maur_pillar.json
+msgid "Traders +20% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +20% :ﺭﺎﺠﺘﻟﺍ"
+
+#: simulation/data/auras/structures/satrapy_tribute.json
+msgid "Satrapy Tribute"
+msgstr "ﺕﺎﻴﻧﺎﺑﺯﺮﻤﻟﺍ ﺓﻭﺎﺗﺇ"
+
+#: simulation/data/auras/structures/satrapy_tribute.json
+msgid "Upgrade the Winter Palace to receive a free trickle of a desired resource."
+msgstr ".ﻙﺭﺎﻴﺘﺧﺍ ﻦﻣ ﺩﺭﻮﻣ ﻦﻣ ﺮﻤﺘﺴﻣ ﻲﻧﺎﺠﻣ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻱﻮﺘﺸﻟﺍ ﺮﺼﻘﻟﺍ ﻕِّﺭ"
+
+#: simulation/data/auras/structures/theater.json
+msgid "Structures +20% territory influence radius."
+msgstr ".ﺽﺭﻷﺍ ﺫﻮﻔﻧ ﺮﻄﻗ ﻒﺼﻨﻟ +20% :ﻲﻧﺎﺒﻤﻟﺍ"
+
+#: simulation/data/auras/structures/theater.json
+msgid "Hellenization"
+msgstr "ﺔﻨﻴﻠﻬﻟﺍ"
+
+#: simulation/data/auras/structures/wall_garrisoned.json
+msgid "Wall Protection"
+msgstr "ﺭﺍﻮﺳﻷﺍ ﺔﻳﺎﻤﺣ"
+
+#: simulation/data/auras/structures/wall_garrisoned.json
+msgid "Turreted Soldiers +3 crush, hack, pierce resistance and +20 vision range."
+msgstr ".ﺔﻳﺅﺮﻟﺍ ﻯﺪﻤﻟ +20ﻭ ،ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +3 :ﺝﺍﺮﺑﻷﺍ ﻲﻓ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/structures/wonder_population_cap.json
+msgid "Glorious Expansion"
+msgstr "ﺪﻴﺠﻤﻟﺍ ﻊﺳﻮﺘﻟﺍ"
+
+#: simulation/data/auras/structures/wonder_population_cap.json
+msgid "+20% maximum population limit (requires the “Glorious Expansion” technology)."
+msgstr ".(«ﺪﻴﺠﻤﻟﺍ ﻊﺳﻮﺘﻟﺍ» ﺔﻴﻨﻘﺗ ﺐﻠﻄﺘﻳ) ﻰﺼﻗﻷﺍ ﻥﺎﻜﺴﻟﺍ ﺪّﺤﻟ +20%"
+
+#: simulation/data/auras/structures/xp_trickle.json
+msgid "Rigorous Training"
+msgstr "ﻡﺭﺎﺻ ﺐﻳﺭﺪﺗ"
+
+#: simulation/data/auras/structures/xp_trickle.json
+msgid "Units gain experience while garrisoned inside the building."
+msgstr ".ﻰﻨﺒﻤﻟﺍ ﺔﻴﻣﺎﺣ ﻞﺧﺍﺩ ﺎﻫﺩﻮﺟﻭ ﺀﺎﻨﺛﺃ ﺓﺮﺒﺧ ﺕﺍﺪﺣﻮﻟﺍ ﺐﺴﻜﺗ"
+
+#: simulation/data/auras/teambonuses/athen_player_teambonus.json
+msgid "Democracy"
+msgstr "ﺔﻴﻃﺍﺮﻘﻤﻳﺪﻟﺍ"
+
+#: simulation/data/auras/teambonuses/athen_player_teambonus.json
+msgid "Civic Center technologies −50% research time and −30% cost."
+msgstr ".ﺔﻔﻠﻜﺘﻠﻟ −30%ﻭ ﺚﺤﺒﻟﺍ ﺖﻗﻮﻟ −50% :ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ"
+
+#: simulation/data/auras/teambonuses/brit_player_teambonus.json
+msgid "Druids"
+msgstr "ﺪﻳﻭﺭﺪﻟﺍ"
+
+#: simulation/data/auras/teambonuses/brit_player_teambonus.json
+msgid "Healers −20% resource costs."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −20% :ﻥﻮﺠﻟﺎﻌﻤﻟﺍ"
+
+#: simulation/data/auras/teambonuses/cart_player_teambonus.json
+msgid "Mercenary Transports"
+msgstr "ﺔﻗﺰﺗﺮﻤﻟﺍ ﺕﻼﻗﺎﻧ"
+
+#: simulation/data/auras/teambonuses/cart_player_teambonus.json
+msgid "Mercenaries −50% train time."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻮﻟ −50% :ﺔﻗﺰﺗﺮﻤﻟﺍ"
+
+#: simulation/data/auras/teambonuses/gaul_player_teambonus.json
+msgid "Products from Gaul"
+msgstr "ﻝﺎﻐﻟﺍ ﺩﻼﺑ ﺕﺎﺠﺘﻨﻣ"
+
+#: simulation/data/auras/teambonuses/gaul_player_teambonus.json
+msgid "Forges −15% technology resource costs and research time."
+msgstr ".ﺎﻬﺜﺤﺑ ﺖﻗﻭﻭ ﺕﺎﻴﻨﻘﺘﻟﺍ ﺩﺭﺍﻮﻣ ﻒﻴﻟﺎﻜﺘﻟ −15% :ﺓﺩﺍﺪﺤﻟﺍ ﺵﺭﻭ"
+
+#: simulation/data/auras/teambonuses/germ_player_teambonus.json
+msgid "Stolen Arms"
+msgstr "ﺔﻗﻭﺮﺴﻣ ﺔﺤﻠﺳﺃ"
+
+#: simulation/data/auras/teambonuses/germ_player_teambonus.json
+msgid "Swordsmen and Axemen of all kinds -5 metal cost."
+msgstr ".ﻥﺪﻌﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ -5 :ﻢﻬﻋﺍﻮﻧﺃ ﻊﻴﻤﺠﺑ ﺱﻭﺆﻔﻟﺍ ﻮﻠﻣﺎﺣﻭ ﻥﻮﻓﺎﻴّﺴﻟﺍ"
+
+#: simulation/data/auras/teambonuses/han_player_teambonus.json
+msgid "Silk Road"
+msgstr "ﺮﻳﺮﺤﻟﺍ ﻖﻳﺮﻃ"
+
+#: simulation/data/auras/teambonuses/han_player_teambonus.json
+msgid "Allies +20% international trade bonus."
+msgstr ".ﺔﻴﻟﻭﺪﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﺓﺄﻓﺎﻜﻤﻟ +20% :ﺀﺎﻔﻠﺤﻟﺍ"
+
+#: simulation/data/auras/teambonuses/iber_player_teambonus.json
+msgid "Saripeko"
+msgstr "ﻮﻜﻴﺒﻳﺭﺎﺳ"
+
+#: simulation/data/auras/teambonuses/iber_player_teambonus.json
+msgid "Citizen Javelineers −10% resource costs."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﻦﻣ ﻖﻳﺭﺍﺰﻤﻟﺍ ﺓﺎﻣﺭ"
+
+#: simulation/data/auras/teambonuses/kush_player_teambonus.json
+msgid "Elephant Suppliers"
+msgstr "ﻝﺎﻴﻓﻷﺍ ﻭﺩﺭّﻮﻣ"
+
+#: simulation/data/auras/teambonuses/kush_player_teambonus.json
+msgid "Elephants −20% resource costs and training time."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −20% :ﻝﺎﻴﻓﻷﺍ"
+
+#: simulation/data/auras/teambonuses/mace_player_teambonus.json
+msgid "Mechanical Innovation"
+msgstr "ﻲﻜﻴﻧﺎﻜﻴﻣ ﺭﺎﻜﺘﺑﺍ"
+
+#: simulation/data/auras/teambonuses/mace_player_teambonus.json
+msgid "Siege Weapons and Arsenals −25% resource costs and build time."
+msgstr ".ﺀﺎﻨﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −25% :ﺕﺎﻧﺎﺳﺮﺘﻟﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺔﺤﻠﺳﺃ"
+
+#: simulation/data/auras/teambonuses/maur_player_teambonus.json
+msgid "Ashoka's Religious Support"
+msgstr "ﻲﻨﻳﺪﻟﺍ ﺎﻛﻮﺷﺃ ﻢﻋﺩ"
+
+#: simulation/data/auras/teambonuses/maur_player_teambonus.json
+msgid ""
+"Temples −50% resource costs and building time; Temple technologies −50% resource costs "
+"and research time."
+msgstr ".ﺚﺤﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −50% :ﺪﺒﻌﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ ؛ﺀﺎﻨﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −50% :ﺪﺑﺎﻌﻤﻟﺍ"
+
+#: simulation/data/auras/teambonuses/pers_player_teambonus.json
+msgid "Training Regimes"
+msgstr "ﺐﻳﺭﺪﺘﻟﺍ ﺔﻤﻈﻧﺃ"
+
+#: simulation/data/auras/teambonuses/pers_player_teambonus.json
+msgid "Barracks and Stables −20% wood and stone cost and build time."
+msgstr ".ﺀﺎﻨﺒﻟﺍ ﺖﻗﻭﻭ ﺮﺠﺤﻟﺍﻭ ﺐﺸﺨﻟﺍ ﺔﻔﻠﻜﺘﻟ −20% :ﺕﻼﺒﻄﺳﻹﺍﻭ ﺕﺎﻨﻜﺜﻟﺍ"
+
+#: simulation/data/auras/teambonuses/ptol_player_teambonus.json
+msgid "Breadbasket of the Mediterranean"
+msgstr "ﻂﺳﻮﺘﻤﻟﺍ ﺮﺤﺒﻟﺍ ﺰﺒﺧ ﺔﻠّﺳ"
+
+#: simulation/data/auras/teambonuses/ptol_player_teambonus.json
+msgid "+1.0 food trickle rate."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻖﻓّﺪﺗ ﻝﺪّﻌﻤﻟ +1.0"
+
+#: simulation/data/auras/teambonuses/rome_player_teambonus.json
+msgid "Conscription"
+msgstr "ﻲﻣﺍﺰﻟﻹﺍ ﺪﻴﻨﺠﺘﻟﺍ"
+
+#: simulation/data/auras/teambonuses/rome_player_teambonus.json
+msgid "Citizen Infantry −10% training time."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻮﻟ −10% :ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/data/auras/teambonuses/sele_player_teambonus.json
+msgid "Syrian Tetrapolis"
+msgstr "ﺔﻳﺭﻮﺴﻟﺍ ﻊﺑﺭﻷﺍ ﻥﺪﻤﻟﺍ"
+
+#: simulation/data/auras/teambonuses/sele_player_teambonus.json
+msgid "Civil Centers and Colonies −20% resource cost and −30% construction time."
+msgstr ".ﺀﺎﻨﺒﻟﺍ ﺖﻗﻮﻟ −30%ﻭ ﺩﺭﺍﻮﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ −20% :ﺕﺍﺮﻤﻌﺘﺴﻤﻟﺍﻭ ﺔﻴﻧﺪﻤﻟﺍ ﺰﻛﺍﺮﻤﻟﺍ"
+
+#: simulation/data/auras/teambonuses/spart_player_teambonus.json
+msgid "Peloponnesian League"
+msgstr "ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺔﺒﺼﻌﻟﺍ"
+
+#: simulation/data/auras/teambonuses/spart_player_teambonus.json
+msgid "Heroes are trained for free."
+msgstr ".ﺎﻧًﺎﺠﻣ ﻝﺎﻄﺑﻷﺍ ﺏﺭَّﺪﻳُ"
+
+#: simulation/data/auras/units/carnyx.json
+msgid "Intimidating Sound"
+msgstr "ﺐﻴﻬﻣ ﺕﻮﺻ"
+
+#: simulation/data/auras/units/carnyx.json
+msgid "Enemy Soldiers −10% attack damage and capture attack strength."
+msgstr ".ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻗﻭ ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ −10% :ﻭﺪﻌﻟﺍ ﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/catafalques/athen_catafalque_1.json
+msgid "Economic Reforms"
+msgstr "ﺔﻳﺩﺎﺼﺘﻗﺍ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/units/catafalques/athen_catafalque_1.json
+msgid ""
+"Solon instituted several economic reforms encouraging commerce and agriculture.\n"
+"Workers +15% gather speed."
+msgstr ""
+".ﺔﻋﺍﺭﺰﻟﺍﻭ ﺓﺭﺎﺠﺘﻟﺍ ﺖﻌﺠّﺷ ﺔﻳﺩﺎﺼﺘﻗﺍ ﺕﺎﺣﻼﺻﺇ ﺓﺪّﻋ ﻥﻮﻟﻮﺳ ﻊﺿﻭ\n"
+".ﻊﻤﺠﻟﺍ ﺔﻋﺮﺴﻟ +15% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/athen_catafalque_2.json
+msgid "Economic Fortune"
+msgstr "ﻱﺩﺎﺼﺘﻗﺍ ﺭﺎﻫﺩﺯﺍ"
+
+#: simulation/data/auras/units/catafalques/athen_catafalque_2.json
+msgid ""
+"Solon brought in a new system of weights and measures, fathers were encouraged to find "
+"trades for their sons.\n"
+"Economic technologies −10% resource costs."
+msgstr ""
+".ﻢﻬﺋﺎﻨﺑﻷ ﻑﺮﺣ ﺩﺎﺠﻳﺇ ﻰﻠﻋ ﺀﺎﺑﻵﺍ ﻊﺠِّﺷُﻭ ،ﺲﻴﻳﺎﻘﻤﻟﺍﻭ ﻥﺍﺯﻭﻸﻟ ﺍﺪًﻳﺪﺟ ﺎﻣًﺎﻈﻧ ﻥﻮﻟﻮﺳ ﻞﺧﺩﺃ\n"
+".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﺔﻳﺩﺎﺼﺘﻗﻻﺍ ﺕﺎﻴﻨﻘﺘﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/brit_catafalque_1.json
+msgid ""
+"Seeing entrenched defense to be useless against the Roman army, Cassivellaunus resorted"
+" to guerrilla tactics. This was later employed by other chieftains too.\n"
+"Soldiers +15% movement speed and +15% vision range."
+msgstr ""
+".ﺎﻀًﻳﺃ ﺎﻘًﺣﻻ ﻥﻭﺮﺧﺁ ﺀﺎﻤﻋﺯ ﺎﻬﻣﺪﺨﺘﺳﺍ ﺪﻗﻭ ،ﺕﺎﺑﺎﺼﻌﻟﺍ ﺏﺮﺣ ﺕﺎﻜﻴﺘﻜﺗ ﻰﻟﺇ ﺄﺠﻟ ،ﻲﻧﺎﻣﻭﺮﻟﺍ ﺶﻴﺠﻟﺍ ﻡﺎﻣﺃ ﻪﻨﻣ ﻯﻭﺪﺟ ﻻ ﻦﺼّﺤﺘﻤﻟﺍ ﻉﺎﻓﺪﻟﺍ ﻥﺃ ﺱﻮﻧﻭﻼﻳڤﻲﺳﺎﻛ ﻯﺃﺭ ﻦﻴﺣ\n"
+".ﺔﻳﺅﺮﻟﺍ ﻯﺪﻤﻟ +15%ﻭ ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/brit_catafalque_1.json
+#: simulation/data/auras/units/heroes/iber_hero_viriato_1.json
+msgid "Guerrilla Tactics"
+msgstr "ﺕﺎﺑﺎﺼﻌﻟﺍ ﺏﺮﺣ ﺕﺎﻜﻴﺘﻜﺗ"
+
+#: simulation/data/auras/units/catafalques/brit_catafalque_2.json
+msgid "Skirmisher Harassment"
+msgstr "ﻦﻴﺷﻭﺎﻨﻤﻟﺍ ﺔﻘﻳﺎﻀﻣ"
+
+#: simulation/data/auras/units/catafalques/brit_catafalque_2.json
+msgid ""
+"Cassivellaunus deployed fast-moving skirmishers to harass Roman troops and foragers.\n"
+"Javelineers +20% attack range."
+msgstr ""
+".ﻥﺆﻤﻟﺍ ﻲﻌﻣﺎﺟﻭ ﺔﻴﻧﺎﻣﻭﺮﻟﺍ ﺕﺍﻮﻘﻟﺍ ﺔﻘﻳﺎﻀﻤﻟ ﺔﻛﺮﺤﻟﺍ ﻲﻌﻳﺮﺳ ﻦﻴﺷﻭﺎﻨﻣ ﺱﻮﻧﻭﻼﻳڤﻲﺳﺎﻛ ﺮﺸﻧ\n"
+".ﻡﻮﺠﻬﻟﺍ ﻯﺪﻤﻟ +20% :ﻖﻳﺭﺍﺰﻤﻟﺍ ﺓﺎﻣﺭ"
+
+#: simulation/data/auras/units/catafalques/cart_catafalque.json
+msgid "Commander of Heavy Cavalry"
+msgstr "ﻝﺎﻘﺜﻟﺍ ﻥﺎﺳﺮﻔﻟﺍ ﺪﺋﺎﻗ"
+
+#: simulation/data/auras/units/catafalques/cart_catafalque.json
+msgid ""
+"Leader of the Carthaginian heavy cavalry at Trebia and Cannae, where his triple charge "
+"had devastating effects on the enemy.\n"
+"Melee Cavalry +1 crush, hack, pierce resistance and +10% health."
+msgstr ""
+".ﻭﺪﻌﻟﺍ ﻰﻠﻋ ﺮﻣّﺪﻣ ﺮﺛﺃ ﻲﺛﻼﺜﻟﺍ ﻪﻣﻮﺠﻬﻟ ﻥﺎﻛ ﺚﻴﺣ ،ﻱﺎﻧﺎﻛﻭ ﺎﻴﺒﻳﺮﺗ ﻲﻓ ﻝﺎﻘﺜﻟﺍ ﺝﺎﻃﺮﻗ ﻥﺎﺳﺮﻓ ﺪﺋﺎﻗ\n"
+".ﺔﺤﺼﻠﻟ +10%ﻭ ،ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻥﺎﺳﺮﻓ"
+
+#: simulation/data/auras/units/catafalques/gaul_catafalque_1.json
+msgid "Ambush Slaughter"
+msgstr "ﻦﺋﺎﻤﻜﻟﺍ ﺔﺤﺑﺬﻣ"
+
+#: simulation/data/auras/units/catafalques/gaul_catafalque_1.json
+msgid ""
+"Warring with the Romans, Ambiorix realized the futility of open warfare and instead "
+"resorted to ambush tactics. The Gauls quickly learned where and when to execute "
+"surprise attacks.\n"
+"Soldiers +5% melee and ranged attack damage and −25% promotion experience."
+msgstr ""
+".ﺔﺘﻏﺎﺒﻤﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﻥﻭﺬﻔّﻨﻳ ﻰﺘﻣﻭ ﻦﻳﺃ ﺎﻌًﻳﺮﺳ ﻝﺎﻐﻟﺍ ﻢﻠّﻌﺗﻭ .ﻦﺋﺎﻤﻜﻟﺍ ﺕﺎﻜﻴﺘﻜﺗ ﻰﻟﺇ ﻚﻟﺫ ﻦﻣ ﻻًﺪﺑ ﺄﺠﻠﻓ ،ﺔﺣﻮﺘﻔﻤﻟﺍ ﺏﺮﺤﻟﺍ ﻢﻘﻋ ،ﻥﺎﻣﻭﺮﻟﺍ ﺏﺭﺎﺤﻳ ﻮﻫﻭ ،ﺲﻜﻳﺭﻮﻴﺒﻣﺃ ﻙﺭﺩﺃ\n"
+".ﺔﻴﻗﺮﺘﻟﺍ ﺓﺮﺒﺨﻟ −25%ﻭ ،ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +5% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/gaul_catafalque_2.json
+msgid "Tribute to Rome"
+msgstr "ﺎﻣﻭﺮﻟ ﺓﻭﺎﺗﺇ"
+
+#: simulation/data/auras/units/catafalques/gaul_catafalque_2.json
+msgid ""
+"When the Roman army fell short of food supplies, the Gallic tribes were ordered to give"
+" up a part of their already meagre harvest. The Eburones under Ambiorix were reluctant "
+"to do so, therefore Caesar sent troops to take them by force.\n"
+"Workers −10% grain gather rate."
+msgstr ""
+".ﺓﻮﻘﻟﺎﺑ ﺎﻫﺬﺧﻷ ﺕﺍﻮﻗ ﺮﺼﻴﻗ ﻞﺳﺭﺄﻓ ،ﻚﻟﺫ ﻲﻓ ﺲﻜﻳﺭﻮﻴﺒﻣﺃ ﺓﺩﺎﻴﻘﺑ ﻥﻭﺭﻮﺒﻳﻹﺍ ﺩﺩّﺮﺗ .ﻼًﺻﺃ ﺢﻴﺤﺸﻟﺍ ﺎﻬﻟﻮﺼﺤﻣ ﻦﻣ ﺀﺰﺟ ﻦﻋ ﻲﻠﺨﺘﻟﺎﺑ ﻝﺎﻐﻟﺍ ﻞﺋﺎﺒﻗ ﺕﺮﻣﺃُ ،ﻲﻧﺎﻣﻭﺮﻟﺍ ﺶﻴﺠﻟﺍ ﻯﺪﻟ ﺀﺍﺬﻐﻟﺍ ﺕﺍﺩﺍﺪﻣﺇ ﺖﺼﻘﻧ ﻦﻴﺣ\n"
+".ﺏﻮﺒﺤﻟﺍ ﻊﻤﺟ ﻝﺪّﻌﻤﻟ −10% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/germ_1.json
+msgid "Sacred Groves"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﻦﻴﺗﺎﺴﺒﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/germ_1.json
+msgid ""
+"Germanic peoples held groves to be sacred and mysterious, often performing religious "
+"rites within their shaded confines.\n"
+"Workers +20% wood gathering rate and +10 wood carrying capacity."
+msgstr ""
+".ﺎﻬﻟﻼﻇ ﻲﻓ ﺔﻴﻨﻳﺪﻟﺍ ﺎﻫﺮﺋﺎﻌﺷ ﺖﻣﺎﻗﺃ ﺎﻣ ﺍﺮًﻴﺜﻛﻭ ،ﺔﻀﻣﺎﻏﻭ ﺔﺳﺪّﻘﻣ ﻦﻴﺗﺎﺴﺒﻟﺍ ﻥﺃ ﺔﻴﻧﺎﻣﺮﺠﻟﺍ ﺏﻮﻌﺸﻟﺍ ﺕﺪﻘﺘﻋﺍ\n"
+".ﺐﺸﺨﻟﺍ ﻞﻤﺣ ﺔﻌﺴﻟ +10ﻭ ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﻝﺪّﻌﻤﻟ +20% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/germ_2.json
+msgid "Entrenched Priesthood"
+msgstr "ﺦﺳﺍﺭ ﺕﻮﻨﻬﻛ"
+
+#: simulation/data/auras/units/catafalques/germ_2.json
+msgid ""
+"Ganna was of the the priestly caste of Germanic society, which held great power and "
+"esteem.\n"
+"Healers +50% health."
+msgstr ""
+".ﻦﻴﻤﻴﻈﻋ ﺔﻧﺎﻜﻣﻭ ﺫﻮﻔﻨﺑ ﺖﻌﺘﻤﺗ ﻲﺘﻟﺍ ،ﻲﻧﺎﻣﺮﺠﻟﺍ ﻊﻤﺘﺠﻤﻟﺍ ﻲﻓ ﺔﻴﺗﻮﻨﻬﻜﻟﺍ ﺔﻘﺒﻄﻟﺍ ﻦﻣ ﺎﻧﺎﻏ ﺖﻧﺎﻛ\n"
+".ﺔﺤﺼﻠﻟ +50% :ﻥﻮﺠﻟﺎﻌﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/han_catafalque_1.json
+msgid "Territorial Expansion"
+msgstr "ﻲﺿﺍﺭﻷﺍ ﻊﺳّﻮﺗ"
+
+#: simulation/data/auras/units/catafalques/han_catafalque_1.json
+msgid ""
+"At its height, the Empire's borders spanned from the Fergana Valley in the west, to "
+"Korea in the east, and to northern Vietnam in the south.\n"
+"Territory influence bonus +20%."
+msgstr ""
+".ﺏﻮﻨﺠﻟﺍ ﻲﻓ ﻡﺎﻨﺘﻴﻓ ﻝﺎﻤﺷ ﻰﻟﺇﻭ ،ﻕﺮﺸﻟﺍ ﻲﻓ ﺎﻳﺭﻮﻛ ﻰﻟﺇ ﺏﺮﻐﻟﺍ ﻲﻓ ﺔﻧﺎﻏﺮﻓ ﻱﺩﺍﻭ ﻦﻣ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺩﻭﺪﺣ ﺕﺪﺘﻣﺍ ،ﺎﻬﺟﻭﺃ ﻲﻓ\n"
+".+20% :ﺽﺭﻷﺍ ﺫﻮﻔﻧ ﺓﺄﻓﺎﻜﻣ"
+
+#: simulation/data/auras/units/catafalques/han_catafalque_2.json
+msgid "Imperial Music Bureau"
+msgstr "ﻱﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻰﻘﻴﺳﻮﻤﻟﺍ ﺐﺘﻜﻣ"
+
+#: simulation/data/auras/units/catafalques/han_catafalque_2.json
+msgid ""
+"The Music Bureau was charged directly by Emperor Wu to perform various tasks related to"
+" music, poetry, entertainment, or religious worship.\n"
+"Technologies −50% resource cost and research time."
+msgstr ""
+".ﺔﻴﻨﻳﺪﻟﺍ ﺓﺩﺎﺒﻌﻟﺍﻭ ﻪﻴﻓﺮﺘﻟﺍﻭ ﺮﻌﺸﻟﺍﻭ ﻰﻘﻴﺳﻮﻤﻟﺎﺑ ﻖﻠﻌﺘﺗ ﺔﻋﻮﻨﺘﻣ ﻡﺎﻬﻣ ﺀﺍﺩﺄﺑ ﺓﺮﺷﺎﺒﻣ ﻰﻘﻴﺳﻮﻤﻟﺍ ﺐﺘﻜﻣ ﻭﻭ ﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻒﻠّﻛ\n"
+".ﺚﺤﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ −50% :ﺕﺎﻴﻨﻘﺘﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/iber_catafalque_1.json
+msgid "Mercenary Commander"
+msgstr "ﺔﻗﺰﺗﺮﻤﻟﺍ ﺪﺋﺎﻗ"
+
+#: simulation/data/auras/units/catafalques/iber_catafalque_1.json
+msgid ""
+"Along with his brother Indibil, Mandonius commanded the Iberian recruits and "
+"mercenaries that took part in the Punic Wars.\n"
+"Allied Citizen Mercenaries −25% metal cost."
+msgstr ""
+".ﺔﻴﻧﻮﺒﻟﺍ ﺏﻭﺮﺤﻟﺍ ﻲﻓ ﺍﻮﻛﺭﺎﺷ ﻦﻳﺬﻟﺍ ﻦﻴﻳﺮﻴﺒﻳﻷﺍ ﺔﻗﺰﺗﺮﻤﻟﺍﻭ ﻦﻳﺪﻨﺠﻤﻟﺍ ،ﺲﻴﻠﻴﺒﻳﺪﻧﺇ ﻪﻴﺧﺃ ﺐﻧﺎﺟ ﻰﻟﺇ ،ﺱﻮﻴﻧﻭﺪﻧﺎﻣ ﺩﺎﻗ\n"
+".ﻥﺪﻌﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ −25% :ﺀﺎﻔﻠﺤﻟﺍ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺔﻗﺰﺗﺮﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/iber_catafalque_2.json
+msgid "Saver of Lives"
+msgstr "ﺡﺍﻭﺭﻷﺍ ﺬﻘﻨﻣ"
+
+#: simulation/data/auras/units/catafalques/iber_catafalque_2.json
+msgid ""
+"Following the fall of Indibil in battle, Mandonius led the survivors to safety.\n"
+"Soldiers +10% health."
+msgstr ""
+".ﻥﺎﻣﻷﺍ ﺮّﺑ ﻰﻟﺇ ﻦﻴﺟﺎﻨﻟﺍ ﺱﻮﻴﻧﻭﺪﻧﺎﻣ ﺩﺎﻗ ،ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺲﻴﻠﻴﺒﻳﺪﻧﺇ ﻁﻮﻘﺳ ﺪﻌﺑ\n"
+".ﺔﺤﺼﻠﻟ +10% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/kush_catafalque_1.json
+msgid "Earliest Nubian Queen"
+msgstr "ﺔﺑﻮﻨﻟﺍ ﺕﺎﻜﻠﻣ ﻡﺪﻗﺃ"
+
+#: simulation/data/auras/units/catafalques/kush_catafalque_1.json
+msgid ""
+"Ruling with full power in the Meroë Empire and also playing a significant role in the "
+"Meroitic religion, Shanakdakheto represented the might of Kush, something not to be "
+"taken lightly.\n"
+"Enemy Civilians −15% gather speed."
+msgstr ""
+".ﺎﻬﺑ ﻥﺎﻬﺘﺴﻳُ ﻻ ﻲﺘﻟﺍ ﺵﻮﻛ ﺓﻮﻗ ﺖﻠﺜّﻤﻓ ،ﻱﻭﺮﻣ ﺔﻧﺎﻳﺩ ﻲﻓ ﺎﻤًﻬﻣ ﺍﺭًﻭﺩ ﺎﻀًﻳﺃ ﺕﺩّﺃﻭ ،ﻱﻭﺮﻣ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﻲﻓ ﺔﻠﻣﺎﻛ ﺔﻄﻠﺴﺑ ﻮﺘﻴﺧﺍﺪﻛﺎﻧﺎﺷ ﺖﻤﻜﺣ\n"
+".ﻊﻤﺠﻟﺍ ﺔﻋﺮﺴﻟ −15% :ﻭﺪﻌﻟﺍ ﻮﻴﻧﺪﻣ"
+
+#: simulation/data/auras/units/catafalques/kush_catafalque_2.json
+msgid "Temple at Naqa"
+msgstr "ﺔﻌﻘﻧ ﺪﺒﻌﻣ"
+
+#: simulation/data/auras/units/catafalques/kush_catafalque_2.json
+msgid ""
+"As in all cultures, religion played a significant part in Kush. Shanakdakheto had the "
+"temple built around 160 BC as a symbol of the advancedness of Meroë.\n"
+"Temples +1 garrison heal rate."
+msgstr ""
+".ﻱﻭﺮﻣ ﻡﺪّﻘﺘﻟ ﺍﺰًﻣﺭ .ﻡ.ﻕ 160 ﻡﺎﻋ ﻲﻟﺍﻮﺣ ﺪﺒﻌﻤﻟﺍ ﻮﺘﻴﺧﺍﺪﻛﺎﻧﺎﺷ ﺖﻨﺑ .ﺵﻮﻛ ﻲﻓ ﺎﻤًﻬﻣ ﺍﺭًﻭﺩ ﻦﻳﺪﻟﺍ ﻯﺩّﺃ ،ﺕﺎﻓﺎﻘﺜﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﺎﻤﻛ\n"
+".ﺔﻴﻣﺎﺤﻟﺍ ﺝﻼﻋ ﻝﺪّﻌﻤﻟ +1 :ﺪﺑﺎﻌﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/mace_catafalque_1.json
+msgid "Sacker of Cities"
+msgstr "ﻥﺪﻤﻟﺍ ﺐﻫﺎﻧ"
+
+#: simulation/data/auras/units/catafalques/mace_catafalque_1.json
+msgid ""
+"During the First Macedonian War, Philip and his troops sacked Thermum, the religious "
+"and political center of Aetolia.\n"
+"Humans, Siege Engines, Ships, and Structures gain +5 food and wood loot."
+msgstr ""
+".ﺎﻴﻟﻮﺘﻳﻷ ﻲﺳﺎﻴﺴﻟﺍﻭ ﻲﻨﻳﺪﻟﺍ ﺰﻛﺮﻤﻟﺍ ،ﻡﻮﻣﺮﻴﺛ ﻪﺗﺍﻮﻗﻭ ﺐﻴﻠﻴﻓ ﺐﻬﻧ ،ﻰﻟﻭﻷﺍ ﺔﻴﻧﻭﺪﻘﻤﻟﺍ ﺏﺮﺤﻟﺍ ﻝﻼﺧ\n"
+".ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ ﺔﻤﻴﻨﻏ ﻦﻣ +5 ﺐﺴﻜﺗ :ﻲﻧﺎﺒﻤﻟﺍﻭ ﻦﻔﺴﻟﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/mace_catafalque_2.json
+msgid "Financial Reorganization"
+msgstr "ﺔﻴﻟﺎﻤﻟﺍ ﻢﻴﻈﻨﺗ ﺓﺩﺎﻋﺇ"
+
+#: simulation/data/auras/units/catafalques/mace_catafalque_2.json
+msgid ""
+"Allied with Rome, Philip reorganized the country's internal affairs and finances, "
+"leaving as a legacy reopened mines and a new currency.\n"
+"Gain a slow trickle of metal."
+msgstr ""
+".ﺓﺪﻳﺪﺟ ﺔﻠﻤﻋﻭ ﺎﻬﺤﺘﻓ ﺩﺎﻌﻤﻟﺍ ﻢﺟﺎﻨﻤﻟﺍ ﻦﻣ ﺎﺛًﺭﺇ ﻙﺮﺗﻭ ،ﺩﻼﺒﻠﻟ ﺔﻴﻟﺎﻤﻟﺍﻭ ﺔﻴﻠﺧﺍﺪﻟﺍ ﻥﻭﺆﺸﻟﺍ ﻢﻴﻈﻨﺗ ﺩﺎﻋﺄﻓ ،ﺎﻣﻭﺭ ﻊﻣ ﺐﻴﻠﻴﻓ ﻒﻟﺎﺤﺗ\n"
+".ﻥﺪﻌﻤﻟﺍ ﻦﻣ ﺮﻴﺴﻳ ﻖﻓّﺪﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+
+#: simulation/data/auras/units/catafalques/maur_catafalque_1.json
+msgid "Consolidator of the Empire"
+msgstr "ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺪﺣِّﻮﻣ"
+
+#: simulation/data/auras/units/catafalques/maur_catafalque_1.json
+msgid ""
+"Son of Chandragupta Maurya, Bindusara consolidated the empire, creating a stable state "
+"for his son Ashoka to inherit.\n"
+"Structures +20% territory influence radius."
+msgstr ""
+".ﺎﻛﻮﺷﺃ ﻪﻨﺑﺍ ﺎﻬﺛﺮﻳ ﺓﺮﻘﺘﺴﻣ ﺔﻟﻭﺩ ﺄﺸﻧﺄﻓ ،ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ،ﺎﻳﺭﻭﺎﻣ ﺎﺘﺑﻮﻏﺍﺭﺪﻧﺎﺸﺗ ﻦﺑﺍ ،ﺍﺭﺎﺳﻭﺪﻨﻴﺑ ﺪﺣّﻭ\n"
+".ﺽﺭﻷﺍ ﺫﻮﻔﻧ ﺮﻄﻗ ﻒﺼﻨﻟ +20% :ﻲﻧﺎﺒﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/maur_catafalque_2.json
+msgid "Vamba Moriyar"
+msgstr "ﺭﺎﻳﺭﻮﻣ ﺎﺒﻣﺍڤ"
+
+#: simulation/data/auras/units/catafalques/maur_catafalque_2.json
+msgid ""
+"Bindusara is said to have conquered lands to the south of the empire.\n"
+"Soldiers +15% capture attack strength."
+msgstr ""
+".ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺏﻮﻨﺟ ﻲﺿﺍﺭﺃ ﺍﺰﻏ ﺍﺭﺎﺳﻭﺪﻨﻴﺑ ﻥﺇ ﻝﺎﻘﻳُ\n"
+".ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +15% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/pers_catafalque.json
+msgid "Great Builder"
+msgstr "ﻢﻴﻈﻌﻟﺍ ﺀﺎﻨّﺒﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/pers_catafalque.json
+msgid ""
+"Throughout his reign, much of Artaxerxes' wealth was spent on building projects. He "
+"restored the Palace of Darius I at Susa and restored the ancient city of Ecbatana.\n"
+"Structures −10% resource costs and +5% health."
+msgstr ""
+".ﺔﻤﻳﺪﻘﻟﺍ ﺎﻧﺎﺗﺎﺒﻛﺇ ﺔﻨﻳﺪﻣ ﻢﻣّﺭﻭ ،ﺔﺳﻮﺳ ﻲﻓ ﻝﻭﻷﺍ ﺱﻮﻳﺭﺍﺩ ﺮﺼﻗ ﻢﻣّﺮﻓ ،ﺀﺎﻨﺒﻟﺍ ﻊﻳﺭﺎﺸﻣ ﻰﻠﻋ ﻪﻤﻜﺣ ﻝﺍﻮﻃ ﺎﺘﺴﺸﺨﺗﺭﺃ ﺓﻭﺮﺛ ﺖﻘﻔﻧﺃُ\n"
+".ﺔﺤﺼﻠﻟ +5%ﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﻲﻧﺎﺒﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/ptol_catafalque.json
+msgid "Great Librarian"
+msgstr "ﻢﻴﻈﻌﻟﺍ ﺔﺒﺘﻜﻤﻟﺍ ﻦﻴﻣﺃ"
+
+#: simulation/data/auras/units/catafalques/ptol_catafalque.json
+msgid ""
+"Continuing his predecessors' work on the Great Library of Alexandria, he seized every "
+"book brought to the city, thus leaving to his people a vast amount of hoarded wisdom.\n"
+"Structure technologies −10% resource costs."
+msgstr ""
+".ﺔﻋﻮﻤﺠﻤﻟﺍ ﺔﻤﻜﺤﻟﺍ ﻦﻣ ﻼًﺋﺎﻫ ﺍﺰًﻨﻛ ﻪﺒﻌﺸﻟ ﺎﻛًﺭﺎﺗ ،ﺔﻨﻳﺪﻤﻟﺍ ﻰﻟﺇ ﺐﻠﺟُ ﺏﺎﺘﻛ ﻞﻛ ﻰﻠﻋ ﻰﻟﻮﺘﺳﺎﻓ ،ﻰﻤﻈﻌﻟﺍ ﺔﻳﺭﺪﻨﻜﺳﻹﺍ ﺔﺒﺘﻜﻣ ﻲﻓ ﻪﻓﻼﺳﺃ ﻞﻤﻋ ﻞﺻﺍﻭ\n"
+".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﻲﻧﺎﺒﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ"
+
+#: simulation/data/auras/units/catafalques/rome_catafalque_1.json
+msgid "Avenger of Lucretia"
+msgstr "ﺎﻴﺸﻳﺮﻛﻮﻟ ﻢﻘﺘﻨﻣ"
+
+#: simulation/data/auras/units/catafalques/rome_catafalque_1.json
+msgid ""
+"After the rape of Lucretia by the son of King Tarquinius Superbus and her subsequent "
+"suicide, Brutus vowed to avenge her and overthrow the monarchy.\n"
+"Civilians −20% food cost and +10% gather speed."
+msgstr ""
+".ﺔﻴﻜﻠﻤﻟﺍ ﺔﺣﺎﻃﺇﻭ ﺎﻬﻟ ﻡﺎﻘﺘﻧﻻﺍ ﻰﻠﻋ ﺱﻮﺗﻭﺮﺑ ﻢﺴﻗﺃ ،ﻚﻟﺫ ﺪﻌﺑ ﺎﻫﺭﺎﺤﺘﻧﺍﻭ ﺱﻮﺑﺮﺑﻮﺳ ﺱﻮﻴﻨﻳﻮﻛﺭﺎﺗ ﻚﻠﻤﻟﺍ ﻦﺑﺍ ﺪﻳ ﻰﻠﻋ ﺎﻴﺸﻳﺮﻛﻮﻟ ﺏﺎﺼﺘﻏﺍ ﺪﻌﺑ\n"
+".ﻊﻤﺠﻟﺍ ﺔﻋﺮﺴﻟ +10%ﻭ ﺀﺍﺬﻐﻟﺍ ﺔﻔﻠﻜﺘﻟ −20% :ﻥﻮﻴﻧﺪﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/rome_catafalque_2.json
+msgid "Founder and Defender of the Republic"
+msgstr "ﺎﻬﻴﻣﺎﺣﻭ ﺔﻳﺭﻮﻬﻤﺠﻟﺍ ﺲﺳﺆﻣ"
+
+#: simulation/data/auras/units/catafalques/rome_catafalque_2.json
+msgid ""
+"Brutus was one of the key figures in the overthrow of the monarchy and the founding of "
+"the Roman Republic. Later, as consul he led a Roman army to victory against the "
+"Etruscan King Tarquinius who sought to retake the throne.\n"
+"Humans and Siege Engines +1 crush, hack, pierce resistance."
+msgstr ""
+".ﺵﺮﻌﻟﺍ ﺓﺩﺎﻌﺘﺳﻻ ﻰﻌﺳ ﻱﺬﻟﺍ ﺱﻮﻴﻨﻳﻮﻛﺭﺎﺗ ﻲﻜﺳﻭﺮﺗﻹﺍ ﻚﻠﻤﻟﺍ ﻰﻠﻋ ﺮﺼﻨﻟﺍ ﻰﻟﺇ ﺎﻴًﻧﺎﻣﻭﺭ ﺎﺸًﻴﺟ ﺩﺎﻗ ،ﻼًﺼﻨﻗ ﻪﺘﻔﺼﺑ ،ﻚﻟﺫ ﺪﻌﺑﻭ .ﺔﻴﻧﺎﻣﻭﺮﻟﺍ ﺔﻳﺭﻮﻬﻤﺠﻟﺍ ﺲﻴﺳﺄﺗﻭ ﺔﻴﻜﻠﻤﻟﺍ ﺔﺣﺎﻃﺇ ﻲﻓ ﺔﻴﺳﺎﺳﻷﺍ ﺕﺎﻴﺼﺨﺸﻟﺍ ﻦﻣ ﺱﻮﺗﻭﺮﺑ ﻥﺎﻛ\n"
+".ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/sele_catafalque_1.json
+msgid "Founder of the Ezida Temple"
+msgstr "ﺍﺪﻳﺯﺇ ﺪﺒﻌﻣ ﺲﺳﺆﻣ"
+
+#: simulation/data/auras/units/catafalques/sele_catafalque_1.json
+msgid ""
+"Antiochus I laid the foundation for the Ezida Temple in Borsippa.\n"
+"Temples −10% resource costs; Temple technologies −10% resource costs."
+msgstr ""
+".ﺎﺒﻴﺳﺭﻮﺑ ﻲﻓ ﺍﺪﻳﺯﺇ ﺪﺒﻌﻣ ﺱﺎﺳﺃ ﻝﻭﻷﺍ ﺲﺧﻮﻴﻄﻧﺃ ﻊﺿﻭ\n"
+".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﺪﺒﻌﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ ؛ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﺪﺑﺎﻌﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/sele_catafalque_2.json
+msgid "Immigration"
+msgstr "ﺓﺮﺠﻬﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/sele_catafalque_2.json
+msgid ""
+"Antiochus encouraged Greek immigration to his realm and established many new cities in "
+"Asia Minor to serve as counterweights to the Gauls.\n"
+"+5% maximum population limit."
+msgstr ""
+".ﻝﺎﻐﻠﻟ ﺎﻳًﺯﺍﻮﻣ ﻼًﻘﺛ ﻥﻮﻜﺘﻟ ﻯﺮﻐﺼﻟﺍ ﺎﻴﺳﺁ ﻲﻓ ﺓﺮﻴﺜﻛ ﺓﺪﻳﺪﺟ ﺎﻧًﺪﻣ ﺲﺳّﺃﻭ ﻪﺘﻜﻠﻤﻣ ﻰﻟﺇ ﻦﻴﻴﻧﺎﻧﻮﻴﻟﺍ ﺓﺮﺠﻫ ﺲﺧﻮﻴﻄﻧﺃ ﻊﺠّﺷ\n"
+".ﻰﺼﻗﻷﺍ ﻥﺎﻜﺴﻟﺍ ﺪّﺤﻟ +5%"
+
+#: simulation/data/auras/units/catafalques/sele_catafalque_3.json
+msgid "Basileus Megas"
+msgstr "ﻢﻈﻋﻷﺍ ﻚﻠﻤﻟﺍ"
+
+#: simulation/data/auras/units/catafalques/sele_catafalque_3.json
+msgid ""
+"Son of Seleucus Nicator, Antiochus succeeded in the formidable task of keeping the "
+"empire together, meanwhile founding temples and defeating the invading Gauls with war "
+"elephants.\n"
+"Champion Elephants −10% resource costs."
+msgstr ""
+".ﺏﺮﺤﻟﺍ ﻝﺎﻴﻓﺄﺑ ﺓﺍﺰﻐﻟﺍ ﻝﺎﻐﻟﺍ ﻡﺰﻫﻭ ﺪﺑﺎﻌﻤﻟﺍ ﻪﺴﻔﻧ ﺖﻗﻮﻟﺍ ﻲﻓ ﺲﺳّﺃﻭ ،ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺓﺪﺣﻭ ﻰﻠﻋ ﻅﺎﻔﺤﻟﺍ ﻲﻓ ﺔﻠﺜﻤﺘﻤﻟﺍ ﺔﻗﺎﺸﻟﺍ ﺔﻤﻬﻤﻟﺍ ﻲﻓ ،ﺭﻮﺗﺎﻜﻴﻧ ﺲﻗﻮﻠﺳ ﻦﺑﺍ ،ﺲﺧﻮﻴﻄﻧﺃ ﺢﺠﻧ\n"
+".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﺔﺒﺨﻨﻟﺍ ﻝﺎﻴﻓﺃ"
+
+#: simulation/data/auras/units/catafalques/spart_catafalque_1.json
+msgid ""
+"Lycurgus instituted several military reforms, thus the complete and undivided "
+"allegiance to Sparta from its citizens was implemented under his form of government.\n"
+"Citizen Infantry Spearmen −10% resource costs."
+msgstr ""
+".ﺔﻃﺮﺒﺳﻹ ﻢﺴﻘﻨﻤﻟﺍ ﺮﻴﻏ ﻞﻣﺎﻜﻟﺍ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺀﻻﻭ ﻪﻤﻜﺣ ﻡﺎﻈﻧ ﺐﺟﻮﻤﺑ ﺲﺳّﺄﺘﻓ ،ﺔﻳﺮﻜﺴﻋ ﺕﺎﺣﻼﺻﺇ ﺓﺪّﻋ ﺱﻮﻏﺭﻮﻜﻴﻟ ﻊﺿﻭ\n"
+".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻮﺣﺎﻣّﺭ"
+
+#: simulation/data/auras/units/catafalques/spart_catafalque_1.json
+#: simulation/data/auras/units/catafalques/spart_catafalque_2.json
+msgid "Lycurgan Military Reforms"
+msgstr "ﺔﻳﺮﻜﺴﻌﻟﺍ ﺱﻮﻏﺭﻮﻜﻴﻟ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/units/catafalques/spart_catafalque_2.json
+msgid "Champion Infantry Spearmen −5% resource costs."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −5% :ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ ﻮﺣﺎﻣّﺭ"
+
+#: simulation/data/auras/units/catafalques/spart_catafalque_3.json
+msgid "Iron Pelanors"
+msgstr "ﺔﻳﺪﻳﺪﺤﻟﺍ ﺭﻮﻧﻼﻴﺒﻟﺍ ﺔﻠﻤﻋ"
+
+#: simulation/data/auras/units/catafalques/spart_catafalque_3.json
+msgid ""
+"To further support equality, Lycurgus forbade the use of gold and silver, introducing a"
+" new iron currency called pelanors.\n"
+"Workers +15% metal gather rate."
+msgstr ""
+".ﺭﻮﻧﻼﻴﺒﻟﺍ ﻰﻋﺪﺗُ ﺓﺪﻳﺪﺟ ﺔﻳﺪﻳﺪﺣ ﺔﻠﻤﻋ ﻞﺧﺩﺃﻭ ،ﺔﻀﻔﻟﺍﻭ ﺐﻫﺬﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺱﻮﻏﺭﻮﻜﻴﻟ ﻊﻨﻣ ،ﺮﺜﻛﺃ ﺓﺍﻭﺎﺴﻤﻟﺍ ﻢﻋﺪﻟ\n"
+".ﻥﺪﻌﻤﻟﺍ ﻊﻤﺟ ﻝﺪّﻌﻤﻟ +15% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/units/celtic_healer.json
+msgid "Deas Celtica"
+msgstr "ﺕﺎﻴﺘﻠﻜﻟﺍ ﺕﺎﺑّﺮﻟﺍ"
+
+#: simulation/data/auras/units/celtic_healer.json
+msgid "Soldiers +5% attack damage."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +5% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/centurion.json
+msgid "Melee Soldiers +10% attack damage and all Soldiers −25% experience points for promotion."
+msgstr ".ﺔﻴﻗﺮﺘﻠﻟ ﺔﻣﺯﻼﻟﺍ ﺓﺮﺒﺨﻟﺍ ﻁﺎﻘﻨﻟ −25% :ﺩﻮﻨﺠﻟﺍ ﻊﻴﻤﺟﻭ ،ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +10% :ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/centurion.json simulation/data/auras/units/centurion_1.json
+msgid "Combat Leadership"
+msgstr "ﺔﻴﻟﺎﺘﻗ ﺓﺩﺎﻴﻗ"
+
+#: simulation/data/auras/units/centurion_1.json
+msgid "Soldiers +10% attack damage and −25% experience points for promotion."
+msgstr ".ﺔﻴﻗﺮﺘﻠﻟ ﺔﻣﺯﻼﻟﺍ ﺓﺮﺒﺨﻟﺍ ﻁﺎﻘﻨﻟ −25%ﻭ ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +10% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/centurion_2.json
+msgid "Century Maneuvers"
+msgstr "ﺔﺋﺎﻤﻟﺍ ﺕﺍﺭﻭﺎﻨﻣ"
+
+#: simulation/data/auras/units/centurion_2.json
+msgid "Marian Legionaries and Centurions +10% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +10% :ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗﻭ ﺱﻮﻳﺭﺎﻣ ﻖﻟﺎﻴﻓ ﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/germ_seer_1.json
+msgid "Prophecy of Death"
+msgstr "ﺕﻮﻤﻟﺍ ﺓﺀﻮﺒﻧ"
+
+#: simulation/data/auras/units/germ_seer_1.json
+msgid "Humans -2 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ -2 :ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/germ_seer_1_buff.json
+msgid "Human Sacrifice"
+msgstr "ﺔﻳﺮﺸﺒﻟﺍ ﺔﻴﺤﻀﺘﻟﺍ"
+
+#: simulation/data/auras/units/germ_seer_1_buff.json
+msgid "[color=\"red\"]Requires Grove of Fetters. [/color]Humans -1 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ -1 :ﺮﺸﺒﻟﺍ[color=\"red\"] .ﺩﻮﻴﻘﻟﺍ ﻥﺎﺘﺴﺑ ﺐﻠﻄﺘﻳ[/color]"
+
+#: simulation/data/auras/units/germ_seer_2.json
+msgid "Sacrificial Rites"
+msgstr "ﺔﻴﺤﻀﺘﻟﺍ ﺮﺋﺎﻌﺷ"
+
+#: simulation/data/auras/units/germ_seer_2.json
+msgid "Soldiers and Healers −20% experience required to rank up."
+msgstr ".ﺔﺒﺗﺮﻟﺍ ﻲﻓ ﻲﻗّﺮﺘﻠﻟ ﺔﺑﻮﻠﻄﻤﻟﺍ ﺓﺮﺒﺨﻠﻟ −20% :ﻥﻮﺠﻟﺎﻌﻤﻟﺍﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/han_minister_building.json
+msgid "Building Programs"
+msgstr "ﺀﺎﻨﺒﻟﺍ ﺞﻣﺍﺮﺑ"
+
+#: simulation/data/auras/units/han_minister_building.json
+msgid "Builders construct buildings +10% faster."
+msgstr ".+10% ﺔﺒﺴﻨﺑ ﻉﺮﺳﺃ ﻲﻧﺎﺒﻤﻟﺍ ﻥﻭﺅﺎﻨّﺒﻟﺍ ﻲﻨﺒﻳ"
+
+#: simulation/data/auras/units/han_minister_gathering.json
+msgid "Minister over the Masses"
+msgstr "ﺮﻴﻫﺎﻤﺠﻟﺍ ﻰﻠﻋ ﻑﺮﺸﻤﻟﺍ"
+
+#: simulation/data/auras/units/han_minister_gathering.json
+msgid "Gatherers +10% gathering rate."
+msgstr ".ﻊﻤﺠﻟﺍ ﻝﺪّﻌﻤﻟ +10% :ﻥﻮﻌﻣﺎﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_hippocrates_1.json
+msgid "Father of Medicine"
+msgstr "ﺐﻄﻟﺍ ﻮﺑﺃ"
+
+#: simulation/data/auras/units/heroes/athen_hero_hippocrates_1.json
+msgid "Humans +0.5 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +0.5 :ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_hippocrates_2.json
+msgid "Hippocratic Oath"
+msgstr "ﻁﺍﺮﻘﺑﺃ ﻢﺴﻗ"
+
+#: simulation/data/auras/units/heroes/athen_hero_hippocrates_2.json
+msgid "Own and Allied Healers +3 healing effect."
+msgstr ".ﺝﻼﻌﻟﺍ ﺮﺛﻷ +3 :ﺀﺎﻔﻠﺤﻟﺍ ﻮﺠﻟﺎﻌﻣﻭ ﻙﻮﺠﻟﺎﻌﻣ"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_1.json
+msgid "Formation Reforms"
+msgstr "ﻞﻴﻜﺸﺘﻟﺍ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_1.json
+msgid "Soldiers +2 crush, hack, pierce resistance."
+msgstr ".ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +2 :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_2.json
+msgid "Peltast Reforms"
+msgstr "ﺖﺳﺎﺘﻠﻴﺒﻟﺍ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_2.json
+msgid "Infantry Javelineers +15% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15% :ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﻖﻳﺭﺍﺰﻤﻟﺍ ﺓﺎﻣﺭ"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_1.json
+msgid "Periclean Defensive Strategy"
+msgstr "ﺔﻴﻋﺎﻓﺪﻟﺍ ﺲﻴﻠﻜﻳﺮﺑ ﺔﻴﺠﻴﺗﺍﺮﺘﺳﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_1.json
+msgid ""
+"Soldiers, Ships, Siege Engines and Structures do not give loot, +50% Structure capture "
+"points."
+msgstr ".ﻲﻧﺎﺒﻤﻟﺍ ﺀﻼﻴﺘﺳﺍ ﻁﺎﻘﻨﻟ +50%ﻭ ،ﺔﻤﻴﻨﻏ ﺢﻨﻤﺗ ﻻ ﻲﻧﺎﺒﻤﻟﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﻦﻔﺴﻟﺍﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_2.json
+msgid "Scholarship and the Arts"
+msgstr "ﻥﻮﻨﻔﻟﺍﻭ ﻢﻠﻌﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_2.json
+msgid "Technologies −10% resource costs, −50% research time."
+msgstr ".ﺚﺤﺒﻟﺍ ﺖﻗﻮﻟ −50%ﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −10% :ﺕﺎﻴﻨﻘﺘﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_1.json
+msgid "Naval Preparation"
+msgstr "ﻱﺮﺤﺑ ﺩﺍﺪﻌﺘﺳﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_1.json
+msgid "Ships −50% metal cost, construction time, and +15% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15%ﻭ ،ﺀﺎﻨﺒﻟﺍ ﺖﻗﻭﻭ ﻥﺪﻌﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ −50% :ﻦﻔﺴﻟﺍ"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_2.json
+msgid "Themistoclean Walls"
+msgstr "ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ ﺭﺍﻮﺳﺃ"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_2.json
+msgid "Walls and Palisades −50% resource costs and −20% construction time."
+msgstr ".ﺀﺎﻨﺒﻟﺍ ﺖﻗﻮﻟ −20%ﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −50% :ﺔﻴﺒﺸﺨﻟﺍ ﺭﺍﻮﺳﻷﺍﻭ ﺭﺍﻮﺳﻷﺍ"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca.json
+msgid "Champion Army"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﺶﻴﺟ"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca.json
+msgid ""
+"Champions +2 capture attack strength, +20% melee and ranged attack damage, +10% "
+"movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +10%ﻭ ،ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +2 :ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ"
+
+#: simulation/data/auras/units/heroes/brit_hero_caratacos.json
+msgid "Guerrilla Chief"
+msgstr "ﺕﺎﺑﺎﺼﻌﻟﺍ ﺏﺮﺣ ﻢﻴﻋﺯ"
+
+#: simulation/data/auras/units/heroes/brit_hero_caratacos.json
+msgid "Soldiers and Siege Engines +1 crush, hack, pierce resistance, +15% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15%ﻭ ،ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/brit_hero_cunobelin.json
+msgid "Britannorum Rex"
+msgstr "ﻦﻴﻴﻧﺎﻄﻳﺮﺒﻟﺍ ﻚﻠﻣ"
+
+#: simulation/data/auras/units/heroes/brit_hero_cunobelin.json
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_2.json
+msgid "Humans +0.8 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +0.8 :ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/cart_hero_hamilcar_1.json
+msgid "Lightning General"
+msgstr "ﻕﺮﺒﻟﺍ ﺪﺋﺎﻘﻟﺍ"
+
+#: simulation/data/auras/units/heroes/cart_hero_hamilcar_1.json
+msgid "Soldiers and Siege Engines +15% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15% :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/cart_hero_hamilcar_2.json
+msgid "Subduer of Mercenaries"
+msgstr "ﺔﻗﺰﺗﺮﻤﻟﺍ ﻊﻀِﺨﻣُ"
+
+#: simulation/data/auras/units/heroes/cart_hero_hamilcar_2.json
+msgid "Enemy Mercenaries −20% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ −20% :ﻭﺪﻌﻟﺍ ﺔﻗﺰﺗﺮﻣ"
+
+#: simulation/data/auras/units/heroes/cart_hero_hannibal.json
+msgid "Tactician"
+msgstr "ﻲﻜﻴﺘﻜﺗ"
+
+#: simulation/data/auras/units/heroes/cart_hero_hannibal.json
+msgid ""
+"Own and Allied Soldiers and Siege Engines +1 capture attack strength, +20% melee and "
+"ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +1 :ﻢﻫﺭﺎﺼﺣ ﺕﻻﺁﻭ ﺀﺎﻔﻠﺤﻟﺍ ﺩﻮﻨﺟﻭ ﻙﺭﺎﺼﺣ ﺕﻻﺁﻭ ﻙﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/heroes/cart_hero_maharbal.json
+msgid "Cavalry Commander"
+msgstr "ﻥﺎﺳﺮﻔﻟﺍ ﺪﺋﺎﻗ"
+
+#: simulation/data/auras/units/heroes/cart_hero_maharbal.json
+msgid "Melee Cavalry +30% melee attack damage."
+msgstr ".ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +30% :ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻥﺎﺳﺮﻓ"
+
+#: simulation/data/auras/units/heroes/gaul_hero_brennus.json
+msgid "Sacker of Rome"
+msgstr "ﺎﻣﻭﺭ ﺐﻫﺎﻧ"
+
+#: simulation/data/auras/units/heroes/gaul_hero_brennus.json
+msgid "Humans, Siege Engines, and Ships gain +15 metal loot."
+msgstr ".ﻥﺪﻌﻤﻟﺍ ﺔﻤﻴﻨﻏ ﻦﻣ +15 ﺐﺴﻜﺗ :ﻦﻔﺴﻟﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/gaul_hero_vercingetorix.json
+msgid "Celtic Warlord"
+msgstr "ﻲﺘﻠﻛ ﺏﺮﺣ ﺮﻴﻣﺃ"
+
+#: simulation/data/auras/units/heroes/gaul_hero_vercingetorix.json
+msgid ""
+"Soldiers and Siege Engines +1 capture attack strength, +20% melee and ranged attack "
+"damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +1 :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/gaul_hero_viridomarus.json
+msgid "Preparation for War"
+msgstr "ﺏﺮﺤﻠﻟ ﺩﺍﺪﻌﺘﺳﻻﺍ"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_1.json
+msgid "High Ground"
+msgstr "ﺔﻌﻔﺗﺮﻣ ﺽﺭﺃ"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_1.json
+msgid "Ranged units +5 range and melee units +2 range."
+msgstr ".ﻯﺪﻤﻠﻟ +2 :ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﺕﺍﺪﺣﻭﻭ ،ﻯﺪﻤﻠﻟ +5 :ﺔﻳﺎﻣﺮﻟﺍ ﺕﺍﺪﺣﻭ"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_2.json
+msgid "Hero of Arausio"
+msgstr "ﻮﻴﺳﻭﺍﺭﺃ ﻞﻄﺑ"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_2.json
+msgid "Soldiers +10% attack damage"
+msgstr "ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +10% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_1.json
+msgid "Plundering Raids"
+msgstr "ﺐﻬﻧ ﺕﺍﺭﺎﻏ"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_1.json
+msgid "Humans, Siege, Ships gain +15 food and wood loot."
+msgstr ".ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ ﺔﻤﻴﻨﻏ ﻦﻣ +15 ﺐﺴﻜﺗ :ﻦﻔﺴﻟﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_2.json
+msgid "Terror Cimbricus"
+msgstr "ﻦﻴﻳﺮﺒﻤﻴﻜﻟﺍ ﺐﻋﺭ"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_2.json
+msgid "Enemy Soldiers, Ships, Siege, and Structures -20 meters vision range."
+msgstr ".ﺔﻳﺅﺮﻟﺍ ﻯﺪﻤﻟ ﺍﺮًﺘﻣ -20 :ﻪﻴﻧﺎﺒﻣﻭ ﻩﺭﺎﺼﺣ ﺕﻻﺁﻭ ﻪﻨﻔﺳﻭ ﻭﺪﻌﻟﺍ ﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_1.json
+msgid "Furor Teutonicus"
+msgstr "ﻦﻴﻴﻧﻮﺗﻮﻴﺘﻟﺍ ﺐﻀﻏ"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_1.json
+msgid "Melee Citizen Infantry +25% speed."
+msgstr ".ﺔﻋﺮﺴﻠﻟ +25% :ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻠﻟ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_2.json
+msgid "Warrior King"
+msgstr "ﺏﺭﺎﺤﻤﻟﺍ ﻚﻠﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_2.json
+msgid "Teutobod was a mighty warrior. Teutobod +500 health and +30% movement speed"
+msgstr "ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +30%ﻭ ﺔﺤﺼﻠﻟ +500 :ﺩﻮﺑﻮﺗﻮﻴﺗ .ﺎﻤًﻴﻈﻋ ﺎﺑًﺭﺎﺤﻣ ﺩﻮﺑﻮﺗﻮﻴﺗ ﻥﺎﻛ"
+
+#: simulation/data/auras/units/heroes/han_hero_han_xin_1.json
+msgid "Northern Army"
+msgstr "ﻲﻟﺎﻤﺸﻟﺍ ﺶﻴﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/han_hero_han_xin_1.json
+msgid "Soldiers −20% promotion experience."
+msgstr ".ﺔﻴﻗﺮﺘﻟﺍ ﺓﺮﺒﺨﻟ −20% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/han_hero_han_xin_2.json
+msgid "Southern Army"
+msgstr "ﻲﺑﻮﻨﺠﻟﺍ ﺶﻴﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/han_hero_han_xin_2.json
+msgid "Own and Allied Soldiers +25% vision range."
+msgstr ".ﺔﻳﺅﺮﻟﺍ ﻯﺪﻤﻟ +25% :ﺀﺎﻔﻠﺤﻟﺍ ﺩﻮﻨﺟﻭ ﻙﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_1.json
+msgid "Walls +10 health regeneration rate."
+msgstr ".ﺔﺤﺼﻟﺍ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +10 :ﺭﺍﻮﺳﻷﺍ"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_1.json
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_2.json
+msgid "Confucian Reforms"
+msgstr "ﺔﻴﺳﻮﻴﺷﻮﻔﻧﻮﻛ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_2.json
+msgid "Cavalry +20% attack damage."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +20% :ﻥﺎﺳﺮﻔﻟﺍ"
+
+#: simulation/data/auras/units/heroes/han_hero_wei_qing_1.json
+#: simulation/data/auras/units/heroes/han_hero_wei_qing_2.json
+msgid "Mandate of Heaven"
+msgstr "ﺀﺎﻤﺴﻟﺍ ﺾﻳﻮﻔﺗ"
+
+#: simulation/data/auras/units/heroes/han_hero_wei_qing_1.json
+#: simulation/data/auras/units/heroes/kush_hero_amanirenas.json
+#: simulation/data/auras/units/heroes/mace_hero_philip_ii.json
+msgid "Champions +2 capture attack strength, +20% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +2 :ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ"
+
+#: simulation/data/auras/units/heroes/han_hero_wei_qing_2.json
+msgid "Enemy Cavalry −10% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ −10% :ﻭﺪﻌﻟﺍ ﻥﺎﺳﺮﻓ"
+
+#: simulation/data/auras/units/heroes/hero_garrison.json
+msgid "Inspired Defense"
+msgstr "ﻢﻬﻠﻣ ﻉﺎﻓﺩ"
+
+#: simulation/data/auras/units/heroes/hero_garrison.json
+msgid "When garrisoned, the Structure has +1 capture points garrison regeneration rate."
+msgstr ".ﺔﻴﻣﺎﺤﻟﺎﺑ ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ +1 ﻰﻠﻋ ﻰﻨﺒﻤﻟﺍ ﻞﺼﺤﻳ ،ﻪﻴﻓ ﺔﻴﻣﺎﺣ ﻊﺿﻭ ﺪﻨﻋ"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_1.json
+msgid "When garrisoned, the Structure or Siege Tower has +75% arrow count."
+msgstr ".ﻡﺎﻬﺴﻟﺍ ﺩﺪﻌﻟ +75% ﻰﻠﻋ ﺭﺎﺼﺤﻟﺍ ﺝﺮﺑ ﻭﺃ ﻰﻨﺒﻤﻟﺍ ﻞﺼﺤﻳ ،ﻪﻴﻓ ﺔﻴﻣﺎﺣ ﻊﺿﻭ ﺪﻨﻋ"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_1.json
+msgid "Valiant Defender"
+msgstr "ﻞﺳﺎﺑ ﻊﻓﺍﺪﻣ"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_2.json
+msgid "Soldiers +1 crush, hack, pierce resistance."
+msgstr ".ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_2.json
+msgid "Battle Fervor"
+msgstr "ﻝﺎﺘﻘﻟﺍ ﺔﺳﺎﻤﺣ"
+
+#: simulation/data/auras/units/heroes/iber_hero_indibil.json
+msgid "Mobilization"
+msgstr "ﺔﺌﺒﻌﺘﻟﺍ"
+
+#: simulation/data/auras/units/heroes/iber_hero_indibil.json
+msgid "Soldiers −15% resources costs, −20% training time."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻮﻟ −20%ﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −15% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_1.json
+msgid "Soldiers +20% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +20% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_2.json
+msgid "Swag"
+msgstr "ﻢﺋﺎﻨﻏ"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_2.json
+msgid "Soldiers and Siege Engines gain +100% resource loot."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﺔﻤﻴﻨﻏ ﻦﻣ +100% ﺐﺴﻜﺗ :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/kush_hero_amanirenas.json
+msgid "Warrior Queen"
+msgstr "ﺔﺑﺭﺎﺤﻤﻟﺍ ﺔﻜﻠﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_1.json
+msgid "Follower of Apedemak"
+msgstr "ﻙﺎﻣﺪﻴﺑﺃ ﺔﻌﺑﺎﺗ"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_1.json
+msgid ""
+"Temple of Apedemak −30% resource costs and build time. Apedemak Temple Guard −30% "
+"resource costs and training time."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −30% :ﻙﺎﻣﺪﻴﺑﺃ ﺪﺒﻌﻣ ﺱﺮﺣ .ﺀﺎﻨﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −30% :ﻙﺎﻣﺪﻴﺑﺃ ﺪﺒﻌﻣ"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_2.json
+msgid "Slaughter of the Faithful"
+msgstr "ﻦﻴﻨﻣﺆﻤﻟﺍ ﻞﺘﻗ"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_2.json
+msgid "Enemy Healers −100% healing strength."
+msgstr ".ﺝﻼﻌﻟﺍ ﺓﻮﻘﻟ −100% :ﻭﺪﻌﻟﺍ ﻮﺠﻟﺎﻌﻣ"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_1.json
+msgid "Savior of Kush"
+msgstr "ﺵﻮﻛ ﺬﻘﻨﻣ"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_1.json
+msgid "Soldiers and Elephants +15% melee and ranged attack damage, gain +50% resource loot."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﺔﻤﻴﻨﻏ ﻦﻣ +50% ﺐﺴﻜﺗﻭ ،ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +15% :ﻝﺎﻴﻓﻷﺍﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_2.json
+msgid "Gift of Warships"
+msgstr "ﺔﻴﺑﺮﺤﻟﺍ ﻦﻔﺴﻟﺍ ﺔﻳﺪﻫ"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_2.json
+msgid "Kushite Triremes −50 wood and metal cost."
+msgstr ".ﻥﺪﻌﻤﻟﺍﻭ ﺐﺸﺨﻟﺍ ﺔﻔﻠﻜﺘﻟ −50 :ﻒﻳﺩﺎﺠﻤﻟﺍ ﺔﻴﺛﻼﺛ ﺔﻴﺷﻮﻜﻟﺍ ﻦﻔﺴﻟﺍ"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_iii_1.json
+msgid "Rapid Conquest"
+msgstr "ﻊﻳﺮﺳ ﺢﺘﻓ"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_iii_1.json
+msgid "Soldiers +10% attack damage, +15% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15%ﻭ ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ +10% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_iii_2.json
+msgid "Undefeated"
+msgstr "ﺮﻬَﻘﻳُ ﻻ"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_iii_2.json
+msgid "Enemy Soldiers, Structures −10% attack damage."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺭﺮﻀﻟ −10% :ﻪﻴﻧﺎﺒﻣﻭ ﻭﺪﻌﻟﺍ ﺩﻮﻨﺟ"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_iii_3.json
+msgid "Conqueror"
+msgstr "ﺢﺗﺎﻓ"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_iii_3.json
+msgid "Enemy Civic Centers −50% capture points garrisoned regeneration rate."
+msgstr ".ﺔﻴﻣﺎﺤﻟﺎﺑ ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ ﺩﺪّﺠﺗ ﻝﺪّﻌﻤﻟ −50% :ﻭﺪﻌﻠﻟ ﺔﻴﻧﺪﻤﻟﺍ ﺰﻛﺍﺮﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/mace_hero_craterus.json
+msgid "Taxiarchès"
+msgstr "ﺲﻴﺧﺭﺎﻴﺴﻛﺎﺗ"
+
+#: simulation/data/auras/units/heroes/mace_hero_craterus.json
+msgid "Infantry Pikemen +20% capture attack strength, +20% melee attack damage."
+msgstr ".ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +20% :ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﺔﻠﻳﻮﻄﻟﺍ ﺡﺎﻣﺮﻟﺍ ﻮﻠﻣﺎﺣ"
+
+#: simulation/data/auras/units/heroes/mace_hero_demetrius_i.json
+msgid "Besieger"
+msgstr "ﺮﺻِﺎﺤﻣ"
+
+#: simulation/data/auras/units/heroes/mace_hero_demetrius_i.json
+msgid ""
+"Siege Engines +1 crush, hack, pierce resistance, +20% melee and ranged attack damage, "
+"+10% ranged attack range, +10% vision range."
+msgstr ".ﺔﻳﺅﺮﻟﺍ ﻯﺪﻤﻟ +10%ﻭ ،ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍ ﻯﺪﻤﻟ +10%ﻭ ،ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁ"
+
+#: simulation/data/auras/units/heroes/mace_hero_philip_ii.json
+msgid "Rise of Macedon"
+msgstr "ﺎﻴﻧﻭﺪﻘﻣ ﺽﻮﻬﻧ"
+
+#: simulation/data/auras/units/heroes/mace_hero_pyrrhus_i.json
+msgid "Pyrrhic Victory"
+msgstr "ﻦﻤﺜﻟﺍ ﻆﻫﺎﺑ ﺮﺼﻧ"
+
+#: simulation/data/auras/units/heroes/mace_hero_pyrrhus_i.json
+msgid "Soldiers +20% melee and ranged attack damage, −15% health."
+msgstr ".ﺔﺤﺼﻠﻟ −15%ﻭ ،ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/maur_hero_ashoka.json
+msgid ""
+"Temples −50% resource costs and build time. Temple technologies −50% resource costs and"
+" research time."
+msgstr ".ﺚﺤﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −50% :ﺪﺒﻌﻤﻟﺍ ﺕﺎﻴﻨﻘﺗ .ﺀﺎﻨﺒﻟﺍ ﺖﻗﻭﻭ ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −50% :ﺪﺑﺎﻌﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/maur_hero_ashoka.json
+msgid "Buddhism"
+msgstr "ﺔﻳﺫﻮﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_1.json
+msgid "All technologies have −20% resource cost and −30% research time."
+msgstr ".ﺚﺤﺒﻟﺍ ﺖﻗﻮﻟ −30%ﻭ ﺩﺭﺍﻮﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ −20% :ﺕﺎﻴﻨﻘﺘﻟﺍ ﻊﻴﻤﺟ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_1.json
+msgid "Teacher"
+msgstr "ﻢﻠّﻌﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_2.json
+msgid "Regeneration"
+msgstr "ﺩﺪّﺠﺘﻟﺍ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chandragupta_1.json
+msgid "Empire Maker"
+msgstr "ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻊﻧﺎﺻ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chandragupta_1.json
+msgid "Elephants and Soldiers +1 crush, hack, pierce resistance."
+msgstr ".ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﺩﻮﻨﺠﻟﺍﻭ ﻝﺎﻴﻓﻷﺍ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chandragupta_2.json
+msgid "Elephant Corps"
+msgstr "ﻝﺎﻴﻓﻷﺍ ﻖﻠﻴﻓ"
+
+#: simulation/data/auras/units/heroes/maur_hero_chandragupta_2.json
+msgid "Elephants +15% attack rate, +10% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +10%ﻭ ﻡﻮﺠﻬﻟﺍ ﻝﺪّﻌﻤﻟ +15% :ﻝﺎﻴﻓﻷﺍ"
+
+#: simulation/data/auras/units/heroes/pers_hero_cyrus_ii.json
+msgid "Forefront Leader"
+msgstr "ﺔﻣﺪﻘﻤﻟﺍ ﻲﻓ ﺪﺋﺎﻗ"
+
+#: simulation/data/auras/units/heroes/pers_hero_cyrus_ii.json
+msgid "Cavalry +1 capture attack strength, +20% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +1 :ﻥﺎﺳﺮﻔﻟﺍ"
+
+#: simulation/data/auras/units/heroes/pers_hero_darius_i.json
+msgid "Leadership"
+msgstr "ﺓﺩﺎﻴﻘﻟﺍ"
+
+#: simulation/data/auras/units/heroes/pers_hero_darius_i.json
+msgid "Soldiers, Siege Engines, Traders, and Merchant Ships +15% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +15% :ﺔﻳﺭﺎﺠﺘﻟﺍ ﻦﻔﺴﻟﺍﻭ ﺭﺎﺠﺘﻟﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/pers_hero_xerxes_i_1.json
+msgid "Administrator"
+msgstr "ﺮﻳﺪﻣ"
+
+#: simulation/data/auras/units/heroes/pers_hero_xerxes_i_1.json
+msgid "Workers +25% build rate and +15% gather speed."
+msgstr ".ﻊﻤﺠﻟﺍ ﺔﻋﺮﺴﻟ +15%ﻭ ﺀﺎﻨﺒﻟﺍ ﻝﺪّﻌﻤﻟ +25% :ﻝﺎﻤﻌﻟﺍ"
+
+#: simulation/data/auras/units/heroes/pers_hero_xerxes_i_2.json
+msgid "Invader of Greece"
+msgstr "ﻥﺎﻧﻮﻴﻟﺍ ﻱﺯﺎﻏ"
+
+#: simulation/data/auras/units/heroes/pers_hero_xerxes_i_2.json
+msgid "Siege Rams, Elephants, and Champion Infantry +25% Health."
+msgstr ".ﺔﺤﺼﻠﻟ +25% :ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣﻭ ﻝﺎﻴﻓﻷﺍﻭ ﺭﺎﺼﺤﻟﺍ ﺵﺎﺒﻛ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_vii_1.json
+msgid "Patriot"
+msgstr "ﻲﻨﻃﻭ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_vii_1.json
+msgid "Soldiers and Siege Engines −20% melee and ranged attack repeat time."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺍﺮﻜﺗ ﻦﻣﺰﻟ −20% :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_vii_2.json
+msgid "Allied Heroes +10% health."
+msgstr ".ﺔﺤﺼﻠﻟ +10% :ﺀﺎﻔﻠﺤﻟﺍ ﻝﺎﻄﺑﺃ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_vii_2.json
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_vii_3.json
+msgid "Consort"
+msgstr "ﻚﻠﻤﻟﺍ ﺔﻨﻳﺮﻗ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_vii_3.json
+msgid "Enemy Heroes −10% health."
+msgstr ".ﺔﺤﺼﻠﻟ −10% :ﻭﺪﻌﻟﺍ ﻝﺎﻄﺑﺃ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_i_1.json
+msgid "Patron of Construction"
+msgstr "ﺀﺎﻨﺒﻟﺍ ﻲﻋﺍﺭ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_i_1.json
+msgid "Builders +10% build rate."
+msgstr ".ﺀﺎﻨﺒﻟﺍ ﻝﺪّﻌﻤﻟ +10% :ﻥﻭﺅﺎﻨّﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_i_2.json
+msgid "Mercenary Patron"
+msgstr "ﺔﻗﺰﺗﺮﻤﻟﺍ ﻲﻋﺍﺭ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_i_2.json
+msgid "Mercenaries −35% resource costs."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻒﻴﻟﺎﻜﺘﻟ −35% :ﺔﻗﺰﺗﺮﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_iv.json
+msgid "Raphia"
+msgstr "ﺎﻴﻓﺍﺭ"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_iv.json
+msgid "Pikemen +40% health."
+msgstr ".ﺔﺤﺼﻠﻟ +40% :ﺔﻠﻳﻮﻄﻟﺍ ﺡﺎﻣﺮﻟﺍ ﻮﻠﻣﺎﺣ"
+
+#: simulation/data/auras/units/heroes/rome_hero_marcellus_1.json
+msgid "Cavalry +15% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +15% :ﻥﺎﺳﺮﻔﻟﺍ"
+
+#: simulation/data/auras/units/heroes/rome_hero_marcellus_1.json
+#: simulation/data/auras/units/heroes/rome_hero_marcellus_2.json
+msgid "Sword of Rome"
+msgstr "ﺎﻣﻭﺭ ﻒﻴﺳ"
+
+#: simulation/data/auras/units/heroes/rome_hero_marcellus_2.json
+msgid "Enemy Infantry −10% melee and ranged attack damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ −10% :ﻭﺪﻌﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/data/auras/units/heroes/rome_hero_maximus.json
+msgid "Shield of Rome"
+msgstr "ﺎﻣﻭﺭ ﻉﺭﺩ"
+
+#: simulation/data/auras/units/heroes/rome_hero_maximus.json
+msgid "Humans and Structures +1 crush, hack, pierce resistance."
+msgstr ".ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﻲﻧﺎﺒﻤﻟﺍﻭ ﺮﺸﺒﻟﺍ"
+
+#: simulation/data/auras/units/heroes/rome_hero_scipio.json
+msgid "Triumph"
+msgstr "ﺮﺼﻨﻟﺍ ﺐﻛﻮﻣ"
+
+#: simulation/data/auras/units/heroes/rome_hero_scipio.json
+msgid ""
+"Soldiers and Siege Engines +2 capture attack strength, +20% melee and ranged attack "
+"damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20%ﻭ ،ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +2 :ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁﻭ ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_iii.json
+msgid "Ilarchès"
+msgstr "ﺲﻴﺧﺭﻼﻳﺇ"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_iii.json
+msgid "Cavalry +2 crush, hack, pierce resistance."
+msgstr ".ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +2 :ﻥﺎﺳﺮﻔﻟﺍ"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_iv.json
+msgid "Renowned Conqueror"
+msgstr "ﺭﻮﻬﺸﻣ ﺢﺗﺎﻓ"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_iv.json
+msgid "Enemy Structures, Ships, and Siege Engines −20% health."
+msgstr ".ﺔﺤﺼﻠﻟ −20% :ﻩﺭﺎﺼﺣ ﺕﻻﺁﻭ ﻪﻨﻔﺳﻭ ﻭﺪﻌﻟﺍ ﻲﻧﺎﺒﻣ"
+
+#: simulation/data/auras/units/heroes/sele_hero_seleucus_i.json
+msgid "Zooiarchos"
+msgstr "ﺱﻮﺧﺭﺎﻳﻭﺯ"
+
+#: simulation/data/auras/units/heroes/sele_hero_seleucus_i.json
+msgid "Champion Elephants +20% melee attack damage, +20% movement speed."
+msgstr ".ﺔﻛﺮﺤﻟﺍ ﺔﻋﺮﺴﻟ +20%ﻭ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +20% :ﺔﺒﺨﻨﻟﺍ ﻝﺎﻴﻓﺃ"
+
+#: simulation/data/auras/units/heroes/spart_hero_agis_1.json
+msgid "Great Revolt"
+msgstr "ﻯﺮﺒﻜﻟﺍ ﺓﺭﻮﺜﻟﺍ"
+
+#: simulation/data/auras/units/heroes/spart_hero_agis_1.json
+msgid "Soldiers −25% metal cost, and training time."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺖﻗﻭﻭ ﻥﺪﻌﻤﻟﺍ ﺔﻔﻠﻜﺘﻟ −25% :ﺩﻮﻨﺠﻟﺍ"
+
+#: simulation/data/auras/units/heroes/spart_hero_agis_2.json
+msgid "Agis +50% health."
+msgstr ".ﺔﺤﺼﻠﻟ +50% :ﺲﻴﺟﺃ"
+
+#: simulation/data/auras/units/heroes/spart_hero_agis_2.json
+#: simulation/data/auras/units/heroes/spart_hero_leonidas.json
+msgid "Last Stand"
+msgstr "ﺓﺮﻴﺧﻷﺍ ﺔﻣﻭﺎﻘﻤﻟﺍ"
+
+#: simulation/data/auras/units/heroes/spart_hero_brasidas.json
+msgid "Helot Reforms"
+msgstr "ﺕﻮﻠﻴﻬﻟﺍ ﺕﺎﺣﻼﺻﺇ"
+
+#: simulation/data/auras/units/heroes/spart_hero_brasidas.json
+msgid ""
+"Citizen Infantry Javelineers +1 crush, hack, pierce resistance, +25% ranged attack "
+"pierce damage."
+msgstr ".ﺪﻌﺑُ ﻦﻋ ﻡﻮﺠﻬﻟﺍ ﻕﺍﺮﺘﺧﺍ ﺭﺮﻀﻟ +25%ﻭ ،ﻕﺍﺮﺘﺧﻻﺍﻭ ﻊﻄﻘﻟﺍﻭ ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘﻤﻟ +1 :ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﻖﻳﺭﺍﺰﻤﻟﺍ ﺓﺎﻣﺭ"
+
+#: simulation/data/auras/units/heroes/spart_hero_leonidas.json
+msgid "Spearmen +1 capture attack strength, +25% melee attack damage."
+msgstr ".ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻡﻮﺠﻫ ﺭﺮﻀﻟ +25%ﻭ ﺀﻼﻴﺘﺳﻻﺍ ﻡﻮﺠﻫ ﺓﻮﻘﻟ +1 :ﻥﻮﺣﺎﻣّﺮﻟﺍ"
+
+#: simulation/data/auras/units/ram_garrison.json
+msgid "Battering Team"
+msgstr "ﺶﺒﻜﻟﺍ ﻖﻳﺮﻓ"
+
+#: simulation/data/auras/units/ram_garrison.json
+msgid "Battering Rams +0.15 speed for each garrisoned soldier."
+msgstr ".ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺪﻨﺟ ﻞﻛ ﻞﺑﺎﻘﻣ ﺔﻋﺮﺴﻠﻟ +0.15 :ﺭﺎﺼﺤﻟﺍ ﺵﺎﺒﻛ"

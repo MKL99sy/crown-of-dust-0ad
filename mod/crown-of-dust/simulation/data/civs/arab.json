@@ -1,0 +1,97 @@
+{
+	"Code": "arab",
+	"Culture": [
+		"egyptian"
+	],
+	"Region": [
+		"africa",
+		"asia"
+	],
+	"Music": [
+		{
+			"File": "Sands_of_Time.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Mirage.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Ammon-Ra.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Land_between_the_two_Seas.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Valley_of_the_Nile.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Bandit_Country.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Point_of_No_Return.ogg",
+			"Type": "peace"
+		}
+	],
+	"CivBonuses": [
+		{
+			"Name": "Caravans of Petra",
+			"History": "",
+			"Description": "Allied and Arab Traders gain +15% trade profit and +10% movement speed."
+		},
+		{
+			"Name": "Rock-Cut Engineering",
+			"History": "",
+			"Description": "Access to Rock-Cut Cisterns, Incense Trade, and Desert Camelry technologies."
+		}
+	],
+	"WallSets": [
+		"structures/wallset_palisade",
+		"structures/arab/wallset_stone"
+	],
+	"StartEntities": [
+		{
+			"Template": "structures/arab/civil_centre"
+		},
+		{
+			"Template": "units/arab/support_civilian",
+			"Count": 4
+		},
+		{
+			"Template": "units/arab/infantry_spearman_b",
+			"Count": 2
+		},
+		{
+			"Template": "units/arab/infantry_archer_b",
+			"Count": 2
+		},
+		{
+			"Template": "units/arab/cavalry_javelineer_b"
+		},
+		{
+			"Template": "units/arab/support_healer_b"
+		}
+	],
+	"AINames": [
+		"Aretas IV",
+		"Obodas III",
+		"Malichus II",
+		"Rabbel II",
+		"Shaqilat",
+		"Gamilat",
+		"Hulda",
+		"Aretas III",
+		"Malichus I",
+		"Al-Harith"
+	],
+	"SkirmishReplacements": {
+		"skirmish/units/default_infantry_ranged_b": "units/arab/infantry_archer_b",
+		"skirmish/units/special_starting_unit": "units/arab/support_healer_b",
+		"skirmish/structures/default_house_10": "structures/{civ}/house"
+	},
+	"SelectableInGameSetup": true
+}

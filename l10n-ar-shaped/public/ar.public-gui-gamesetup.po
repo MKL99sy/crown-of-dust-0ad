@@ -1,0 +1,2706 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2026 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2026-01-15 01:16+0000\n"
+"PO-Revision-Date: 2026-01-15 01:16+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: gamesettings/attributes/PlayerName.js:146
+#, javascript-format
+msgid "%(playerName)s (%(nameCount)i)"
+msgstr "%(playerName)s (%(nameCount)i)"
+
+#: gui/gamesetup/Pages/AIConfigPage/AIConfigPage.xml:13
+msgid "AI Configuration"
+msgstr "ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ"
+
+#: gui/gamesetup/Pages/AIConfigPage/AIConfigPage.xml:29
+msgid "OK"
+msgstr "ﻖﻓﺍﻮﻣ"
+
+#: gui/gamesetup/Pages/AIConfigPage/AIDescription.js:30
+msgid "AI will be disabled for this player."
+msgstr ".ﺐﻋﻼﻟﺍ ﺍﺬﻬﻟ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﻞﻄَّﻌﻴُﺳ"
+
+#: gui/gamesetup/Pages/AIConfigPage/Controls/AIBehavior.js:29
+msgid "AI Behavior"
+msgstr "ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﻙﻮﻠﺳ"
+
+#: gui/gamesetup/Pages/AIConfigPage/Controls/AIDifficulty.js:32
+msgid "AI Difficulty"
+msgstr "ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﺔﺑﻮﻌﺻ"
+
+#: gui/gamesetup/Pages/AIConfigPage/Controls/AISelection.js:39
+msgctxt "ai"
+msgid "None"
+msgstr "ﺀﻲﺷ ﻻ"
+
+#: gui/gamesetup/Pages/AIConfigPage/Controls/AISelection.js:44
+msgid "AI Player"
+msgstr "ﻲﻋﺎﻨﻄﺻﺍ ﺀﺎﻛﺫ ﺐﻋﻻ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingControl.js:148
+#, javascript-format
+msgctxt "Title for specific setting"
+msgid "%(setting)s:"
+msgstr "%(setting)s:"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingControlCheckbox.js:57
+msgid "Yes"
+msgstr "ﻢﻌﻧ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingControlCheckbox.js:60
+msgid "No"
+msgstr "ﻻ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingControlDropdown.js:64
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingControlSlider.js:84
+msgctxt "settings value"
+msgid "Unknown"
+msgstr "ﻑﻭﺮﻌﻣ ﺮﻴﻏ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingsLayout.js:7
+msgctxt "Match settings tab name"
+msgid "Map"
+msgstr "ﺔﻄﻳﺮﺨﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingsLayout.js:29
+msgctxt "Match settings tab name"
+msgid "Player"
+msgstr "ﺐﻋﻼﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/GameSettingsLayout.js:40
+msgctxt "Match settings tab name"
+msgid "Game Type"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﻉﻮﻧ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/AIConfigButton.js:29
+#, javascript-format
+msgid "Configure AI: %(description)s."
+msgstr ".%(description)s :ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﺩﺍﺪﻋﺇ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerAssignment.js:177
+msgid "Select player."
+msgstr ".ﺎﺒًﻋﻻ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerAssignment.js:255
+#, javascript-format
+msgid "AI: %(ai)s"
+msgstr "%(ai)s :ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerAssignment.js:286
+msgid "Unassigned"
+msgstr "ﻦﻴَّﻌﻣُ ﺮﻴﻏ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerAssignment.js:317
+msgid "Removed"
+msgstr "ﻝﺍﺰﻣُ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerCiv.js:90
+msgid "Choose the civilization for this player."
+msgstr ".ﺐﻋﻼﻟﺍ ﺍﺬﻬﻟ ﺓﺭﺎﻀﺤﻟﺍ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerCiv.js:93
+msgctxt "civilization"
+msgid "Random"
+msgstr "ﻲﺋﺍﻮﺸﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerCiv.js:99
+msgid "Picks one civilization at random when the game starts."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺪﺑ ﺪﻨﻋ ﺎﻴًﺋﺍﻮﺸﻋ ﺓﺪﺣﺍﻭ ﺓﺭﺎﻀﺣ ﺭﺎﺘﺨﻳ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerColor.js:48
+msgid "Pick a color."
+msgstr ".ﺎﻧًﻮﻟ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerTeam.js:47
+msgid "Select player's team."
+msgstr ".ﺐﻋﻼﻟﺍ ﻖﻳﺮﻓ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/Dropdowns/PlayerTeam.js:50
+msgctxt "team"
+msgid "None"
+msgstr "ﺀﻲﺷ ﻻ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/PlayersPanel.xml:6
+msgid "Player Name"
+msgstr "ﺐﻋﻼﻟﺍ ﻢﺳﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/PlayersPanel.xml:10
+msgid "Color"
+msgstr "ﻥﻮﻠﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/PlayersPanel.xml:18
+msgid "Civilization"
+msgstr "ﺓﺭﺎﻀﺤﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/PlayersPanel.xml:25
+msgid "Team"
+msgstr "ﻖﻳﺮﻔﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Buttons/MapBrowser.js:42
+msgid "Browse Maps"
+msgstr "ﻂﺋﺍﺮﺨﻟﺍ ﺢﻔّﺼﺗ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Buttons/MapBrowser.js:45
+#, javascript-format
+msgid "Press %(hotkey)s to view the list of available maps."
+msgstr ".ﺔﺣﺎﺘﻤﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﺔﻤﺋﺎﻗ ﺽﺮﻌﻟ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/AlliedView.js:26
+msgid "Allied View"
+msgstr "ﺀﺎﻔﻠﺤﻟﺍ ﺔﻳﺅﺭ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/AlliedView.js:30
+msgid "Toggle allied view (see what your allies see)."
+msgstr ".(ﻙﺅﺎﻔﻠﺣ ﻩﺍﺮﻳ ﺎﻣ ﻯﺮﺘﻟ) ﺀﺎﻔﻠﺤﻟﺍ ﺔﻳﺅﺭ ﻝﺪّﺑ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Cheats.js:35
+msgid "Cheats"
+msgstr "ﺶﻐﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Cheats.js:38
+msgid "Toggle the usability of cheats."
+msgstr ".ﺶﻐﻟﺍ ﺯﻮﻣﺭ ﻡﺍﺪﺨﺘﺳﺍ ﺔﻴﻧﺎﻜﻣﺇ ﻝﺪّﺑ"
+
+#. Translation: Make sure to differentiate between the revealed map and explored map
+#. settings!
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/ExploredMap.js:26
+msgid "Explored Map"
+msgstr "ﺔﻔﺸَﻜﺘﺴﻣ ﺔﻄﻳﺮﺧ"
+
+#. Translation: Make sure to differentiate between the revealed map and explored map
+#. settings!
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/ExploredMap.js:30
+msgid "Toggle explored map (see initial map)."
+msgstr ".(ﺔﻳﺍﺪﺒﻟﺍ ﻲﻓ ﻲﻫ ﺎﻤﻛ ﺔﻄﻳﺮﺨﻟﺍ ﻯﺮﺘﻟ) ﺔﻔﺸَﻜﺘﺴﻤﻟﺍ ﺔﻄﻳﺮﺨﻟﺍ ﻝﺪّﺑ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/LastManStanding.js:31
+msgid "Last Man Standing"
+msgstr "ﺪﻣﺎﺻ ﺐﻋﻻ ﺮﺧﺁ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/LastManStanding.js:34
+msgid "Toggle whether the last remaining player or the last remaining set of allies wins."
+msgstr ".ﺔﻴﻗﺎﺑ ﺀﺎﻔﻠﺣ ﺔﻋﻮﻤﺠﻣ ﺮﺧﺁ ﻡﺃ ﻕٍﺎﺑ ﺐﻋﻻ ﺮﺧﺁ ﺰﺋﺎﻔﻟﺍ ﻥﺎﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪّﺣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/LockedTeams.js:32
+msgid "Teams Locked"
+msgstr "ﺔﻠﻔﻘﻣ ﻕﺮﻔﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/LockedTeams.js:35
+msgid "Toggle locked teams."
+msgstr ".ﻕﺮﻔﻟﺍ ﻞﻔﻗ ﻝﺪّﺑ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Nomad.js:25
+msgid "Nomad"
+msgstr "ﻝﺎﺣﺮﺘﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Nomad.js:28
+msgid ""
+"In Nomad mode, players start with only few units and have to find a suitable place to "
+"build their city. Ceasefire is recommended."
+msgstr ".ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ ﻒﻗﻮﺑ ﺢﺼﻨﻳُ .ﻢﻬﺘﻨﻳﺪﻣ ﺀﺎﻨﺒﻟ ﺐﺳﺎﻨﻣ ﻥﺎﻜﻣ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﻢﻬﻴﻠﻋﻭ ،ﻂﻘﻓ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻞﻴﻠﻗ ﺩﺪﻌﺑ ﻥﻮﺒﻋﻼﻟﺍ ﺃﺪﺒﻳ ،ﻝﺎﺣﺮﺘﻟﺍ ﻊﺿﻭ ﻲﻓ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Rating.js:31
+msgid "Rated Game"
+msgstr "ﺔﻔﻨّﺼﻣ ﺓﺍﺭﺎﺒﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Rating.js:34
+msgid "Toggle if this game will be rated for the leaderboard."
+msgstr ".ﺓﺭﺍﺪﺼﻟﺍ ﺔﺣﻮﻟ ﻲﻓ ﻒﻨَّﺼﺘُﺳ ﺓﺍﺭﺎﺒﻤﻟﺍ ﻩﺬﻫ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪّﺣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/RegicideGarrison.js:27
+msgid "Hero Garrison"
+msgstr "ﻝﺎﻄﺑﻷﺍ ﺔﻴﻣﺎﺣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/RegicideGarrison.js:30
+msgid "Toggle whether heroes can be garrisoned."
+msgstr ".ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﻝﺎﻄﺑﻷﺍ ﻊﺿﻭ ﻦﻜﻤﻳ ﻥﺎﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪّﺣ"
+
+#. Translation: Make sure to differentiate between the revealed map and explored map
+#. settings!
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/RevealedMap.js:26
+msgid "Revealed Map"
+msgstr "ﺔﻓﻮﺸﻜﻣ ﺔﻄﻳﺮﺧ"
+
+#. Translation: Make sure to differentiate between the revealed map and explored map
+#. settings!
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/RevealedMap.js:30
+msgid "Toggle revealed map (see everything)."
+msgstr ".(ﺀﻲﺷ ﻞﻛ ﻯﺮﺘﻟ) ﺔﻓﻮﺸﻜﻤﻟﺍ ﺔﻄﻳﺮﺨﻟﺍ ﻝﺪّﺑ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Spies.js:26
+msgid "Disable Spies"
+msgstr "ﺲﻴﺳﺍﻮﺠﻟﺍ ﻞﻴﻄﻌﺗ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Spies.js:29
+msgid "Disable spies during the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺲﻴﺳﺍﻮﺠﻟﺍ ﻞﻴﻄﻌﺗ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Treasures.js:25
+msgid "Disable Treasures"
+msgstr "ﺯﻮﻨﻜﻟﺍ ﻞﻴﻄﻌﺗ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Checkboxes/Treasures.js:28
+msgid "Do not add treasures to the map."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻰﻟﺇ ﺯﻮﻨﻜﻟﺍ ﺔﻓﺎﺿﺇ ﻡﺪﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Biome.js:54
+msgid "Biome"
+msgstr "ﺔﺌﻴﺒﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Biome.js:60
+msgid "Select the flora and fauna."
+msgstr ".ﺕﺎﻧﺍﻮﻴﺤﻟﺍﻭ ﺕﺎﺗﺎﺒﻨﻟﺍ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Biome.js:63
+msgctxt "biome"
+msgid "Random"
+msgstr "ﻲﺋﺍﻮﺸﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Biome.js:66
+msgid "Pick a biome at random."
+msgstr ".ﺎﻴًﺋﺍﻮﺸﻋ ﺔﺌﻴﺑ ﺭﺎﻴﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Daytime.js:57
+msgid "Daytime"
+msgstr "ﻡﻮﻴﻟﺍ ﺖﻗﻭ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Daytime.js:60
+msgid "Select whether the match takes place at daylight or night."
+msgstr ".ﻼًﻴﻟ ﻡﺃ ﺍﺭًﺎﻬﻧ ﻱﺮﺠﺗ ﺓﺍﺭﺎﺒﻤﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Daytime.js:63
+msgctxt "daytime selection"
+msgid "Random"
+msgstr "ﻲﺋﺍﻮﺸﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Daytime.js:66
+msgctxt "daytime selection"
+msgid "Randomly pick a time of the day."
+msgstr ".ﺎﻴًﺋﺍﻮﺸﻋ ﻡﻮﻴﻟﺍ ﻦﻣ ﺖﻗﻭ ﺭﺎﻴﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/GameSpeed.js:61
+msgid "Game Speed"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﺔﻋﺮﺳ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/GameSpeed.js:64
+msgid "Select game speed."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺔﻋﺮﺳ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Landscape.js:25
+msgctxt "landscape selection"
+msgid "Random"
+msgstr "ﻲﺋﺍﻮﺸﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Landscape.js:26
+msgctxt "landscape selection"
+msgid "Select a random landscape."
+msgstr ".ﻲﺋﺍﻮﺸﻋ ﻲﻌﻴﺒﻃ ﺪﻬﺸﻣ ﺭﺎﻴﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Landscape.js:78
+msgid "Landscape"
+msgstr "ﻲﻌﻴﺒﻄﻟﺍ ﺪﻬﺸﻤﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/Landscape.js:81
+msgid "Select one of the landscapes of this map."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻬﻟ ﺔﻴﻌﻴﺒﻄﻟﺍ ﺪﻫﺎﺸﻤﻟﺍ ﺪﺣﺃ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapFilter.js:82
+msgid "Map Filter"
+msgstr "ﻂﺋﺍﺮﺨﻟﺍ ﺢﺷّﺮﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapFilter.js:85
+msgid "Select a map filter."
+msgstr ".ﻂﺋﺍﺮﺧ ﺢﺷّﺮﻣ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSelection.js:26
+msgid "Map"
+msgstr "ﺔﻄﻳﺮﺨﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSelection.js:141
+msgid "Select Map"
+msgstr "ﺔﻄﻳﺮﺨﻟﺍ ﺭﺎﻴﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSelection.js:144
+msgid "Select a map to play on."
+msgstr ".ﺎﻬﻴﻠﻋ ﺐﻌﻠﻟ ﺔﻄﻳﺮﺧ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSelection.js:150
+msgctxt "map selection"
+msgid "Random"
+msgstr "ﻲﺋﺍﻮﺸﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSelection.js:153
+msgid "Pick any of the given maps at random."
+msgstr ".ﺎﻴًﺋﺍﻮﺸﻋ ﺔﺣﺎﺘﻤﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻦﻣ ﻱٍّﺃ ﺭﺎﻴﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSize.js:39
+msgid "Map Size"
+msgstr "ﺔﻄﻳﺮﺨﻟﺍ ﻢﺠﺣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapSize.js:42
+msgid "Select map size. (Larger sizes may reduce performance.)"
+msgstr "(.ﺀﺍﺩﻷﺍ ﻲﻓ ﺎﺒًﻠﺳ ﺮﺒﻛﻷﺍ ﻡﺎﺠﺣﻷﺍ ﺮﺛّﺆﺗ ﺪﻗ) .ﺔﻄﻳﺮﺨﻟﺍ ﻢﺠﺣ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapType.js:65
+msgid "Map Type"
+msgstr "ﺔﻄﻳﺮﺨﻟﺍ ﻉﻮﻧ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/MapType.js:68
+msgid "Select a map type."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻉﻮﻧ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PlayerCount.js:33
+msgid "Number of Players"
+msgstr "ﻦﻴﺒﻋﻼﻟﺍ ﺩﺪﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PlayerCount.js:36
+msgid "Select number of players."
+msgstr ".ﻦﻴﺒﻋﻼﻟﺍ ﺩﺪﻋ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/PerPlayer/PlayersPanel.xml:14
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PlayerPlacement.js:53
+msgid "Player Placement"
+msgstr "ﻦﻴﺒﻋﻼﻟﺍ ﻊﺿﺍﻮﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PlayerPlacement.js:56
+msgid "Select one of the starting position patterns of this map."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻫ ﻲﻓ ﺀﺪﺒﻟﺍ ﻊﺿﺍﻮﻣ ﻁﺎﻤﻧﺃ ﺪﺣﺃ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PlayerPlacement.js:60
+msgctxt "player placement"
+msgid "Random"
+msgstr "ﻲﺋﺍﻮﺸﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PlayerPlacement.js:61
+msgctxt "player placement"
+msgid "Select a random player placement pattern when starting the game."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺪﺑ ﺪﻨﻋ ﻦﻴﺒﻋﻼﻟﺍ ﻊﺿﺍﻮﻤﻟ ﻲﺋﺍﻮﺸﻋ ﻂﻤﻧ ﺭﺎﻴﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PopulationCap.js:29
+msgid "Unlimited"
+msgstr "ﺩﻭﺪﺤﻣ ﺮﻴﻏ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PopulationCap.js:74
+msgctxt "population limit"
+msgid "Per Player"
+msgstr "ﺐﻋﻻ ﻞﻜﻟ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PopulationCap.js:77
+msgid ""
+"Warning: These settings can result in significant lag when all players reach their "
+"maximum population capacity."
+msgstr ".ﻰﺼﻗﻷﺍ ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻎﻠﺒﻳ ﺎﻣﺪﻨﻋ ﺎﻇًﻮﺤﻠﻣ ﺎﺌًﻄﺑ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻩﺬﻫ ﺐﺒّﺴﺗ ﺪﻗ :ﺮﻳﺬﺤﺗ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PopulationCapType.js:35
+msgid "Population Cap Type"
+msgstr "ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﻉﻮﻧ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/PopulationCapType.js:38
+msgid "Select a population capacity type."
+msgstr ".ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﻉﻮﻧ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/StartingResources.js:50
+msgid "Starting Resources"
+msgstr "ﺔﻳﺍﺪﺒﻟﺍ ﺩﺭﺍﻮﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/StartingResources.js:53
+msgid "Select the game's starting resources."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺪﺑ ﺩﺭﺍﻮﻣ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/StartingResources.js:56
+#, javascript-format
+msgid "Initial amount of each resource: %(resources)s."
+msgstr ".%(resources)s :ﺔﻳﺍﺪﺒﻟﺍ ﻲﻓ ﺩﺭﻮﻣ ﻞﻛ ﺔﻴﻤﻛ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/StartingResources.js:59
+msgctxt "starting resources"
+msgid "Per Player"
+msgstr "ﺐﻋﻻ ﻞﻜﻟ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/TriggerDifficulty.js:41
+msgid "Difficulty"
+msgstr "ﺔﺑﻮﻌﺼﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/TriggerDifficulty.js:44
+msgid "Select the difficulty of this scenario."
+msgstr ".ﻮﻳﺭﺎﻨﻴﺴﻟﺍ ﺍﺬﻫ ﺔﺑﻮﻌﺻ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/WaterLevel.js:43
+msgid "Water level"
+msgstr "ﺀﺎﻤﻟﺍ ﻯﻮﺘﺴﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Dropdowns/WaterLevel.js:46
+msgid "Select the water level of this map."
+msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻫ ﻲﻓ ﺀﺎﻤﻟﺍ ﻯﻮﺘﺴﻣ ﺮﺘﺧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/Ceasefire.js:35
+msgid "Ceasefire"
+msgstr "ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ ﻒﻗﻭ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/Ceasefire.js:38
+msgid "Set time where no attacks are possible."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺎﻬﻴﻓ ﻊﻨﻤﻳُ ﺓﺪﻣ ﺩﺪّﺣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/Ceasefire.js:41
+msgctxt "ceasefire"
+msgid "No ceasefire"
+msgstr "ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ ﻒﻗﻭ ﻥﻭﺩ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/Ceasefire.js:44
+#, javascript-format
+msgctxt "ceasefire"
+msgid "%(minutes)s minute"
+msgid_plural "%(minutes)s minutes"
+msgstr[0] "ﺔﻘﻴﻗﺩ %(minutes)s"
+msgstr[1] "ﺔﻘﻴﻗﺩ %(minutes)s"
+msgstr[2] "ﻥﺎﺘﻘﻴﻗﺩ %(minutes)s"
+msgstr[3] "ﻖﺋﺎﻗﺩ %(minutes)s"
+msgstr[4] "ﺔًﻘﻴﻗﺩ %(minutes)s"
+msgstr[5] "ﺔﻘﻴﻗﺩ %(minutes)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicCount.js:38
+msgid "Relic Count"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﺭﺎﺛﻵﺍ ﺩﺪﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicCount.js:41
+#, javascript-format
+msgid "%(number)s relic"
+msgid_plural "%(number)s relics"
+msgstr[0] "ﺱﺪّﻘﻣ ﺮﺛﺃ %(number)s"
+msgstr[1] "ﺱﺪّﻘﻣ ﺮﺛﺃ %(number)s"
+msgstr[2] "ﻥﺎﺳﺪّﻘﻣ ﻥﺍﺮﺛﺃ %(number)s"
+msgstr[3] "ﺔﺳﺪّﻘﻣ ﺭﺎﺛﺁ %(number)s"
+msgstr[4] "ﺎﺳًﺪّﻘﻣ ﺍﺮًﺛﺃ %(number)s"
+msgstr[5] "ﺱﺪّﻘﻣ ﺮﺛﺃ %(number)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicCount.js:44
+msgid ""
+"Total number of relics spawned on the map. Relic victory is most realistic with only "
+"one or two relics. With greater numbers, the relics are important to capture to receive"
+" aura bonuses."
+msgstr ".ﺔﻟﺎﻬﻟﺍ ﺕﺂﻓﺎﻜﻣ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺎﻤًﻬﻣ ﺭﺎﺛﻵﺍ ﻰﻠﻋ ﺀﻼﻴﺘﺳﻻﺍ ﺢﺒﺼﻳ ﺩﺪﻌﻟﺍ ﺩﺎﻳﺩﺯﺍ ﻊﻣﻭ ؛ﻂﻘﻓ ﻦﻴﻨﺛﺍ ﻭﺃ ﺪﺣﺍﻭ ﺮﺛﺄﺑ ﺔﻴﻌﻗﺍﻭ ﺮﺜﻛﺃ ﺔﺳﺪّﻘﻤﻟﺍ ﺭﺎﺛﻵﺎﺑ ﺮﺼﻨﻟﺍ ﻥﻮﻜﻳ .ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﺮﻬﻈﺗ ﻲﺘﻟﺍ ﺔﺳﺪّﻘﻤﻟﺍ ﺭﺎﺛﻵﺍ ﺩﺪﻋ ﻲﻟﺎﻤﺟﺇ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicDuration.js:38
+msgid "Relic Duration"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﺭﺎﺛﻵﺍ ﺓﺪﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicDuration.js:41
+msgid "Minutes until the player has achieved Relic Victory."
+msgstr ".ﺔﺳﺪّﻘﻤﻟﺍ ﺭﺎﺛﻵﺎﺑ ﺮﺼﻨﻟﺍ ﺐﻋﻼﻟﺍ ﻖﻘّﺤﻳ ﻰﺘﺣ ﻖﺋﺎﻗﺪﻟﺍ ﺩﺪﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicDuration.js:47
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/WonderDuration.js:44
+#, javascript-format
+msgctxt "victory duration"
+msgid "%(min)s minute"
+msgid_plural "%(min)s minutes"
+msgstr[0] "ﺔﻘﻴﻗﺩ %(min)s"
+msgstr[1] "ﺔﻘﻴﻗﺩ %(min)s"
+msgstr[2] "ﻥﺎﺘﻘﻴﻗﺩ %(min)s"
+msgstr[3] "ﻖﺋﺎﻗﺩ %(min)s"
+msgstr[4] "ﺔًﻘﻴﻗﺩ %(min)s"
+msgstr[5] "ﺔﻘﻴﻗﺩ %(min)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/RelicDuration.js:50
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/WonderDuration.js:47
+msgctxt "victory duration"
+msgid "Immediate Victory."
+msgstr ".ﻱﺭﻮﻓ ﺮﺼﻧ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/SeaLevelRiseTime.js:38
+msgid "Sea Level Rise Time"
+msgstr "ﺮﺤﺒﻟﺍ ﻯﻮﺘﺴﻣ ﻉﺎﻔﺗﺭﺍ ﺖﻗﻭ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/SeaLevelRiseTime.js:41
+msgid "Set the time when the water will start to rise."
+msgstr ".ﻉﺎﻔﺗﺭﻻﺍ ﻲﻓ ﺀﺎﻤﻟﺍ ﻪﻴﻓ ﺃﺪﺒﻳ ﻱﺬﻟﺍ ﺖﻗﻮﻟﺍ ﺩﺪّﺣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/SeaLevelRiseTime.js:44
+#, javascript-format
+msgctxt "sea level rise time"
+msgid "%(minutes)s minute"
+msgid_plural "%(minutes)s minutes"
+msgstr[0] "ﺔﻘﻴﻗﺩ %(minutes)s"
+msgstr[1] "ﺔﻘﻴﻗﺩ %(minutes)s"
+msgstr[2] "ﻥﺎﺘﻘﻴﻗﺩ %(minutes)s"
+msgstr[3] "ﻖﺋﺎﻗﺩ %(minutes)s"
+msgstr[4] "ﺔًﻘﻴﻗﺩ %(minutes)s"
+msgstr[5] "ﺔﻘﻴﻗﺩ %(minutes)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/WonderDuration.js:38
+msgid "Wonder Duration"
+msgstr "ﺔﺑﻮﺠﻋﻷُﺍ ﺓﺪﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/GameSettings/Single/Sliders/WonderDuration.js:41
+msgid "Minutes until the player has achieved Wonder Victory"
+msgstr "ﺔﺑﻮﺠﻋﻷُﺎﺑ ﺮﺼﻨﻟﺍ ﺐﻋﻼﻟﺍ ﻖﻘّﺤﻳ ﻰﺘﺣ ﻖﺋﺎﻗﺪﻟﺍ ﺩﺪﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/CancelButton.js:17
+msgid "Back"
+msgstr "ﻉﻮﺟﺭ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/CancelButton.js:20
+msgid "Return to the lobby."
+msgstr ".ﺔﻫﺩﺮﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/CancelButton.js:23
+msgid "Return to the main menu."
+msgstr ".ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/CivInfoButton.js:33
+#, javascript-format
+msgid ""
+"%(hotkey_civinfo)s / %(hotkey_structree)s: View Civilization Overview / Structure Tree\n"
+"Last opened will be reopened on click."
+msgstr ""
+"ﻲﻧﺎﺒﻤﻟﺍ ﺓﺮﺠﺷ / ﺓﺭﺎﻀﺤﻟﺍ ﻦﻋ ﺔﺤﻤﻟ ﺽﺮﻋ :%(hotkey_structree)s / %(hotkey_civinfo)s\n"
+".ﺽﺮﻋُ ﺎﻣ ﺮﺧﺁ ﺢﺘﻓ ﺩﺎﻌﻳُ ﺮﻘﻨﻟﺍ ﺪﻨﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/LobbyButton.js:19
+msgid "Show the multiplayer lobby in a dialog window."
+msgstr ".ﺔﻳﺭﺍﻮﺣ ﺓﺬﻓﺎﻧ ﻲﻓ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﺽﺮﻋ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ReadyButton.js:70
+msgid "I'm ready"
+msgstr "ﺰﻫﺎﺟ ﺎﻧﺃ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ReadyButton.js:71
+msgid "Stay ready"
+msgstr "ﺍﺰًﻫﺎﺟ ﻖَﺑﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ReadyButton.js:72
+msgid "I'm not ready!"
+msgstr "!ﺍﺰًﻫﺎﺟ ﺖﺴﻟ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ReadyButton.js:76
+msgid "State that you are ready to play."
+msgstr ".ﺐﻌﻠﻟ ﺰﻫﺎﺟ ﻚﻧﺃ ﻦﻠﻋﺃ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ReadyButton.js:77
+msgid "Stay ready even when the game settings change."
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﺕﺮﻴّﻐﺗ ﻮﻟ ﻰﺘﺣ ﺍﺰًﻫﺎﺟ ﻖَﺑﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ReadyButton.js:78
+msgid "State that you are not ready to play."
+msgstr ".ﺐﻌﻠﻟ ﺍﺰًﻫﺎﺟ ﺖﺴﻟ ﻚﻧﺃ ﻦﻠﻋﺃ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ResetCivsButton.js:32
+msgid "Reset any civilizations that have been selected to the default (random)."
+msgstr ".(ﻲﺋﺍﻮﺸﻋ) ﻲﺿﺍﺮﺘﻓﻻﺍ ﻊﺿﻮﻟﺍ ﻰﻟﺇ ﺓﺭﺎﺘﺨﻤﻟﺍ ﺕﺍﺭﺎﻀﺤﻟﺍ ﻊﻴﻤﺟ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/ResetTeamsButton.js:32
+msgid "Reset all teams to the default."
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻊﺿﻮﻟﺍ ﻰﻟﺇ ﻕﺮﻔﻟﺍ ﻊﻴﻤﺟ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/SavedGameLabel.xml:9
+msgid "Saved game"
+msgstr "ﺔﻇﻮﻔﺤﻣ ﺔﺒﻌﻟ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/SavedGameLabel.xml:11
+msgid "The controller loaded a saved game."
+msgstr ".ﺔﻇﻮﻔﺤﻣ ﺔﺒﻌﻟ ﺖﻠﻤّﺣُ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/StartGameButton.js:56
+msgid "Start Game!"
+msgstr "!ﺔﺒﻌﻠﻟﺍ ﺃﺪﺑﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/StartGameButton.js:59
+msgid "Start a new game with the current settings."
+msgstr ".ﺔﻴﻟﺎﺤﻟﺍ ﺕﺍﺩﺍﺪﻋﻹﺎﺑ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ ﺀﺪﺑ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Buttons/StartGameButton.js:62
+msgid "Start a new game with the current settings (disabled until all players are ready)."
+msgstr ".(ﻦﻳﺰﻫﺎﺟ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﺢﺒﺼﻳ ﻰﺘﺣ ﻞﻄَّﻌﻳُ) ﺔﻴﻟﺎﺤﻟﺍ ﺕﺍﺩﺍﺪﻋﻹﺎﺑ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ ﺀﺪﺑ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatInputPanel.js:61
+#, javascript-format
+msgid "Press %(hotkey)s to autocomplete player names or settings."
+msgstr ".ﺎﻴًﺋﺎﻘﻠﺗ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻭﺃ ﻦﻴﺒﻋﻼﻟﺍ ﺀﺎﻤﺳﺃ ﻝﺎﻤﻛﻹ %(hotkey)s ﻂﻐﺿﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientChat.js:27
+msgid "Unknown Player"
+msgstr "ﻑﻭﺮﻌﻣ ﺮﻴﻏ ﺐﻋﻻ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientChat.js:47
+#, javascript-format
+msgid "<%(username)s>"
+msgstr "<%(username)s>"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientChat.js:50
+#, javascript-format
+msgid "%(username)s %(message)s"
+msgstr "%(username)s %(message)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientConnection.js:27
+#, javascript-format
+msgid "%(username)s has joined"
+msgstr "%(username)s ﻢﻀﻧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientConnection.js:30
+#, javascript-format
+msgid "%(username)s has left"
+msgstr "%(username)s ﺭﺩﺎﻏ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientKicked.js:22
+#, javascript-format
+msgid "%(username)s has been kicked"
+msgstr "%(username)s ﺩﺮﻃُ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientKicked.js:25
+#, javascript-format
+msgid "%(username)s has been banned"
+msgstr "%(username)s ﺮﻈﺣُ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientReady.js:28
+#, javascript-format
+msgid "* %(username)s is not ready."
+msgstr ".ﺍﺰًﻫﺎﺟ ﺲﻴﻟ %(username)s *"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/ClientReady.js:29
+#, javascript-format
+msgid "* %(username)s is ready!"
+msgstr "!ﺰﻫﺎﺟ %(username)s *"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatMessages/GameSettingsChanged.js:22
+msgid "Game settings have been changed"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﺕﺮﻴّﻐﺗ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/ChatPanel.xml:9
+msgid "Send"
+msgstr "ﻝﺎﺳﺭﺇ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/StatusMessageFormat.js:24
+#, javascript-format
+msgid "== %(message)s"
+msgstr "== %(message)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/TimestampWrapper.js:25
+#, javascript-format
+msgid "%(time)s %(message)s"
+msgstr "%(time)s %(message)s"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/TimestampWrapper.js:28
+#, javascript-format
+msgid "\\[%(time)s]"
+msgstr "\\[%(time)s]"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/Chat/TimestampWrapper.js:31
+msgid "HH:mm"
+msgstr "HH:mm"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/GameSettingWarning.js:49
+msgid "Cheats enabled."
+msgstr ".ﺔﻠﻌّﻔﻣ ﺶﻐﻟﺍ ﺯﻮﻣﺭ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/GameSettingWarning.js:52
+msgid "Rated game."
+msgstr ".ﺔﻔﻨّﺼﻣ ﺓﺍﺭﺎﺒﻣ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/GameSettingsTabs.js:74
+#, javascript-format
+msgid "Click to toggle the %(name)s settings tab."
+msgstr ".ﺎﻬﺋﺎﻔﺧﺇ ﻭﺃ %(name)s ﺕﺍﺩﺍﺪﻋﺇ ﺐﻳﻮﺒﺗ ﺔﻣﻼﻋ ﺭﺎﻬﻇﻹ ﺮﻘﻧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/MapPreview.js:41
+msgid "No selected map"
+msgstr "ﺔﻄﻳﺮﺧ ﺮﺘﺨﺗُ ﻢﻟ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/MapPreview.js:61
+msgid "Click to view the list of available maps."
+msgstr ".ﺔﺣﺎﺘﻤﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﺔﻤﺋﺎﻗ ﺽﺮﻌﻟ ﺮﻘﻧﺍ"
+
+#: gui/gamesetup/Pages/GameSetupPage/Panels/TipsPanel.xml:10
+msgid "Show this message in the future."
+msgstr ".ﻼًﺒﻘﺘﺴﻣ ﺔﻟﺎﺳﺮﻟﺍ ﻩﺬﻫ ﺭﺎﻬﻇﺇ"
+
+#: gui/gamesetup/Pages/LoadingPage/LoadingPage.xml:7
+msgid "Loading"
+msgstr "ﻞﻴﻤﺤﺘﻟﺍ ﺭٍﺎﺟ"
+
+#: gui/gamesetup/Pages/LoadingPage/LoadingPage.xml:11
+msgid "Loading map data. Please wait…"
+msgstr "…ﺭﺎﻈﺘﻧﻻﺍ ﻰﺟﺮﻳ .ﺔﻄﻳﺮﺨﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻞﻴﻤﺤﺗ ﺭٍﺎﺟ"
+
+#: gui/gamesetup/gamesetup.xml:17
+msgid "Match Setup"
+msgstr "ﺓﺍﺭﺎﺒﻤﻟﺍ ﺩﺍﺪﻋﺇ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:111
+#, javascript-format
+msgid "%(name)s's game"
+msgstr "%(name)s ﺔﺒﻌﻟ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:171
+msgid "Please enter a valid server name."
+msgstr ".ﺢﻟﺎﺻ ﻡﺩﺎﺧ ﻢﺳﺍ ﻝﺎﺧﺩﺇ ﻰﺟﺮﻳ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:179
+#, javascript-format
+msgid "Server port number must be between %(min)s and %(max)s."
+msgstr ".%(max)s ﻭ %(min)s ﻦﻴﺑ ﻡﺩﺎﺨﻟﺍ ﺬﻔﻨﻣ ﻢﻗﺭ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:205
+msgid "Connecting to server..."
+msgstr "…ﻡﺩﺎﺨﻟﺎﺑ ﻝﺎﺼﺗﻻﺍ ﺭٍﺎﺟ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:220
+msgid "Server is not running."
+msgstr ".ﻞﻤﻌﻳ ﻻ ﻡﺩﺎﺨﻟﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:221
+msgid "Password is invalid."
+msgstr ".ﺔﺤﻟﺎﺻ ﺮﻴﻏ ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:222
+msgid "You have been banned."
+msgstr ".ﺕﺮﻈﺣُ ﺪﻘﻟ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:223
+msgid "Failed to get local IP of the server (it was assumed to be on the same network)."
+msgstr ".(ﺎﻬﺴﻔﻧ ﺔﻜﺒﺸﻟﺍ ﻰﻠﻋ ﻪﻧﺃ ﺽﺮﺘُﻓﺍ ﺫﺇ) ﻡﺩﺎﺨﻠﻟ ﻲﻠﺤﻤﻟﺍ IP ﻥﺍﻮﻨﻋ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺭﺬّﻌﺗ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:226
+#, javascript-format
+msgid "\\[Invalid value %(reason)s]"
+msgstr "[%(reason)s ﺔﺤﻟﺎﺻ ﺮﻴﻏ ﺔﻤﻴﻗ]\\"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:234
+msgid "Failed to connect to the server."
+msgstr ".ﻡﺩﺎﺨﻟﺎﺑ ﻝﺎﺼﺗﻻﺍ ﺭﺬّﻌﺗ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:236
+msgid "Connection failed"
+msgstr "ﻝﺎﺼﺗﻻﺍ ﻞﺸﻓ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:331
+msgid "Registering with server..."
+msgstr "…ﻡﺩﺎﺨﻟﺍ ﻯﺪﻟ ﻞﻴﺠﺴﺘﻟﺍ ﺭٍﺎﺟ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:366
+msgid "Game has already started, rejoining..."
+msgstr "…ﺍﺩًﺪﺠﻣ ﻡﺎﻤﻀﻧﻻﺍ ﺭٍﺎﺟ ،ﻞﻌﻔﻟﺎﺑ ﺔﺒﻌﻠﻟﺍ ﺕﺃﺪﺑ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:431
+msgid "Game name already in use."
+msgstr ".ﻞﻌﻔﻟﺎﺑ ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻴﻗ ﺔﺒﻌﻠﻟﺍ ﻢﺳﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:444
+#, javascript-format
+msgid "Cannot host game: %(message)s."
+msgstr ".%(message)s :ﺔﺒﻌﻠﻟﺍ ﺔﻓﺎﻀﺘﺳﺍ ﺕﺭﺬّﻌﺗ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:445 gui/gamesetup_mp/gamesetup_mp.js:473
+#: gui/gamesetup_mp/gamesetup_mp.js:502 gui/gamesetup_mp/gamesetup_mp.js:516
+msgid "Error"
+msgstr "ﺄﻄﺧ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:472 gui/gamesetup_mp/gamesetup_mp.js:515
+#, javascript-format
+msgid "Cannot join game: %(message)s."
+msgstr ".%(message)s :ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﺭﺬّﻌﺗ"
+
+#: gui/gamesetup_mp/gamesetup_mp.js:530
+#, javascript-format
+msgid "%(playername)s's game"
+msgstr "%(playername)s ﺔﺒﻌﻟ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:14
+msgid "Multiplayer"
+msgstr "ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:20
+msgid "Joining an existing game."
+msgstr ".ﺓﺩﻮﺟﻮﻣ ﺔﺒﻌﻟ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:24 gui/gamesetup_mp/gamesetup_mp.xml:66
+msgid "Player Name:"
+msgstr ":ﺐﻋﻼﻟﺍ ﻢﺳﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:34
+msgid "Server Hostname or IP:"
+msgstr ":IP ﻥﺍﻮﻨﻋ ﻭﺃ ﻡﺩﺎﺨﻟﺍ ﻒﻴﻀﻣ ﻢﺳﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:44 gui/gamesetup_mp/gamesetup_mp.xml:91
+msgid "Server Port:"
+msgstr ":ﻡﺩﺎﺨﻟﺍ ﺬﻔﻨﻣ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:48 gui/gamesetup_mp/gamesetup_mp.xml:95
+msgid "Leave blank to use the default port."
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﺬﻔﻨﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﻻ ﺎﻏًﺭﺎﻓ ﻪﻛﺮﺗﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:61
+msgid "Set up your server to host."
+msgstr ".ﺔﻓﺎﻀﺘﺳﻼﻟ ﻚﻣﺩﺎﺧ ﺰﻬّﺟ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:79
+msgid "Server Name:"
+msgstr ":ﻡﺩﺎﺨﻟﺍ ﻢﺳﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:108
+msgid "Server Password:"
+msgstr ":ﻡﺩﺎﺨﻟﺍ ﺭﻭﺮﻣ ﺔﻤﻠﻛ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:109
+msgid "Leave blank to not require it."
+msgstr ".ﺎﻬﺒﻠﻃ ﺩﺮﺗ ﻢﻟ ﻥﺇ ﺔﻏﺭﺎﻓ ﺎﻬﻛﺮﺗﺍ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:123
+msgid "Continue"
+msgstr "ﺔﻌﺑﺎﺘﻣ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:127
+msgid "Cancel"
+msgstr "ﺀﺎﻐﻟﺇ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:137
+msgid "Password:"
+msgstr ":ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ"
+
+#: gui/gamesetup_mp/gamesetup_mp.xml:147
+msgid "Confirm"
+msgstr "ﺪﻴﻛﺄﺗ"
+
+#: gui/loading/ProgressBar.js:46
+#, javascript-format
+msgctxt "loading screen progress"
+msgid "%(percentage)s%%"
+msgstr "%(percentage)s%%"
+
+#: gui/loading/TitleDisplay.js:15
+#, javascript-format
+msgid "Generating “%(map)s”"
+msgstr "«%(map)s» ﺪﻴﻟﻮﺗ ﺭٍﺎﺟ"
+
+#: gui/loading/TitleDisplay.js:17
+#, javascript-format
+msgid "Loading “%(map)s”"
+msgstr "«%(map)s» ﻞﻴﻤﺤﺗ ﺭٍﺎﺟ"
+
+#: gui/text/quotes.txt:1
+msgid ""
+"“Zeus \\[…] established his law: wisdom comes through suffering. \\[…] So men against "
+"their will learn to practice moderation. \\[…] Such grace is harsh and violent.” \\n— "
+"Aeschylus (“Agamemnon”, 176–183)"
+msgstr ""
+"\\ «.ﺔﻔﻴﻨﻋ ﺔﻴﺳﺎﻗ ﺔﻤﻌﻧ ﺎﻬﻧﺇ […]\\ .ﻝﺍﺪﺘﻋﻻﺍ ﻢﻬﻨﻋ ﺎﻤًﻏﺭ ﺮﺸﺒﻟﺍ ﻢﻠّﻌﺘﻳ ﺍﺬﻜﻫﻭ […]\\ .ﺔﻤﻜﺤﻟﺍ ﻲﺗﺄﺗ ﺓﺎﻧﺎﻌﻤﻟﺎﺑ :ﻪﻧﻮﻧﺎﻗ […]\\ ﺱﻮﻳﺯ ﻦّﺳ»\n"
+"(183–176 ،«ﻥﻮﻨﻤﻣﺎﻏﺃ») ﺱﻮﻠﻴﺨﺳﺇ —"
+
+#: gui/text/quotes.txt:2
+msgid ""
+"“She \\[Helen] brought to Ilium her dowry, destruction.” \\n— Aeschylus (“Agamemnon”, "
+"406)"
+msgstr ""
+"\\ «.ﺏﺍﺮﺨﻟﺍ :ﺎﻫﺮﻬﻣ ﻥﻮﻴﻟﺇ ﻰﻟﺇ [ﺔﻧﻼﻴﻫ]\\ ﺖﺒﻠﺟ»\n"
+"(406 ،«ﻥﻮﻨﻤﻣﺎﻏﺃ») ﺱﻮﻠﻴﺨﺳﺇ —"
+
+#: gui/text/quotes.txt:3
+msgid ""
+"“In every tyrant's heart there springs in the end this poison, that he cannot trust a "
+"friend.” \\n— Aeschylus (“Prometheus Bound”, 224–225)"
+msgstr ""
+"\\ «.ﻖﻳﺪﺼﺑ ﻖﺜﻳ ﻻﺃ :ﻢّﺴﻟﺍ ﺍﺬﻫ ﺍﺮًﻴﺧﺃ ﻮﻤﻨﻳ ﺔﻴﻏﺎﻃ ﻞﻛ ﺐﻠﻗ ﻲﻓ»\n"
+"(225–224 ،«ﺪﻴَّﻘﻤﻟﺍ ﺱﻮﻴﺜﻴﻣﻭﺮﺑ») ﺱﻮﻠﻴﺨﺳﺇ —"
+
+#: gui/text/quotes.txt:4
+msgid "“Time in the long run teaches all things.” \\n— Aeschylus (“Prometheus Bound”, 981)"
+msgstr ""
+"\\ «.ﺀﻲﺷ ﻞﻛ ﻢﻠّﻌﻳ ﻪﻟﻮﻃ ﻊﻣ ﻦﻣﺰﻟﺍ»\n"
+"(981 ،«ﺪﻴَّﻘﻤﻟﺍ ﺱﻮﻴﺜﻴﻣﻭﺮﺑ») ﺱﻮﻠﻴﺨﺳﺇ —"
+
+#: gui/text/quotes.txt:5
+msgid ""
+"“His resolve is not to seem, but to be, the best.” \\n— Aeschylus (“Seven Against "
+"Thebes”, 592)"
+msgstr ""
+"\\ «.ﻞﻀﻓﻷﺍ ﻥﻮﻜﻳ ﻥﺃ ﻞﺑ ،ﻞﻀﻓﻷﺍ ﻭﺪﺒﻳ ﻥﺃ ﺲﻴﻟ ﻪﻣﺰﻋ»\n"
+"(592 ،«ﺔﺒﻴﻃ ﺪﺿ ﺔﻌﺒﺴﻟﺍ») ﺱﻮﻠﻴﺨﺳﺇ —"
+
+#: gui/text/quotes.txt:6
+msgid "“A prosperous fool is a grievous burden.” \\n— Aeschylus (fragment 383)"
+msgstr ""
+"\\ «.ﻼًﻴﻘﺛ ﺎﺌًﺒﻋ ﺭﺎﺻ ﺮﻫﺩﺯﺍ ﺍﺫﺇ ﻖﻤﺣﻷﺍ»\n"
+"(383 ﺓﺭﺬﺸﻟﺍ) ﺱﻮﻠﻴﺨﺳﺇ —"
+
+#: gui/text/quotes.txt:7
+msgid "“The gods help those that help themselves.” \\n— Aesop (“Hercules and the Wagoner”)"
+msgstr ""
+"\\ «.ﻢﻬﺴﻔﻧﺃ ﻥﻭﺪﻋﺎﺴﻳ ﻦﻣ ﺪﻋﺎﺴﺗ ﺔﻬﻟﻵﺍ»\n"
+"(«ﺔﺑﺮﻌﻟﺍ ﻖﺋﺎﺳﻭ ﻞﻗﺮﻫ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:8
+msgid ""
+"“It is thrifty to prepare today for the wants of tomorrow.” \\n— Aesop (“The Ant and "
+"the Grasshopper”)"
+msgstr ""
+"\\ «.ﺪﻐﻟﺍ ﺔﺟﺎﺤﻟ ﻡﻮﻴﻟﺍ ﺪّﻌﻧ ﻥﺃ ﺔﻓﺎﺼﺤﻟﺍ»\n"
+"(«ﺏﺪﻨﺠﻟﺍﻭ ﺔﻠﻤﻨﻟﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:9
+msgid "“Union gives strength.” \\n— Aesop (“The Bundle of Sticks”)"
+msgstr ""
+"\\ «.ﺓﻮﻗ ﺩﺎﺤﺗﻻﺍ»\n"
+"(«ﻲﺼﻌﻟﺍ ﺔﻣﺰﺣ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:10
+msgid ""
+"“Never trust advice from a man in the throes of his own difficulty.” \\n— Aesop (“The "
+"Fox and the Goat”)"
+msgstr ""
+"\\ «.ﻪﺘﻨﺤﻣ ﻢّﻀﺧ ﻲﻓ ﻞﺟﺭ ﺔﺤﻴﺼﻨﺑ ﺍﺪًﺑﺃ ﻖﺜﺗ ﻻ»\n"
+"(«ﺰﻋﺎﻤﻟﺍﻭ ﺐﻠﻌﺜﻟﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:11
+msgid ""
+"“Familiarity breeds contempt; acquaintance softens prejudices.” \\n— Aesop (“The Fox "
+"and the Lion”)"
+msgstr ""
+"\\ «.ﺔﻘﺒﺴﻤﻟﺍ ﻡﺎﻜﺣﻷﺍ ﻒﻄّﻠﺗ ﺔﻓﺮﻌﻤﻟﺍﻭ ،ﺭﺎﻘﺘﺣﻻﺍ ﺪﻟّﻮﺗ ﺔﻔﻟﻷﺍ»\n"
+"(«ﺪﺳﻷﺍﻭ ﺐﻠﻌﺜﻟﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:12
+msgid "“Self-conceit may lead to self-destruction.” \\n— Aesop (“The Frog and the Ox”)"
+msgstr ""
+"\\ «.ﻩﺭﻭﺮﻐﺑ ﺀﺮﻤﻟﺍ ﻚﻠﻬﻳ ﺪﻗ»\n"
+"(«ﺭﻮﺜﻟﺍﻭ ﻉﺪﻔﻀﻟﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:13
+msgid "“Slow and steady wins the race.” \\n— Aesop (“The Hare and the Tortoise”)"
+msgstr ""
+"\\ «.ﻕﺎﺒﺴﻟﺎﺑ ﺯﺎﻓ ﺕﺎﺒﺛﻭ ﺀﻂﺒﺑ ﺭﺎﺳ ﻦﻣ»\n"
+"(«ﺓﺎﻔﺤﻠﺴﻟﺍﻭ ﺐﻧﺭﻷﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:14
+msgid ""
+"“Better be wise by the misfortunes of others than by your own.” \\n— Aesop (“The Lion, "
+"the Ass, and the Fox Hunting”)"
+msgstr ""
+"\\ «.ﻚﺒﺋﺎﺼﻤﺑ ﻻ ﻙﺮﻴﻏ ﺐﺋﺎﺼﻤﺑ ﻆﻌﺘّﺗ ﻥﺃ ﻚﻟ ﺮﻴﺧ»\n"
+"(«ﺪﻴﺼﻟﺍ ﻲﻓ ﺐﻠﻌﺜﻟﺍﻭ ﺭﺎﻤﺤﻟﺍﻭ ﺪﺳﻷﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:15
+msgid "“Enemies' promises were made to be broken.” \\n— Aesop (“The Nurse and the Wolf”)"
+msgstr ""
+"\\ «.ﻒﻠﺨﺘُﻟ ﻊﻄﻘﺗُ ﺀﺍﺪﻋﻷﺍ ﺩﻮﻋﻭ»\n"
+"(«ﺐﺋﺬﻟﺍﻭ ﺔﻌﺿﺮﻤﻟﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:16
+msgid "“Any excuse will serve a tyrant.” \\n— Aesop (“The Wolf and the Lamb”)"
+msgstr ""
+"\\ «.ﺔﻴﻏﺎﻄﻠﻟ ﺢﻠﺼﻳ ﺭﺬﻋ ﻱﺃ»\n"
+"(«ﻞﻤﺤﻟﺍﻭ ﺐﺋﺬﻟﺍ») ﺏﻮﺴﻳﺇ —"
+
+#: gui/text/quotes.txt:17
+msgid ""
+"“If I have done anything noble, that is a sufficient memorial; if I have not, all the "
+"statues in the world will not preserve my memory.” \\n— Agesilaus II of Sparta "
+"(Plutarch, “Moralia”, “Sayings of Spartans”, 215a)"
+msgstr ""
+"\\ «.ﻱﺍﺮﻛﺫ ﺎﻬﻠﻛ ﻢﻟﺎﻌﻟﺍ ﻞﻴﺛﺎﻤﺗ ﻆﻔﺤﺗ ﻦﻠﻓ ﻞﻌﻓﺃ ﻢﻟ ﻥﺇﻭ ؛ﻲﻧﺪﻠّﺨﻳ ﻑٍﺎﻛ ﺮﺛﺃ ﻚﻟﺬﻓ ﻼًﻴﺒﻧ ﺎﺌًﻴﺷ ﺖﻠﻌﻓ ﺪﻗ ﺖﻨﻛ ﻥﺇ»\n"
+"(215a ،«ﻦﻴﻴﻃﺮﺒﺳﻹﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﻃﺮﺒﺳﺇ ﻚﻠﻣ ﻲﻧﺎﺜﻟﺍ ﺱﻭﻼﻴﺴﻴﺟﺃ —"
+
+#: gui/text/quotes.txt:18
+msgid ""
+"“Spartans do not ask how many, only where the enemy are.” \\n— Agis II of Sparta "
+"(Plutarch, “Moralia”, “Sayings of Spartans”, 215d)"
+msgstr ""
+"\\ «.ﻂﻘﻓ ﻪﻧﺎﻜﻣ ﻦﻋ ﻞﺑ ،ﻭﺪﻌﻟﺍ ﺩﺪﻋ ﻦﻋ ﻥﻮﻴﻃﺮﺒﺳﻹﺍ ﻝﺄﺴﻳ ﻻ»\n"
+"(215d ،«ﻦﻴﻴﻃﺮﺒﺳﻹﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﻃﺮﺒﺳﺇ ﻚﻠﻣ ﻲﻧﺎﺜﻟﺍ ﺲﻴﺟﺃ —"
+
+#: gui/text/quotes.txt:19
+msgid ""
+"“Weep not for me, as I suffer unjustly, I am in a happier situation than my murderers.”"
+" \\n— Agis IV of Sparta upon seeing one of his executioners cry (Plutarch, “Parallel "
+"Lives”, “Agis”, sec. 20)"
+msgstr ""
+"\\ «.ﻲّﻠﺗﺎﻗ ﻝﺎﺣ ﻦﻣ ﺪﻌﺳﺃ ﻲﻟﺎﺣ ،ﺎﻤًﻠﻇ ﻞﺘﻗﺃُ ﻲﻨﻧﺃ ﻊﻤﻓ ؛ﻲّﻠﻋ ﻚِﺒﺗ ﻻ»\n"
+"(20 ﻢﺴﻘﻟﺍ ،«ﺲﻴﺟﺃ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻲﻜﺒﻳ ﻪﻣﺍﺪﻋﺇ ﻱﺬﻔّﻨﻣ ﺪﺣﺃ ﻯﺃﺭ ﺎﻣﺪﻨﻋ ﺔﻃﺮﺒﺳﺇ ﻚﻠﻣ ﻊﺑﺍﺮﻟﺍ ﺲﻴﺟﺃ —"
+
+#: gui/text/quotes.txt:20
+msgid ""
+"“Sex and sleep alone make me conscious that I am mortal.” \\n— Alexander the Great "
+"(Plutarch, “Parallel Lives”, “Alexander”, sec. 22)"
+msgstr ""
+"\\ «.ﻥٍﺎﻓ ﻲﻨﻧﺃ ﻙﺭﺩﺃ ﻲﻨﻧﻼﻌﺠﻳ ﺎﻤﻫﺪﺣﻭ ﻡﻮﻨﻟﺍﻭ ﺲﻨﺠﻟﺍ»\n"
+"(22 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:21
+msgid ""
+"“It is very servile to live in luxury, but very royal to toil. \\[…] Don't you know "
+"that the end and object of conquest is to avoid the vices and infirmities of the "
+"subdued?” \\n— Alexander the Great (Plutarch, “Parallel Lives”, “Alexander”, sec. 40)"
+msgstr ""
+"\\ «؟ﻢﻬﻠﻠﻋﻭ ﻦﻴﺑﻮﻠﻐﻤﻟﺍ ﻞﺋﺍﺫﺭ ﺐﻨّﺠﺘﻧ ﻥﺃ ﻪﻓﺪﻫﻭ ﺢﺘﻔﻟﺍ ﺔﻳﺎﻏ ﻥﺃ ﻢﻠﻌﺗ ﻻﺃ […]\\ .ﺡﺪﻜﻳ ﻥﺃ ﻙﻮﻠﻤﻟﺍ ﺕﺎﻔﺻ ﻦﻣﻭ ،ﻑﺮﺗ ﻲﻓ ﺀﺮﻤﻟﺍ ﺶﻴﻌﻳ ﻥﺃ ﺔﻳﺩﻮﺒﻌﻟﺍ ﻦﻣ»\n"
+"(40 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:22
+msgid ""
+"“Glorious are the deeds of those who undergo labor and run the risk of danger; and it "
+"is delightful to live a life of valor and to die leaving behind immortal glory.” \\n— "
+"Alexander the Great, addressing his troops (Arrian, “The Anabasis of Alexander”, 5.26)"
+msgstr ""
+"\\ «.ﺍﺪًﻟﺎﺧ ﺍﺪًﺠﻣ ﺎﻔًﻠّﺨﻣ ﺕﻮﻤﻳﻭ ﺔﻠﺳﺎﺑ ﺓﺎﻴﺣ ﺀﺮﻤﻟﺍ ﺶﻴﻌﻳ ﻥﺃ ﺞﻴﻬﺑﻭ ؛ﺮﻄﺨﻟﺎﺑ ﻥﻮﻓﺯﺎﺠﻳﻭ ﺔﻘﺸﻤﻟﺍ ﻥﻮﻠﻤّﺤﺘﻳ ﻦﻣ ﻝﺎﻤﻋﺃ ﺓﺪﻴﺠﻣ»\n"
+"(5.26 ،«ﺭﺪﻨﻜﺳﻹﺍ ﺔﻠﻤﺣ» ،ﻥﺎﻳﺭﺃ) ﻩﺩﻮﻨﺟ ﺎﺒًﻃﺎﺨﻣ ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:23
+msgid ""
+"“I for one think that to a brave man there is no end to labors except the labors "
+"themselves, provided they lead to glorious achievements.” \\n— Alexander the Great, "
+"addressing his troops (Arrian, “The Anabasis of Alexander”, 5.26)"
+msgstr ""
+"\\ «.ﺓﺪﻴﺠﻣ ﺕﺍﺯﺎﺠﻧﺇ ﻰﻟﺇ ﻱﺩﺆﺗ ﺖﻣﺍﺩ ﺎﻣ ،ﺎﻬﺴﻔﻧ ﻕّﺎﺸﻤﻟﺍ ﻻﺇ ﻉﺎﺠﺸﻟﺍ ﻞﺟﺮﻟﺍ ﻕّﺎﺸﻤﻟ ﺔﻳﺎﻬﻧ ﻻ ﻪﻧﺃ ﻯﺭﺄﻓ ﺎﻧﺃ ﺎﻣﺃ»\n"
+"(5.26 ،«ﺭﺪﻨﻜﺳﻹﺍ ﺔﻠﻤﺣ» ،ﻥﺎﻳﺭﺃ) ﻩﺩﻮﻨﺟ ﺎﺒًﻃﺎﺨﻣ ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:24
+msgid ""
+"“If I were not Alexander, I should wish to be Diogenes \\[of Sinope].” \\n— Alexander "
+"the Great, impressed by the simplicity of the philosopher he had met (Plutarch, "
+"“Moralia”, “On the Fortunes of Alexander the Great”, 332a–b)"
+msgstr ""
+"\\ «.[ﻲﺑﻮﻨﻴﺴﻟﺍ]\\ ﺲﻧﺎﺟﻮﻳﺩ ﻥﻮﻛﺃ ﻥﺃ ﺕﺩﺩﻮﻟ ،ﺭﺪﻨﻜﺳﻹﺍ ﻦﻛﺃ ﻢﻟ ﻮﻟ»\n"
+"(b–332a ،«ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ ﻅﻮﻈﺣ ﻦﻋ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻪﻠﺑﺎﻗ ﻱﺬﻟﺍ ﻑﻮﺴﻠﻴﻔﻟﺍ ﺔﻃﺎﺴﺒﺑ ﺎﺒًﺠﻌﻣ ،ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:25
+msgid ""
+"“To the strongest!” \\n— Alexander the Great, on his death bed, when asked who should "
+"succeed him as king (Arrian, “The Anabasis of Alexander”, 7.26)"
+msgstr ""
+"\\ «!ﻯﻮﻗﻸﻟ»\n"
+"(7.26 ،«ﺭﺪﻨﻜﺳﻹﺍ ﺔﻠﻤﺣ» ،ﻥﺎﻳﺭﺃ) ﺎﻜًﻠﻣ ﻪﻔﻠﺨﻳ ﻦﻤّﻋ ﻞﺌﺳُ ﻦﻴﺣ ،ﺕﻮﻤﻟﺍ ﺵﺍﺮﻓ ﻰﻠﻋ ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:26
+msgid ""
+"“I do not steal victory.” \\n— Alexander the Great, when suggested to raid the Persians"
+" at night (Plutarch, “Parallel Lives”, “Alexander”, sec. 31)"
+msgstr ""
+"\\ «.ﺮﺼﻨﻟﺍ ﻕﺮﺳﺃ ﻻ ﺎﻧﺃ»\n"
+"(31 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻼًﻴﻟ ﺱﺮﻔﻟﺍ ﺔﻤﻫﺍﺪﻣ ﻪﻴﻠﻋ ﺡﺮﺘُﻗﺍ ﻦﻴﺣ ،ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ —"
+
+#: gui/text/quotes.txt:27
+msgid ""
+"“Written laws are like spiders' webs; they will catch, it is true, the weak and poor, "
+"but will be torn in pieces by the rich and powerful.” \\n— Anacharsis (Plutarch, "
+"“Parallel Lives”, “Solon”, sec. 5)"
+msgstr ""
+"\\ «.ﺎﺑًﺭﺇ ﺎﻬﻧﻮﻗﺰّﻤﻳ ﺀﺎﻳﻮﻗﻷﺍﻭ ﺀﺎﻴﻨﻏﻷﺍ ﻦﻜﻟ ،ﺀﺍﺮﻘﻔﻟﺍﻭ ﺀﺎﻔﻌﻀﻟﺍ ﺎﻘًﺣ ﺩﺎﻄﺼﺘﺳ ؛ﺕﻮﺒﻜﻨﻌﻟﺍ ﻁﻮﻴﺨﻛ ﺔﺑﻮﺘﻜﻤﻟﺍ ﻦﻴﻧﺍﻮﻘﻟﺍ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،«ﻥﻮﻟﻮﺳ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺲﻴﺳﺭﺎﺧﺎﻧﺃ —"
+
+#: gui/text/quotes.txt:28
+msgid ""
+"“The agora is an established place for men to cheat one another, and behave "
+"covetously.” \\n— Anacharsis, a Scythian philosopher who traveled to Greece (Diogenes "
+"Laertius, “The Lives and Opinions of Eminent Philosophers”, “Anacharsis”, sec. 5)"
+msgstr ""
+"\\ «.ﻊﻤﻄﺑ ﺍﻮﻓﺮّﺼﺘﻳﻭ ﺎﻀًﻌﺑ ﻢﻬﻀﻌﺑ ﻝﺎﺟﺮﻟﺍ ﻪﻴﻓ ﻉﺪﺨﻴﻟ ﺪّﻋﺃُ ﻥﺎﻜﻣ ﺍﺭﻮﻏﻷﺍ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،«ﺲﻴﺳﺭﺎﺧﺎﻧﺃ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ» ،ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ) ﻥﺎﻧﻮﻴﻟﺍ ﻰﻟﺇ ﺮﻓﺎﺳ ﻲﺜﻴﻜﺳ ﻑﻮﺴﻠﻴﻓ ،ﺲﻴﺳﺭﺎﺧﺎﻧﺃ —"
+
+#: gui/text/quotes.txt:29
+msgid ""
+"“It was not by taking care of the fields, but of ourselves, that we acquired those "
+"fields.” \\n— Anaxandridas II of Sparta (Plutarch, “Moralia”, “Sayings of Spartans”, "
+"217a)"
+msgstr ""
+"\\ «.ﺎﻨﺴﻔﻧﺄﺑ ﺔﻳﺎﻨﻌﻟﺎﺑ ﻞﺑ ،ﻝﻮﻘﺤﻟﺎﺑ ﺔﻳﺎﻨﻌﻟﺎﺑ ﻝﻮﻘﺤﻟﺍ ﻚﻠﺗ ﺐﺴﺘﻜﻧ ﻢﻟ»\n"
+"(217a ،«ﻦﻴﻴﻃﺮﺒﺳﻹﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﻃﺮﺒﺳﺇ ﻚﻠﻣ ﻲﻧﺎﺜﻟﺍ ﺱﺍﺪﻳﺮﻧﺎﺴﻛﺎﻧﺃ —"
+
+#: gui/text/quotes.txt:30
+msgid ""
+"“States are doomed when they are unable to distinguish good men from bad.” \\n— "
+"Antisthenes (Diogenes Laertius, “The Lives and Opinions of Eminent Philosophers”, "
+"“Antisthenes”, sec. 5)"
+msgstr ""
+"\\ «.ﺭﺍﺮﺷﻷﺍﻭ ﻦﻴﺤﻟﺎﺼﻟﺍ ﻦﻴﺑ ﺰﻴﻴﻤﺘﻟﺍ ﻦﻋ ﺰﺠﻌﺗ ﻦﻴﺣ ﻙﻼﻬﻟﺎﺑ ﺎﻬﻴﻠﻋ ﻡﻮﻜﺤﻣ ﻝﻭﺪﻟﺍ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،«ﺲﻴﻨﻴﺘﺴﻴﺘﻧﺃ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ» ،ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ) ﺲﻴﻨﻴﺘﺴﻴﺘﻧﺃ —"
+
+#: gui/text/quotes.txt:31
+msgid "“The fox knows many tricks; the hedgehog one good one.” \\n— Archilochus (fragment 201)"
+msgstr ""
+"\\ «.ﺓﺪﻴﺟ ﺓﺪﺣﺍﻭ ﺔﻠﻴﺣ ﺬﻔﻨﻘﻟﺍﻭ ؛ﺓﺮﻴﺜﻛ ﻼًﻴﺣ ﻑﺮﻌﻳ ﺐﻠﻌﺜﻟﺍ»\n"
+"(201 ﺓﺭﺬﺸﻟﺍ) ﺱﻮﺧﻮﻠﻴﺧﺭﺃ —"
+
+#: gui/text/quotes.txt:32
+msgid ""
+"“Give me a place to stand, and I shall move the world.” \\n— Archimedes, on his usage "
+"of the lever (Diodorus Siculus, “The Library of History”, fragments of book XXVI, sec. "
+"18)"
+msgstr ""
+"\\ «.ﻢﻟﺎﻌﻟﺍ ﻙﺮّﺣﺄﺳﻭ ،ﻪﻴﻠﻋ ﻒﻗﺃ ﺎﻧًﺎﻜﻣ ﻲﻨﻄﻋﺃ»\n"
+"(18 ﻢﺴﻘﻟﺍ ،XXVI ﺏﺎﺘﻜﻟﺍ ﺕﺍﺭﺬﺷ ،«ﺔﻴﺨﻳﺭﺎﺘﻟﺍ ﺔﺒﺘﻜﻤﻟﺍ» ،ﻲﻠﻘﺼﻟﺍ ﺱﻭﺭﻭﺩﻮﻳﺩ) ﺔﻌﻓﺍﺮﻟﺍ ﻪﻣﺍﺪﺨﺘﺳﺍ ﻦﻋ ﺱﺪﻴﻤﺧﺭﺃ —"
+
+#: gui/text/quotes.txt:33
+msgid ""
+"“It is from their foes, not their friends, that cities learn the lesson of building "
+"high walls and ships of war.” \\n— Aristophanes (“Birds”)"
+msgstr ""
+"\\ «.ﺏﺮﺤﻟﺍ ﻦﻔﺳﻭ ﺔﻴﻟﺎﻌﻟﺍ ﺭﺍﻮﺳﻷﺍ ﺀﺎﻨﺑ ﺱﺭﺩ ﻥﺪﻤﻟﺍ ﻢﻠّﻌﺘﺗ ،ﺀﺎﻗﺪﺻﻷﺍ ﻦﻣ ﻻ ،ﺀﺍﺪﻋﻷﺍ ﻦﻣ»\n"
+"(«ﺭﻮﻴﻄﻟﺍ») ﺲﻴﻧﺎﻓﻮﺘﺴﻳﺭﺃ —"
+
+#: gui/text/quotes.txt:34
+msgid ""
+"“It is obligatory, especially for a philosopher, to sacrifice even one's closest "
+"personal ties in defense of the truth.” \\n— Aristotle (“Nicomachean Ethics”, I. "
+"1096a.11)"
+msgstr ""
+"\\ «.ﺔﻘﻴﻘﺤﻟﺍ ﻦﻋ ﺎﻋًﺎﻓﺩ ﺔﻴﺼﺨﺸﻟﺍ ﻪﻄﺑﺍﻭﺭ ﺏﺮﻗﺄﺑ ﻰﺘﺣ ﻲﺤّﻀﻳ ﻥﺃ ،ﻑﻮﺴﻠﻴﻔﻟﺍ ﻰﻠﻋ ﺎﻤﻴّﺳ ﻻﻭ ،ﺐﺟﺍﻮﻟﺍ ﻦﻣ»\n"
+"(1096a.11 .I ،«ﺔﻴﺧﺎﻣﻮﻘﻴﻨﻟﺍ ﻕﻼﺧﻷﺍ») ﻮﻄﺳﺭﺃ —"
+
+#: gui/text/quotes.txt:35
+msgid ""
+"“Happiness depends on leisure; for we are busy to have leisure, and make war to live in"
+" peace.” \\n— Aristotle (“Nicomachean Ethics”, X. 1177b.4)"
+msgstr ""
+"\\ «.ﻡﻼﺳ ﻲﻓ ﺶﻴﻌﻨﻟ ﺏﺭﺎﺤﻧﻭ ،ﻍﺮّﻔﺘﻨﻟ ﻞﻐﺸﻨﻧ ﻦﺤﻨﻓ ؛ﻍﺮّﻔﺘﻟﺎﺑ ﻦﻫﺭ ﺓﺩﺎﻌﺴﻟﺍ»\n"
+"(1177b.4 .X ،«ﺔﻴﺧﺎﻣﻮﻘﻴﻨﻟﺍ ﻕﻼﺧﻷﺍ») ﻮﻄﺳﺭﺃ —"
+
+#: gui/text/quotes.txt:36
+msgid "“Man is by nature a political animal.” \\n— Aristotle (“Politics”, I. 1253a.2)"
+msgstr ""
+"\\ «.ﻲﺳﺎﻴﺳ ﻥﺍﻮﻴﺣ ﻪﺘﻌﻴﺒﻄﺑ ﻥﺎﺴﻧﻹﺍ»\n"
+"(1253a.2 .I ،«ﺔﺳﺎﻴﺴﻟﺍ») ﻮﻄﺳﺭﺃ —"
+
+#: gui/text/quotes.txt:37
+msgid ""
+"“Both oligarch and tyrant mistrust the people, and therefore deprive them of their "
+"arms.” \\n— Aristotle (“Politics, V. 1311a.11)"
+msgstr ""
+"\\ «.ﻪﺘﺤﻠﺳﺃ ﻦﻣ ﻪﻧﺍﺩﺮّﺠﻳ ﻚﻟﺬﻟﻭ ،ﺐﻌﺸﻟﺎﺑ ﻖﺜﻳ ﻻ ﺎﻤﻫﻼﻛ ﺔﻴﻏﺎﻄﻟﺍﻭ ﻲﺷﺭﺎﻐﻴﻟﻭﻷﺍ»\n"
+"(1311a.11 .V ،«ﺔﺳﺎﻴﺴﻟﺍ») ﻮﻄﺳﺭﺃ —"
+
+#: gui/text/quotes.txt:38
+msgid ""
+"“I have gained this by philosophy: that I do without being commanded what others do "
+"only from fear of the law.” \\n— Aristotle (Diogenes Laertius, “The Lives and Opinions "
+"of Eminent Philosophers”, “Aristotle”, sec. 20)"
+msgstr ""
+"\\ «.ﻥﻮﻧﺎﻘﻟﺍ ﻦﻣ ﺎﻓًﻮﺧ ﻥﻭﺮﺧﻵﺍ ﻪﻠﻌﻔﻳ ﺎﻣ ﻲﺴﻔﻧ ﺀﺎﻘﻠﺗ ﻦﻣ ﻞﻌﻓﺃ ﻥﺃ :ﺍﺬﻫ ﺔﻔﺴﻠﻔﻟﺍ ﻦﻣ ﺖﺒﺴﻛ»\n"
+"(20 ﻢﺴﻘﻟﺍ ،«ﻮﻄﺳﺭﺃ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ» ،ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ) ﻮﻄﺳﺭﺃ —"
+
+#: gui/text/quotes.txt:39
+msgid ""
+"“I count him braver who overcomes his desires than him who conquers his enemies, for "
+"the hardest victory is over the self.” \\n— Aristotle (Stobaeus, “Florilegium”, 223)"
+msgstr ""
+"\\ «.ﺲﻔﻨﻟﺍ ﻰﻠﻋ ﺮﺼﻨﻟﺍ ﻮﻫ ﺮﺼﻧ ﺐﻌﺻﺃ ﻥﻷ ،ﻩﺀﺍﺪﻋﺃ ﺮﻬﻘﻳ ﻦﻤﻣ ﻪﺗﺎﺒﻏﺭ ﺐﻠﻐﻳ ﻦﻣ ﻊَﺠﺷﺃ ﻩﺪّﻋﺃ»\n"
+"(223 ،«ﺕﺍﺭﺎﺘﺨﻤﻟﺍ» ،ﺱﻮﻳﺎﺑﻮﺘﺳ) ﻮﻄﺳﺭﺃ —"
+
+#: gui/text/quotes.txt:40
+msgid ""
+"“Alexander himself, plagued by thirst, with great pain and difficulty nevertheless led "
+"the army on foot \\[…]. At this time a few of the light-armed soldiers \\[…] found some"
+" water \\[…], poured the water into a helmet and carried it to him. He took it, and "
+"commending the men who brought it, immediately poured it upon the ground in the sight "
+"of all.” \\n— Arrian about Alexander's march through the Gedrosian desert (“The "
+"Anabasis of Alexander”, 6.26)"
+msgstr ""
+"\\ «.ﻊﻴﻤﺠﻟﺍ ﻡﺎﻣﺃ ﺽﺭﻷﺍ ﻰﻠﻋ ﺍﺭًﻮﻓ ﻪﺒﻜﺳ ﻢﺛ ،ﻩﻮﺒﻠﺟ ﻦﻣ ﻰﻠﻋ ﻰﻨﺛﺃﻭ ﻩﺬﺧﺄﻓ .ﻪﻴﻟﺇ ﻩﻮﻠﻤﺣﻭ ﺓﺫﻮﺧ ﻲﻓ ﻩﻮﺒﻜﺴﻓ ،[…]\\ ﺀًﺎﻣ […]\\ ﺢﻴﻠﺴﺘﻟﺍ ﻲﻔﻴﻔﺧ ﺩﻮﻨﺠﻟﺍ ﺾﻌﺑ ﺪﺟﻭ ﺖﻗﻮﻟﺍ ﻚﻟﺫ ﻲﻓ .[…]\\ ﻦﻴﻐﻟﺎﺒﻟﺍ ﻪﺘﻘﺸﻣﻭ ﻪﻤﻟﺃ ﻢﻏﺭ ﻼًﺟﺍﺭ ﺶﻴﺠﻟﺍ ﺩﺎﻗ ،ﺶﻄﻌﻟﺍ ﻪﺑﺬّﻋ ﺪﻗﻭ ،ﻪﺴﻔﻧ ﺭﺪﻨﻜﺳﻹﺍ»\n"
+"(6.26 ،«ﺭﺪﻨﻜﺳﻹﺍ ﺔﻠﻤﺣ») ﺎﻴﺳﻭﺭﺪﺟ ﺀﺍﺮﺤﺻ ﺮﺒﻋ ﺭﺪﻨﻜﺳﻹﺍ ﺓﺮﻴﺴﻣ ﻦﻋ ﻥﺎﻳﺭﺃ —"
+
+#: gui/text/quotes.txt:41
+msgid ""
+"“Thrusting his spear into Mithridates' face, he \\[Alexander] hurled him to the ground."
+" Then Rhoesaces \\[a Persian] \\[…] struck him on the head with his sword. \\[…] "
+"Alexander hurled him too to the ground, piercing with his lance through his breastplate"
+" into his chest. Sphithridates \\[a Persian] had already raised his sword against "
+"Alexander from behind when Clitus \\[…] cut his arm off.” \\n— Arrian about the Battle "
+"of the Granicus (“The Anabasis of Alexander”, 1.15)"
+msgstr ""
+"\\ «.ﻪﻋﺍﺭﺫ […]\\ ﺱﻮﺘﻴﻠﻛ ﻊﻄﻗ ﻦﻴﺣ ﻒﻠﺨﻟﺍ ﻦﻣ ﺭﺪﻨﻜﺳﻹﺍ ﻰﻠﻋ ﻪﻔﻴﺳ ﻊﻓﺭ ﺪﻗ [ﻲﺳﺭﺎﻓ]\\ ﺲﻴﺗﺍﺪﻳﺮﺜﻴﺒﺳ ﻥﺎﻛﻭ .ﻩﺭﺪﺻ ﻎﻠﺑ ﻰﺘﺣ ﻩﺭﺪﺻ ﻉﺭﺩ ﻪﺤﻣﺮﺑ ﻕﺮﺘﺧﺍﻭ ،ﺎﺿًﺭﺃ ﺎﻀًﻳﺃ ﺭﺪﻨﻜﺳﻹﺍ ﻪﺣﺮﻄﻓ […]\\ .ﻪﻔﻴﺴﺑ ﻪﺳﺃﺭ ﻰﻠﻋ […]\\ [ﻲﺳﺭﺎﻓ]\\ ﺲﻴﻛﺎﺴﻳﻭﺭ ﻪﺑﺮﺿ ﻢﺛ .ﺎﺿًﺭﺃ ﻪﺣﺮﻄﻓ ﺲﻴﺗﺍﺩﺍﺮﺜﻴﻣ ﻪﺟﻭ ﻪﺤﻣﺮﺑ [ﺭﺪﻨﻜﺳﻹﺍ]\\ ﻦﻌﻃ»\n"
+"(1.15 ،«ﺭﺪﻨﻜﺳﻹﺍ ﺔﻠﻤﺣ») ﺱﻮﻜﻴﻧﺍﺮﻏ ﺔﻛﺮﻌﻣ ﻦﻋ ﻥﺎﻳﺭﺃ —"
+
+#: gui/text/quotes.txt:42
+msgid ""
+"“Let every man remind their descendants that they also are soldiers who must not desert"
+" the ranks of their ancestors, or retreat out of cowardice.” \\n— Aspasia (Plato, "
+"“Menexenus”, 246b)"
+msgstr ""
+"\\ «.ﺎﻨًﺒﺟ ﺍﻮﻌﺟﺍﺮﺘﻳ ﻭﺃ ﻢﻬﻓﻼﺳﺃ ﻑﻮﻔﺻ ﺍﻭﺮﺠﻬﻳ ﻻﺃ ﺐﺠﻳ ﺩﻮﻨﺟ ﺎﻀًﻳﺃ ﻢﻬﻧﺄﺑ ﻪﺘﻳّﺭﺫ ﻞٌّﻛ ﺮﻛّﺬﻴﻟ»\n"
+"(246b ،«ﺱﻮﻨﻴﺴﻜﻨﻴﻣ» ،ﻥﻮﻃﻼﻓﺃ) ﺎﻴﺳﺎﺒﺳﺃ —"
+
+#: gui/text/quotes.txt:43
+msgid ""
+"“Quintilius Varus, give me back my legions!” \\n— Augustus, after three legions were "
+"annihilated in the Battle of the Teutoburg Forest (Suetonius, “Divus Augustus”, sec. "
+"23)"
+msgstr ""
+"\\ «!ﻲﻘﻟﺎﻴﻓ ﻲّﻟﺇ ﺪﻋﺃ ،ﺱﻭﺭﺎﻓ ﺱﻮﻴﻠﻴﺘﻨﻳﻮﻛ»\n"
+"(23 ﻢﺴﻘﻟﺍ ،«ﻪﻟّﺆﻤﻟﺍ ﺲﻄﺴﻏﺃ» ،ﺱﻮﻴﻧﻮﺘﻳﻮﺳ) ﻍﺭﻮﺑﻮﺘﻳﻮﺗ ﺔﺑﺎﻏ ﺔﻛﺮﻌﻣ ﻲﻓ ﻖﻟﺎﻴﻓ ﺔﺛﻼﺛ ﺓﺩﺎﺑﺇ ﺪﻌﺑ ،ﺲﻄﺴﻏﺃ —"
+
+#: gui/text/quotes.txt:44
+msgid ""
+"“In my nineteenth year, on my own initiative and at my own expense, I raised an army "
+"with which I liberated the state, which was oppressed by the tyranny of a faction.” "
+"\\n— Augustus, in his autobiography (“Res Gestae Divi Augusti”, sec. 1)"
+msgstr ""
+"\\ «.ﻞﻴﺼﻓ ﻥﺎﻴﻐﻄﺑ ﺓﺪﻬﻄﻀﻣ ﺖﻧﺎﻛ ﻲﺘﻟﺍ ﺔﻟﻭﺪﻟﺍ ﻪﺑ ﺕﺭﺮّﺣ ﺎﺸًﻴﺟ ﺕﺪﺸﺣ ،ﻲﺘﻘﻔﻧ ﻰﻠﻋﻭ ﻲﺗﺭﺩﺎﺒﻤﺑ ،ﺓﺮﺸﻋ ﺔﻌﺳﺎﺘﻟﺍ ﻲﺘﻨﺳ ﻲﻓ»\n"
+"(1 ﻢﺴﻘﻟﺍ ،«ﻪﻟّﺆﻤﻟﺍ ﺲﻄﺴﻏﺃ ﻝﺎﻤﻋﺃ») ﺔﻴﺗﺍﺬﻟﺍ ﻪﺗﺮﻴﺳ ﻲﻓ ﺲﻄﺴﻏﺃ —"
+
+#: gui/text/quotes.txt:45
+msgid ""
+"“Wars, both civil and foreign, I waged throughout the world, on sea and land, and when "
+"victorious I spared all citizens who sued for pardon. The foreign nations which could "
+"with safety be pardoned I preferred to save rather than to destroy.” \\n— Augustus, in "
+"his autobiography (“Res Gestae Divi Augusti”, sec. 3)"
+msgstr ""
+"\\ «.ﺎﻫﺮﻴﻣﺪﺗ ﻰﻠﻋ ﺎﻫﺫﺎﻘﻧﺇ ﺖﻠﻀّﻓ ﺪﻘﻓ ﻥﺎﻣﺄﺑ ﺎﻬﻨﻋ ﻮﻔﻌﻟﺍ ﻦﻜﻣﺃ ﻲﺘﻟﺍ ﺔﻴﺒﻨﺟﻷﺍ ﻢﻣﻷﺍ ﺎﻣﺃ .ﻮﻔﻌﻟﺍ ﺍﻮﺴﻤﺘﻟﺍ ﻦﻳﺬﻟﺍ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﻊﻴﻤﺟ ﻦﻋ ﺕﻮﻔﻋ ﺕﺮﺼﺘﻧﺍ ﻦﻴﺣﻭ ،ﺍﺮًﺑﻭ ﺍﺮًﺤﺑ ،ﻢﻟﺎﻌﻟﺍ ﺀﺎﺤﻧﺃ ﻲﻓ ،ﺔﻴﺟﺭﺎﺧﻭ ﺔﻴﻠﻫﺃ ،ﺎﺑًﻭﺮﺣ ﺖﻀﺧ»\n"
+"(3 ﻢﺴﻘﻟﺍ ،«ﻪﻟّﺆﻤﻟﺍ ﺲﻄﺴﻏﺃ ﻝﺎﻤﻋﺃ») ﺔﻴﺗﺍﺬﻟﺍ ﻪﺗﺮﻴﺳ ﻲﻓ ﺲﻄﺴﻏﺃ —"
+
+#: gui/text/quotes.txt:46
+msgid ""
+"“Choose the course which you adopt with deliberation; but when you have adopted it, "
+"then persevere in it with firmness.” \\n— Bias of Priene (Diogenes Laertius, “The Lives"
+" and Opinions of Eminent Philosophers”, “Bias”, sec. 5)"
+msgstr ""
+"\\ «.ﻡﺰﺤﺑ ﻪﻴﻠﻋ ﺖﺒﺛﺎﻓ ،ﻩﺭﺎﺘﺨﺗ ﻦﻴﺣ ﻦﻜﻟ ؛ﻭٍّﺮﺘﺑ ﻪﻜﻠﺴﺗ ﻱﺬﻟﺍ ﻖﻳﺮﻄﻟﺍ ﺮﺘﺧﺍ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،«ﺱﺎﻴﺑ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ» ،ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ) ﻲﻨﻴﻳﺮﺒﻟﺍ ﺱﺎﻴﺑ —"
+
+#: gui/text/quotes.txt:47
+msgid ""
+"“How stupid it was for the king to tear out his hair in grief, as if baldness were a "
+"cure for sorrow.” \\n— Bion of Borysthenes (Cicero, “Tusculan Disputations”, III. 26)"
+msgstr ""
+"\\ «.ﻥﺰﺤﻠﻟ ﺝﻼﻋ ﻊﻠﺼﻟﺍ ﻥﺄﻛ ،ﺎﻧًﺰﺣ ﻩﺮﻌﺷ ﻚﻠﻤﻟﺍ ﻒﺘﻨﻳ ﻥﺃ ﻰﺒﻏﺃ ﺎﻣ»\n"
+"(26 .III ،«ﻡﻮﻟﻮﻜﺳﻮﺗ ﺕﺎﺸﻗﺎﻨﻣ» ،ﻥﻭﺮﺸﻴﺷ) ﻲﻨﻴﺜﺴﻳﺭﻮﺒﻟﺍ ﻥﻮﻴﺑ —"
+
+#: gui/text/quotes.txt:48
+msgid ""
+"“He has not acquired a fortune; the fortune has acquired him.” \\n— Bion of "
+"Borysthenes, referring to a wealthy miser (Diogenes Laertius, “The Lives and Opinions "
+"of Eminent Philosophers”, “Bion”, sec. 50)"
+msgstr ""
+"\\ «.ﻪﺘﻨﺘﻗﺍ ﺓﻭﺮﺜﻟﺍ ؛ﺓﻭﺮﺛ ﻦِﺘﻘﻳ ﻢﻟ»\n"
+"(50 ﻢﺴﻘﻟﺍ ،«ﻥﻮﻴﺑ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ» ،ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ) ﻱﺮﺛ ﻞﻴﺨﺑ ﻰﻟﺇ ﺍﺮًﻴﺸﻣ ﻲﻨﻴﺜﺴﻳﺭﻮﺒﻟﺍ ﻥﻮﻴﺑ —"
+
+#: gui/text/quotes.txt:49
+msgid ""
+"“Woe to the Defeated!” \\n— Brennus, Gaulish chieftain who had seized Rome (with the "
+"exception of a garrison on Capitoline Hill). When Camillus arrived from Veii and "
+"besieged him, he negotiated his withdrawal for 1000 pounds of gold, but not without "
+"using false weights and adding the weight of his sword on the scale when the Romans "
+"complained (Polybius, “Histories”, II. 18)"
+msgstr ""
+"\\ «!ﻦﻴﻣﻭﺰﻬﻤﻠﻟ ﻞٌﻳﻭ»\n"
+"(18 .II ،«ﺦﻳﺭﺍﻮﺘﻟﺍ» ،ﺱﻮﻴﺒﻴﻟﻮﺑ) ﻥﺎﻣﻭﺮﻟﺍ ﻰﻜﺘﺷﺍ ﻦﻴﺣ ﻥﺍﺰﻴﻤﻟﺍ ﻰﻟﺇ ﻪﻔﻴﺳ ﻥﺯﻭ ﻑﺎﺿﺃﻭ ﺔﻔﺋﺍﺯ ﺎﻧًﺍﺯﻭﺃ ﻡﺪﺨﺘﺳﺍ ﻪﻨﻜﻟ ،ﺐﻫﺬﻟﺍ ﻦﻣ ﻞﻃﺭ 1000 ﻞﺑﺎﻘﻣ ﻪﺑﺎﺤﺴﻧﺍ ﻰﻠﻋ ﺽﻭﺎﻔﺗ ،ﻩﺮﺻﺎﺣﻭ ﻲﻴﻓ ﻦﻣ ﺱﻮﻠﻴﻣﺎﻛ ﻞﺻﻭ ﻦﻴﺣ .(ﻝﻮﺘﻴﺑﺎﻜﻟﺍ ﻞﺗ ﻰﻠﻋ ﺔﻴﻣﺎﺣ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﺎﻣﻭﺭ ﻰﻠﻋ ﻰﻟﻮﺘﺳﺍ ﻝﺎﻐﻟﺍ ﻦﻣ ﻢﻴﻋﺯ ،ﺱﻮﻨﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:50
+msgid ""
+"“Robbery, slaughter, plunder, they \\[the Romans] deceivingly name empire; they make a "
+"wasteland and call it peace.” \\n— Calgacus, Caledonian chieftain in a speech before "
+"the Battle of Mons Graupius (Tacitus, “Agricola”, 30)"
+msgstr ""
+"\\ «.ﺎﻣًﻼﺳ ﻚﻟﺫ ﻥﻮﻤّﺴﻳﻭ ﺍﺮًﻔﻗ ﺽﺭﻷﺍ ﻥﻮﻠﻌﺠﻳ ؛ﺔًﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺎﻋًﺍﺪﺧ [ﻥﺎﻣﻭﺮﻟﺍ]\\ ﺎﻬﻴﻤّﺴﻳ ﺐﻠﺴﻟﺍﻭ ﺢﺑﺬﻟﺍﻭ ﺐﻬﻨﻟﺍ»\n"
+"(30 ،«ﻻﻮﻜﻳﺮﻏﺃ» ،ﺱﻮﺘﻴﻛﺎﺗ) ﺱﻮﻴﺑﻭﺍﺮﻏ ﺲﻧﻮﻣ ﺔﻛﺮﻌﻣ ﻞﺒﻗ ﺏﺎﻄﺧ ﻲﻓ ﻲﻧﻭﺪﻴﻟﺎﻛ ﻢﻴﻋﺯ ،ﺱﻮﻛﺎﻐﻟﺎﻛ —"
+
+#: gui/text/quotes.txt:51
+msgid "“Set a thief to catch a thief.” \\n— Callimachus (“Epigrams”, 44)"
+msgstr ""
+"\\ «.ﺺﻟ ﻰﻠﻋ ﺾﺒﻘﻟﺎﺑ ﺎﺼًﻟ ﻒﻠّﻛ»\n"
+"(44 ،«ﺕﺎﻣﺍﺮﻐﻴﺑﻹﺍ») ﺱﻮﺧﺎﻤﻴﻟﺎﻛ —"
+
+#: gui/text/quotes.txt:52
+msgid ""
+"“All mankind rules its women, and we rule all mankind, but our women rule us.” \\n— "
+"Cato the Elder (Plutarch, “Moralia”, “Sayings of Romans”, 198e)"
+msgstr ""
+"\\ «.ﺎﻨﻨﻤﻜﺤﻳ ﺎﻧﺀﺎﺴﻧ ﻦﻜﻟ ،ﺮﺸﺒﻟﺍ ﻞﻛ ﻢﻜﺤﻧ ﻦﺤﻧﻭ ،ﻢﻫﺀﺎﺴﻧ ﻥﻮﻤﻜﺤﻳ ﺮﺸﺒﻟﺍ ﻞﻛ»\n"
+"(198e ،«ﻥﺎﻣﻭﺮﻟﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺒﻛﻷﺍ ﻮﺗﺎﻛ —"
+
+#: gui/text/quotes.txt:53
+msgid ""
+"“The worst ruler is one who cannot rule himself.” \\n— Cato the Elder (Plutarch, "
+"“Moralia”, “Sayings of Romans”, 198f)"
+msgstr ""
+"\\ «.ﻪﺴﻔﻧ ﻢﻜﺣ ﻊﻴﻄﺘﺴﻳ ﻻ ﻦﻣ ﻢﻛﺎﺣ ﺃﻮﺳﺃ»\n"
+"(198f ،«ﻥﺎﻣﻭﺮﻟﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺒﻛﻷﺍ ﻮﺗﺎﻛ —"
+
+#: gui/text/quotes.txt:54
+msgid ""
+"“Wise men learn more from fools than fools from the wise.” \\n— Cato the Elder "
+"(Plutarch, “Parallel Lives”, “Cato the Elder”, sec. 9)"
+msgstr ""
+"\\ «.ﺀﺎﻤﻜﺤﻟﺍ ﻦﻣ ﻰﻘﻤﺤﻟﺍ ﻢﻠّﻌﺘﻳ ﺎﻤﻣ ﺮﺜﻛﺃ ﻰﻘﻤﺤﻟﺍ ﻦﻣ ﻥﻮﻤﻠّﻌﺘﻳ ﺀﺎﻤﻜﺤﻟﺍ»\n"
+"(9 ﻢﺴﻘﻟﺍ ،«ﺮﺒﻛﻷﺍ ﻮﺗﺎﻛ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺒﻛﻷﺍ ﻮﺗﺎﻛ —"
+
+#: gui/text/quotes.txt:55
+msgid ""
+"“Moreover, I consider that Carthage should be destroyed.” \\n— Cato the Elder, who "
+"ended all speeches in his later life with this statement (Plutarch, “Parallel Lives”, "
+"“Cato the Elder”, sec. 27)"
+msgstr ""
+"\\ «.ﺝﺎﻃﺮﻗ ﺮﻴﻣﺪﺗ ﺏﻮﺟﻭ ﻯﺭﺃ ،ﻚﻟﺫ ﻕﻮﻓﻭ»\n"
+"(27 ﻢﺴﻘﻟﺍ ،«ﺮﺒﻛﻷﺍ ﻮﺗﺎﻛ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻝﻮﻘﻟﺍ ﺍﺬﻬﺑ ﻪﺗﺎﻴﺣ ﺮﺧﺍﻭﺃ ﻲﻓ ﻪﺗﺎﺑﺎﻄﺧ ﻞﻛ ﻰﻬﻧﺃ ﻱﺬﻟﺍ ،ﺮﺒﻛﻷﺍ ﻮﺗﺎﻛ —"
+
+#: gui/text/quotes.txt:56
+msgid ""
+"“We did not flinch but gave our lives to save Greece when her fate hung on a razor's "
+"edge.” \\n— Corinthian epitaph to their fallen of the Persian Wars (Plutarch, "
+"“Moralia”, “On the Malice of Herodotus”, 870e)"
+msgstr ""
+"\\ «.ﺓﺮﻔﺷ ﺪّﺣ ﻰﻠﻋ ﺎﻘًﻠّﻌﻣ ﺎﻫﺮﻴﺼﻣ ﻥﺎﻛ ﻦﻴﺣ ﻥﺎﻧﻮﻴﻟﺍ ﺫﺎﻘﻧﻹ ﺎﻨﺗﺎﻴﺣ ﺎﻨﻟﺬﺑ ﻞﺑ ﻊﺟﺍﺮﺘﻧ ﻢﻟ»\n"
+"(870e ،«ﺕﻭﺩﻭﺮﻴﻫ ﺚﺒﺧ ﻦﻋ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﻴﺳﺭﺎﻔﻟﺍ ﺏﻭﺮﺤﻟﺍ ﻲﻓ ﻢﻫﻼﺘﻗ ﺮﺒﻗ ﻰﻠﻋ ﻲﺜﻧﺭﻮﻛ ﺶﻘﻧ —"
+
+#: gui/text/quotes.txt:57
+msgid ""
+"“Then the blood really flowed, for the two lines were so close that shield struck "
+"against shield, and they drove their swords into each other's faces. It was impossible "
+"for the weak or cowardly to retreat; man to man they fought like in single combat.” "
+"\\n— Curtius Rufus about the Battle of Issus (“Histories of Alexander the Great”, III. "
+"11.5)"
+msgstr ""
+"\\ «.ﺔﻳﺩﺮﻓ ﺓﺯﺭﺎﺒﻣ ﻲﻓ ﺎﻤﻛ ﺍﻮﻠﺗﺎﻗ ﻞﺟﺮﻟ ﻼًﺟﺭ ؛ﻊﺟﺍﺮﺘﻳ ﻥﺃ ﻥﺎﺒﺠﻟﺍ ﻭﺃ ﻒﻴﻌﻀﻟﺍ ﻰﻠﻋ ﻼًﻴﺤﺘﺴﻣ ﻥﺎﻛ .ﺎﻀًﻌﺑ ﻢﻬﻀﻌﺑ ﻩﻮﺟﻭ ﻲﻓ ﻢﻬﻓﻮﻴﺳ ﺍﻭﺯﺮﻏﻭ ،ﻉﺭﺪﻟﺎﺑ ﻉﺭﺪﻟﺍ ﻡﺪﻄﺻﺍ ﻰﺘﺣ ﺍﺪًﺟ ﻦﻴﺑﺭﺎﻘﺘﻣ ﺎﻧﺎﻛ ﻦﻴﻔّﺼﻟﺍ ﻥﻷ ،ﺎﻘًﺣ ﻡﺪﻟﺍ ﻝﺎﺳ ﺎﻬﻨﻴﺣ»\n"
+"(11.5 .III ،«ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻹﺍ ﺦﻳﺭﺍﻮﺗ») ﺱﻮﺴﻳﺇ ﺔﻛﺮﻌﻣ ﻦﻋ ﺱﻮﻓﻭﺭ ﺱﻮﻴﺗﺭﻮﻛ —"
+
+#: gui/text/quotes.txt:58
+msgid ""
+"“I am Cyrus, who won for the Persians their empire. Therefore do not begrudge me this "
+"bit of earth that covers my bones.” \\n— Cyrus the Great's epitaph (Plutarch, “Parallel"
+" Lives”, “Alexander”, sec. 69)"
+msgstr ""
+"\\ «.ﻲﻣﺎﻈﻋ ﻲﻄﻐﺗ ﻲﺘﻟﺍ ﺏﺍﺮﺘﻟﺍ ﻦﻣ ﺔﻨﻔﺤﻟﺍ ﻩﺬﻫ ﻰﻠﻋ ﻲﻧﺪﺴﺤﺗ ﻼﻓ .ﻢﻬﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺱﺮﻔﻠﻟ ﺐﺴﻛ ﻱﺬﻟﺍ ،ﺵﺭﻮﻗ ﺎﻧﺃ»\n"
+"(69 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺒﻛﻷﺍ ﺵﺭﻮﻗ ﺮﺒﻗ ﺪﻫﺎﺷ —"
+
+#: gui/text/quotes.txt:59
+msgid ""
+"“I am Darius, the great king, king of kings, the king of Persia, the king of countries,"
+" \\[…] 23 lands in total.” \\n— Darius I (Behistun inscription, column I, 1–6)"
+msgstr ""
+"\\ «.ﺍﺪًﻠﺑ 23 ﺎﻬﻋﻮﻤﺠﻣ […]\\ ،ﻥﺍﺪﻠﺒﻟﺍ ﻚﻠﻣ ،ﺱﺭﺎﻓ ﻚﻠﻣ ،ﻙﻮﻠﻤﻟﺍ ﻚﻠﻣ ،ﻢﻴﻈﻌﻟﺍ ﻚﻠﻤﻟﺍ ،ﺍﺭﺍﺩ ﺎﻧﺃ»\n"
+"(6–1 ،I ﺩﻮﻤﻌﻟﺍ ،ﻥﻮﺘﺴﻴﺑ ﺶﻘﻧ) ﻝﻭﻷﺍ ﺍﺭﺍﺩ —"
+
+#: gui/text/quotes.txt:60
+msgid ""
+"“Phraortes was captured and brought before me. I cut off his nose, his ears, and his "
+"tongue, and I put out one eye, and he was kept in chains at my palace entrance, and all"
+" the people saw him. Then I crucified him in Ecbatana; and the men who were his "
+"foremost followers \\[…] I flayed and hung out their skins, stuffed with straw.” \\n— "
+"Darius I (Behistun inscription, column II, 32)"
+msgstr ""
+"\\ «.ﺶﻘﻟﺎﺑ ﺓﻮﺸﺤﻣ ﺎﻬﺘﻘﻠّﻋﻭ ﻢﻫﺩﻮﻠﺟ ﺖﺨﻠﺳ […]\\ ﻪﻋﺎﺒﺗﺃ ﺯﺮﺑﺃ ﺍﻮﻧﺎﻛ ﻦﻳﺬﻟﺍ ﻝﺎﺟﺮﻟﺍﻭ ؛ﺎﻧﺎﺗﺎﺒﻛﺇ ﻲﻓ ﻪﺘﺒﻠﺻ ﻢﺛ .ﺱﺎﻨﻟﺍ ﻞﻛ ﻩﺁﺭﻭ ،ﻱﺮﺼﻗ ﻞﺧﺪﻣ ﺪﻨﻋ ﻞﺳﻼﺴﻟﺎﺑ ﺍﺪًﻴﻘﻣ ﻲﻘﺑﺃُﻭ ،ﻪﻴﻨﻴﻋ ﻯﺪﺣﺇ ﺕﺄﻘﻓﻭ ،ﻪﻧﺎﺴﻟﻭ ﻪﻴﻧﺫﺃﻭ ﻪﻔﻧﺃ ﺖﻌﻄﻗ .ﻲﻣﺎﻣﺃ ﺮﻀﺣﺃُﻭ ﺲﻴﺗﺭﻭﺍﺮﻓ ﻰﻠﻋ ﺾﺒﻗُ»\n"
+"(32 ،II ﺩﻮﻤﻌﻟﺍ ،ﻥﻮﺘﺴﻴﺑ ﺶﻘﻧ) ﻝﻭﻷﺍ ﺍﺭﺍﺩ —"
+
+#: gui/text/quotes.txt:61
+msgid "“By desiring little, a poor man makes himself rich.” \\n— Democritus (fragment)"
+msgstr ""
+"\\ «.ﺎﻴًﻨﻏ ﻪﺴﻔﻧ ﺮﻴﻘﻔﻟﺍ ﻞﻌﺠﻳ ،ﻞﻴﻠﻘﻟﺍ ﻲﻓ ﻪﺘﺒﻏﺮﺑ»\n"
+"(ﺓﺭﺬﺷ) ﺲﻄﻳﺮﻗﻮﻤﻳﺩ —"
+
+#: gui/text/quotes.txt:62
+msgid "“It is hard to be governed by one's inferior.” \\n— Democritus (fragment)"
+msgstr ""
+"\\ «.ﻚﻧﻭﺩ ﻮﻫ ﻦﻣ ﻚﻤﻜﺤﻳ ﻥﺃ ﺐﻌﺼﻟﺍ ﻦﻣ»\n"
+"(ﺓﺭﺬﺷ) ﺲﻄﻳﺮﻗﻮﻤﻳﺩ —"
+
+#: gui/text/quotes.txt:63
+msgid ""
+"“Physical strength is only noble in cattle, it is strength of character that is noble "
+"in men.” \\n— Democritus (fragment)"
+msgstr ""
+"\\ «.ﻝﺎﺟﺮﻟﺎﺑ ﻖﻴﻠﺘﻓ ﺔﻴﺼﺨﺸﻟﺍ ﺓﻮﻗ ﺎﻣﺃ ،ﺔﻴﺷﺎﻤﻟﺎﺑ ﻻﺇ ﻖﻴﻠﺗ ﻻ ﺔﻳﺪﺴﺠﻟﺍ ﺓﻮﻘﻟﺍ»\n"
+"(ﺓﺭﺬﺷ) ﺲﻄﻳﺮﻗﻮﻤﻳﺩ —"
+
+#: gui/text/quotes.txt:64
+msgid ""
+"“It is not possible to found a lasting power upon injustice, perjury, and treachery.” "
+"\\n— Demosthenes, in one of his many speeches against the rising Philip II of Macedon "
+"(“Olynthiac II”, 10)"
+msgstr ""
+"\\ «.ﺔﻧﺎﻴﺨﻟﺍﻭ ﺏﺫﺎﻜﻟﺍ ﻒﻠﺤﻟﺍﻭ ﻢﻠﻈﻟﺍ ﻰﻠﻋ ﺔﻤﺋﺍﺩ ﺔﻄﻠﺳ ﺲﻴﺳﺄﺗ ﻦﻜﻤﻳ ﻻ»\n"
+"(10 ،«ﺔﻴﻧﺎﺜﻟﺍ ﺔﻴﺜﻨﻴﻟﻭﻷﺍ») ﺎﻴﻧﻭﺪﻘﻣ ﻚﻠﻣ ﻲﻧﺎﺜﻟﺍ ﺐﻴﻠﻴﻓ ﺩﻮﻌﺻ ﺪﺿ ﺓﺮﻴﺜﻜﻟﺍ ﻪﺗﺎﺑﺎﻄﺧ ﺪﺣﺃ ﻲﻓ ﺲﻴﻨﻴﺘﺳﻮﻤﻳﺩ —"
+
+#: gui/text/quotes.txt:65
+msgid ""
+"“Delivery, delivery, delivery.” \\n— Demosthenes, when asked what were the three most "
+"important elements of rhetoric (Cicero, “De Oratore”, 3.213)"
+msgstr ""
+"\\ «.ﺀﺎﻘﻟﻹﺍ ،ﺀﺎﻘﻟﻹﺍ ،ﺀﺎﻘﻟﻹﺍ»\n"
+"(3.213 ،«ﺐﻴﻄﺨﻟﺍ ﻦﻋ» ،ﻥﻭﺮﺸﻴﺷ) ﺔﺑﺎﻄﺨﻟﺍ ﻲﻓ ﺮﺻﺎﻨﻋ ﺔﺛﻼﺛ ﻢﻫﺃ ﻦﻋ ﻞﺌﺳُ ﻦﻴﺣ ﺲﻴﻨﻴﺘﺳﻮﻤﻳﺩ —"
+
+#: gui/text/quotes.txt:66
+msgid ""
+"“The Macedonians first raised an unearthly shout followed by the Persians answering, so"
+" that the whole hillside bordering the battlefield echoed back the sound, and that "
+"second roar was louder than the Macedonian war cry as five hundred thousand men shouted"
+" with one voice.” \\n— Diodorus Siculus about the Battle of Issus (“The Library of "
+"History”, XVII., sec. 33)"
+msgstr ""
+"\\ «.ﺪﺣﺍﻭ ﺕﻮﺼﺑ ﻞﺟﺭ ﻒﻟﺃ ﺔﺋﺎﻤﺴﻤﺧ ﺥﺮﺻ ﺫﺇ ﻦﻴﻴﻧﻭﺪﻘﻤﻟﺍ ﺏﺮﺣ ﺔﺤﻴﺻ ﻦﻣ ﺎﻳًﻭﺩ ﺪّﺷﺃ ﻲﻧﺎﺜﻟﺍ ﺮﻴﺋﺰﻟﺍ ﻚﻟﺫ ﻥﺎﻛﻭ ،ﻯﺪﺼﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺔﺣﺎﺴﻟ ﻱﺫﺎﺤﻤﻟﺍ ﻞﺘﻟﺍ ﺢﻔﺳ ﺩﺩّﺭ ﻰﺘﺣ ،ﺱﺮﻔﻟﺍ ﺎﻬﻴﻠﻋ ﻢﻬﺑﺎﺟﺃ ﺔﻠﺋﺎﻫ ﺔﻳﻭّﺪﻣ ﺔﺧﺮﺻ ﻻًﻭﺃ ﻥﻮﻴﻧﻭﺪﻘﻤﻟﺍ ﻖﻠﻃﺃ»\n"
+"(33 ﻢﺴﻘﻟﺍ ،.XVII ،«ﺔﻴﺨﻳﺭﺎﺘﻟﺍ ﺔﺒﺘﻜﻤﻟﺍ») ﺱﻮﺴﻳﺇ ﺔﻛﺮﻌﻣ ﻦﻋ ﻲﻠﻘﺼﻟﺍ ﺱﻭﺭﻭﺩﻮﻳﺩ —"
+
+#: gui/text/quotes.txt:67
+msgid ""
+"“Brasidas, taking his stand on the gangway, fought off from there the multitude of "
+"Athenians who converged upon him. And at the outset he slew many as they came at him, "
+"but after a while, as numerous missiles assailed him, he suffered many wounds on the "
+"front of his body.” \\n— Diodorus Siculus, on a brave Spartan at the Battle of Pylos "
+"(“The Library of History”, XXII., sec. 62)"
+msgstr ""
+"\\ «.ﻩﺪﺴﺟ ﺔﻣﺪﻘﻣ ﻲﻓ ﺓﺮﻴﺜﻛ ﺡﻭﺮﺠﺑ ﺐﻴﺻﺃ ،ﺓﺪﻳﺪﻋ ﻒﺋﺍﺬﻗ ﻪﺘﺑﺎﺻﺃ ﺫﺇ ،ﻞﻴﻠﻗ ﺪﻌﺑ ﻦﻜﻟ ،ﻩﻮﻤﺟﺎﻫ ﻦﻤﻣ ﻦﻳﺮﻴﺜﻛ ﻞﺘﻗ ﺔﻳﺍﺪﺒﻟﺍ ﻲﻓﻭ .ﻪﻴﻠﻋ ﺍﻭﺪﻓﺍﻮﺗ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻉﻮﻤﺟ ﻙﺎﻨﻫ ﻦﻣ ﺪّﺻ ،ﺭﻮﺒﻌﻟﺍ ﺡﻮﻟ ﻰﻠﻋ ﺎﻔًﻗﺍﻭ ،ﺱﺍﺪﻴﺳﺍﺮﺑ»\n"
+"(62 ﻢﺴﻘﻟﺍ ،.XXII ،«ﺔﻴﺨﻳﺭﺎﺘﻟﺍ ﺔﺒﺘﻜﻤﻟﺍ») ﺱﻮﻠﻴﺑ ﺔﻛﺮﻌﻣ ﻲﻓ ﻉﺎﺠﺷ ﻲﻃﺮﺒﺳﺇ ﻦﻋ ﻲﻠﻘﺼﻟﺍ ﺱﻭﺭﻭﺩﻮﻳﺩ —"
+
+#: gui/text/quotes.txt:68
+msgid ""
+"“Plato had defined man as an animal, biped and featherless, and was applauded. Diogenes"
+" \\[of Sinope] plucked a fowl and brought it into the lecture-room with the words: Here"
+" is Plato's man. In consequence of which there was added to the definition: having "
+"broad nails.” \\n— Diogenes Laertius (“The Lives and Opinions of Eminent Philosophers”,"
+" “Diogenes”, sec. 40)"
+msgstr ""
+"\\ «.ﺔﻀﻳﺮﻋ ﺮﻓﺎﻇﺃ ﻭﺫ :ﻒﻳﺮﻌﺘﻟﺍ ﻰﻟﺇ ﻒﻴﺿﺃُ ﻚﻟﺬﻟ ﺔﺠﻴﺘﻧﻭ .ﻥﻮﻃﻼﻓﺃ ﻥﺎﺴﻧﺇ ﻮﻫ ﺎﻫ :ﻼًﺋﺎﻗ ﺕﺍﺮﺿﺎﺤﻤﻟﺍ ﺔﻋﺎﻗ ﻰﻟﺇ ﺎﻫﺮﻀﺣﺃﻭ ﺔﺟﺎﺟﺩ [ﻲﺑﻮﻨﻴﺴﻟﺍ]\\ ﺲﻧﺎﺟﻮﻳﺩ ﻒﺘﻨﻓ .ﻖﻴﻔﺼﺘﻟﺎﺑ ﻞﺑﻮﻘﻓ ،ﺶﻳﺭ ﻼﺑﻭ ﻦﻴﻣﺪﻗ ﻭﺫ ﻥﺍﻮﻴﺣ ﻪﻧﺄﺑ ﻥﺎﺴﻧﻹﺍ ﻥﻮﻃﻼﻓﺃ ﻑﺮّﻋ»\n"
+"(40 ﻢﺴﻘﻟﺍ ،«ﺲﻧﺎﺟﻮﻳﺩ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ») ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ —"
+
+#: gui/text/quotes.txt:69
+msgid ""
+"“I am a citizen of the world.” \\n— Diogenes of Sinope (Diogenes Laertius, “The Lives "
+"and Opinions of Eminent Philosophers”, “Diogenes”, sec. 63)"
+msgstr ""
+"\\ «.ﻢﻟﺎﻌﻟﺍ ﻦﻃﺍﻮﻣ ﺎﻧﺃ»\n"
+"(63 ﻢﺴﻘﻟﺍ ،«ﺲﻧﺎﺟﻮﻳﺩ» ،«ﻢﻫﺅﺍﺭﺁﻭ ﻦﻳﺯﺭﺎﺒﻟﺍ ﺔﻔﺳﻼﻔﻟﺍ ﺕﺍﻮﻴﺣ» ،ﻲﺗﺮﻳﻼﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ) ﻲﺑﻮﻨﻴﺴﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ —"
+
+#: gui/text/quotes.txt:70
+msgid ""
+"“It is not that I am mad, it is only that my head is different from yours.” \\n— "
+"Diogenes of Sinope (Stobaeus, “Florilegium”, 51)"
+msgstr ""
+"\\ «.ﻂﻘﻓ ﻚﺳﺃﺭ ﻦﻋ ﻒﻠﺘﺨﻣ ﻲﺳﺃﺭ ﻞﺑ ،ﻥﻮﻨﺠﻣ ﻲﻨﻧﺃ ﺲﻴﻟ»\n"
+"(51 ،«ﺕﺍﺭﺎﺘﺨﻤﻟﺍ» ،ﺱﻮﻳﺎﺑﻮﺘﺳ) ﻲﺑﻮﻨﻴﺴﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ —"
+
+#: gui/text/quotes.txt:71
+msgid ""
+"“Yes, stand a little out of my sunshine.” \\n— Diogenes of Sinope to Alexander the "
+"Great, who asked if he could help in in any way (Plutarch, “Parallel Lives”, "
+"“Alexander”, sec. 14)"
+msgstr ""
+"\\ «.ﻲﺴﻤﺷ ﻦﻋ ﻼًﻴﻠﻗ ﺢَّﻨﺗ ،ﻢﻌﻧ»\n"
+"(14 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﻘﻳﺮﻃ ﻱﺄﺑ ﻪﺗﺪﻋﺎﺴﻣ ﻊﻴﻄﺘﺴﻳ ﻥﺎﻛ ﻥﺇ ﻪﻟﺄﺳ ﻱﺬﻟﺍ ،ﺮﺒﻛﻷﺍ ﺭﺪﻨﻜﺳﻺﻟ ﻲﺑﻮﻨﻴﺴﻟﺍ ﺲﻧﺎﺟﻮﻳﺩ —"
+
+#: gui/text/quotes.txt:72
+msgid ""
+"“The victor is not victorious if the vanquished does not consider himself so.” \\n— "
+"Ennius (“Annales”, fragment 31.493)"
+msgstr ""
+"\\ «.ﻚﻟﺬﻛ ﻪﺴﻔﻧ ﻡﻭﺰﻬﻤﻟﺍ ﺮﺒﺘﻌﻳ ﻢﻟ ﻥﺇ ﺍﺮًﺼﺘﻨﻣ ﺲﻴﻟ ﺮﺼﺘﻨﻤﻟﺍ»\n"
+"(31.493 ﺓﺭﺬﺸﻟﺍ ،«ﺕﺎﻴﻟﻮﺤﻟﺍ») ﺱﻮﻴﻧﺇ —"
+
+#: gui/text/quotes.txt:73
+msgid ""
+"“Stranger, go tell the Spartans that we lie here, obedient to their laws.” \\n— Epitaph"
+" at Thermopylae for Leonidas and his men (Herodotus, “The Histories”, VII. 228)"
+msgstr ""
+"\\ «.ﻢﻬﻨﻴﻧﺍﻮﻘﻟ ﻦﻴﻌﻴﻄﻣ ،ﺎﻨﻫ ﺪﻗﺮﻧ ﺎﻨﻧﺇ ﻦﻴﻴﻃﺮﺒﺳﻺﻟ ﻞﻗﻭ ﺐﻫﺫﺍ ،ﺐﻳﺮﻐﻟﺍ ﺎﻬﻳﺃ»\n"
+"(228 .VII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ» ،ﺕﻭﺩﻭﺮﻴﻫ) ﻪﻟﺎﺟﺭﻭ ﺱﺍﺪﻴﻧﻮﻴﻠﻟ ﻱﻼﻴﺑﻮﻣﺮﻴﺛ ﻲﻓ ﺮﺒﻗ ﺪﻫﺎﺷ —"
+
+#: gui/text/quotes.txt:74
+msgid ""
+"“A coward turns away, but a brave man's choice is danger.” \\n— Euripides (“Iphigenia "
+"in Tauris”)"
+msgstr ""
+"\\ «.ﺮﻄﺨﻟﺍ ﻮﻬﻓ ﻉﺎﺠﺸﻟﺍ ﻞﺟﺮﻟﺍ ﺭﺎﻴﺧ ﺎﻣﺃ ،ﺪﻌﺘﺒﻳ ﻥﺎﺒﺠﻟﺍ»\n"
+"(«ﺲﻳﺭﻭﺎﺗ ﻲﻓ ﺎﻴﻨﻴﺠﻴﻔﻳﺇ») ﺲﻳﺪﻴﺒﻳﺭﻮﻳ —"
+
+#: gui/text/quotes.txt:75
+msgid ""
+"“Brave men are made bolder by ordeals, but cowards achieve nothing.” \\n— Euripides "
+"(“Iphigenia in Tauris”)"
+msgstr ""
+"\\ «.ﺎﺌًﻴﺷ ﻥﻮﻘﻘﺤﻳ ﻼﻓ ﺀﺎﻨﺒﺠﻟﺍ ﺎﻣﺃ ،ﻦﺤﻤﻟﺎﺑ ﺓﺃﺮﺟ ﻥﻭﺩﺍﺩﺰﻳ ﻥﺎﻌﺠﺸﻟﺍ ﻝﺎﺟﺮﻟﺍ»\n"
+"(«ﺲﻳﺭﻭﺎﺗ ﻲﻓ ﺎﻴﻨﻴﺠﻴﻔﻳﺇ») ﺲﻳﺪﻴﺒﻳﺭﻮﻳ —"
+
+#: gui/text/quotes.txt:76
+msgid ""
+"“Cowards do not count in battle; they are there, but not in it.” \\n— Euripides "
+"(“Meleager”)"
+msgstr ""
+"\\ «.ﺎﻬﻨﻣ ﺍﺀًﺰﺟ ﺍﻮﺴﻴﻟ ﻢﻬﻨﻜﻟ ،ﺎﻬﻴﻓ ﻥﻭﺮﺿﺎﺣ ﻢﻫ ؛ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﻥﻮﺒﺴﺤﻳُ ﻻ ﺀﺎﻨﺒﺠﻟﺍ»\n"
+"(«ﺮﻏﺎﻴﻠﻴﻣ») ﺲﻳﺪﻴﺒﻳﺭﻮﻳ —"
+
+#: gui/text/quotes.txt:77
+msgid "“Chance fights ever on the side of the prudent.” \\n— Euripides (“Pirithous”)"
+msgstr ""
+"\\ «.ﻦﻳﺭﺬﺤﻟﺍ ﺐﻧﺎﺟ ﻰﻟﺇ ﺎﻤًﺋﺍﺩ ﻞﺗﺎﻘﻳ ﻆﺤﻟﺍ»\n"
+"(«ﺱﻮﺜﻳﺮﻴﺑ») ﺲﻳﺪﻴﺒﻳﺭﻮﻳ —"
+
+#: gui/text/quotes.txt:78
+msgid ""
+"“Return with your shield, or on it.” \\n— Farewell of Spartan women to their warriors, "
+"implying that cowards would throw away their shield in battle to flee (Plutarch, "
+"“Moralia”, “Sayings of Spartan Women”, 241f)"
+msgstr ""
+"\\ «.ﻪﻴﻠﻋ ﻭﺃ ،ﻚﻋﺭﺪﺑ ﺪﻋ»\n"
+"(241f ،«ﺕﺎﻴﻃﺮﺒﺳﻹﺍ ﺀﺎﺴﻨﻟﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮّﻔﻴﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﻪﻋﺭﺩ ﻲﻣﺮﻳ ﻥﺎﺒﺠﻟﺍ ﻥﺎﻛ ﺫﺇ ،ﻦﻬﻴﺑﺭﺎﺤﻣ ﺕﺎﻴﻃﺮﺒﺳﻹﺍ ﺀﺎﺴﻨﻟﺍ ﻊﻳﺩﻮﺗ —"
+
+#: gui/text/quotes.txt:79
+msgid ""
+"“I came, I saw, I conquered.” \\n— Caesar, after routing Pharnaces II of Pontus in the "
+"first assault (Plutarch, “Parallel Lives”, “Caesar”, sec. 50)"
+msgstr ""
+"\\ «.ﺕﺮﺼﺘﻧﺍ ،ﺖﻳﺃﺭ ،ﺖﺌﺟ»\n"
+"(50 ﻢﺴﻘﻟﺍ ،«ﺮﺼﻴﻗ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻝﻭﻷﺍ ﻡﻮﺠﻬﻟﺍ ﻲﻓ ﺱﻮﺘﻧﻮﺑ ﻚﻠﻣ ﻲﻧﺎﺜﻟﺍ ﺲﻴﻛﺎﻧﺭﺎﻓ ﺮﺣﺩ ﺪﻌﺑ ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:80
+msgid "“Men willingly believe what they wish.” \\n— Caesar (“De Bello Gallico”, III. 18)"
+msgstr ""
+"\\ «.ﻪﻧﻮﻨّﻤﺘﻳ ﺎﻣ ﺎﻋًﻮﻃ ﻥﻮﻗﺪّﺼﻳ ﻝﺎﺟﺮﻟﺍ»\n"
+"(18 .III ،«ﻝﺎﻐﻟﺍ ﺏﺮﺣ») ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:81
+msgid ""
+"“It is not the well-fed long-haired man I fear, but the pale and the hungry looking.” "
+"\\n— Caesar (Plutarch, “Parallel Lives”, “Antony”, sec. 11)"
+msgstr ""
+"\\ «.ﺎﻌًﺋﺎﺟ ﻭﺪﺒﻳ ﻱﺬﻟﺍ ﺐﺣﺎﺸﻟﺍ ﻞﺑ ،ﻩﺎﺸﺧﺃ ﻦﻣ ﺮﻌﺸﻟﺍ ﻞﻳﻮﻃ ﺊﻠﺘﻤﻤﻟﺍ ﻞﺟﺮﻟﺍ ﺲﻴﻟ»\n"
+"(11 ﻢﺴﻘﻟﺍ ،«ﺱﻮﻴﻧﻮﻄﻧﺃ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:82
+msgid ""
+"“After fighting from noon almost to sunset, with victory doubtful, the Germans, on one "
+"side charged the enemy in a compact body, and drove them back; and, when they were put "
+"to flight, the archers were surrounded and cut to pieces.” \\n— Caesar about the Battle"
+" of Alesia (“De Bello Gallico”, VII. 80)"
+msgstr ""
+"\\ «.ﺎﺑًﺭﺇ ﺍﻮﻌﻄّﻗُﻭ ﺓﺎﻣﺮﻟﺍ ﺮﺻﻮﺣ ،ﺭﺍﺮﻔﻟﺎﺑ ﻭﺪﻌﻟﺍ ﺫﻻ ﻦﻴﺣﻭ ؛ﻩﻭﺩّﺮﻓ ﺔﺻﺍﺮﺘﻣ ﺔﻠﺘﻛ ﻲﻓ ﻭَّﺪﻌﻟﺍ ﻢﻬﺒﻧﺎﺟ ﻦﻣ ﻥﺎﻤﻟﻷﺍ ﻢﺟﺎﻫ ،ﻪﻴﻓ ﻙﻮﻜﺸﻣ ﺮﺼﻨﻟﺍﻭ ،ﺎﺒًﻳﺮﻘﺗ ﺏﻭﺮﻐﻟﺍ ﻰﺘﺣ ﺮﻬﻈﻟﺍ ﻦﻣ ﻝﺎﺘﻘﻟﺍ ﺪﻌﺑ»\n"
+"(80 .VII ،«ﻝﺎﻐﻟﺍ ﺏﺮﺣ») ﺎﻴﺴﻴﻟﺃ ﺔﻛﺮﻌﻣ ﻦﻋ ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:83
+msgid ""
+"“All the centurions of the fourth cohort were slain, and the standard-bearer killed, "
+"the standard itself lost, almost all the centurions of the other cohorts either wounded"
+" or slain, and among them the chief centurion of the legion, Publius Sextius Baculus, a"
+" very valiant man, who was so exhausted by many and severe wounds, that he was already "
+"unable to support himself.” \\n— Caesar about the Battle of the Sabis (“De Bello "
+"Gallico”, II. 25)"
+msgstr ""
+"\\ «.ﻑﻮﻗﻮﻟﺍ ﻦﻋ ﺰﺠﻋ ﻰﺘﺣ ﺔﻐﻴﻠﺑ ﺓﺮﻴﺜﻛ ﺡﺍﺮﺟ ﻪﺘﻴﻋﺃ ﺍﺪًﺟ ﻞﺳﺎﺑ ﻞﺟﺭ ،ﺱﻮﻟﻮﻛﺎﺑ ﺱﻮﻴﺘﺴﻜﻴﺳ ﺱﻮﻴﻠﺑﻮﺑ ،ﻖﻠﻴﻔﻟﺍ ﻲﻓ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﺮﻴﺒﻛ ﻢﻬﻨﻴﺑﻭ ،ﺎﺒًﻳﺮﻘﺗ ﻯﺮﺧﻷﺍ ﺐﺋﺎﺘﻜﻟﺍ ﻲﻓ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﻊﻴﻤﺟ ﻞﺘﻗُ ﻭﺃ ﺐﻴﺻﺃﻭ ،ﺎﻬﺴﻔﻧ ﺔﻳﺍﺮﻟﺍ ﺕﺪﻘﻓُﻭ ،ﺔﻳﺍﺮﻟﺍ ﻞﻣﺎﺣ ﻞﺘﻗُﻭ ،ﺔﻌﺑﺍﺮﻟﺍ ﺔﺒﻴﺘﻜﻟﺍ ﻲﻓ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﻊﻴﻤﺟ ﻞﺘﻗُ»\n"
+"(25 .II ،«ﻝﺎﻐﻟﺍ ﺏﺮﺣ») ﺲﻴﺑﺎﺳ ﺔﻛﺮﻌﻣ ﻦﻋ ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:84
+msgid ""
+"“But the enemy \\[…] displayed such great courage, that when the front rank had fallen "
+"the men behind them stood on them and continue the fight from on top of the corpses; "
+"when these were killed the pile of bodies grew higher, while the survivors used the "
+"heap as a vantage point for throwing missiles at our men, or catching our spears and "
+"throwing them back.” \\n— Caesar about the Battle of the Sabis (“De Bello Gallico”, II."
+" 27)"
+msgstr ""
+"\\ «.ﺎﻨﻴﻠﻋ ﺎﻫﺩّﺭﻭ ﺎﻨﺣﺎﻣﺭ ﻁﺎﻘﺘﻟﺍ ﻭﺃ ،ﺎﻨﻟﺎﺟﺭ ﻰﻠﻋ ﺕﺎﻓﻭﺬﻘﻤﻟﺍ ﻲﻣﺮﻟ ﺎﻌًﻗﻮﻣ ﺔﻣﻮﻜﻟﺍ ﻥﻮﺟﺎﻨﻟﺍ ﻡﺪﺨﺘﺳﺍ ﺎﻤﻨﻴﺑ ،ﺮﺜﻛﺃ ﺚﺜﺠﻟﺍ ﺔﻣﻮﻛ ﺖﻌﻔﺗﺭﺍ ﺀﻻﺆﻫ ﻞﺘﻗُ ﻦﻴﺣﻭ ؛ﺚﺜﺠﻟﺍ ﻕﻮﻓ ﻦﻣ ﻝﺎﺘﻘﻟﺍ ﺍﻮﻠﺻﺍﻭﻭ ﻢﻬﻗﻮﻓ ﻢﻬﻔﻠﺧ ﻝﺎﺟﺮﻟﺍ ﻒﻗﻭ ﻲﻣﺎﻣﻷﺍ ﻒﺼﻟﺍ ﻂﻘﺳ ﻦﻴﺣ ﻪﻧﺇ ﻰﺘﺣ ،ﺔﻤﻴﻈﻋ ﺔﻋﺎﺠﺷ ﺮﻬﻇﺃ […]\\ ﻭﺪﻌﻟﺍ ﻦﻜﻟ»\n"
+"(27 .II ،«ﻝﺎﻐﻟﺍ ﺏﺮﺣ») ﺲﻴﺑﺎﺳ ﺔﻛﺮﻌﻣ ﻦﻋ ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:85
+msgid ""
+"“The die is cast.” \\n— Caesar, when crossing the Rubicon river with his legion into "
+"Italy, a capital offense that led to his civil war against Pompey (Suetonius, “The "
+"Lives of the Twelve Caesars”, 32)"
+msgstr ""
+"\\ «.ﺩﺮﻨﻟﺍ ﻲﻘﻟﺃُ»\n"
+"(32 ،«ﺮﺸﻋ ﻲﻨﺛﻻﺍ ﺓﺮﺻﺎﻴﻘﻟﺍ ﺕﺍﻮﻴﺣ» ،ﺱﻮﻴﻧﻮﺘﻳﻮﺳ) ﺱﻮﻴﺒﻣﻮﺑ ﺪﺿ ﺔﻴﻠﻫﻷﺍ ﻪﺑﺮﺣ ﻰﻟﺇ ﻯﺩّﺃ ،ﺕﻮﻤﻟﺍ ﻪﺘﺑﻮﻘﻋ ﻡﺮﺟ ﻮﻫﻭ ،ﺎﻴﻟﺎﻄﻳﺇ ﻰﻟﺇ ﻪﻘﻠﻴﻓ ﻊﻣ ﻥﻮﻜﻴﺑﻭﺮﻟﺍ ﺮﻬﻧ ﺮﺒﻋ ﻦﻴﺣ ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:86
+msgid ""
+"“I'd rather be the first man here than the second man in Rome.” \\n— Caesar, when "
+"passing through a barbarian village in the Alps (Plutarch, “Parallel Lives”, “Caesar”, "
+"sec. 11)"
+msgstr ""
+"\\ «.ﺎﻣﻭﺭ ﻲﻓ ﻲﻧﺎﺜﻟﺍ ﻞﺟﺮﻟﺍ ﻥﻮﻛﺃ ﻥﺃ ﻰﻠﻋ ﺎﻨﻫ ﻝﻭﻷﺍ ﻞﺟﺮﻟﺍ ﻥﻮﻛﺃ ﻥﺃ ﻞﻀّﻓﺃ»\n"
+"(11 ﻢﺴﻘﻟﺍ ،«ﺮﺼﻴﻗ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺐﻟﻷﺍ ﻝﺎﺒﺟ ﻲﻓ ﺔﻳﺮﺑﺮﺑ ﺔﻳﺮﻘﺑ ﺮّﻣ ﻦﻴﺣ ﺮﺼﻴﻗ —"
+
+#: gui/text/quotes.txt:87
+msgid ""
+"“Stop quoting laws, we carry weapons!” \\n— Pompey (Plutarch, “Parallel Lives”, "
+"“Pompey”, sec. 10)"
+msgstr ""
+"\\ «!ﺡﻼﺴﻟﺍ ﻞﻤﺤﻧ ﻦﺤﻨﻓ ،ﻦﻴﻧﺍﻮﻘﻟﺎﺑ ﺩﺎﻬﺸﺘﺳﻻﺍ ﻦﻋ ﺍﻮﻔّﻛ»\n"
+"(10 ﻢﺴﻘﻟﺍ ،«ﺱﻮﻴﺒﻣﻮﺑ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺱﻮﻴﺒﻣﻮﺑ —"
+
+#: gui/text/quotes.txt:88
+msgid ""
+"“If a man put out the eye of another man, his eye shall be put out.” \\n— Hammurabi "
+"(Hammurabi's Code, sec. 196)"
+msgstr ""
+"\\ «.ﻪﻨﻴﻋ ﺄﻘﻔﺗُ ،ﺮﺧﺁ ﻞﺟﺭ ﻦﻴﻋ ﻞﺟﺭ ﺄﻘﻓ ﺍﺫﺇ»\n"
+"(196 ﻢﺴﻘﻟﺍ ،ﻲﺑﺍﺭﻮﻤﺣ ﺔﻌﻳﺮﺷ) ﻲﺑﺍﺭﻮﻤﺣ —"
+
+#: gui/text/quotes.txt:89
+msgid ""
+"“I have come not to make war on the Italians, but to aid the Italians against Rome.” "
+"\\n— Hannibal (Polybius, “Histories”, III. 85)"
+msgstr ""
+"\\ «.ﺎﻣﻭﺭ ﺪﺿ ﻦﻴﻴﻟﺎﻄﻳﻹﺍ ﺓﺪﻋﺎﺴﻤﻟ ﻞﺑ ،ﻦﻴﻴﻟﺎﻄﻳﻹﺍ ﺏﺭﺎﺣﻷ ﻻ ﺖﺌﺟ»\n"
+"(85 .III ،«ﺦﻳﺭﺍﻮﺘﻟﺍ» ،ﺱﻮﻴﺒﻴﻟﻮﺑ) ﻞﻌﺒﻨﺣ —"
+
+#: gui/text/quotes.txt:90
+msgid ""
+"“Let us now end the anxiety of the Romans, who can't wait for the death of an old man.”"
+" \\n— Hannibal's last words before his suicide, in exile with Flaminius pressuring the "
+"local ruler to hand him over (Livy, “History of Rome”, XXXIX. 51)"
+msgstr ""
+"\\ «.ﺯﻮﺠﻋ ﺕﻮﻣ ﺭﺎﻈﺘﻧﺍ ﻥﻮﻘﻴﻄﻳ ﻻ ﻦﻳﺬﻟﺍ ﻥﺎﻣﻭﺮﻟﺍ ﻖﻠﻗ ﻥﻵﺍ ﻪِﻨﻨُﻟ»\n"
+"(51 .XXXIX ،«ﺎﻣﻭﺭ ﺦﻳﺭﺎﺗ» ،ﻲﻔﻴﻟ) ﻪﻤﻴﻠﺴﺘﻟ ﻲﻠﺤﻤﻟﺍ ﻢﻛﺎﺤﻟﺍ ﻰﻠﻋ ﻂﻐﻀﻳ ﺱﻮﻴﻨﻴﻣﻼﻓ ﻥﺎﻛ ﺫﺇ ﻰﻔﻨﻤﻟﺍ ﻲﻓ ،ﻩﺭﺎﺤﺘﻧﺍ ﻞﺒﻗ ﺓﺮﻴﺧﻷﺍ ﻞﻌﺒﻨﺣ ﺕﺎﻤﻠﻛ —"
+
+#: gui/text/quotes.txt:91
+msgid ""
+"“Most inhuman and most arrogant of nations, they \\[the Romans] reckon the world as "
+"theirs and subject to their pleasure. With whom we are to be at war, with whom at "
+"peace, they think it right that they should determine.” \\n— Hannibal, addressing his "
+"troops (Livy, “History of Rome”, XXI. 44)"
+msgstr ""
+"\\ «.ﻢﻠّﺴﻧ ﻦﻣ ﻊﻣﻭ ﺏﺭﺎﺤﻧ ﻦﻣ ﻊﻣ ﺍﻭﺭﺮﻘﻳ ﻥﺃ ﻢﻬﻟ ﻥﺃ ﻥﻭﺮﻳﻭ ،ﻢﻬﺋﺍﻮﻫﻷ ﺎﻌًﺿﺎﺧﻭ ﻢﻬﻟ ﺎﻜًﻠﻣ ﻢﻟﺎﻌﻟﺍ ﻥﻭﺪّﻌﻳ [ﻥﺎﻣﻭﺮﻟﺍ]\\ ﻢﻬﻧﺇ !ﺔﺳﺮﻄﻏﻭ ﺔﻴﻧﺎﺴﻧﺇﻻ ﻢﻣﻷﺍ ﺪّﺷﻷ ﺎﻳ»\n"
+"(44 .XXI ،«ﺎﻣﻭﺭ ﺦﻳﺭﺎﺗ» ،ﻲﻔﻴﻟ) ﻩﺩﻮﻨﺟ ﺎﺒًﻃﺎﺨﻣ ﻞﻌﺒﻨﺣ —"
+
+#: gui/text/quotes.txt:92
+msgid ""
+"“You must be brave and discard all hopes of anything but victory or death.” \\n— "
+"Hannibal, addressing his troops (Livy, “History of Rome”, XXI. 44)"
+msgstr ""
+"\\ «.ﺕﻮﻤﻟﺍ ﻭﺃ ﺮﺼﻨﻟﺍ ﻻﺇ ﻞﻣﺃ ﻞﻛ ﻦﻋ ﺍﻮﻠّﺨﺘﺗﻭ ﺎﻧًﺎﻌﺠﺷ ﺍﻮﻧﻮﻜﺗ ﻥﺃ ﺐﺠﻳ»\n"
+"(44 .XXI ،«ﺎﻣﻭﺭ ﺦﻳﺭﺎﺗ» ،ﻲﻔﻴﻟ) ﻩﺩﻮﻨﺟ ﺎﺒًﻃﺎﺨﻣ ﻞﻌﺒﻨﺣ —"
+
+#: gui/text/quotes.txt:93
+msgid ""
+"“War is the father and king of all things: some he has made gods, and some men; some "
+"slaves and some free.” \\n— Heraclitus (Hippolytus, “The Refutation of all Heresies”, "
+"IX. 4)"
+msgstr ""
+"\\ «.ﺍﺭًﺍﺮﺣﺃ ﻢﻬﻀﻌﺑﻭ ﺍﺪًﻴﺒﻋ ﻢﻬﻀﻌﺑ ؛ﺍﺮًﺸﺑ ﻢﻬﻀﻌﺑﻭ ،ﺔﻬﻟﺁ ﻢﻬﻠﻌﺟ ﻢﻬﻀﻌﺑ :ﻪﻜﻠﻣﻭ ﺀﻲﺷ ﻞﻛ ﻮﺑﺃ ﺏﺮﺤﻟﺍ»\n"
+"(4 .IX ،«ﺕﺎﻘﻃﺮﻬﻟﺍ ﻞﻛ ﺾﺣﺩ» ،ﺱﻮﺘﻴﻟﻮﺒﻴﻫ) ﺲﻄﻴﻠﻗﺮﻫ —"
+
+#: gui/text/quotes.txt:94
+msgid ""
+"“You could not step twice into the same river.” \\n— Heraclitus (Plato, “Cratylus”, "
+"402a)"
+msgstr ""
+"\\ «.ﻪﺴﻔﻧ ﺮﻬﻨﻟﺍ ﻲﻓ ﻦﻴﺗﺮﻣ ﻮﻄﺨﺗ ﻥﺃ ﻊﻴﻄﺘﺴﺗ ﻻ»\n"
+"(402a ،«ﺱﻮﻠﻴﺗﺍﺮﻛ» ،ﻥﻮﻃﻼﻓﺃ) ﺲﻄﻴﻠﻗﺮﻫ —"
+
+#: gui/text/quotes.txt:95
+msgid "“It is better to be envied than to be pitied.” \\n— Herodotus (“The Histories”, III. 52)"
+msgstr ""
+"\\ «.ﻚﻴﻠﻋ ﻖﻔﺸﻳُ ﻥﺃ ﻦﻣ ﺮﻴﺧ ﺪﺴﺤﺗُ ﻥﺃ»\n"
+"(52 .III ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:96
+msgid "“In soft regions are born soft men.” \\n— Herodotus (“The Histories”, IX. 122)"
+msgstr ""
+"\\ «.ﻥﻭﻮﺧﺭ ﻝﺎﺟﺭ ﺄﺸﻨﻳ ﺓﻮﺧﺮﻟﺍ ﻲﺿﺍﺭﻷﺍ ﻲﻓ»\n"
+"(122 .IX ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:97
+msgid ""
+"“This is the bitterest pain among men, to have much knowledge but no power.” \\n— "
+"Herodotus (“The Histories”, IX. 16)"
+msgstr ""
+"\\ «.ﺓﻮﻗ ﻚﻠﻤﻳ ﻻﻭ ﺍﺮًﻴﺜﻛ ﺀﺮﻤﻟﺍ ﻑﺮﻌﻳ ﻥﺃ :ﺓًﺭﺍﺮﻣ ﺮﺸﺒﻟﺍ ﻡﻻﺁ ﺪّﺷﺃ ﺍﺬﻫ»\n"
+"(16 .IX ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:98
+msgid ""
+"“Although he \\[Xerxes] had plenty of troops he had few men.” \\n— Herodotus (“The "
+"Histories”, VII. 210)"
+msgstr ""
+"\\ «.ﻥﻮﻠﻴﻠﻗ ﻝﺎﺟﺭﻭ ﻥﻭﺮﻴﺜﻛ ﺩﻮﻨﺟ [ﺎﺷﺭﺎﻳﺎﺸﺧ]\\ ﻪﻳﺪﻟ ﻥﺎﻛ»\n"
+"(210 .VII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:99
+msgid ""
+"“The Lacedaemonians \\[Spartans] fought a memorable battle; they made it quite clear "
+"that they were the experts, and that they were fighting against amateurs.” \\n— "
+"Herodotus (“The Histories”, VII. 211)"
+msgstr ""
+"\\ «.ﺓﺍﻮﻫ ﻥﻮﻠﺗﺎﻘﻳ ﻢﻬﻧﺃﻭ ،ﺀﺍﺮﺒﺨﻟﺍ ﻢﻬﻧﺃ ﺎﻣًﺎﻤﺗ ﺍﻮﺤﺿﻭﺃ ؛ﻰﺴﻨﺗُ ﻻ ﺔﻛﺮﻌﻣ [ﻥﻮﻴﻃﺮﺒﺳﻹﺍ]\\ ﻥﻮﻴﻧﻮﻤﻳﺪﻴﻛﻼﻟﺍ ﻞﺗﺎﻗ»\n"
+"(211 .VII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:100
+msgid ""
+"“Being informed \\[…] that when the Barbarians discharged their arrows they obscured "
+"the light of the sun by the multitude of the arrows, he \\[Dieneces] \\[…] said that "
+"their guest \\[…] brought them very good news, for if the Medes obscured the light of "
+"the sun, the battle against them would be in the shade and not in the sun.” \\n— "
+"Herodotus describing Dieneces, reputedly the bravest Spartan soldier at Thermopylae "
+"(Polybius, “Histories”, VII. 226)"
+msgstr ""
+"\\ «.ﺲﻤﺸﻟﺍ ﻲﻓ ﻻ ﻞﻈﻟﺍ ﻲﻓ ﻢﻫﺎﻨﻠﺗﺎﻗ ﺲﻤﺸﻟﺍ ﺀﻮﺿ ﻥﻮﻳﺪﻴﻤﻟﺍ ﺐﺠﺣ ﺍﺫﺈﻓ ،ﺓﺭّﺎﺳ ﺍﺭًﺎﺒﺧﺃ ﻢﻬﻟ ﺐﻠﺟ […]\\ ﻢﻬﻔﻴﺿ ﻥﺇ […]\\ [ﺲﻴﺴﻴﻨﻳﺩ]\\ ﻮﻫ ﻝﺎﻗ ،ﻡﺎﻬﺴﻟﺍ ﺓﺮﺜﻜﺑ ﺲﻤﺸﻟﺍ ﺀﻮﺿ ﺍﻮﺒﺠﺣ ﻢﻬﻣﺎﻬﺳ ﺓﺮﺑﺍﺮﺒﻟﺍ ﻖﻠﻃﺃ ﻦﻴﺣ ﻪﻧﺃ […]\\ ﻎﻠﺑﺃُ ﻦﻴﺣ»\n"
+"(226 .VII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ» ،ﺱﻮﻴﺒﻴﻟﻮﺑ) ﻱﻼﻴﺑﻮﻣﺮﻴﺛ ﻲﻓ ﻲﻃﺮﺒﺳﺇ ﻱﺪﻨﺟ ﻊﺠﺷﺃ ﻪﻧﺇ ﻝﺎﻘﻳُ ﻱﺬﻟﺍ ،ﺲﻴﺴﻴﻨﻳﺩ ﺎﻔًﺻﺍﻭ ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:101
+msgid ""
+"“The judgment given to Croesus by each of the two oracles \\[Delphi and Thebes] was the"
+" same: If he sent an army against the Persians, he would destroy a great empire.” \\n— "
+"Herodotus, later mentioning that the empire Croesus destroyed was his own (“The "
+"Histories”, I. 53)"
+msgstr ""
+"\\ «.ﺔﻤﻴﻈﻋ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺮﻣّﺩ ﺱﺮﻔﻟﺍ ﺪﺿ ﺎﺸًﻴﺟ ﻞﺳﺭﺃ ﻥﺇ :ﺓﺪﺣﺍﻭ [ﺔﺒﻴﻃﻭ ﻲﻔﻟﺩ]\\ ﻦﻴﻓﺍﺮّﻌﻟﺍ ﻦﻣ ﻞٍّﻛ ﻦﻣ ﺱﻮﺴﻳﻭﺮﻛ ﺎﻫﺎﻘّﻠﺗ ﻲﺘﻟﺍ ﺓﺀﻮﺒﻨﻟﺍ ﺖﻧﺎﻛ»\n"
+"(53 .I ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﻮﻫ ﻪﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺖﻧﺎﻛ ﺱﻮﺴﻳﻭﺮﻛ ﺎﻫﺮﻣّﺩ ﻲﺘﻟﺍ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻥﺃ ﺎﻘًﺣﻻ ﺍﺮًﻛﺍﺫ ،ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:102
+msgid ""
+"“He \\[King Darius] asked who the Athenians were, and, being informed, called for his "
+"bow, and placing an arrow on the string, shot upward into the sky, saying, as he let "
+"fly the shaft: Grant me, Zeus, to revenge myself on the Athenians!” \\n— Herodotus, "
+"narrating how the Athenian support for the Ionian revolt caught the wrath of Darius I, "
+"the Persian king (“The Histories”, V. 105)"
+msgstr ""
+"\\ «!ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻣ ﻡﺎﻘﺘﻧﻻﺍ ﺱﻮﻳﺯ ﺎﻳ ﻲﻨﺤﻨﻣﺍ :ﻲﻣﺮﻳ ﻮﻫﻭ ﻼًﺋﺎﻗ ﺀﺎﻤﺴﻟﺍ ﻮﺤﻧ ﻪﻘﻠﻃﺃﻭ ﺮﺗﻮﻟﺍ ﻰﻠﻋ ﺎﻤًﻬﺳ ﻊﺿﻭﻭ ﻪﺳﻮﻗ ﺐﻠﻃ ﺮﺒﺧﺃُ ﺎﻤﻠﻓ ،ﻢﻫ ﻦﻣ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻋ [ﺍﺭﺍﺩ ﻚﻠﻤﻟﺍ]\\ ﻝﺄﺳ»\n"
+"(105 .V ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺱﺭﺎﻓ ﻚﻠﻣ ،ﻝﻭﻷﺍ ﺍﺭﺍﺩ ﺐﻀﻏ ﺎﻴﻧﻮﻳﺇ ﺓﺭﻮﺜﻟ ﺎﻨﻴﺛﺃ ﺓﺪﻧﺎﺴﻣ ﺕﺭﺎﺛﺃ ﻒﻴﻛ ﺎﻳًﻭﺍﺭ ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:103
+msgid ""
+"“He \\[King Darius] asked one of his servants every day, when his dinner was spread, "
+"three times to repeat to him: Master, remember the Athenians!” \\n— Herodotus, "
+"narrating how the Athenian support for the Ionian revolt lead to the Persian Wars (“The"
+" Histories”, V. 105)"
+msgstr ""
+"\\ «!ﻦﻴﻴﻨﻴﺛﻷﺍ ﺮﻛّﺬﺗ ،ﻱﻻﻮﻣ ﺎﻳ :ﺕﺍﺮﻣ ﺙﻼﺛ ،ﻪﺋﺎﺸﻋ ﺓﺪﺋﺎﻣ ﺪّﻤﺗُ ﻦﻴﺣ ،ﻡﻮﻳ ﻞﻛ ﻪﻟ ﺭﺮﻜﻳ ﻥﺃ ﻪﻣﺪﺧ ﺪﺣﺃ [ﺍﺭﺍﺩ ﻚﻠﻤﻟﺍ]\\ ﺮﻣﺃ»\n"
+"(105 .V ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺔﻴﺳﺭﺎﻔﻟﺍ ﺏﻭﺮﺤﻟﺍ ﻰﻟﺇ ﺎﻴﻧﻮﻳﺇ ﺓﺭﻮﺜﻟ ﺎﻨﻴﺛﺃ ﺓﺪﻧﺎﺴﻣ ﺕﺩﺃ ﻒﻴﻛ ﺎﻳًﻭﺍﺭ ﺕﻭﺩﻭﺮﻴﻫ —"
+
+#: gui/text/quotes.txt:104
+msgid ""
+"“Conquered Greece took captive her savage conqueror and brought her arts into rustic "
+"Latium.” \\n— Horace (“Epistles”, epistle I., 156–157)"
+msgstr ""
+"\\ «.ﺔﻴﻔﻳﺮﻟﺍ ﻡﻮﻴﺗﻻ ﻰﻟﺇ ﺎﻬﻧﻮﻨﻓ ﺖﺒﻠﺟﻭ ﺶﺣﻮﺘﻤﻟﺍ ﺎﻬﺒﻟﺎﻏ ﺕﺮﺳﺃ ﺔﺑﻮﻠﻐﻤﻟﺍ ﻥﺎﻧﻮﻴﻟﺍ»\n"
+"(157–156 ،.I ﺔﻟﺎﺳﺮﻟﺍ ،«ﻞﺋﺎﺳﺮﻟﺍ») ﺱﺍﺭﻮﻫ —"
+
+#: gui/text/quotes.txt:105
+msgid ""
+"“Anger is a momentary madness, so control your passion or it will control you.” \\n— "
+"Horace (“Epistles”, epistle II., 62)"
+msgstr ""
+"\\ «.ﻚﻴﻠﻋ ﺮﻄﻴﺳ ﻻﺇﻭ ﻚﻟﺎﻌﻔﻧﺍ ﻰﻠﻋ ﺮﻄﻴﺴﻓ ،ﻲﻈﺤﻟ ﻥﻮﻨﺟ ﺐﻀﻐﻟﺍ»\n"
+"(62 ،.II ﺔﻟﺎﺳﺮﻟﺍ ،«ﻞﺋﺎﺳﺮﻟﺍ») ﺱﺍﺭﻮﻫ —"
+
+#: gui/text/quotes.txt:106
+msgid ""
+"“It is your concern when your neighbor's wall is on fire.” \\n— Horace (“Epistles”, "
+"epistle XVIII., 84)"
+msgstr ""
+"\\ «.ﻙﺭﺎﺟ ﺭﺍﺪﺟ ﻞﻌﺘﺷﺍ ﺍﺫﺇ ﺮﻣﻷﺍ ﻚﻴﻨﻌﻳ»\n"
+"(84 ،.XVIII ﺔﻟﺎﺳﺮﻟﺍ ،«ﻞﺋﺎﺳﺮﻟﺍ») ﺱﺍﺭﻮﻫ —"
+
+#: gui/text/quotes.txt:107
+msgid ""
+"“It is sweet and honorable to die for one's country.” \\n— Horace (“Odes”, III., ode "
+"II., 13)"
+msgstr ""
+"\\ «.ﻪﻨﻃﻭ ﻞﻴﺒﺳ ﻲﻓ ﺀﺮﻤﻟﺍ ﺕﻮﻤﻳ ﻥﺃ ﻑٌﺮّﺸﻣﻭ ﺏٌﺬﻋ»\n"
+"(13 ،.II ﺓﺪﻴﺼﻘﻟﺍ ،.III ،«ﺪﺋﺎﺼﻘﻟﺍ») ﺱﺍﺭﻮﻫ —"
+
+#: gui/text/quotes.txt:108
+msgid "“I am Cyrus, king of the world…” \\n— Inscription (Cyrus Cylinder)"
+msgstr ""
+"\\ «…ﻢﻟﺎﻌﻟﺍ ﻚﻠﻣ ،ﺵﺭﻮﻗ ﺎﻧﺃ»\n"
+"(ﺵﺭﻮﻗ ﺔﻧﺍﻮﻄﺳﺃ) ﺶﻘﻧ —"
+
+#: gui/text/quotes.txt:109
+msgid ""
+"“In peace the sons bury their fathers, but in war the fathers bury their sons.” \\n— "
+"Croesus, king of Lydia (Herodotus, “The Histories”, I. 87)"
+msgstr ""
+"\\ «.ﻢﻫﺀﺎﻨﺑﺃ ﺀﺎﺑﻵﺍ ﻦﻓﺪﻳ ﺏﺮﺤﻟﺍ ﻲﻓ ﻦﻜﻟ ،ﻢﻫﺀﺎﺑﺁ ﺀﺎﻨﺑﻷﺍ ﻦﻓﺪﻳ ﻢﻠﺴﻟﺍ ﻲﻓ»\n"
+"(87 .I ،«ﺦﻳﺭﺍﻮﺘﻟﺍ» ،ﺕﻭﺩﻭﺮﻴﻫ) ﺎﻳﺪﻴﻟ ﻚﻠﻣ ،ﺱﻮﺴﻳﻭﺮﻛ —"
+
+#: gui/text/quotes.txt:110
+msgid ""
+"“Whoever imposes severe punishment becomes repulsive to the people; while he who awards"
+" mild punishment becomes contemptible. But whoever imposes punishment as deserved "
+"becomes respectable.”\\n— Kauṭilya (“Arthashastra”, I.4.8–10)"
+msgstr ""
+"\\«.ﻡﺍﺮﺘﺣﺍ ﻊﺿﻮﻣ ﺢﺒﺼﻳ ﻕﺎﻘﺤﺘﺳﻻﺍ ﺭﺪﻘﺑ ﺐﻗﺎﻌﻳ ﻦﻣ ﻦﻜﻟ .ﺍﺮًﻘﺘﺤﻣ ﺢﺒﺼﻳ ﺎﻔًﻴﻔﺧ ﺎﺑًﺎﻘﻋ ﺽﺮﻔﻳ ﻦﻣ ﺎﻤﻨﻴﺑ ؛ﺱﺎﻨﻟﺍ ﻰﻟﺇ ﺎﻀًﻴﻐﺑ ﺢﺒﺼﻳ ﺍﺪًﻳﺪﺷ ﺎﺑًﺎﻘﻋ ﺽﺮﻔﻳ ﻦﻣ»\n"
+"(10–I.4.8 ،«ﺍﺮﺘﺳﺎﺷﺎﺛﺭﺃ») ﺎﻴﻠﻴﺗﻭﺎﻛ —"
+
+#: gui/text/quotes.txt:111
+msgid ""
+"“If a king is energetic, his subjects will be equally energetic.”\\n— Kauṭilya "
+"(“Arthashastra” I.19.1)"
+msgstr ""
+"\\«.ﻪﻠﺜﻣ ﻦﻴﻄﻴﺸﻧ ﻩﺎﻳﺎﻋﺭ ﻥﺎﻛ ﺎﻄًﻴﺸﻧ ﻚﻠﻤﻟﺍ ﻥﺎﻛ ﺍﺫﺇ»\n"
+"(I.19.1 «ﺍﺮﺘﺳﺎﺷﺎﺛﺭﺃ») ﺎﻴﻠﻴﺗﻭﺎﻛ —"
+
+#: gui/text/quotes.txt:112
+msgid ""
+"“Marry a good man, and bear good children.” \\n— Leonidas, to his wife who asked what "
+"to do if he died, before he left for Thermopylae (Plutarch, “Moralia”, “Sayings of "
+"Spartans”, 225a)"
+msgstr ""
+"\\ «.ﻦﻴﺤﻟﺎﺻ ﻻًﺎﻔﻃﺃ ﻲﺒﺠﻧﺃﻭ ،ﺎﺤًﻟﺎﺻ ﻼًﺟﺭ ﻲﺟﻭﺰﺗ»\n"
+"(225a ،«ﻦﻴﻴﻃﺮﺒﺳﻹﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻱﻼﻴﺑﻮﻣﺮﻴﺛ ﻰﻟﺇ ﻪﺗﺭﺩﺎﻐﻣ ﻞﺒﻗ ،ﺕﺎﻣ ﻥﺇ ﻪﻠﻌﻔﺗ ﺎﻤﻋ ﻪﺘﻟﺄﺳ ﻲﺘﻟﺍ ﻪﺘﺟﻭﺰﻟ ﺱﺍﺪﻴﻧﻮﻴﻟ —"
+
+#: gui/text/quotes.txt:113
+msgid ""
+"“Come and get them!” \\n— Leonidas, to the Persian messenger who demanded that he and "
+"his men lay down their arms (Plutarch, “Moralia”, “Sayings of Spartans”, 225c)"
+msgstr ""
+"\\ «!ﺎﻫﻭﺬﺧﻭ ﺍﻮﻟﺎﻌﺗ»\n"
+"(225c ،«ﻦﻴﻴﻃﺮﺒﺳﻹﺍ ﻝﺍﻮﻗﺃ» ،«ﺕﺎﻴﻗﻼﺧﻷﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻢﻬﺘﺤﻠﺳﺃ ﺀﺎﻘﻟﺈﺑ ﻪﻟﺎﺟﺭﻭ ﻮﻫ ﻪﺒﻟﺎﻃ ﻱﺬﻟﺍ ﻲﺳﺭﺎﻔﻟﺍ ﻝﻮﺳﺮﻠﻟ ﺱﺍﺪﻴﻧﻮﻴﻟ —"
+
+#: gui/text/quotes.txt:114
+msgid ""
+"“Some were discovered lying there alive, with thighs and tendons slashed, baring their "
+"necks and throats and bidding their conquerors drain the remnant of their blood. Others"
+" were found with their heads buried in holes dug in the ground. They had apparently "
+"made these pits for themselves.” \\n— Livy, describing the aftermath of the Battle of "
+"Cannae, where Hannibal inflicted the greatest defeat on the Romans in all their history"
+" (“History of Rome”, XXII. 51)"
+msgstr ""
+"\\ «.ﻢﻬﺴﻔﻧﻷ ﺎﻫﻭﺮﻔﺣ ﻢﻬﻧﺃ ﻭﺪﺒﻳ ،ﺽﺭﻷﺍ ﻲﻓ ﺮﻔﺣ ﻲﻓ ﻢﻬﺳﻭﺅﺭ ﺖﻨﻓﺩُ ﺪﻗﻭ ﻥﻭﺮﺧﺁ ﺪﺟﻭُﻭ .ﻢﻬﻣﺩ ﻦﻣ ﻰﻘّﺒﺗ ﺎﻣ ﺍﻮﻓﺰﻨﺘﺴﻳ ﻥﺃ ﻢﻬﻳﺮﻫﺎﻗ ﻦﻣ ﻦﻴﺒﻟﺎﻃﻭ ﻢﻫﺮﺟﺎﻨﺣﻭ ﻢﻬﻗﺎﻨﻋﺃ ﻦﻴﻔﺷﺎﻛ ،ﺔﻌﻄّﻘﻣ ﻢﻫﺭﺎﺗﻭﺃﻭ ﻢﻫﺫﺎﺨﻓﺃ ،ﺀًﺎﻴﺣﺃ ﻙﺎﻨﻫ ﻦﻴﺣﻭﺮﻄﻣ ﻢﻬﻀﻌﺑ ﺪﺟﻭُ»\n"
+"(51 .XXII ،«ﺎﻣﻭﺭ ﺦﻳﺭﺎﺗ») ﻪﻠﻛ ﻢﻬﺨﻳﺭﺎﺗ ﻲﻓ ﺔﻤﻳﺰﻫ ﻢﻈﻋﺃ ﻥﺎﻣﻭﺮﻟﺎﺑ ﻞﻌﺒﻨﺣ ﻖﺤﻟﺃ ﺚﻴﺣ ،ﻱﺎﻧﺎﻛ ﺔﻛﺮﻌﻣ ﺪﻌﺑ ﺎﻣ ﺎﻔًﺻﺍﻭ ﻲﻔﻴﻟ —"
+
+#: gui/text/quotes.txt:115
+msgid ""
+"“There lay thousands upon thousands of Romans \\[…]. Here and there amidst the slain "
+"rose a gory figure whose wounds had begun to throb with the chill of dawn, and was cut "
+"down by his enemies.” \\n— Livy, describing the aftermath of the Battle of Cannae, "
+"where Hannibal inflicted the greatest defeat on the Romans in all their history "
+"(“History of Rome”, XXII. 51)"
+msgstr ""
+"\\ «.ﻩﺅﺍﺪﻋﺃ ﻪﻴﻠﻋ ﺰﻬﺟﺄﻓ ،ﺮﺠﻔﻟﺍ ﺩﺮﺑ ﻊﻣ ﻪﻤﻟﺆﺗ ﻪﺣﺍﺮﺟ ﺕﺃﺪﺑ ﺀﺎﻣﺪﻟﺎﺑ ﺝﺮّﻀﻣ ﻞﺟﺭ ﺾﻬﻧ ﻰﻠﺘﻘﻟﺍ ﻦﻴﺑ ﻙﺎﻨﻫﻭ ﺎﻨﻫ .[…]\\ ﻥﺎﻣﻭﺮﻟﺍ ﻦﻣ ﻑﻻﺁﻭ ﻑﻻﺁ ﺪﻗﺭ ﻙﺎﻨﻫ»\n"
+"(51 .XXII ،«ﺎﻣﻭﺭ ﺦﻳﺭﺎﺗ») ﻪﻠﻛ ﻢﻬﺨﻳﺭﺎﺗ ﻲﻓ ﺔﻤﻳﺰﻫ ﻢﻈﻋﺃ ﻥﺎﻣﻭﺮﻟﺎﺑ ﻞﻌﺒﻨﺣ ﻖﺤﻟﺃ ﺚﻴﺣ ،ﻱﺎﻧﺎﻛ ﺔﻛﺮﻌﻣ ﺪﻌﺑ ﺎﻣ ﺎﻔًﺻﺍﻭ ﻲﻔﻴﻟ —"
+
+#: gui/text/quotes.txt:116
+msgid ""
+"“A city is well-fortified which has a wall of men instead of brick.” \\n— Lycurgus of "
+"Sparta (Plutarch, “Parallel Lives”, “Lycurgus”, sec. 19)"
+msgstr ""
+"\\ «.ﺏﻮﻃ ﻻ ﻝﺎﺟﺭ ﺎﻫﺭﻮﺳ ﻲﺘﻟﺍ ﻲﻫ ﻦﻴﺼﺤﺘﻟﺍ ﺔﻨﺴﺣ ﺔﻨﻳﺪﻤﻟﺍ»\n"
+"(19 ﻢﺴﻘﻟﺍ ،«ﺱﻮﻏﺭﻮﻜﻴﻟ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻲﻃﺮﺒﺳﻹﺍ ﺱﻮﻏﺭﻮﻜﻴﻟ —"
+
+#: gui/text/quotes.txt:117
+msgid ""
+"“Escape, yes, but this time with my hands, not my feet.” \\n— Brutus, before committing"
+" suicide after losing a battle against Caesar's avengers (Plutarch, “Parallel Lives”, "
+"“Brutus”, sec. 52)"
+msgstr ""
+"\\ «.ﻲّﻣﺪﻘﺑ ﻻ ،ﻱّﺪﻴﺑ ﺓﺮﻤﻟﺍ ﻩﺬﻫ ﻦﻜﻟ ،ﻢﻌﻧ ،ﺏﺮﻬﻟﺍ»\n"
+"(52 ﻢﺴﻘﻟﺍ ،«ﺱﻮﺗﻭﺮﺑ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺮﺼﻴﻗ ﻲﻤﻘﺘﻨﻣ ﺪﺿ ﺔﻛﺮﻌﻣ ﺓﺭﺎﺴﺧ ﺪﻌﺑ ﻩﺭﺎﺤﺘﻧﺍ ﻞﺒﻗ ﺱﻮﺗﻭﺮﺑ —"
+
+#: gui/text/quotes.txt:118
+msgid "“O, the times, O, the customs!” \\n— Cicero (“Against Catiline”, I.)"
+msgstr ""
+"\\ «!ﻕﻼﺧﻸﻟ ﺎﻳ !ﻦﻣﺰﻠﻟ ﺎﻳ»\n"
+"(.I ،«ﺎﻨﻴﻠﻴﺗﺎﻛ ﺪﺿ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:119
+msgid ""
+"“A war is never undertaken by the ideal State, except in defense of its honor or its "
+"safety.” \\n— Cicero (“De Re Publica”, III., 23)"
+msgstr ""
+"\\ «.ﺎﻬﺘﻣﻼﺳ ﻭﺃ ﺎﻬﻓﺮﺷ ﻦﻋ ﺎﻋًﺎﻓﺩ ﻻﺇ ،ﺍﺪًﺑﺃ ﺎﺑًﺮﺣ ﺔﻴﻟﺎﺜﻤﻟﺍ ﺔﻟﻭﺪﻟﺍ ﻦّﺸﺗ ﻻ»\n"
+"(23 ،.III ،«ﺔﻳﺭﻮﻬﻤﺠﻟﺍ ﻦﻋ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:120
+msgid ""
+"“The first duty of a man is the seeking after and the investigation of truth.” \\n— "
+"Cicero (“On Duties”, I., 13)"
+msgstr ""
+"\\ «.ﺎﻫﺅﺎﺼﻘﺘﺳﺍﻭ ﺔﻘﻴﻘﺤﻟﺍ ﺐﻠﻃ ﻥﺎﺴﻧﻹﺍ ﺕﺎﺒﺟﺍﻭ ﻝﻭﺃ»\n"
+"(13 ،.I ،«ﺕﺎﺒﺟﺍﻮﻟﺍ ﻦﻋ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:121
+msgid ""
+"“No one is so old as to think that he cannot live one more year.” \\n— Cicero (“On Old "
+"Age”, sec. 24)"
+msgstr ""
+"\\ «.ﻯﺮﺧﺃ ﺔﻨﺳ ﺶﻴﻌﻟﺍ ﻊﻴﻄﺘﺴﻳ ﻻ ﻪﻧﺃ ﻪﻌﻣ ﻦﻈﻳ ﺍﺪًّﺣ ﺮﺒﻜﻟﺍ ﻦﻣ ﻎﻠﺑ ﺪﺣﺃ ﻦﻣ ﺎﻣ»\n"
+"(24 ﻢﺴﻘﻟﺍ ،«ﺔﺧﻮﺨﻴﺸﻟﺍ ﻦﻋ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:122
+msgid ""
+"“Let the welfare of the people be the ultimate law.” \\n— Cicero (“On the Laws”, III., "
+"sec. 3)"
+msgstr ""
+"\\ «.ﻰﻤﺳﻷﺍ ﻥﻮﻧﺎﻘﻟﺍ ﻮﻫ ﺐﻌﺸﻟﺍ ﻩﺎﻓﺭ ﻦﻜﻴﻟ»\n"
+"(3 ﻢﺴﻘﻟﺍ ،.III ،«ﻦﻴﻧﺍﻮﻘﻟﺍ ﻦﻋ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:123
+msgid "“Endless money forms the sinews of war.” \\n— Cicero (“Philippics”, V., sec. 5)"
+msgstr ""
+"\\ «.ﺏﺮﺤﻟﺍ ﺐﺼﻋ ﺮﻴﻓﻮﻟﺍ ﻝﺎﻤﻟﺍ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،.V ،«ﺕﺎﻴﺒﻴﻠﻴﻔﻟﺍ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:124
+msgid "“Laws are silent in time of war.” \\n— Cicero (“Pro Milone”, IV., sec. 11)"
+msgstr ""
+"\\ «.ﺏﺮﺤﻟﺍ ﻦﻣﺯ ﻲﻓ ﺔﺘﻣﺎﺻ ﻦﻴﻧﺍﻮﻘﻟﺍ»\n"
+"(11 ﻢﺴﻘﻟﺍ ،.IV ،«ﻮﻠﻴﻣ ﻦﻋ ﺎﻋًﺎﻓﺩ») ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:125
+msgid ""
+"“That, Senators, is what a favour from gangs amounts to. They refrain from murdering "
+"someone; then they boast that they have spared him!” \\n— Cicero, condemning Mark "
+"Anthony who had not killed him (yet) (“Philippics”, II., sec. 5)"
+msgstr ""
+"\\ «!ﻪﻴﻠﻋ ﺍﻮﻘﺑﺃ ﻢﻬﻧﺄﺑ ﻥﻮﻫﺎﺒﺘﻳ ﻢﺛ ،ﺉﺮﻣﺍ ﻞﺘﻗ ﻦﻋ ﻥﻮﻌﻨﺘﻤﻳ :ﺕﺎﺑﺎﺼﻌﻟﺍ ﻪﺑ ﺩﻮﺠﺗ ﺎﻣ ،ﺥﻮﻴﺸﻟﺍ ﺲﻠﺠﻣ ﺀﺎﻀﻋﺃ ﺎﻬﻳﺃ ،ﺍﺬﻫ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،.II ،«ﺕﺎﻴﺒﻴﻠﻴﻔﻟﺍ») (ﺪﻌﺑ) ﻪﻠﺘﻘﻳ ﻢﻟ ﻱﺬﻟﺍ ﻲﻧﻮﻄﻧﺃ ﻙﺭﺎﻣ ﺎﻨًﻳﺪﻣ ﻥﻭﺮﺸﻴﺷ —"
+
+#: gui/text/quotes.txt:126
+msgid ""
+"“He did not even stand up to review his fleet when the ships were already at their "
+"fighting stations, but lay on his back and gazed up at the sky, never rising to show "
+"that he was alive until Marcus Agrippa had routed the enemy.” \\n— Mark Antony, "
+"taunting Augustus who delegated his duties as naval commander (Suetonius, “Divus "
+"Augustus”, sec. 16)"
+msgstr ""
+"\\ «.ﻭﺪﻌﻟﺍ ﺎﺒﻳﺮﻏﺃ ﺱﻮﻛﺭﺎﻣ ﻡﺰﻫ ﻰﺘﺣ ﻲﺣ ﻪﻧﺃ ﺮﻬﻈﻴُﻟ ﻢﻘﻳ ﻢﻟﻭ ،ﺀﺎﻤﺴﻟﺍ ﻰﻟﺇ ﻕﺪّﺤﻳ ﻩﺮﻬﻇ ﻰﻠﻋ ﻰﻘﻠﺘﺳﺍ ﻞﺑ ،ﻼًﺻﺃ ﻝﺎﺘﻘﻟﺍ ﻊﻗﺍﻮﻣ ﻲﻓ ﻦﻔﺴﻟﺍ ﺖﻧﺎﻛ ﻦﻴﺣ ﻪﻟﻮﻄﺳﺃ ﺽﺍﺮﻌﺘﺳﻻ ﻰﺘﺣ ﺾﻬﻨﻳ ﻢﻟ»\n"
+"(16 ﻢﺴﻘﻟﺍ ،«ﻪﻟّﺆﻤﻟﺍ ﺲﻄﺴﻏﺃ» ،ﺱﻮﻴﻧﻮﺘﻳﻮﺳ) ﻝﻮﻄﺳﻸﻟ ﺍﺪًﺋﺎﻗ ﻪﻣﺎﻬﻣ ﺽﻮّﻓ ﻱﺬﻟﺍ ﺲﻄﺴﻏﺃ ﻦﻣ ﺍﺮًﺧﺎﺳ ﻲﻧﻮﻄﻧﺃ ﻙﺭﺎﻣ —"
+
+#: gui/text/quotes.txt:127
+msgid ""
+"“We live, not as we wish to, but as we can.” \\n— Menander (“Lady of Andros”, fragment "
+"50)"
+msgstr ""
+"\\ «.ﻊﻴﻄﺘﺴﻧ ﺎﻤﻛ ﻞﺑ ،ﻰﻨﻤﺘﻧ ﺎﻤﻛ ﻻ ،ﺶﻴﻌﻧ»\n"
+"(50 ﺓﺭﺬﺸﻟﺍ ،«ﺱﻭﺭﺪﻧﺃ ﺓﺪﻴﺳ») ﺭﺪﻧﺎﻨﻴﻣ —"
+
+#: gui/text/quotes.txt:128
+msgid "“The man who runs may fight again.” \\n— Menander (“Monosticha”)"
+msgstr ""
+"\\ «.ﺪﻳﺪﺟ ﻦﻣ ﻞﺗﺎﻘﻳ ﺪﻗ ﺏﺭﺎﻬﻟﺍ»\n"
+"(«ﺓﺩﺮﻔﻤﻟﺍ ﻝﺍﻮﻗﻷﺍ») ﺭﺪﻧﺎﻨﻴﻣ —"
+
+#: gui/text/quotes.txt:129
+msgid "“Whom the Gods love dies young.” \\n— Menander (“The Double Deceiver”, fragment 4)"
+msgstr ""
+"\\ «.ﺎﺑًﺎﺷ ﺕﻮﻤﻳ ﺔﻬﻟﻵﺍ ﻪﺒﺤﺗ ﻦﻣ»\n"
+"(4 ﺓﺭﺬﺸﻟﺍ ،«ﺝﻭﺩﺰﻤﻟﺍ ﻉﺩﺎﺨﻤﻟﺍ») ﺭﺪﻧﺎﻨﻴﻣ —"
+
+#: gui/text/quotes.txt:130
+msgid "“I call a fig a fig, a spade a spade.” \\n— Menander (fragment 545 K)"
+msgstr ""
+"\\ «.ﺔﻓﺮﺠﻣ ﺔﻓﺮﺠﻤﻟﺍﻭ ،ﺎﻨًﻴﺗ ﻦﻴﺘﻟﺍ ﻲﻤّﺳﺃ»\n"
+"(545 K ﺓﺭﺬﺸﻟﺍ) ﺭﺪﻧﺎﻨﻴﻣ —"
+
+#: gui/text/quotes.txt:131
+msgid ""
+"“The greatest glory is won from the greatest dangers. When our fathers faced the "
+"Persians their resources could not compare to ours. In fact, they gave up even what "
+"they had. Then by wise counsels and daring deeds, not fortune and material advantages, "
+"they drove out the invaders and made our city what it is now.” \\n— Pericles "
+"(Thucydides, “History of the Peloponnesian War”, I. 144.3–4)"
+msgstr ""
+"\\ «.ﻥﻵﺍ ﻪﻴﻠﻋ ﻲﻫ ﺎﻣ ﺎﻨﺘﻨﻳﺪﻣ ﺍﻮﻠﻌﺟﻭ ﺓﺍﺰﻐﻟﺍ ﺍﻭﺩﺮﻃ ،ﺔﻳﺩﺎﻤﻟﺍ ﺎﻳﺍﺰﻤﻟﺍﻭ ﻆﺤﻟﺎﺑ ﻻ ،ﺀﻱﺮﺠﻟﺍ ﻞﻌﻔﻟﺍﻭ ﺪﻳﺪﺴﻟﺍ ﻱﺃﺮﻟﺎﺑ ﻢﺛ .ﻢﻬﻳﺪﻟ ﻥﺎﻛ ﺎﻣ ﻰﺘﺣ ﺍﻮﻟﺬﺑ ﻞﺑ ،ﺎﻧﺩﺭﺍﻮﻤﺑ ﻥﺭﺎﻘﺘﻟ ﻢﻫﺩﺭﺍﻮﻣ ﻦﻜﺗ ﻢﻟ ﺱﺮﻔﻟﺍ ﺎﻧﺅﺎﺑﺁ ﻪﺟﺍﻭ ﻦﻴﺣ .ﺭﺎﻄﺧﻷﺍ ﻢﻈﻋﺃ ﻦﻣ ﺐﺴﻜﻳُ ﺪﺠﻣ ﻢﻈﻋﺃ»\n"
+"(4–144.3 .I ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:132
+msgid ""
+"“Instead of looking on discussion as a stumbling block in the way of action, we think "
+"it an indispensable preliminary to any wise action at all.” \\n— Pericles in his "
+"Funeral Oration for Athenians that died in the first year of the war (Thucydides, "
+"“History of the Peloponnesian War”, II. 40.2)"
+msgstr ""
+"\\ «.ﻢﻴﻜﺣ ﻞﻤﻋ ﻱﺃ ﻞﺒﻗ ﻪﻨﻋ ﻰﻨﻏ ﻻ ﺎﻃًﺮﺷ ﻩﺍﺮﻧ ،ﻞﻤﻌﻟﺍ ﻖﻳﺮﻃ ﻲﻓ ﺎﻘًﺋﺎﻋ ﺵﺎﻘﻨﻟﺍ ﺭﺎﺒﺘﻋﺍ ﻦﻣ ﻻًﺪﺑ»\n"
+"(40.2 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺏﺮﺤﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻨﺴﻟﺍ ﻲﻓ ﺍﻮﺗﺎﻣ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻴﺑﺄﺗ ﺔﺒﻄﺧ ﻲﻓ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:133
+msgid ""
+"“We alone do not think that a man ignorant of politics interferes with nothing, we "
+"think he is good for nothing.” \\n— Pericles in his Funeral Oration for Athenians that "
+"died in the first year of the war (Thucydides, “History of the Peloponnesian War”, II. "
+"40.2)"
+msgstr ""
+"\\ «.ﺓﺪﺋﺎﻔﻟﺍ ﻢﻳﺪﻋ ﻩﺍﺮﻧ ﻞﺑ ،ﺀﻲﺷ ﻲﻓ ﻞﺧﺪﺘﻳ ﻻ ﺔﺳﺎﻴﺴﻟﺎﺑ ﻞﻫﺎﺠﻟﺍ ﻞﺟﺮﻟﺍ ﻥﺃ ﻯﺮﻧ ﻻ ﺎﻧﺪﺣﻭ ﻦﺤﻧ»\n"
+"(40.2 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺏﺮﺤﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻨﺴﻟﺍ ﻲﻓ ﺍﻮﺗﺎﻣ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻴﺑﺄﺗ ﺔﺒﻄﺧ ﻲﻓ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:134
+msgid ""
+"“Future ages will wonder at us, as the present age wonders at us now.” \\n— Pericles in"
+" his Funeral Oration for Athenians that died in the first year of the war (Thucydides, "
+"“History of the Peloponnesian War”, II. 41.5)"
+msgstr ""
+"\\ «.ﻥﻵﺍ ﺮﺿﺎﺤﻟﺍ ﺮﺼﻌﻟﺍ ﺎﻨﻣ ﺐﺠﻌﻳ ﺎﻤﻛ ﺔﻠﺒﻘﻤﻟﺍ ﺭﻮﺼﻌﻟﺍ ﺎﻨﻣ ﺐﺠﻌﺘﺳ»\n"
+"(41.5 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺏﺮﺤﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻨﺴﻟﺍ ﻲﻓ ﺍﻮﺗﺎﻣ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻴﺑﺄﺗ ﺔﺒﻄﺧ ﻲﻓ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:135
+msgid ""
+"“When you realize the power of Athens, consider it was won by valiant men who knew "
+"their duty, had a sense of dishonor in fight and, if their enterprises failed, would "
+"rather give their lives than lack in civic virtue.” \\n— Pericles in his Funeral "
+"Oration for Athenians that died in the first year of the war (Thucydides, “History of "
+"the Peloponnesian War”, II. 43.2)"
+msgstr ""
+"\\ «.ﻲﻧﺪﻤﻟﺍ ﻢﻬﺒﺟﺍﻭ ﻲﻓ ﺍﻭﺮﺼّﻘﻳ ﻥﺃ ﻰﻠﻋ ﻢﻬﺗﺎﻴﺣ ﻝﺬﺑ ﺍﻭﺮﺛﺁ ﻢﻬﻴﻋﺎﺴﻣ ﺖﻘﻔﺧﺃ ﻥﺇﻭ ،ﺭﺎﻌﻟﺍ ﺍﻮﺸﺧﻭ ﻢﻬﺒﺟﺍﻭ ﺍﻮﻓﺮﻋ ﻞﺳﺍﻮﺑ ﻝﺎﺟﺮﺑ ﻻﺇ ﻞﻨﺗُ ﻢﻟ ﺎﻬﻧﺃ ﺍﻭﺮﻛّﺬﺘﻓ ﺎﻨﻴﺛﺃ ﺓﻮﻗ ﻥﻮﻛﺭﺪﺗ ﻦﻴﺣ»\n"
+"(43.2 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺏﺮﺤﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻨﺴﻟﺍ ﻲﻓ ﺍﻮﺗﺎﻣ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻴﺑﺄﺗ ﺔﺒﻄﺧ ﻲﻓ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:136
+msgid ""
+"“To heroes all earth is their tomb, and their virtues are remembered far from home "
+"where an epitaph declares them, in an unwritten record of the mind that will outlast "
+"any monument.” \\n— Pericles in his Funeral Oration for Athenians that died in the "
+"first year of the war (Thucydides, “History of the Peloponnesian War”, II. 43.3)"
+msgstr ""
+"\\ «.ﺐﺼﻧ ﻱﺃ ﻦﻣ ﺮﺜﻛﺃ ﻡﻭﺪﻳ ،ﺐﺘﻜﻳُ ﻻ ﻝﻮﻘﻌﻟﺍ ﻲﻓ ﻞّﺠﺳ ﻲﻓ ،ﺮﺒﻗ ﺪﻫﺎﺷ ﺎﻬﻨﻠﻌﻳ ﺚﻴﺣ ﻦﻃﻮﻟﺍ ﻦﻋ ﺍﺪًﻴﻌﺑ ﻢﻬﻠﺋﺎﻀﻓ ﺮﻛﺬﺗُﻭ ،ﻝﺎﻄﺑﻸﻟ ﺮﺒﻗ ﺎﻬﻠﻛ ﺽﺭﻷﺍ»\n"
+"(43.3 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺏﺮﺤﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻨﺴﻟﺍ ﻲﻓ ﺍﻮﺗﺎﻣ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻴﺑﺄﺗ ﺔﺒﻄﺧ ﻲﻓ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:137
+msgid ""
+"“Understand that happiness depends on freedom, and freedom depends on courage.” \\n— "
+"Pericles in his Funeral Oration for Athenians that died in the first year of the war "
+"(Thucydides, “History of the Peloponnesian War”, II. 43.4)"
+msgstr ""
+"\\ «.ﺔﻋﺎﺠﺸﻟﺍ ﻲﻓ ﺔﻳﺮﺤﻟﺍﻭ ،ﺔﻳﺮﺤﻟﺍ ﻲﻓ ﺓﺩﺎﻌﺴﻟﺍ ﻥﺃ ﺍﻮﻤﻠﻋﺍ»\n"
+"(43.4 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺏﺮﺤﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻨﺴﻟﺍ ﻲﻓ ﺍﻮﺗﺎﻣ ﻦﻳﺬﻟﺍ ﻦﻴﻴﻨﻴﺛﻷﺍ ﻦﻴﺑﺄﺗ ﺔﺒﻄﺧ ﻲﻓ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:138
+msgid ""
+"“Wait for the wisest of all counsellors, time.” \\n— Pericles, a cautious politician "
+"who avoided war (Plutarch, “Parallel Lives”, “Pericles”, sec. 18)"
+msgstr ""
+"\\ «.ﻦﻣﺰﻟﺍ :ﺎﻌًﻴﻤﺟ ﻦﻳﺭﺎﺸﺘﺴﻤﻟﺍ ﻢﻜﺣﺃ ﺮﻈﺘﻧﺍ»\n"
+"(18 ﻢﺴﻘﻟﺍ ،«ﺲﻴﻠﻜﻳﺮﺑ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺏﺮﺤﻟﺍ ﺐﻨّﺠﺗ ﺭﺬﺣ ﻲﺳﺎﻴﺳ ،ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:139
+msgid ""
+"“Your empire is now like a tyranny: it may have been wrong to take it; it is certainly "
+"dangerous to let it go.” \\n— Pericles, addressing the Athenian assembly after a plague"
+" had weakened the city (Thucydides, “History of the Peloponnesian War”, II. 63.3)"
+msgstr ""
+"\\ «.ﺪﻛﺆﻣ ﺮﻄﺧ ﺎﻬﻨﻋ ﻲﻠﺨﺘﻟﺍ ﻦﻜﻟ ،ﺄًﻄﺧ ﻥﺎﻛ ﺎﻫﺬﺧﺃ ﻥﻮﻜﻳ ﺪﻗ :ﻥﺎﻴﻐﻄﻟﺎﺑ ﻪﺒﺷﺃ ﻥﻵﺍ ﻢﻜﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ»\n"
+"(63.3 .II ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺔﻨﻳﺪﻤﻟﺍ ﺀﺎﺑﻭ ﻒﻌﺿﺃ ﻥﺃ ﺪﻌﺑ ﺔﻴﻨﻴﺛﻷﺍ ﺔﻴﻌﻤﺠﻟﺍ ﺎﺒًﻃﺎﺨﻣ ﺲﻴﻠﻜﻳﺮﺑ —"
+
+#: gui/text/quotes.txt:140
+msgid ""
+"“War is sweet to those who have no experience of it, but the experienced man fears its "
+"approach in his heart.” \\n— Pindar (fragment 110)"
+msgstr ""
+"\\ «.ﻪﺒﻠﻗ ﻲﻓ ﺎﻬﺑﺍﺮﺘﻗﺍ ﻰﺸﺨﻳ ﺏﺮّﺠﻤﻟﺍ ﻞﺟﺮﻟﺍ ﻦﻜﻟ ،ﺎﻬﺑ ﻢﻬﻟ ﺓﺮﺒﺧ ﻻ ﻦﻤﻟ ﺔﺑﺬﻋ ﺏﺮﺤﻟﺍ»\n"
+"(110 ﺓﺭﺬﺸﻟﺍ) ﺭﺍﺪﻨﺑ —"
+
+#: gui/text/quotes.txt:141
+msgid ""
+"“Themistocles robbed his fellow citizens of spear and shield, and degraded the people "
+"of Athens to the rowing-pad and the oar.” \\n— Plato, no friend of the Athenian navy "
+"(Plutarch, “Parallel Lives”, “Themistocles”, sec. 3)"
+msgstr ""
+"\\ «.ﻑﺍﺪﺠﻤﻟﺍﻭ ﻒﻳﺪﺠﺘﻟﺍ ﺪﻌﻘﻣ ﻰﻟﺇ ﺎﻨﻴﺛﺃ ﻞﻫﺄﺑ ﻂّﺣﻭ ،ﻉﺭﺪﻟﺍﻭ ﺢﻣﺮﻟﺍ ﻪﻴﻨﻃﺍﻮﻣ ﺐﻠﺳ ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ»\n"
+"(3 ﻢﺴﻘﻟﺍ ،«ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﻴﻨﻴﺛﻷﺍ ﺔﻳﺮﺤﺒﻠﻟ ﺎﻘًﻳﺪﺻ ﻦﻜﻳ ﻢﻟ ﻱﺬﻟﺍ ،ﻥﻮﻃﻼﻓﺃ —"
+
+#: gui/text/quotes.txt:142
+msgid ""
+"“No guest is so welcome in a friend's house that he will not become a nuisance after "
+"three days.” \\n— Plautus (“The Swaggering Soldier”, Act III, scene 1, 146)"
+msgstr ""
+"\\ «.ﻡﺎﻳﺃ ﺔﺛﻼﺛ ﺪﻌﺑ ﺎﺌًﺒﻋ ﺭﺎﺻ ﻻﺇ ﻖﻳﺪﺻ ﺖﻴﺑ ﻲﻓ ﻪﺑ ﺐﺣَّﺮﻳُ ﻒﻴﺿ ﻦﻣ ﺎﻣ»\n"
+"(146 ،1 ﺪﻬﺸﻤﻟﺍ ،III ﻞﺼﻔﻟﺍ ،«ﻲﻫﺎﺒﺘﻤﻟﺍ ﻱﺪﻨﺠﻟﺍ») ﺱﻮﺗﻭﻼﺑ —"
+
+#: gui/text/quotes.txt:143
+msgid ""
+"“If you spend a thing you cannot have it too.”\\n— Plautus (“Trinummus”, Act II, scene "
+"4, 13–14)"
+msgstr ""
+"\\«.ﻙﺪﻳ ﻲﻓ ﺪﻌﻳ ﻢﻟ ﺎﺌًﻴﺷ ﺖﻘﻔﻧﺃ ﻥﺇ»\n"
+"(14–13 ،4 ﺪﻬﺸﻤﻟﺍ ،II ﻞﺼﻔﻟﺍ ،«ﺙﻼﺜﻟﺍ ﺔﻳﺪﻘﻨﻟﺍ ﻊﻄﻘﻟﺍ») ﺱﻮﺗﻭﻼﺑ —"
+
+#: gui/text/quotes.txt:144
+msgid ""
+"“He \\[Alexander] thought nothing invincible for the courageous, and nothing secure for"
+" the cowardly.” \\n— Plutarch (“Parallel Lives”, “Alexander”, sec. 58)"
+msgstr ""
+"\\ «.ﺀﺎﻨﺒﺠﻠﻟ ﻦﻣﺁ ﺀﻲﺷ ﻻﻭ ،ﻥﺎﻌﺠﺸﻟﺍ ﻰﻠﻋ ﻲﺼﻌﺘﺴﻳ ﺀﻲﺷ ﻻ ﻪﻧﺃ [ﺭﺪﻨﻜﺳﻹﺍ]\\ ﻯﺃﺭ»\n"
+"(58 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ») ﺥﺭﺎﺗﻮﻠﺑ —"
+
+#: gui/text/quotes.txt:145
+msgid ""
+"“One \\[…] shot an arrow at him with such accuracy and force that it pierced his "
+"breastplate and got stuck in his ribs. \\[…] Alexander recoiled and sank to his knees. "
+"\\[…] At last Alexander killed the barbarian. But he received many wounds, at last was "
+"struck on the neck with a mace, and leaned against the city wall, his eyes still fixed "
+"upon his foes.” \\n— Plutarch about the Mallian Campaign (“Parallel Lives”, "
+"“Alexander”, sec. 63)"
+msgstr ""
+"\\ «.ﻪﺋﺍﺪﻋﺃ ﻰﻠﻋ ﻥﺎﺘﺘﺒﺜﻣ ﻩﺎﻨﻴﻋﻭ ﺔﻨﻳﺪﻤﻟﺍ ﺭﻮﺳ ﻰﻠﻋ ﺄﻜﺗﺎﻓ ﺓﻭﺍﺮﻬﺑ ﻪﻘﻨﻋ ﻲﻓ ﺏﺮﺿُ ﻢﺛ ،ﺓﺮﻴﺜﻛ ﺡﻭﺮﺠﺑ ﺐﻴﺻﺃ ﻪﻨﻜﻟ ،ﻱﺮﺑﺮﺒﻟﺍ ﺭﺪﻨﻜﺳﻹﺍ ﻞﺘﻗ ﺍﺮًﻴﺧﺃ […]\\ .ﻪﻴﺘﺒﻛﺭ ﻰﻠﻋ ﺎﺜﺟﻭ ﺭﺪﻨﻜﺳﻹﺍ ﻊﺟﺍﺮﺗ […]\\ .ﻪﻋﻼﺿﺃ ﻲﻓ ﻖﻠﻋﻭ ﻩﺭﺪﺻ ﻉﺭﺩ ﻕﺮﺘﺧﺍ ﺓﻮﻗﻭ ﺔﻗﺪﺑ ﻢﻬﺴﺑ […]\\ ﻢﻫﺪﺣﺃ ﻩﺎﻣﺭ»\n"
+"(63 ﻢﺴﻘﻟﺍ ،«ﺭﺪﻨﻜﺳﻹﺍ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ») ﻦﻴﻴﻟﺎﻤﻟﺍ ﺔﻠﻤﺣ ﻦﻋ ﺥﺭﺎﺗﻮﻠﺑ —"
+
+#: gui/text/quotes.txt:146
+msgid ""
+"“When the pirates demanded a ransom of twenty talents for him, Caesar burst out "
+"laughing. They did not know, he said, who it was that they had captured, and he "
+"volunteered to pay fifty.” \\n— Plutarch, who mentions later that Caesar got his money "
+"back and had his captors crucified (“Parallel Lives”, “Caesar”, sec. 2)"
+msgstr ""
+"\\ «.ﻦﻴﺴﻤﺧ ﻊﻓﺪﻳ ﻥﺃ ﺽﺮﻋﻭ ،ﺍﻭﺮﺳﺃ ﻦﻣ ،ﻝﺎﻗ ،ﺍﻮﻓﺮﻌﻳ ﻢﻟ ؛ﺎﻜًﺣﺎﺿ ﺮﺼﻴﻗ ﺮﺠﻔﻧﺍ ،ﺎﺘًﻨﻟﺎﺗ ﻥﻭﺮﺸﻋ ﺎﻫﺭﺪﻗ ﺔﻳﺪﻔﺑ ﺔﻨﺻﺍﺮﻘﻟﺍ ﺐﻟﺎﻃ ﻦﻴﺣ»\n"
+"(2 ﻢﺴﻘﻟﺍ ،«ﺮﺼﻴﻗ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ») ﻪﻳﺮﺳﺁ ﺐﻠﺻﻭ ﻪﻟﺎﻣ ﺩﺮﺘﺳﺍ ﺮﺼﻴﻗ ﻥﺃ ﺎﻘًﺣﻻ ﺮﻛﺬﻳ ﻱﺬﻟﺍ ،ﺥﺭﺎﺗﻮﻠﺑ —"
+
+#: gui/text/quotes.txt:147
+msgid ""
+"“They \\[the Romans] want the centurions not so much to be adventurous and daredevils, "
+"as to be natural leaders, of a steady and reliable spirit. They do not so much want men"
+" who will initiate attacks and open the battle, but men who will hold their ground when"
+" beaten and hard-pressed, and will be ready to die at their posts.” \\n— Polybius "
+"(“Histories”, VI. 24)"
+msgstr ""
+"\\ «.ﻢﻬﻌﻗﺍﻮﻣ ﻲﻓ ﺕﻮﻤﻠﻟ ﻦﻳﺪﻌﺘﺴﻣ ،ﻂﻐﻀﻟﺍ ﻢﻬﻴﻠﻋ ﺪﺘﺸﻳﻭ ﻥﻮﻌﻓﺪﻳُ ﻦﻴﺣ ﻢﻬﻌﻗﺍﻮﻣ ﻲﻓ ﻥﻮﺘﺒﺜﻳ ﻻًﺎﺟﺭ ﻥﻭﺪﻳﺮﻳ ﺎﻣ ﺭﺪﻘﺑ ﺔﻛﺮﻌﻤﻟﺍ ﻥﻮﺤﺘﺘﻔﻳﻭ ﺕﺎﻤﺠﻬﻟﺍ ﻥﻭﺅﺪﺒﻳ ﻻًﺎﺟﺭ ﻥﻭﺪﻳﺮﻳ ﻻﻭ .ﻦﻴﻗﻮﺛﻮﻣ ﻦﻴﺘﺑﺎﺛ ،ﺓﺮﻄﻔﻟﺎﺑ ﺓﺩﺎﻗ ﻢﻬﻧﻭﺪﻳﺮﻳ ﺎﻣ ﺭﺪﻘﺑ ﻦﻳﺭﻮّﻬﺘﻣ ﻦﻳﺮﻣﺎﻐﻣ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ [ﻥﺎﻣﻭﺮﻟﺍ]\\ ﺪﻳﺮﻳ ﻻ»\n"
+"(24 .VI ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:148
+msgid ""
+"“The Roman battle line is hard to break, since it allows every man to fight both "
+"individually and collectively; so that a formation can fight in any direction, with the"
+" maniples nearest to the point of danger wheeling around to face it.” \\n— Polybius "
+"(“Histories”, XV. 15)"
+msgstr ""
+"\\ «.ﺎﻬﺘﻬﺟﺍﻮﻤﻟ ﺮﻄﺨﻟﺍ ﺔﻄﻘﻧ ﻰﻟﺇ ﺏﺮﻗﻷﺍ ﺐﺋﺎﺘﻜﻟﺍ ﺓﺭﺍﺪﺘﺳﺍ ﻊﻣ ،ﻩﺎﺠﺗﺍ ﻱﺃ ﻲﻓ ﻞﺗﺎﻘﻳ ﻥﺃ ﻞﻴﻜﺸﺗ ﻊﻴﻄﺘﺴﻳ ﺚﻴﺤﺑ ؛ﺎﻴًﻋﺎﻤﺟﻭ ﺎﻳًﺩﺮﻓ ﻝﺎﺘﻘﻟﺎﺑ ﻞﺟﺭ ﻞﻜﻟ ﺢﻤﺴﻳ ﺫﺇ ،ﻲﻧﺎﻣﻭﺮﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻂﺧ ﺮﺴﻛ ﺐﻌﺼﻳ»\n"
+"(15 .XV ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:149
+msgid ""
+"“The Athenian people are always in the position of a ship without a commander. Fear of "
+"the enemy or a storm make the crew be of one mind and obey the helmsman, everything "
+"goes well; but if they recover \\[…] they quarrel with each other \\[…], and the result"
+" has often been that, after escaping the dangers of the widest seas and the most "
+"violent storms, they wreck their ship in harbor and close to shore.” \\n— Polybius on "
+"the Athenian constitution (“Histories”, VI. 44)"
+msgstr ""
+"\\ «.ﺊﻃﺎﺸﻟﺍ ﻦﻣ ﺔﺑﺮﻘﻣ ﻰﻠﻋ ﺀﺎﻨﻴﻤﻟﺍ ﻲﻓ ﻢﻬﺘﻨﻴﻔﺳ ﺍﻮﻤﻄّﺣ ،ﻒﺻﺍﻮﻌﻟﺍ ﻒﻨﻋﺃﻭ ﺭﺎﺤﺒﻟﺍ ﻊﺳﻭﺃ ﺭﺎﻄﺧﺃ ﻦﻣ ﺓﺎﺠﻨﻟﺍ ﺪﻌﺑ ،ﻢﻬﻧﺃ ﺎﺒًﻟﺎﻏ ﺔﺠﻴﺘﻨﻟﺍ ﺖﻧﺎﻛﻭ ،[…]\\ ﻢﻬﻨﻴﺑ ﺎﻤﻴﻓ ﺍﻭﺮﺟﺎﺸﺗ […]\\ ﺮﻄﺨﻟﺍ ﻝﺍﺯ ﺍﺫﺈﻓ ؛ﺎﻨًﺴﺣ ﺀﻲﺷ ﻞﻛ ﺮﻴﺴﻴﻓ ﻥﺎﺑّﺮﻟﺍ ﻊﻴﻄﻳ ﻪﻠﻌﺠﻳﻭ ﻢﻗﺎﻄﻟﺍ ﺪﺣّﻮﻳ ﺔﻔﺻﺎﻌﻟﺍ ﻭﺃ ﻭﺪﻌﻟﺍ ﻑﻮﺨﻓ .ﺪﺋﺎﻗ ﻼﺑ ﺔﻨﻴﻔﺳ ﻊﺿﻭ ﻲﻓ ﺎﻤًﺋﺍﺩ ﻲﻨﻴﺛﻷﺍ ﺐﻌﺸﻟﺍ»\n"
+"(44 .VI ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﻲﻨﻴﺛﻷﺍ ﺭﻮﺘﺳﺪﻟﺍ ﻦﻋ ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:150
+msgid ""
+"“Most of the Romans were trampled to death by the enormous weight of the elephants; the"
+" rest were shot down in their ranks by the numerous cavalry: and there were only a very"
+" few who attempted to save themselves by flight.” \\n— Polybius on the Battle of "
+"Bagradas where a Roman army was annihilated during the First Punic War (“Histories”, I."
+" 34)"
+msgstr ""
+"\\ «.ﺍﺪًﺟ ﻥﻮﻠﻴﻠﻗ ﻻﺇ ﺭﺍﺮﻔﻟﺎﺑ ﺓﺎﺠﻨﻟﺍ ﻝﻭﺎﺤﻳ ﻢﻟﻭ ،ﻦﻳﺮﻴﺜﻛ ﻥﺎﺳﺮﻓ ﺪﻳ ﻰﻠﻋ ﻢﻬﻓﻮﻔﺻ ﻲﻓ ﻡﺎﻬﺴﻟﺎﺑ ﻥﻮﻗﺎﺒﻟﺍ ﻂﻘﺳﺃُﻭ ؛ﺔﻠﺋﺎﻬﻟﺍ ﻝﺎﻴﻓﻷﺍ ﻡﺍﺪﻗﺃ ﺖﺤﺗ ﻥﺎﻣﻭﺮﻟﺍ ﻢﻈﻌﻣ ﻖﺤﺳُ»\n"
+"(34 .I ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﻰﻟﻭﻷﺍ ﺔﻴﻘﻴﻧﻮﺒﻟﺍ ﺏﺮﺤﻟﺍ ﻝﻼﺧ ﻲﻧﺎﻣﻭﺭ ﺶﻴﺟ ﺪﻴﺑﺃُ ﺚﻴﺣ ﺱﺍﺩﺍﺮﻏﺎﺑ ﺔﻛﺮﻌﻣ ﻦﻋ ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:151
+msgid ""
+"“Hannibal gave the signal for attack; and at the same time sent orders to the troops "
+"lying in ambush on the hills to do the same, and thus delivered an assault upon the "
+"enemy at every point at once.” \\n— Polybius on the beginning of a Roman disaster at "
+"the Trasymene Lake (“Histories”, III. 84)"
+msgstr ""
+"\\ «.ﺓﺪﺣﺍﻭ ﺔﻌﻓﺩ ﺔﻬﺟ ﻞﻛ ﻦﻣ ﻭﺪﻌﻟﺍ ﻢﺟﺎﻫ ﺍﺬﻜﻫﻭ ،ﻪﺴﻔﻧ ﺀﻲﺸﻟﺍ ﻞﻌﻔﺑ ﻝﻼﺘﻟﺍ ﻰﻠﻋ ﻦﻴﻨﻣﺎﻜﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻰﻟﺇ ﺮﻣﺍﻭﺃ ﻞﺳﺭﺃ ﻪﺴﻔﻧ ﺖﻗﻮﻟﺍ ﻲﻓﻭ ؛ﻡﻮﺠﻬﻟﺍ ﺓﺭﺎﺷﺇ ﻞﻌﺒﻨﺣ ﻰﻄﻋﺃ»\n"
+"(84 .III ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﻦﻴﻤﻴﺳﺍﺮﺗ ﺓﺮﻴﺤﺑ ﺪﻨﻋ ﺔﻴﻧﺎﻣﻭﺭ ﺔﺛﺭﺎﻛ ﺔﻳﺍﺪﺑ ﻦﻋ ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:152
+msgid ""
+"“In the phalanx, the men cannot turn around singly and defend themselves: this tribune,"
+" therefore, charged them \\[from behind] and killed all he could get at; until, unable "
+"to resist, they were forced to throw away their shields and flee.” \\n— Polybius, "
+"describing the defeat of Philip V. of Macedon by Flaminius in the Battle of "
+"Cynoscephalae (“Histories”, XVIII. 26)"
+msgstr ""
+"\\ «.ﺭﺍﺮﻔﻟﺍﻭ ﻢﻬﻋﻭﺭﺩ ﻲﻣﺭ ﻰﻟﺇ ﺍﻭﺮﻄﺿﺎﻓ ﺔﻣﻭﺎﻘﻤﻟﺍ ﻦﻋ ﺍﻭﺰﺠﻋ ﻰﺘﺣ ؛ﻩﺪﻳ ﻪﺘﻟﺎﻃ ﻦﻣ ﻞﻛ ﻞﺘﻗﻭ [ﻒﻠﺨﻟﺍ ﻦﻣ]\\ ﻥﻮﺒﻳﺮﺘﻟﺍ ﺍﺬﻫ ﻢﻬﻤﺟﺎﻫ ﻚﻟﺬﻟ :ﻢﻬﺴﻔﻧﺃ ﻦﻋ ﻉﺎﻓﺪﻟﺍﻭ ﻯﺩﺍﺮﻓ ﺓﺭﺍﺪﺘﺳﻻﺍ ﻝﺎﺟﺮﻟﺍ ﻊﻴﻄﺘﺴﻳ ﻻ ،ﺔﺻﺍﺮﺘﻤﻟﺍ ﺔﺒﻴﺘﻜﻟﺍ ﻲﻓ»\n"
+"(26 .XVIII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﻱﻻﺎﻔﻴﻜﺳﻮﻨﻴﻛ ﺔﻛﺮﻌﻣ ﻲﻓ ﺱﻮﻴﻨﻴﻣﻼﻓ ﺪﻳ ﻰﻠﻋ ﺎﻴﻧﻭﺪﻘﻣ ﻚﻠﻣ ﺲﻣﺎﺨﻟﺍ ﺐﻴﻠﻴﻓ ﺔﻤﻳﺰﻫ ﺎﻔًﺻﺍﻭ ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:153
+msgid ""
+"“The Roman order on the other hand is flexible: for every Roman, once armed and on the "
+"field, is equally well equipped for every place, time, or appearance of the enemy. He "
+"is, moreover, quite ready and needs to make no change, whether he is required to fight "
+"in the main body, or in a detachment, or in a single maniple, or even by himself.” \\n—"
+" Polybius, explaining how the Romans can defeat the Macedonian phalanx (“Histories”, "
+"XVIII. 32)"
+msgstr ""
+"\\ «.ﻩﺪﺣﻭ ﻰﺘﺣ ﻭﺃ ،ﺓﺪﺣﺍﻭ ﺔﺒﻴﺘﻛ ﻲﻓ ﻭﺃ ،ﺓﺯﺮﻔﻣ ﻲﻓ ﻭﺃ ،ﺔﻴﺴﻴﺋﺮﻟﺍ ﺓﻮﻘﻟﺍ ﻲﻓ ﻝﺎﺘﻘﻟﺍ ﻪﻨﻣ ﺐﻠﻃُ ﺀﺍﻮﺳ ،ﺮﻴﻴﻐﺗ ﻱﺃ ﻰﻟﺇ ﺝﺎﺘﺤﻳ ﻻﻭ ﺎﻣًﺎﻤﺗ ﺪﻌﺘﺴﻣ ،ﻭﺪﻌﻠﻟ ﺭﻮﻬﻇ ﻭﺃ ﺖﻗﻭ ﻭﺃ ﻥﺎﻜﻣ ﻱﻷ ﺀﺍﻮﺴﻟﺍ ﻰﻠﻋ ﺍﺰًﻬّﺠﻣ ،ﻥﺍﺪﻴﻤﻟﺍ ﻲﻓ ﻥﺎﻛﻭ ﺢﻠّﺴﺗ ﻰﺘﻣ ،ﻲﻧﺎﻣﻭﺭ ﻞﻜﻓ :ﻥﺮﻣ ﻯﺮﺧﺃ ﺔﻬﺟ ﻦﻣ ﻲﻧﺎﻣﻭﺮﻟﺍ ﻡﺎﻈﻨﻟﺍ»\n"
+"(32 .XVIII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺔﺻﺍﺮﺘﻤﻟﺍ ﺔﻴﻧﻭﺪﻘﻤﻟﺍ ﺔﺒﻴﺘﻜﻟﺍ ﺔﻤﻳﺰﻫ ﻥﺎﻣﻭﺮﻟﺍ ﻊﻴﻄﺘﺴﻳ ﻒﻴﻛ ﺎﺤًﺿﻮﻣ ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:154
+msgid ""
+"“Scipio \\[Aemilianus], when he looked upon the city \\[Carthage] as it was utterly "
+"perishing and in the last throes of its complete destruction, is said to have shed "
+"tears and wept openly for his enemies. And realized that all cities, nations, and "
+"authorities must, like men, meet their doom.” \\n— Polybius, eyewitness to the "
+"destruction of Carthage (“Histories”, XXXVIII. 22)"
+msgstr ""
+"\\ «.ﺮﺸﺒﻟﺍ ﻩﺎﻘﻠﻳ ﺎﻤﻛ ﺎﻫﺮﻴﺼﻣ ﻰﻘﻠﺗ ﻥﺃ ﺪﺑ ﻻ ﺕﺎﻄﻠﺴﻟﺍﻭ ﻢﻣﻷﺍﻭ ﻥﺪﻤﻟﺍ ﻞﻛ ﻥﺃ ﻙﺭﺩﺃﻭ ،ﻪﺋﺍﺪﻋﺃ ﻰﻠﻋ ﺎﻨًﻠﻋ ﻰﻜﺑﻭ ﻉﻮﻣﺪﻟﺍ ﻑﺭﺫ ﻪﻧﺇ ﻝﺎﻘﻳُ ،ﻡﺎﺘﻟﺍ ﺎﻫﺭﺎﻣﺩ ﻦﻣ ﺮﻴﺧﻷﺍ ﻉﺰﻨﻟﺍ ﻲﻓﻭ ﺎﻣًﺎﻤﺗ ﻚﻠﻬﺗ ﻲﻫﻭ [ﺝﺎﻃﺮﻗ]\\ ﺔﻨﻳﺪﻤﻟﺍ ﻰﻟﺇ ﺮﻈﻧ ﻦﻴﺣ ،[ﺱﻮﻧﺎﻴﻠﻴﻤﻳﺇ]\\ ﻮﻴﺒﻴﻜﺳ»\n"
+"(22 .XXXVIII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ») ﺝﺎﻃﺮﻗ ﺮﻴﻣﺪﺗ ﻰﻠﻋ ﻥﺎﻴﻋ ﺪﻫﺎﺷ ،ﺱﻮﻴﺒﻴﻟﻮﺑ —"
+
+#: gui/text/quotes.txt:155
+msgid ""
+"“One more such victory and the cause is lost!” \\n— Pyrrhus of Epirus after the Battle "
+"of Asculum, in which the Romans lost twice as many men but he lost a greater share of "
+"his armed forces (Plutarch, “Parallel Lives”, “Pyrrhus”, sec. 21)"
+msgstr ""
+"\\ «!ﺔﻴﻀﻘﻟﺍ ﺮﺴﺨﻧﻭ ﺍﺬﻬﻛ ﺮﺧﺁ ﺮﺼﻧ»\n"
+"(21 ﻢﺴﻘﻟﺍ ،«ﺱﻭﺮﻴﺑ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺔﺤﻠﺴﻤﻟﺍ ﻪﺗﺍﻮﻗ ﻦﻣ ﺮﺒﻛﺃ ﺔﺒﺴﻧ ﺮﺴﺧ ﻪﻨﻜﻟ ،ﻝﺎﺟﺮﻟﺍ ﻦﻣ ﺮﺴﺧ ﺎﻣ ﻒﻌﺿ ﻥﺎﻣﻭﺮﻟﺍ ﺎﻬﻴﻓ ﺮﺴﺧ ﻲﺘﻟﺍ ،ﻡﻮﻟﻮﻜﺳﺃ ﺔﻛﺮﻌﻣ ﺪﻌﺑ ﺱﻭﺮﻴﺑﺇ ﻚﻠﻣ ﺱﻭﺮﻴﺑ —"
+
+#: gui/text/quotes.txt:156
+msgid ""
+"“None can be free who is a slave to, and ruled by, his passions.” \\n— Pythagoras "
+"(Stobaeus, “Florilegium”, 18)"
+msgstr ""
+"\\ «.ﻪﻤﻜﺤﺗ ﻪﺋﺍﻮﻫﻷ ﺍﺪًﺒﻋ ﻥﺎﻛ ﻦﻤﻟ ﺔﻳﺮّﺣ ﻻ»\n"
+"(18 ،«ﺕﺍﺭﺎﺘﺨﻤﻟﺍ» ،ﺱﻮﻳﺎﺑﻮﺘﺳ) ﺱﺭﻮﻏﺎﺜﻴﻓ —"
+
+#: gui/text/quotes.txt:157
+msgid ""
+"“Do not say few things in many words, but many things in few words.” \\n— Pythagoras "
+"(Stobaeus, “Florilegium”, 24)"
+msgstr ""
+"\\ «.ﺔﻠﻴﻠﻗ ﺕﺎﻤﻠﻜﺑ ﺓﺮﻴﺜﻛ ﺀﺎﻴﺷﺃ ﻞﺑ ،ﺓﺮﻴﺜﻛ ﺕﺎﻤﻠﻜﺑ ﺔﻠﻴﻠﻗ ﺀﺎﻴﺷﺃ ﻞﻘﺗ ﻻ»\n"
+"(24 ،«ﺕﺍﺭﺎﺘﺨﻤﻟﺍ» ،ﺱﻮﻳﺎﺑﻮﺘﺳ) ﺱﺭﻮﻏﺎﺜﻴﻓ —"
+
+#: gui/text/quotes.txt:158
+msgid ""
+"“Let your speech be better than silence, or be silent.” \\n— Pythagoras (Stobaeus, "
+"“Florilegium”, 24)"
+msgstr ""
+"\\ «.ﺖﻤﺻﺍ ﻭﺃ ،ﺖﻤﺼﻟﺍ ﻦﻣ ﻞﻀﻓﺃ ﻚﻣﻼﻛ ﻦﻜﻴﻟ»\n"
+"(24 ،«ﺕﺍﺭﺎﺘﺨﻤﻟﺍ» ،ﺱﻮﻳﺎﺑﻮﺘﺳ) ﺱﺭﻮﻏﺎﺜﻴﻓ —"
+
+#: gui/text/quotes.txt:159
+msgid ""
+"“Unity strengthens even small states, while discord undermines the mightiest empires.” "
+"\\n— Sallust (“The Jugurthine War”, 10.6)"
+msgstr ""
+"\\ «.ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻢﻈﻋﺃ ﺽﻮّﻘﻳ ﻕﺎﻘﺸﻟﺍﻭ ،ﺓﺮﻴﻐﺼﻟﺍ ﻝﻭﺪﻟﺍ ﻱﻮّﻘﺗ ﺓﺪﺣﻮﻟﺍ»\n"
+"(10.6 ،«ﺔﻃﺭﻮﻏﻮﻳ ﺏﺮﺣ») ﺖﺳﻮﻟﺎﺳ —"
+
+#: gui/text/quotes.txt:160
+msgid ""
+"“Ungrateful fatherland, you will not even have my bones!” \\n— Scipio Africanus in his "
+"epitaph, after he who defeated Hannibal was repeatedly accused of crimes by the Roman "
+"Senate (Valerius Maximus, “Nine books on memorable deeds and sayings”, 5.3.2)"
+msgstr ""
+"\\ «!ﻲﻣﺎﻈﻋ ﻰﺘﺣ ﻝﺎﻨﺗ ﻦﻟ ،ﺪﺣﺎﺠﻟﺍ ﻦﻃﻮﻟﺍ ﺎﻬﻳﺃ»\n"
+"(5.3.2 ،«ﺮﻛﺬﻟﺎﺑ ﺓﺮﻳﺪﺠﻟﺍ ﻝﺍﻮﻗﻷﺍﻭ ﻝﺎﻤﻋﻷﺍ ﻲﻓ ﺔﻌﺴﺘﻟﺍ ﺐﺘﻜﻟﺍ» ،ﺱﻮﻤﻴﺴﻛﺎﻣ ﺱﻮﻳﺮﻴﻟﺎﻓ) ﻞﻌﺒﻨﺣ ﻡﺰﻫ ﻱﺬﻟﺍ ﻮﻫﻭ ،ﻢﺋﺍﺮﺠﺑ ﺍﺭًﺍﺮﻣ ﻲﻧﺎﻣﻭﺮﻟﺍ ﺥﻮﻴﺸﻟﺍ ﺲﻠﺠﻣ ﻪﻤﻬﺗﺍ ﻥﺃ ﺪﻌﺑ ،ﻩﺮﺒﻗ ﺪﻫﺎﺷ ﻲﻓ ﻲﻘﻳﺮﻓﻷﺍ ﻮﻴﺒﻴﻜﺳ —"
+
+#: gui/text/quotes.txt:161
+msgid ""
+"“Prepare for war, since you have been unable to endure a peace.” \\n— Scipio Africanus,"
+" replying to Hannibal's offer of peace terms before the Battle of Zama (Livy, “History "
+"of Rome”, XXX. 31)"
+msgstr ""
+"\\ «.ﻡﻼﺴﻟﺍ ﻖﻄﺗ ﻢﻟ ﺖﻣﺩ ﺎﻣ ،ﺏﺮﺤﻠﻟ ﺪﻌﺘﺳﺍ»\n"
+"(31 .XXX ،«ﺎﻣﻭﺭ ﺦﻳﺭﺎﺗ» ،ﻲﻔﻴﻟ) ﺎﻣﺍﺯ ﺔﻛﺮﻌﻣ ﻞﺒﻗ ﻡﻼﺴﻟﺍ ﻁﻭﺮﺷ ﻞﻌﺒﻨﺣ ﺽﺮﻋ ﻰﻠﻋ ﺍﺩًﺭ ﻲﻘﻳﺮﻓﻷﺍ ﻮﻴﺒﻴﻜﺳ —"
+
+#: gui/text/quotes.txt:162
+msgid ""
+"“But tactical science is only one part of generalship. A general must be capable of "
+"equipping his forces and providing for his men. He must also be inventive, hardworking,"
+" and watchful, bullheaded and brilliant, friendly and fierce, straightforward and "
+"subtle.” \\n— Socrates (Xenophon, “Memorabilia”, 3.1.6)"
+msgstr ""
+"\\ «.ﺍﺮًﻛﺎﻣﻭ ﺎﺤًﻳﺮﺻ ،ﺎﺳًﺮﺷﻭ ﺍﺩًﻭﺩﻭ ،ﻦﻫﺬﻟﺍ ﺪﻘﺘّﻣﻭ ﺍﺪًﻴﻨﻋ ،ﺎﻈًﻘﻳ ،ﺍﺪًﻬﺘﺠﻣ ،ﺍﺮًﻜﺘﺒﻣ ﺎﻀًﻳﺃ ﻥﻮﻜﻳ ﻥﺃﻭ ،ﻪﻟﺎﺟﺭ ﻥﺆﻣ ﺮﻴﺑﺪﺗﻭ ﻪﺗﺍﻮﻗ ﺰﻴﻬﺠﺗ ﻰﻠﻋ ﺭﺪﻘﻳ ﻥﺃ ﺪﺋﺎﻘﻟﺍ ﻰﻠﻌﻓ ؛ﺓﺩﺎﻴﻘﻟﺍ ﻦﻓ ﻦﻣ ﺪﺣﺍﻭ ﺀﺰﺟ ﻚﻴﺘﻜﺘﻟﺍ ﻦﻓ ﻦﻜﻟ»\n"
+"(3.1.6 ،«ﺕﺍﺮﻛﺬﻤﻟﺍ» ،ﻥﻮﻓﻮﻨﻴﺴﻛ) ﻁﺍﺮﻘﺳ —"
+
+#: gui/text/quotes.txt:163
+msgid ""
+"“It is necessary to know the strength of the city and of the enemy, so that, if the "
+"city is stronger, one may recommend her to go to war, but if weaker than the enemy, may"
+" persuade her to beware.” \\n— Socrates (Xenophon, “Memorabilia”, 3.6.9)"
+msgstr ""
+"\\ «.ﺭﺬﺤﻟﺎﺑ ﺎﻬﻌﻨﻗﺃ ﻭﺪﻌﻟﺍ ﻦﻣ ﻒﻌﺿﺃ ﺖﻧﺎﻛ ﻥﺇﻭ ،ﺏﺮﺤﻟﺎﺑ ﺢﺼﻧ ﻯﻮﻗﺃ ﺔﻨﻳﺪﻤﻟﺍ ﺖﻧﺎﻛ ﻥﺈﻓ ؛ﻭﺪﻌﻟﺍﻭ ﺔﻨﻳﺪﻤﻟﺍ ﺓﻮﻗ ﺔﻓﺮﻌﻣ ﻱﺭﻭﺮﻀﻟﺍ ﻦﻣ»\n"
+"(3.6.9 ،«ﺕﺍﺮﻛﺬﻤﻟﺍ» ،ﻥﻮﻓﻮﻨﻴﺴﻛ) ﻁﺍﺮﻘﺳ —"
+
+#: gui/text/quotes.txt:164
+msgid ""
+"“The unexamined life is not worth living.” Socrates, in his defense when trialled for "
+"corrupting the youth and not worshipping the proper gods (he later drank hemlock after "
+"the death sentence) \\n— Plato (“Apology”, 38a)"
+msgstr ""
+"\\ (ﺕﻮﻤﻟﺍ ﻢﻜﺣ ﺪﻌﺑ ﻥﺍﺮﻛﻮﺸﻟﺍ ﺎﻘًﺣﻻ ﺏﺮﺷ) ﺔﻨﻳﺪﻤﻟﺍ ﺔﻬﻟﺁ ﺓﺩﺎﺒﻋ ﻡﺪﻋﻭ ﺏﺎﺒﺸﻟﺍ ﺩﺎﺴﻓﺇ ﺔﻤﻬﺘﺑ ﻢﻛﻮﺣ ﻦﻴﺣ ﻪﻋﺎﻓﺩ ﻲﻓ ﻁﺍﺮﻘﺳ «.ﺵﺎﻌﺗُ ﻥﺃ ﻖﺤﺘﺴﺗ ﻻ ﺺﺤﻔﺗُ ﻻ ﻲﺘﻟﺍ ﺓﺎﻴﺤﻟﺍ»\n"
+"(38a ،«ﻉﺎﻓﺪﻟﺍ») ﻥﻮﻃﻼﻓﺃ —"
+
+#: gui/text/quotes.txt:165
+msgid ""
+"“The hour of departure has arrived, and we go our ways – I to die, and you to live. "
+"Which is better God only knows.” Socrates, in his defense when trialled for corrupting "
+"the youth and not worshipping the proper gods (he later drank hemlock after the death "
+"sentence) \\n— Plato (“Apology”, 42a)"
+msgstr ""
+"\\ (ﺕﻮﻤﻟﺍ ﻢﻜﺣ ﺪﻌﺑ ﻥﺍﺮﻛﻮﺸﻟﺍ ﺎﻘًﺣﻻ ﺏﺮﺷ) ﺔﻨﻳﺪﻤﻟﺍ ﺔﻬﻟﺁ ﺓﺩﺎﺒﻋ ﻡﺪﻋﻭ ﺏﺎﺒﺸﻟﺍ ﺩﺎﺴﻓﺇ ﺔﻤﻬﺘﺑ ﻢﻛﻮﺣ ﻦﻴﺣ ﻪﻋﺎﻓﺩ ﻲﻓ ﻁﺍﺮﻘﺳ «.ﻪﻠﻟﺍ ﻻﺇ ﻪﻤﻠﻌﻳ ﻻ ﺮﻴﺧ ﺎﻤﻬﻳّﺃﻭ .ﺓﺎﻴﺤﻟﺍ ﻰﻟﺇ ﻢﺘﻧﺃﻭ ،ﺕﻮﻤﻟﺍ ﻰﻟﺇ ﺎﻧﺃ :ﻪﻠﻴﺒﺳ ﻲﻓ ﻞٌّﻛ ﻲﻀﻤﻧﻭ ،ﻞﻴﺣﺮﻟﺍ ﺔﻋﺎﺳ ﺖﻧﺎﺣ»\n"
+"(42a ،«ﻉﺎﻓﺪﻟﺍ») ﻥﻮﻃﻼﻓﺃ —"
+
+#: gui/text/quotes.txt:166
+msgid ""
+"“Walls and ships are nothing without men living together inside them.” \\n— Sophocles "
+"(“Oedipus Rex”)"
+msgstr ""
+"\\ «.ﺎﻬﻠﺧﺍﺩ ﺎﻌًﻣ ﻥﻮﺸﻴﻌﻳ ﻝﺎﺟﺭ ﻼﺑ ﻦﻔﺳﻭ ﺭﺍﻮﺳﻷ ﺔﻤﻴﻗ ﻻ»\n"
+"(«ﺎﻜًﻠﻣ ﺐﻳﺩﻭﺃ») ﺲﻴﻠﻛﻮﻓﻮﺳ —"
+
+#: gui/text/quotes.txt:167
+msgid ""
+"“We accepted an empire that was offered to us and refused to give it up under the "
+"pressure of three of the strongest motives: fear, honor and interest. It was not we who"
+" set the example, for it has always been the law that the weak should be subject to the"
+" strong.” \\n— Speech of an Athenian embassy in Sparta (Thucydides, “History of the "
+"Peloponnesian War”, I. 76.2)"
+msgstr ""
+"\\ «.ﻱﻮﻘﻠﻟ ﻒﻴﻌﻀﻟﺍ ﻊﻀﺨﻳ ﻥﺃ ﺎﻤًﺋﺍﺩ ﻥﻮﻧﺎﻘﻟﺍ ﻥﺎﻛ ﺪﻘﻓ ؛ﻝﺎﺜﻤﻟﺍ ﺍﺬﻫ ﻦّﺳ ﻦﻣ ﻦﺤﻧ ﺎﻨﺴﻟﻭ .ﺔﺤﻠﺼﻤﻟﺍﻭ ﻑﺮﺸﻟﺍﻭ ﻑﻮﺨﻟﺍ :ﻊﻓﺍﻭﺪﻟﺍ ﻯﻮﻗﺃ ﻦﻣ ﺔﺛﻼﺛ ﻂﻐﺿ ﺖﺤﺗ ﺎﻬﻨﻋ ﻲﻠﺨﺘﻟﺍ ﺎﻨﻀﻓﺭﻭ ﺎﻨﻴﻠﻋ ﺖﺿﺮﻋُ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺎﻨﻠﺒﻗ»\n"
+"(76.2 .I ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ» ،ﺱﺪﻳﺪﻴﻗﻮﺛ) ﺔﻃﺮﺒﺳﺇ ﻲﻓ ﺔﻴﻨﻴﺛﺃ ﺓﺭﺎﻔﺳ ﺏﺎﻄﺧ —"
+
+#: gui/text/quotes.txt:168
+msgid ""
+"“He could boast that he found a city of brick and left it a city of marble.”\\n— "
+"Suetonius, commenting on the many building projects of Augustus in Rome (“Divus "
+"Augustus”, 28.3)"
+msgstr ""
+"\\«.ﻡﺎﺧﺮﻟﺍ ﻦﻣ ﺔﻨﻳﺪﻣ ﺎﻬﻛﺮﺗﻭ ﺏﻮﻄﻟﺍ ﻦﻣ ﺔﻨﻳﺪﻣ ﺪﺟﻭ ﻪﻧﺄﺑ ﻰﻫﺎﺒﺘﻳ ﻥﺃ ﻉﺎﻄﺘﺳﺍ»\n"
+"(28.3 ،«ﻪﻟّﺆﻤﻟﺍ ﺲﻄﺴﻏﺃ») ﺎﻣﻭﺭ ﻲﻓ ﺲﻄﺴﻏﻷ ﺓﺮﻴﺜﻜﻟﺍ ﺀﺎﻨﺒﻟﺍ ﻊﻳﺭﺎﺸﻣ ﻰﻠﻋ ﺎﻘًﻠّﻌﻣ ﺱﻮﻴﻧﻮﺘﻳﻮﺳ —"
+
+#: gui/text/quotes.txt:169
+msgid "“Moderation in all things.” \\n— Terence (“The Girl from Andros”, 61)"
+msgstr ""
+"\\ «.ﺀﻲﺷ ﻞﻛ ﻲﻓ ﻝﺍﺪﺘﻋﻻﺍ»\n"
+"(61 ،«ﺱﻭﺭﺪﻧﺃ ﺓﺎﺘﻓ») ﺲﻨﻳﺮﻴﺗ —"
+
+#: gui/text/quotes.txt:170
+msgid ""
+"“Fortune favors the bold.” \\n— Terence in a play about a great Athenian admiral "
+"(“Phormio”, 203)"
+msgstr ""
+"\\ «.ﻦﻴﺌﻳﺮﺠﻟﺍ ﻞﻀّﻔﻳ ﻆﺤﻟﺍ»\n"
+"(203 ،«ﻮﻴﻣﺭﻮﻓ») ﻢﻴﻈﻋ ﻲﻨﻴﺛﺃ ﻝﺍﺮﻴﻣﺃ ﻦﻋ ﺔﻴﺣﺮﺴﻣ ﻲﻓ ﺲﻨﻳﺮﻴﺗ —"
+
+#: gui/text/quotes.txt:171
+msgid ""
+"“I do not know how to tune the lyre or play the harp, but I do know how to raise a city"
+" that was small and unimportant to glory and greatness.” \\n— Themistocles, defending "
+"his lack of cultural sophistication (Plutarch, “Parallel Lives”, “Themistocles”, sec. "
+"2)"
+msgstr ""
+"\\ «.ﺔﻤﻈﻌﻟﺍﻭ ﺪﺠﻤﻟﺍ ﻰﻟﺇ ﺎﻬﻟ ﻥﺄﺷ ﻻ ﺓﺮﻴﻐﺻ ﺔﻨﻳﺪﻣ ﻊﻓﺭﺃ ﻥﺃ ﻦﺴﺣﺃ ﻲﻨﻨﻜﻟ ،ﺏﺭﺎﻬﻟﺍ ﻻﻭ ﺓﺭﺎﺜﻴﻘﻟﺍ ﻰﻠﻋ ﻑﺰﻌﻟﺍ ﻦﺴﺣﺃ ﻻ»\n"
+"(2 ﻢﺴﻘﻟﺍ ،«ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻪﺘﻓﺎﻘﺛ ﺔﻠﻗ ﻦﻋ ﺎﻌًﻓﺍﺪﻣ ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ —"
+
+#: gui/text/quotes.txt:172
+msgid ""
+"“Strike, if you will, but listen.” \\n— Themistocles, in a heated discussion with the "
+"Spartan fleet commander who threatened to beat him with his staff, before the Battle of"
+" Salamis (Plutarch, “Parallel Lives”, “Themistocles”, sec. 11)"
+msgstr ""
+"\\ «.ﻊﻤﺳﺍ ﻦﻜﻟ ،ﺖﺌﺷ ﻥﺇ ﺏﺮﺿﺍ»\n"
+"(11 ﻢﺴﻘﻟﺍ ،«ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﺲﻴﻣﻼﺳ ﺔﻛﺮﻌﻣ ﻞﺒﻗ ،ﻩﺎﺼﻌﺑ ﻪﺑﺮﻀﺑ ﺩﺪّﻫ ﻱﺬﻟﺍ ﻲﻃﺮﺒﺳﻹﺍ ﻝﻮﻄﺳﻷﺍ ﺪﺋﺎﻗ ﻊﻣ ﺩﺎﺣ ﺵﺎﻘﻧ ﻲﻓ ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ —"
+
+#: gui/text/quotes.txt:173
+msgid ""
+"“The Athenians command the rest of Greece, I command the Athenians; your mother "
+"commands me, and you command your mother.” \\n— Themistocles, jokingly to his infant "
+"son (Plutarch, “Parallel Lives”, “Themistocles”, sec. 18)"
+msgstr ""
+"\\ «.ﻚﻣﺃ ﺩﻮﻘﺗ ﺖﻧﺃﻭ ،ﻲﻧﺩﻮﻘﺗ ﻚﻣﺃﻭ ؛ﻦﻴﻴﻨﻴﺛﻷﺍ ﺩﻮﻗﺃ ﺎﻧﺃﻭ ،ﻥﺎﻧﻮﻴﻟﺍ ﺔﻴﻘﺑ ﻥﻭﺩﻮﻘﻳ ﻥﻮﻴﻨﻴﺛﻷﺍ»\n"
+"(18 ﻢﺴﻘﻟﺍ ،«ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) ﻊﻴﺿﺮﻟﺍ ﻪﻨﺑﺍ ﺎﺣًﺯﺎﻣ ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ —"
+
+#: gui/text/quotes.txt:174
+msgid ""
+"“So little pains does the mob take in finding out the truth, accepting readily the "
+"first story at hand.” \\n— Thucydides (“History of the Peloponnesian War”, I. 21.3)"
+msgstr ""
+"\\ «.ﻢﻬﻠﺼﺗ ﺔﻳﺍﻭﺭ ﻝﻭﺃ ﺔﻟﻮﻬﺴﺑ ﻥﻮﻠﺒﻘﻳ ﻞﺑ ،ﺔﻘﻴﻘﺤﻟﺍ ﻦﻣ ﻖﻘﺤﺘﻟﺍ ﺀﺎﻨﻋ ﻢﻬﺴﻔﻧﺃ ﺔﻣﺎﻌﻟﺍ ﻒﻠّﻜﻳ ﺎﻤﻠّﻗ»\n"
+"(21.3 .I ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:175
+msgid ""
+"“The growth of the power of Athens, and the alarm which this caused in Sparta, made war"
+" inevitable.” \\n— Thucydides (“History of the Peloponnesian War”, I. 23.6)"
+msgstr ""
+"\\ «.ﺔﻴﻤﺘﺣ ﺏﺮﺤﻟﺍ ﻼﻌﺟ ،ﺔﻃﺮﺒﺳﺇ ﻲﻓ ﻚﻟﺫ ﻩﺭﺎﺛﺃ ﻱﺬﻟﺍ ﺮﻋﺬﻟﺍﻭ ،ﺎﻨﻴﺛﺃ ﺓﻮﻗ ﻮﻤﻧ»\n"
+"(23.6 .I ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:176
+msgid ""
+"“War is a matter not so much of arms as of money.” \\n— Thucydides (“History of the "
+"Peloponnesian War”, I. 83.2)"
+msgstr ""
+"\\ «.ﻝﺎﻣ ﺔﻟﺄﺴﻣ ﻲﻫ ﺎﻣ ﺭﺪﻘﺑ ﺡﻼﺳ ﺔﻟﺄﺴﻣ ﺖﺴﻴﻟ ﺏﺮﺤﻟﺍ»\n"
+"(83.2 .I ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:177
+msgid ""
+"“It is a general rule of human nature that people despise those who treat them well, "
+"and look up to those who make no concessions.” \\n— Thucydides (“History of the "
+"Peloponnesian War”, III. 39.5)"
+msgstr ""
+"\\ «.ﺕﻻﺯﺎﻨﺗ ﻡﺪّﻘﻳ ﻻ ﻦﻣ ﻥﻮﻠّﺠﻳُﻭ ،ﺍﺪًﻴﺟ ﻢﻬﻠﻣﺎﻌﻳ ﻦﻣ ﻥﻭﺮﻘﺘﺤﻳ ﺱﺎﻨﻟﺍ ﻥﺃ ﺔﻳﺮﺸﺒﻟﺍ ﺔﻌﻴﺒﻄﻟﺍ ﻲﻓ ﺔﻣﺎﻋ ﺓﺪﻋﺎﻗ»\n"
+"(39.5 .III ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:178
+msgid ""
+"“This was the greatest action that happened in all this war, and all others that we "
+"have heard of amongst the Greeks, being to the victors most glorious and most "
+"calamitous to the vanquished. For they were utterly and at all points defeated, and "
+"their sufferings were many. Army and fleet and all they ever had perished, nothing was "
+"saved and few of so many ever returned home. Thus ended the Sicilian expedition.” \\n— "
+"Thucydides (“History of the Peloponnesian War”, VII. 87.6–7)"
+msgstr ""
+"\\ «.ﺔﻴﻠﻘﺼﻟﺍ ﺔﻠﻤﺤﻟﺍ ﺖﻬﺘﻧﺍ ﺍﺬﻜﻫ .ﻦﻃﻮﻟﺍ ﻰﻟﺇ ﺍﻭﺩﺎﻋ ﻦﻳﺮﻴﺜﻛ ﻦﻣ ﻥﻮﻠﻴﻠﻗ ﻻﺇ ﺞُﻨﻳ ﻢﻟﻭ ،ﺀﻲﺷ ﻞﻛﻭ ﻝﻮﻄﺳﻷﺍﻭ ﺶﻴﺠﻟﺍ ﻚﻠﻫ ؛ﺓﺮﻴﺜﻛ ﻢﻬﺗﺎﻧﺎﻌﻣ ﺖﻧﺎﻛﻭ ،ﺔﻄﻘﻧ ﻞﻛ ﻲﻓﻭ ﺎﻣًﺎﻤﺗ ﺍﻮﻣﺰﻫُ ﺪﻘﻓ .ﺎﻬﻌﺠﻓﺃ ﻦﻴﻣﻭﺰﻬﻤﻠﻟﻭ ﺎﻫﺪﺠﻣﺃ ﻦﻳﺮﺼﺘﻨﻤﻠﻟ ﻥﺎﻛﻭ ؛ﻦﻴﻴﻧﺎﻧﻮﻴﻟﺍ ﺪﻨﻋ ﻪﺑ ﺎﻨﻌﻤﺳ ﺎﻣ ﻞﻛ ﻲﻓ ﻞﺑ ،ﺏﺮﺤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺙﺪﺣ ﻢﻈﻋﺃ ﺍﺬﻫ ﻥﺎﻛ»\n"
+"(7–87.6 .VII ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:179
+msgid ""
+"“As the world goes, justice is only a matter between equals, while the strong do what "
+"they can and the weak suffer what they must.” \\n— Thucydides, describing Athenians "
+"addressing the defeated Melians who are unwilling to surrender (“History of the "
+"Peloponnesian War”, V. 89.1)"
+msgstr ""
+"\\ «.ﻪﻨﻣ ﺪﺑ ﻻ ﺎﻣ ﻥﻮﻧﺎﻌﻳ ﺀﺎﻔﻌﻀﻟﺍﻭ ،ﻥﻮﻌﻴﻄﺘﺴﻳ ﺎﻣ ﻥﻮﻠﻌﻔﻴﻓ ﺀﺎﻳﻮﻗﻷﺍ ﺎﻣﺃ ؛ﻦﻳﻭﺎﺴﺘﻤﻟﺍ ﻦﻴﺑ ﻻﺇ ﺔﻟﺍﺪﻌﻟﺍ ﻥﻮﻜﺗ ﻻ ،ﻢﻟﺎﻌﻟﺍ ﻯﺮﺠﻣ ﻲﻓ»\n"
+"(89.1 .V ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﻡﻼﺴﺘﺳﻻﺍ ﻦﻴﻀﻓﺍﺮﻟﺍ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ ﺱﻮﻠﻴﻣ ﻞﻫﺃ ﻥﻮﺒﻃﺎﺨﻳ ﻦﻴﻴﻨﻴﺛﺃ ﺎﻔًﺻﺍﻭ ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:180
+msgid ""
+"“When the Lacedaemonians were no longer able to run after them, the skirmishers \\[…] "
+"all charged them at once, casting stones, arrows, and darts to the closest man at "
+"hand.” \\n— Thucydides, describing the Spartan disaster at the Battle of Sphacteria "
+"(“History of the Peloponnesian War”, IV. 34.2)"
+msgstr ""
+"\\ «.ﺏﺍﺮﺤﻟﺍﻭ ﻡﺎﻬﺴﻟﺍﻭ ﺓﺭﺎﺠﺤﻟﺎﺑ ﻢﻬﻴﻟﺇ ﻞﺟﺭ ﺏﺮﻗﺃ ﻥﻮﻘﺷﺮﻳ ،ﺓﺪﺣﺍﻭ ﺔﻌﻓﺩ ﺎﻌًﻴﻤﺟ […]\\ ﻥﻮﺷﻭﺎﻨﻤﻟﺍ ﻢﻬﻤﺟﺎﻫ ،ﻢﻬﺗﺩﺭﺎﻄﻣ ﻰﻠﻋ ﻦﻳﺭﺩﺎﻗ ﻥﻮﻴﻧﻮﻤﻳﺪﻴﻛﻼﻟﺍ ﺪﻌﻳ ﻢﻟ ﻦﻴﺣ»\n"
+"(34.2 .IV ،«ﺔﻳﺰﻴﻧﻮﺑﻮﻠﻴﺒﻟﺍ ﺏﺮﺤﻟﺍ ﺦﻳﺭﺎﺗ») ﺎﻳﺮﻴﺘﻛﺎﻔﺳ ﺔﻛﺮﻌﻣ ﻲﻓ ﻦﻴﻴﻃﺮﺒﺳﻹﺍ ﺔﺛﺭﺎﻛ ﺎﻔًﺻﺍﻭ ﺱﺪﻳﺪﻴﻗﻮﺛ —"
+
+#: gui/text/quotes.txt:181
+msgid ""
+"“The wild beasts of Italy have their caves to retire to, but the brave veterans who "
+"spilled their blood in her cause have nothing left but air and light. They wander "
+"around homeless with their wives and children.”\\n— Tiberius Gracchus, advocating for "
+"land reform to the benefit of homeless and unemployed veterans whose lands had often "
+"been bought up while they were on campaign. (Plutarch, “Parallel Lives”, “Tiberius "
+"Gracchus”, 9.4–5)"
+msgstr ""
+"\\«.ﻢﻬﻟﺎﻔﻃﺃﻭ ﻢﻬﺗﺎﺟﻭﺯ ﻊﻣ ﻯﻭﺄﻣ ﻼﺑ ﻥﻮﻟﻮﺠﺘﻳ .ﺀﻮﻀﻟﺍﻭ ﺀﺍﻮﻬﻟﺍ ﻻﺇ ﻢﻬﻟ ﻖَﺒﻳ ﻢﻟ ﺎﻬﺘﻴﻀﻗ ﻲﻓ ﻢﻬﻣﺩ ﺍﻮﻜﻔﺳ ﻦﻳﺬﻟﺍ ﻥﺎﻌﺠﺸﻟﺍ ﻰﻣﺍﺪﻘﻟﺍ ﻦﻴﺑﺭﺎﺤﻤﻟﺍ ﻦﻜﻟ ،ﺎﻬﻴﻟﺇ ﻱﻭﺄﺗ ﻑﻮﻬﻛ ﺎﻴﻟﺎﻄﻳﺇ ﺵﻮﺣﻮﻟ»\n"
+"(5–9.4 ،«ﺱﻮﻛﺍﺮﻏ ﺱﻮﻳﺮﻴﺒﻴﺗ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) .ﺕﻼﻤﺤﻟﺍ ﻲﻓ ﻢﻫﻭ ﺎﺒًﻟﺎﻏ ﻯﺮﺘﺸﺗُ ﻢﻬﻴﺿﺍﺭﺃ ﺖﻧﺎﻛ ﻦﻳﺬﻟﺍ ،ﻞﻤﻋ ﻻﻭ ﻯﻭﺄﻣ ﻼﺑ ﻰﻣﺍﺪﻘﻟﺍ ﻦﻴﺑﺭﺎﺤﻤﻟﺍ ﺢﻟﺎﺼﻟ ﻲﻋﺍﺭﺯ ﺡﻼﺻﺈﺑ ﺎﺒًﻟﺎﻄﻣ ﺱﻮﻛﺍﺮﻏ ﺱﻮﻳﺮﻴﺒﻴﺗ —"
+
+#: gui/text/quotes.txt:182
+msgid ""
+"“The soldiers fight and die to support others in wealth and luxury and they are called "
+"masters of the world without owning a single piece of farmland of their own.”\\n— "
+"Tiberius Gracchus, advocating for land reform to the benefit of homeless and unemployed"
+" veterans whose lands had often been bought up while they were on campaign. (Plutarch, "
+"“Parallel Lives”, “Tiberius Gracchus”, 9.5)"
+msgstr ""
+"\\«.ﻢﻬﺑ ﺔﺻﺎﺧ ﺓﺪﺣﺍﻭ ﺔﻴﻋﺍﺭﺯ ﺽﺭﺃ ﺔﻌﻄﻗ ﺍﻮﻜﻠﺘﻤﻳ ﻥﺃ ﻥﻭﺩ ﻢﻟﺎﻌﻟﺍ ﺩﺎﻴﺳﺃ ﻥﻮﻤّﺴﻳُﻭ ﻑﺮﺘﻟﺍﻭ ﺓﻭﺮﺜﻟﺍ ﻲﻓ ﻦﻳﺮﺧﻵﺍ ﻢﻋﺪﻟ ﻥﻮﺗﻮﻤﻳﻭ ﺩﻮﻨﺠﻟﺍ ﻞﺗﺎﻘﻳ»\n"
+"(9.5 ،«ﺱﻮﻛﺍﺮﻏ ﺱﻮﻳﺮﻴﺒﻴﺗ» ،«ﺔﻳﺯﺍﻮﺘﻤﻟﺍ ﺕﺍﻮﻴﺤﻟﺍ» ،ﺥﺭﺎﺗﻮﻠﺑ) .ﺕﻼﻤﺤﻟﺍ ﻲﻓ ﻢﻫﻭ ﺎﺒًﻟﺎﻏ ﻯﺮﺘﺸﺗُ ﻢﻬﻴﺿﺍﺭﺃ ﺖﻧﺎﻛ ﻦﻳﺬﻟﺍ ،ﻞﻤﻋ ﻻﻭ ﻯﻭﺄﻣ ﻼﺑ ﻰﻣﺍﺪﻘﻟﺍ ﻦﻴﺑﺭﺎﺤﻤﻟﺍ ﺢﻟﺎﺼﻟ ﻲﻋﺍﺭﺯ ﺡﻼﺻﺈﺑ ﺎﺒًﻟﺎﻄﻣ ﺱﻮﻛﺍﺮﻏ ﺱﻮﻳﺮﻴﺒﻴﺗ —"
+
+#: gui/text/quotes.txt:183
+msgid ""
+"“Do not trust the horse, Trojans! I fear the Greeks even when they bring gifts.” \\n— "
+"Virgil (“Aeneid”, II. 48–49)"
+msgstr ""
+"\\ «.ﺎﻳﺍﺪﻬﻟﺍ ﺍﻮﻠﻤﺣ ﻮﻟﻭ ﻦﻴﻴﻧﺎﻧﻮﻴﻟﺍ ﻰﺸﺧﺃ !ﻥﻮﻳﺩﺍﻭﺮﻄﻟﺍ ﺎﻬﻳﺃ ﻥﺎﺼﺤﻟﺎﺑ ﺍﻮﻘﺜﺗ ﻻ»\n"
+"(49–48 .II ،«ﺓﺩﺎﻴﻧﻹﺍ») ﻞﻴﺟﺮﻴﻓ —"
+
+#: gui/text/quotes.txt:184
+msgid "“Prepared for either alternative.” \\n— Virgil (“Aeneid”, II. 61)"
+msgstr ""
+"\\ «.ﻦﻴﻠﻳﺪﺒﻟﺍ ﻦﻣ ﻱٍّﻷ ﺪﻌﺘﺴﻣ»\n"
+"(61 .II ،«ﺓﺩﺎﻴﻧﻹﺍ») ﻞﻴﺟﺮﻴﻓ —"
+
+#: gui/text/quotes.txt:185
+msgid ""
+"“Homer and Hesiod ascribed to their Gods all things that are a disgrace among mortals: "
+"stealing, adultery, deceiving one another.” \\n— Xenophanes (fragment 11)"
+msgstr ""
+"\\ «.ﺎﻀًﻌﺑ ﻢﻬﻀﻌﺑ ﻉﺍﺪﺧﻭ ﺎﻧﺰﻟﺍﻭ ﺔﻗﺮﺴﻟﺍ :ﺮﺸﺒﻟﺍ ﺪﻨﻋ ﺭﺎﻋ ﻮﻫ ﺎﻣ ﻞﻛ ﺔﻬﻟﻵﺍ ﻰﻟﺇ ﺩﻮﻴﺴﻫﻭ ﺱﻭﺮﻴﻣﻮﻫ ﺐﺴﻧ»\n"
+"(11 ﺓﺭﺬﺸﻟﺍ) ﺲﻴﻧﺎﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:186
+msgid ""
+"“If oxen and horses and lions had hands, and could paint, and produce works of art as "
+"men do, horses would paint the forms of the gods like horses, and oxen like oxen, and "
+"make their God's bodies each in their own image.” \\n— Xenophanes (fragment 15)"
+msgstr ""
+"\\ «.ﻪﺗﺭﻮﺻ ﻰﻠﻋ ﻪﺘﻬﻟﺁ ﺩﺎﺴﺟﺃ ﻞٌّﻛ ﻞﻌﺟﻭ ،ﻥﺍﺮﻴﺜﻟﺍ ﺓﺭﻮﺻ ﻰﻠﻋ ﻥﺍﺮﻴﺜﻟﺍﻭ ،ﻝﻮﻴﺨﻟﺍ ﺓﺭﻮﺻ ﻰﻠﻋ ﺔﻬﻟﻵﺍ ﻝﻮﻴﺨﻟﺍ ﺖﻤﺳﺮﻟ ،ﺮﺸﺒﻟﺍ ﻞﻌﻔﻳ ﺎﻤﻛ ﺔﻴﻨﻓ ﻝﺎﻤﻋﺃ ﻊﻨﺻﻭ ﻢﺳﺮﻟﺍ ﺎﻬﺑ ﻊﻴﻄﺘﺴﺗ ﺪٍﻳﺃ ﺩﻮﺳﻷﺍﻭ ﻝﻮﻴﺨﻟﺍﻭ ﻥﺍﺮﻴﺜﻠﻟ ﺖﻧﺎﻛ ﻮﻟ»\n"
+"(15 ﺓﺭﺬﺸﻟﺍ) ﺲﻴﻧﺎﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:187
+msgid ""
+"“The Ethiopians make their gods black and snub-nosed, the Thracians say theirs have "
+"blue eyes and red hair.” \\n— Xenophanes (fragment 16)"
+msgstr ""
+"\\ «.ﺮﻌﺸﻟﺍ ﺮﻤﺣﻭ ﻥﻮﻴﻌﻟﺍ ﻕﺭﺯ ﻢﻬﺘﻬﻟﺁ ﻥﺇ ﻥﻮﻟﻮﻘﻳ ﻥﻮﻴﻗﺍﺮﺘﻟﺍﻭ ،ﻑﻮﻧﻷﺍ ﺲﻄﻓﺃﻭ ﺍﺩًﻮﺳ ﻢﻬﺘﻬﻟﺁ ﻥﻮﻠﻌﺠﻳ ﻥﻮﻴﺑﻮﻴﺛﻹﺍ»\n"
+"(16 ﺓﺭﺬﺸﻟﺍ) ﺲﻴﻧﺎﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:188
+msgid ""
+"“These are the right questions to ask, in winter around the fire \\[…]: Who are you, "
+"friend? What is your land? And how old were you when the Medes \\[Persians] came?” \\n—"
+" Xenophanes, likely referring to a punitive expedition against Greek cities in Ionia "
+"(fragment 17)"
+msgstr ""
+"\\ «؟[ﺱﺮﻔﻟﺍ]\\ ﻥﻮﻳﺪﻴﻤﻟﺍ ﺀﺎﺟ ﻦﻴﺣ ﻙﺮﻤﻋ ﻥﺎﻛ ﻢﻛﻭ ؟ﻙﺪﻠﺑ ﺎﻣ ؟ﻖﻳﺪﺼﻟﺍ ﺎﻬﻳﺃ ﺖﻧﺃ ﻦﻣ :[…]\\ ﺭﺎﻨﻟﺍ ﻝﻮﺣ ﺀﺎﺘﺸﻟﺍ ﻲﻓ ﺡﺮﻄﺗُ ﺔﻨﺴﺣ ﺔﻠﺌﺳﺃ ﻩﺬﻫ»\n"
+"(17 ﺓﺭﺬﺸﻟﺍ) ﺎﻴﻧﻮﻳﺇ ﻲﻓ ﺔﻴﻧﺎﻧﻮﻴﻟﺍ ﻥﺪﻤﻟﺍ ﺪﺿ ﺔﻴﺒﻳﺩﺄﺗ ﺔﻠﻤﺣ ﻰﻟﺇ ﺮﻴﺸﻳ ﻪﻧﺃ ﺢﺟَّﺮﻳُﻭ ﺲﻴﻧﺎﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:189
+msgid ""
+"“A prudent commander will never take risks unnecessarily, except when it is clear "
+"beforehand that he will have the advantage.” \\n— Xenophon (“The Cavalry General”, "
+"4.13)"
+msgstr ""
+"\\ «.ﻪﻟ ﺔﺒﻠﻐﻟﺍ ﻥﺃ ﺎﻘًﺒﺴﻣ ﻪﻟ ﺍﺪﺑ ﺍﺫﺇ ﻻﺇ ،ﺓﺭﻭﺮﺿ ﻼﺑ ﺭﺬﺤﻟﺍ ﺪﺋﺎﻘﻟﺍ ﻑﺯﺎﺠﻳ ﻻ»\n"
+"(4.13 ،«ﻥﺎﺳﺮﻔﻟﺍ ﺪﺋﺎﻗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:190
+msgid ""
+"“Attack the enemy where he is weakest, even if that is a long way off, since hard work "
+"is less dangerous than a struggle against superior forces.” \\n— Xenophon (“The Cavalry"
+" General”, sec. 4.14)"
+msgstr ""
+"\\ «.ﺔﻗﻮﻔﺘﻣ ﺓﻮﻗ ﻝﺎﺘﻗ ﻦﻣ ﺍﺮًﻄﺧ ﻞﻗﺃ ﻕﺎﺸﻟﺍ ﺪﻬﺠﻟﺎﻓ ؛ﺍﺪًﻴﻌﺑ ﻥﺎﻛ ﻮﻟﻭ ،ﻪﻌﺿﺍﻮﻣ ﻒﻌﺿﺃ ﻲﻓ ﻭﺪﻌﻟﺍ ﻢﺟﺎﻫ»\n"
+"(4.14 ﻢﺴﻘﻟﺍ ،«ﻥﺎﺳﺮﻔﻟﺍ ﺪﺋﺎﻗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:191
+msgid ""
+"“He should be inventive, ready to exploit all circumstances, to make a small force "
+"appear large and a large one small, to appear absent when close at hand, and within "
+"striking distance when a long way off.” \\n— Xenophon (“The Cavalry General”, sec. 5)"
+msgstr ""
+"\\ «.ﺪﻴﻌﺑ ﻮﻫﻭ ﺏﺮﻀﻟﺍ ﻝﻭﺎﻨﺘﻣ ﻲﻓﻭ ،ﺐﻳﺮﻗ ﻮﻫﻭ ﺎﺒًﺋﺎﻏ ﻭﺪﺒﻳﻭ ،ﺓﺮﻴﻐﺻ ﺓﺮﻴﺒﻜﻟﺍﻭ ﺓﺮﻴﺒﻛ ﺓﺮﻴﻐﺼﻟﺍ ﺓﻮﻘﻟﺍ ﺮﻬﻈﻴُﻓ ،ﻑﻭﺮﻈﻟﺍ ﻞﻛ ﻝﻼﻐﺘﺳﻻ ﺍﺪًﻌﺘﺴﻣ ،ﺍﺮًﻜﺘﺒﻣ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ»\n"
+"(5 ﻢﺴﻘﻟﺍ ،«ﻥﺎﺳﺮﻔﻟﺍ ﺪﺋﺎﻗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:192
+msgid ""
+"“People are glad to obey the man whom they believe to be wiser than themselves in "
+"pursuing their interests.” \\n— Xenophon (“The Education of Cyrus”, 1.6.22)"
+msgstr ""
+"\\ «.ﻢﻬﺤﻟﺎﺼﻣ ﺮﻴﺑﺪﺗ ﻲﻓ ﻢﻬﻨﻣ ﻢﻜﺣﺃ ﻪﻧﻮﻨﻈﻳ ﻦﻣ ﺮﻃﺎﺧ ﺐﻴﻃ ﻦﻋ ﺱﺎﻨﻟﺍ ﻊﻴﻄﻳ»\n"
+"(1.6.22 ،«ﺵﺭﻮﻗ ﺔﻴﺑﺮﺗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:193
+msgid ""
+"“In his campaigns during summer the general must show that he can endure the sun better"
+" than the soldiers, in winter he must show he can endure cold better; and throughout "
+"all difficulties that he can endure hardships better. This will help to make him loved "
+"by his men.” \\n— Xenophon (“The Education of Cyrus”, 1.6.25)"
+msgstr ""
+"\\ «.ﻪﻟﺎﺟﺭ ﻯﺪﻟ ﺎﺑًﻮﺒﺤﻣ ﻪﻠﻌﺠﻳ ﻚﻟﺬﻓ ؛ﺔﻘﺸﻤﻟﺍ ﻞﻤّﺤﺗ ﻰﻠﻋ ﺭﺪﻗﺃ ﺪﺋﺍﺪﺸﻟﺍ ﻞﻛ ﻲﻓﻭ ،ﺩﺮﺒﻟﺍ ﻞﻤّﺤﺗ ﻰﻠﻋ ﺭﺪﻗﺃ ﺀﺎﺘﺸﻟﺍ ﻲﻓﻭ ،ﺲﻤﺸﻟﺍ ﻞﻤّﺤﺗ ﻰﻠﻋ ﻩﺩﻮﻨﺟ ﻦﻣ ﺭﺪﻗﺃ ﻪﻧﺃ ﺮﻬﻈﻳُ ﻥﺃ ﺪﺋﺎﻘﻟﺍ ﻰﻠﻋ ﻒﻴﺼﻟﺍ ﺕﻼﻤﺣ ﻲﻓ»\n"
+"(1.6.25 ،«ﺵﺭﻮﻗ ﺔﻴﺑﺮﺗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:194
+msgid ""
+"“Battles are decided more by the morale of men than their physical strength.” \\n— "
+"Xenophon (“The Education of Cyrus”, 3.3.20)"
+msgstr ""
+"\\ «.ﺔﻴﻧﺪﺒﻟﺍ ﻢﻬﺗﻮﻘﺑ ﻢﺴﺤﺗُ ﺎﻤﻣ ﺮﺜﻛﺃ ﻝﺎﺟﺮﻟﺍ ﺕﺎﻳﻮﻨﻌﻤﺑ ﻙﺭﺎﻌﻤﻟﺍ ﻢﺴﺤﺗُ»\n"
+"(3.3.20 ،«ﺵﺭﻮﻗ ﺔﻴﺑﺮﺗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:195
+msgid ""
+"“Let's not give them enough time to arrange a defense, or to even recognize that we are"
+" human beings! We've got to appear to them like an uncontrollable nightmare of shields,"
+" swords, battle-axes and spears!” \\n— Xenophon (“The Education of Cyrus”, 4.2.22)"
+msgstr ""
+"\\ «!ﺡﺎﻣﺮﻟﺍﻭ ﻝﺎﺘﻘﻟﺍ ﺱﻭﺆﻓﻭ ﻑﻮﻴﺴﻟﺍﻭ ﻉﻭﺭﺪﻟﺍ ﻦﻣ ﺎﺤًﻣﺎﺟ ﺎﺳًﻮﺑﺎﻛ ﻢﻬﻟ ﻭﺪﺒﻧ ﻥﺃ ﺎﻨﻴﻠﻋ !ﺮﺸﺑ ﺎﻨﻧﺃ ﺍﻮﻛﺭﺪﻴﻟ ﻰﺘﺣ ﻻﻭ ،ﻢﻬﻋﺎﻓﺩ ﺍﻮﻤﻈّﻨﻴﻟ ﻢﻬﻠﻬﻤﻧ ﻻ»\n"
+"(4.2.22 ،«ﺵﺭﻮﻗ ﺔﻴﺑﺮﺗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:196
+msgid ""
+"“I suppose you understand, men, that pursuing, dealing blows and death, plunder, fame, "
+"freedom, power – all these are prizes for the winners; the cowardly, of course, suffer "
+"the reverse.” \\n— Xenophon (“The Education of Cyrus”, 7.1.13)"
+msgstr ""
+"\\ «.ﺎﻤًﺘﺣ ﻚﻟﺫ ﺲﻜﻋ ﻥﻮﻘﻠﻴﻓ ﺀﺎﻨﺒﺠﻟﺍ ﺎﻣﺃ ؛ﻦﻳﺮﺼﺘﻨﻤﻟﺍ ﺰﺋﺍﻮﺟ ﺎﻬﻠﻛ :ﺔﻄﻠﺴﻟﺍﻭ ﺔﻳﺮﺤﻟﺍﻭ ﺪﺠﻤﻟﺍﻭ ﺔﻤﻴﻨﻐﻟﺍﻭ ﻞﺘﻘﻟﺍﻭ ﺏﺮﻀﻟﺍﻭ ﺓﺩﺭﺎﻄﻤﻟﺍ ﻥﺃ ﻝﺎﺟﺮﻟﺍ ﺎﻬﻳﺃ ﻥﻮﻤﻠﻌﺗ»\n"
+"(7.1.13 ،«ﺵﺭﻮﻗ ﺔﻴﺑﺮﺗ») ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:197
+msgid ""
+"“The man who wants that must be scheming and cunning, wily and deceitful, a thief and a"
+" robber, overreaching the enemy at every point.” \\n— Xenophon on how best to gain "
+"advantage over the enemy (“The Education of Cyrus”, 1.6.26)"
+msgstr ""
+"\\ «.ﺮﻣﺃ ﻞﻛ ﻲﻓ ﻭﺪﻌﻟﺍ ﻕﻮﻔﻳ ،ﺎﺑًﺎﻬّﻧ ﺎﺼًﻟ ،ﻼًﻠِّﻀﻣ ﺔﻴﻫﺍﺩ ،ﺎﻋًﺩﺎﺨﻣ ﺍﺮًﻛﺎﻣ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ ﻚﻟﺫ ﺪﻳﺮﻳ ﻦﻣ»\n"
+"(1.6.26 ،«ﺵﺭﻮﻗ ﺔﻴﺑﺮﺗ») ﻭﺪﻌﻟﺍ ﻰﻠﻋ ﺔﻴﻠﻀﻓﻷﺍ ﺐﺴﻜﻟ ﺔﻘﻳﺮﻃ ﻞﻀﻓﺃ ﻦﻋ ﻥﻮﻓﻮﻨﻴﺴﻛ —"
+
+#: gui/text/quotes.txt:198
+msgid ""
+"“My men have turned into women, and my women into men!” \\n— Xerxes, watching Artemisia"
+" ram a ship while most of his fleet suffered the reverse, not knowing that the sunk "
+"vessel was his own (Herodotus, “The Histories”, VIII. 88)"
+msgstr ""
+"\\ «!ﻝﺎﺟﺭ ﻰﻟﺇ ﻲﺋﺎﺴﻧﻭ ،ﺀﺎﺴﻧ ﻰﻟﺇ ﺍﻮﻟﻮّﺤﺗ ﻲﻟﺎﺟﺭ»\n"
+"(88 .VIII ،«ﺦﻳﺭﺍﻮﺘﻟﺍ» ،ﺕﻭﺩﻭﺮﻴﻫ) ﻪﻨﻔﺳ ﻦﻣ ﺔﻗﺭﺎﻐﻟﺍ ﺔﻨﻴﻔﺴﻟﺍ ﻥﺃ ﻢﻠﻌﻳ ﻥﺃ ﻥﻭﺩ ،ﻚﻟﺫ ﺲﻜﻋ ﻰﻘﻠﻳ ﻪﻟﻮﻄﺳﺃ ﻢﻈﻌﻣ ﻥﺎﻛ ﺎﻤﻨﻴﺑ ﺔﻨﻴﻔﺳ ﻡﺪﺼﺗ ﺎﻴﺴﻴﻤﺗﺭﺃ ﺪﻫﺎﺸﻳ ﻮﻫﻭ ﺎﺷﺭﺎﻳﺎﺸﺧ —"
+
+#: gui/text/quotes.txt:199
+msgid ""
+"“For a thinking man is where Wisdom is at home.” \\n— Zoroaster, founder of the "
+"Zoroastrian religion (“Ahunuvaiti Gatha”, yasna 30.9)"
+msgstr ""
+"\\ «.ﺔﻤﻜﺤﻟﺍ ﻦﻜﺴﺗ ﺮﻜّﻔﻤﻟﺍ ﻞﺟﺮﻟﺍ ﻢﻴﻘﻳ ﺚﻴﺤﻓ»\n"
+"(30.9 ﺎﻨﺳﺎﻳ ،«ﺎﺛﺎﻏ ﻲﺘﻳﺎﻓﻮﻧﻮﻫﺃ») ﺔﻴﺘﺷﺩﺍﺭﺰﻟﺍ ﺔﻧﺎﻳﺪﻟﺍ ﺲﺳﺆﻣ ،ﺖﺷﺩﺍﺭﺯ —"
+
+#: gui/text/quotes.txt:200
+msgid ""
+"“Do not, I beg you, disturb that.” \\n— Archimedes to a Roman soldier who was about to "
+"kill him while he was studying mathematical figures on the ground (Valerius Maximus, "
+"“Memorable Deeds and Sayings” Book VIII, ext. 7)"
+msgstr ""
+"\\ «.ﻙﻮﺟﺭﺃ ،ﺍﺬﻫ ﺪﺴﻔﺗ ﻻ»\n"
+"(7 ﻒﻄﺘﻘﻣ ،VIII ﺏﺎﺘﻜﻟﺍ «ﺮﻛﺬﻟﺎﺑ ﺓﺮﻳﺪﺠﻟﺍ ﻝﺍﻮﻗﻷﺍﻭ ﻝﺎﻤﻋﻷﺍ» ،ﺱﻮﻤﻴﺴﻛﺎﻣ ﺱﻮﻳﺮﻴﻟﺎﻓ) ﺽﺭﻷﺍ ﻰﻠﻋ ﺔﻴﺳﺪﻨﻫ ﻻًﺎﻜﺷﺃ ﺱﺭﺪﻳ ﻥﺎﻛ ﺎﻤﻨﻴﺑ ﻪﻠﺘﻗ ﻚﺷﻭ ﻰﻠﻋ ﻥﺎﻛ ﻲﻧﺎﻣﻭﺭ ﻱﺪﻨﺠﻟ ﺱﺪﻴﻤﺧﺭﺃ —"
+
+#: gui/text/quotes.txt:201
+msgid ""
+"“It was a greater victory for him to conquer his resentment than to defeat the enemy.” "
+"\\n— Marcus Furius Camillus (Livy, “Ab Urbe Condita” Book 21)"
+msgstr ""
+"\\ «.ﻭﺪﻌﻟﺍ ﻡﺰﻬﻳ ﻥﺃ ﻦﻣ ﻪﺒﻀﻏ ﺮﻬﻘﻳ ﻥﺃ ﻪﻟ ﻢﻈﻋﺃ ﺍﺮًﺼﻧ ﻥﺎﻛ»\n"
+"(21 ﺏﺎﺘﻜﻟﺍ «ﺔﻨﻳﺪﻤﻟﺍ ﺲﻴﺳﺄﺗ ﺬﻨﻣ» ،ﻲﻔﻴﻟ) ﺱﻮﻠﻴﻣﺎﻛ ﺱﻮﻳﺭﻮﻓ ﺱﻮﻛﺭﺎﻣ —"
+
+#: gui/text/quotes.txt:202
+msgid ""
+"“These \\[my children] are my jewels.” \\n— Cornelia Africana (mother of Tiberius and "
+"Gaius Gracchus) to a wealthy visitor showing off her opulent jewelry (Valerius Maximus,"
+" “Memorable Deeds and Sayings” Book IV, Chapter 4)"
+msgstr ""
+"\\ «.ﻱﺮﻫﺍﻮﺟ [ﻲﺋﺎﻨﺑﺃ]\\ ﺀﻻﺆﻫ»\n"
+"(4 ﻞﺼﻔﻟﺍ ،IV ﺏﺎﺘﻜﻟﺍ «ﺮﻛﺬﻟﺎﺑ ﺓﺮﻳﺪﺠﻟﺍ ﻝﺍﻮﻗﻷﺍﻭ ﻝﺎﻤﻋﻷﺍ» ،ﺱﻮﻤﻴﺴﻛﺎﻣ ﺱﻮﻳﺮﻴﻟﺎﻓ) ﺓﺮﺧﺎﻔﻟﺍ ﺎﻬﺗﺍﺮﻫﻮﺠﻣ ﺽﺮﻌﺗ ﺖﻧﺎﻛ ﺔﻳﺮﺛ ﺓﺮﺋﺍﺯ ﻰﻠﻋ ﺍﺩًﺭ (ﺱﻮﻛﺍﺮﻏ ﺱﻮﻳﺎﻏﻭ ﺱﻮﻳﺮﻴﺒﻴﺗ ﻡﺃ) ﺔﻴﻘﻳﺮﻓﻷﺍ ﺎﻴﻠﻴﻧﺭﻮﻛ —"
+
+#: gui/text/quotes.txt:203
+msgid ""
+"“I will appeal to Philip, but to Philip sober.” \\n— Foreign woman to King Philip of "
+"Macedon having received a poor ruling while he was drunk (Valerius Maximus, “Memorable "
+"Deeds and Sayings” Book VI, Chapter 2)"
+msgstr ""
+"\\ «.ﺡٍﺎﺻ ﻮﻫﻭ ﺐﻴﻠﻴﻓ ﻰﻟﺇ ﻦﻜﻟ ،ﺐﻴﻠﻴﻓ ﻰﻟﺇ ﻢﻜﺤﻟﺍ ﻒﻧﺄﺘﺳﺄﺳ»\n"
+"(2 ﻞﺼﻔﻟﺍ ،VI ﺏﺎﺘﻜﻟﺍ «ﺮﻛﺬﻟﺎﺑ ﺓﺮﻳﺪﺠﻟﺍ ﻝﺍﻮﻗﻷﺍﻭ ﻝﺎﻤﻋﻷﺍ» ،ﺱﻮﻤﻴﺴﻛﺎﻣ ﺱﻮﻳﺮﻴﻟﺎﻓ) ﻥﺍﺮﻜﺳ ﻮﻫﻭ ﻒﺤﺠﻣ ﻢﻜﺣ ﺎﻬﻘﺤﺑ ﺭﺪﺻ ﻥﺃ ﺪﻌﺑ ﻲﻧﻭﺪﻘﻤﻟﺍ ﺐﻴﻠﻴﻓ ﻚﻠﻤﻠﻟ ﺔﻴﺒﻨﺟﺃ ﺓﺃﺮﻣﺍ —"
+
+#: gui/text/quotes.txt:204
+msgid ""
+"“Now the empire has fallen from gold to iron and rust.” \\n— Cassius Dio referring to "
+"the Year of the Five Emperors (“Roman History” Book 73)"
+msgstr ""
+"\\ «.ﺃﺪﺼﻟﺍﻭ ﺪﻳﺪﺤﻟﺍ ﻰﻟﺇ ﺐﻫﺬﻟﺍ ﻦﻣ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺕﺭﺪﺤﻧﺍ ﻥﻵﺍ»\n"
+"(73 ﺏﺎﺘﻜﻟﺍ «ﻲﻧﺎﻣﻭﺮﻟﺍ ﺦﻳﺭﺎﺘﻟﺍ») ﺔﺴﻤﺨﻟﺍ ﺓﺮﻃﺎﺑﻷﺍ ﺔﻨﺳ ﻰﻟﺇ ﺍﺮًﻴﺸﻣ ﻮﻳﺩ ﺱﻮﻴﺳﺎﻛ —"
+
+#: gui/text/quotes.txt:205
+msgid ""
+"“The man who struck his wife or child, laid violent hands on the holiest of holy "
+"things.” \\n— Plutarch (“Life of Cato”, 20)"
+msgstr ""
+"\\ «.ﺕﺎﺳﺪّﻘﻤﻟﺍ ﺱﺪﻗﺃ ﻰﻟﺇ ﻒﻨﻌﻟﺎﺑ ﻪﻳﺪﻳ ﺪّﻣ ﺪﻘﻓ ﻪﻠﻔﻃ ﻭﺃ ﻪﺘﺟﻭﺯ ﺏﺮﺿ ﻱﺬﻟﺍ ﻞﺟﺮﻟﺍ»\n"
+"(20 ،«ﻮﺗﺎﻛ ﺓﺎﻴﺣ») ﺥﺭﺎﺗﻮﻠﺑ —"
+
+#: gui/text/quotes.txt:206
+msgid ""
+"“It is unbearable to lose one's native land.” \\n— Seneca the Younger (“Consolatio ad "
+"Helvium”, 12.6)"
+msgstr ""
+"\\ «.ﻕﺎﻄﻳُ ﻻ ﻦﻃﻮﻟﺍ ﻥﺍﺪﻘﻓ»\n"
+"(12.6 ،«ﺎﻴﻔﻠﻫ ﻰﻟﺇ ﺀﺍﺰﻋ») ﺮﻐﺻﻷﺍ ﺎﻜﻴﻨﻴﺳ —"
+
+#: gui/text/quotes.txt:207
+msgid ""
+"“I believed I was perishing with the world, and the world with me.” \\n— Pliny the "
+"Younger describing the eruption of Vesuvius (Letter 2: Epistulae 6.20)"
+msgstr ""
+"\\ «.ﻲﻌﻣ ﻚﻠﻬﻳ ﻢﻟﺎﻌﻟﺍ ﻥﺃﻭ ﻢﻟﺎﻌﻟﺍ ﻊﻣ ﻚﻠﻫﺃ ﻲﻨﻧﺃ ﺖﻨﻨﻇ»\n"
+"(6.20 ﻞﺋﺎﺳﺮﻟﺍ :2 ﺔﻟﺎﺳﺮﻟﺍ) ﻑﻭﺰﻴﻓ ﻥﺍﺭﻮﺛ ﺎﻔًﺻﺍﻭ ﺮﻐﺻﻷﺍ ﻲﻨﻴﻠﺑ —"
+
+#: gui/text/quotes.txt:208
+msgid ""
+"“This is a woman's resolve; as for men, they may live and be slaves.” \\n— Boudicca, "
+"rallying against Roman occupation (Tacitus's Annals, Book 14, Chapter 35)"
+msgstr ""
+"\\ «.ﺍﻭﺅﺎﺷ ﻥﺇ ﺍﺪًﻴﺒﻋ ﺍﻮﺸﻴﻌﻴﻠﻓ ﻝﺎﺟﺮﻟﺍ ﺎﻣﺃ ؛ﺓﺃﺮﻣﺍ ﺭﺍﺮﻗ ﺍﺬﻫ»\n"
+"(35 ﻞﺼﻔﻟﺍ ،14 ﺏﺎﺘﻜﻟﺍ ،ﺱﻮﺘﻴﻛﺎﺗ ﺕﺎﻴﻟﻮﺣ) ﻲﻧﺎﻣﻭﺮﻟﺍ ﻝﻼﺘﺣﻻﺍ ﺔﻣﻭﺎﻘﻣ ﻰﻠﻋ ﺎﻬﻣﻮﻗ ﺚّﺤﺗ ﺎﻜﻳﺩﻮﺑ —"
+
+#: gui/text/quotes.txt:209
+msgid ""
+"“There are two things, knowledge and opinion; one makes its possessor know, the other "
+"to be ignorant.” \\n— (Hippocratic treatise known as “The Law”, part of the Hippocratic"
+" Corpus)"
+msgstr ""
+"\\ «.ﻼًﻫﺎﺟ ﺮﺧﻵﺍﻭ ،ﺎﻓًﺭﺎﻋ ﻪﺒﺣﺎﺻ ﻞﻌﺠﻳ ﺎﻤﻫﺪﺣﺃ ؛ﻱﺃﺮﻟﺍﻭ ﺔﻓﺮﻌﻤﻟﺍ :ﻥﺎﺌﻴﺷ ﻙﺎﻨﻫ»\n"
+"(ﺔﻴﻃﺍﺮﻘﺑﻷﺍ ﺔﻋﻮﻤﺠﻤﻟﺍ ﻦﻣ ،«ﻥﻮﻧﺎﻘﻟﺍ»ـﺑ ﻑﺮﻌﺗُ ﻁﺍﺮﻘﺑﺃ ﻰﻟﺇ ﺔﺑﻮﺴﻨﻣ ﺔﺣﻭﺮﻃﺃ) —"
+
+#: gui/text/quotes.txt:210
+msgid ""
+"“Let them hate me, so long as they fear me.” \\n— Caligula (Suetonius, The Twelve "
+"Caesars, Book 30)"
+msgstr ""
+"\\ «.ﻲﻨﻧﻮﺸﺨﻳ ﺍﻮﻣﺍﺩ ﺎﻣ ﻲﻧﻮﻫﺮﻜﻴﻠﻓ»\n"
+"(30 ﺏﺎﺘﻜﻟﺍ ،ﺮﺸﻋ ﺎﻨﺛﻻﺍ ﺓﺮﺻﺎﻴﻘﻟﺍ ،ﺱﻮﻴﻧﻮﺘﻳﻮﺳ) ﻻﻮﻐﻴﻟﺎﻛ —"

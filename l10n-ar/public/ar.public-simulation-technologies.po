@@ -1,0 +1,2501 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-11-12 01:27+0000\n"
+"PO-Revision-Date: 2025-11-12 01:27+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/data/technologies/agoge.json
+msgid "The Agoge"
+msgstr "الأغوغي"
+
+#: simulation/data/technologies/agoge.json
+msgid "Agōga"
+msgstr "أغوغا"
+
+#: simulation/data/technologies/agoge.json
+msgid ""
+"Spartans were housed and trained from a young age to be superlative warriors and to "
+"endure any hardship a military life can give them."
+msgstr "كان الإسبرطيون يُسكنون ويُدرَّبون منذ صغرهم ليصبحوا محاربين متفوقين، وليتحمّلوا كل ما تفرضه الحياة العسكرية من مشاق."
+
+#: simulation/data/technologies/agoge.json
+msgid "Champion Hoplites +25% health, but +5% training time."
+msgstr "هوبليت النخبة: +25% للصحة، لكن +5% لوقت التدريب."
+
+#: simulation/data/technologies/agoge.json simulation/data/technologies/art_of_war.json
+#: simulation/data/technologies/attack_soldiers_will.json
+#: simulation/data/technologies/barracks_batch_training.json
+#: simulation/data/technologies/celtic_auxiliaries.json
+#: simulation/data/technologies/civil_engineering_02.json
+#: simulation/data/technologies/civil_service_02.json
+#: simulation/data/technologies/gather_capacity_carts.json
+#: simulation/data/technologies/gather_farming_chain_pump.json
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+#: simulation/data/technologies/gather_mining_silvermining.json
+#: simulation/data/technologies/gather_mining_slaves.json
+#: simulation/data/technologies/grove_of_fetters.json
+#: simulation/data/technologies/heal_range_2.json
+#: simulation/data/technologies/heal_rate_2.json
+#: simulation/data/technologies/health_regen_units.json
+#: simulation/data/technologies/hellenistic_metropolis.json
+#: simulation/data/technologies/immortals.json simulation/data/technologies/long_walls.json
+#: simulation/data/technologies/nisean_horses.json
+#: simulation/data/technologies/ostracism.json
+#: simulation/data/technologies/parade_of_daphne.json
+#: simulation/data/technologies/pharaonic_cult.json
+#: simulation/data/technologies/poison_arrows.json
+#: simulation/data/technologies/poison_blades.json
+#: simulation/data/technologies/pop_house_02.json
+#: simulation/data/technologies/reformed_army_sele.json
+#: simulation/data/technologies/roman_reforms.json
+#: simulation/data/technologies/ship_capture_resistance.json
+#: simulation/data/technologies/siege_attack.json
+#: simulation/data/technologies/siege_bolt_accuracy.json
+#: simulation/data/technologies/siege_cost_time.json
+#: simulation/data/technologies/siege_health.json
+#: simulation/data/technologies/siege_pack_unpack.json
+#: simulation/data/technologies/silk_road.json
+#: simulation/data/technologies/silvershields.json
+#: simulation/data/technologies/soldier_attack_melee_03.json
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+#: simulation/data/technologies/stable_batch_training.json
+#: simulation/data/technologies/subterranean_aqueducts.json
+#: simulation/data/technologies/tower_health.json
+#: simulation/data/technologies/tower_murderholes.json
+#: simulation/data/technologies/trade_gain_02.json
+#: simulation/data/technologies/traditional_army_sele.json
+#: simulation/data/technologies/unlock_champion_cavalry.json
+#: simulation/data/technologies/unlock_champion_chariots.json
+#: simulation/data/technologies/unlock_champion_infantry.json
+#: simulation/data/technologies/unlock_neodamodes.json
+#: simulation/data/technologies/unlock_spies.json
+#: simulation/data/technologies/warship_arrow_attack.json
+#: simulation/data/technologies/warship_fireship_attack.json
+#: simulation/data/technologies/warship_health.json
+#: simulation/data/technologies/warship_ramming_attack.json
+#: simulation/data/technologies/warship_ranged_attack.json
+#: simulation/data/technologies/warship_siege_attack.json
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Unlocked in City Phase."
+msgstr "تُفتح في مرحلة المدينة."
+
+#: simulation/data/technologies/archer_attack_spread.json
+msgid "Archery Training"
+msgstr "التدريب على الرماية"
+
+#: simulation/data/technologies/archer_attack_spread.json
+msgid "Encouraging soldiers to practice archery improves their accuracy."
+msgstr "تشجيع الجنود على التدرّب على الرماية يحسّن دقّتهم."
+
+#: simulation/data/technologies/archer_attack_spread.json
+msgid "Archers −20% ranged attack spread."
+msgstr "الرماة: −20% لتشتّت الهجوم عن بُعد."
+
+#: simulation/data/technologies/archer_attack_spread.json
+#: simulation/data/technologies/architecture_kush.json
+#: simulation/data/technologies/cavalry_health.json
+#: simulation/data/technologies/civil_engineering_01.json
+#: simulation/data/technologies/civil_service_01.json
+#: simulation/data/technologies/cost_healer.json
+#: simulation/data/technologies/crossbow_training.json
+#: simulation/data/technologies/dock_efficiency.json
+#: simulation/data/technologies/garrison_heal.json
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+#: simulation/data/technologies/gather_farming_harvester.json
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_water_weeding.json
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+#: simulation/data/technologies/gather_mining_serfs.json
+#: simulation/data/technologies/gather_mining_shaftmining.json
+#: simulation/data/technologies/heal_range.json simulation/data/technologies/heal_rate.json
+#: simulation/data/technologies/hoplite_tradition.json
+#: simulation/data/technologies/iphicratean_reforms.json
+#: simulation/data/technologies/krypteia.json
+#: simulation/data/technologies/pheidian_workshop.json
+#: simulation/data/technologies/pop_house_01.json
+#: simulation/data/technologies/resettlement.json
+#: simulation/data/technologies/roman_roads.json
+#: simulation/data/technologies/serapis_cult.json
+#: simulation/data/technologies/soldier_attack_melee_01.json
+#: simulation/data/technologies/soldier_attack_melee_02.json
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+#: simulation/data/technologies/tower_crenellations.json
+#: simulation/data/technologies/tower_range.json
+#: simulation/data/technologies/trade_commercial_treaty.json
+#: simulation/data/technologies/trade_gain_01.json
+#: simulation/data/technologies/trader_health.json
+#: simulation/data/technologies/wagon_trains.json
+msgid "Unlocked in Town Phase."
+msgstr "تُفتح في مرحلة البلدة."
+
+#: simulation/data/technologies/archery_tradition.json
+msgid "Archery Tradition"
+msgstr "تقليد الرماية"
+
+#: simulation/data/technologies/archery_tradition.json
+msgid ""
+"The Indian, Iranian, and Kushite peoples had a tradition of fine archery and a penchant"
+" for using massed archers in battle."
+msgstr "عُرفت شعوب الهند وإيران وكوش ببراعتها في الرماية وبميلها إلى حشد الرماة في المعركة."
+
+#: simulation/data/technologies/archery_tradition.json
+msgid "Archers +10 attack range."
+msgstr "الرماة: +10 لمدى الهجوم."
+
+#: simulation/data/technologies/archery_tradition.json
+#: simulation/data/technologies/cavalry_movement_speed.json
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+#: simulation/data/technologies/gather_capacity_basket.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+#: simulation/data/technologies/gather_farming_plows.json
+#: simulation/data/technologies/gather_farming_seed_drill.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+#: simulation/data/technologies/health_civilians_01.json
+#: simulation/data/technologies/health_females_01.json
+#: simulation/data/technologies/ship_vision.json
+#: simulation/data/technologies/tower_watch.json
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Unlocked in Village Phase."
+msgstr "تُفتح في مرحلة القرية."
+
+#: simulation/data/technologies/architecture_kush.json
+msgid "Monumental Architecture"
+msgstr "العمارة الضخمة"
+
+#: simulation/data/technologies/architecture_kush.json
+msgid "Civic Structures +20% build time, +20% health, and +20% capture points."
+msgstr "المباني المدنية: +20% لوقت البناء، و+20% للصحة، و+20% لنقاط الاستيلاء."
+
+#: simulation/data/technologies/architecture_pers.json
+msgid "Achaemenid Architecture"
+msgstr "العمارة الأخمينية"
+
+#: simulation/data/technologies/architecture_pers.json
+msgid ""
+"The Persians built the wonderful 1677 mile-long Royal Highway from Sardis to Susa; "
+"Darius the Great and Xerxes also built the magnificent Persepolis; Cyrus the Great "
+"greatly improved Ecbatana and virtually 'rebuilt' the old Elamite capital of Susa."
+msgstr "بنى الفرس الطريق الملكي الرائع بطول 1677 ميلًا من سارديس إلى سوسة؛ وبنى دارا الكبير وأحشويروش أيضًا برسيبوليس المهيبة؛ وحسّن قورش الكبير إكباتانا تحسينًا كبيرًا، وأعاد عمليًا بناء سوسة، عاصمة العيلاميين القديمة."
+
+#: simulation/data/technologies/architecture_pers.json
+msgid "Structures +25% health and capture points, but also +20% build time."
+msgstr "المباني: +25% للصحة ونقاط الاستيلاء، لكن أيضًا +20% لوقت البناء."
+
+#: simulation/data/technologies/arsenal_philon.json
+msgid "Arsenal of Philon"
+msgstr "ترسانة فيلون"
+
+#: simulation/data/technologies/arsenal_philon.json
+msgid ""
+"The arsenal was mainly used as a warehouse for materials and instruments for the "
+"equipment of warships."
+msgstr "كانت الترسانة تُستخدم أساسًا مستودعًا للمواد والأدوات اللازمة لتجهيز السفن الحربية."
+
+#: simulation/data/technologies/arsenal_philon.json
+msgid "Warships +1 health/second self-repair rate."
+msgstr "السفن الحربية: +1 لصحة الإصلاح الذاتي في الثانية."
+
+#: simulation/data/technologies/arsenal_philon.json
+#: simulation/data/technologies/equine_transports.json
+#: simulation/data/technologies/juggernauts.json
+msgid "Unlocked in City Phase. Requires “Shipwrights.”"
+msgstr "تُفتح في مرحلة المدينة. تتطلب «بناة السفن»."
+
+#: simulation/data/technologies/art_of_war.json
+msgid "Sun Tzu's \"The Art of War\""
+msgstr "«فن الحرب» لسون تزو"
+
+#: simulation/data/technologies/art_of_war.json
+msgid "Sūnzǐ Bīngfǎ"
+msgstr "سونزي بينغفا"
+
+#: simulation/data/technologies/art_of_war.json
+msgid ""
+"This famous and most important work of the Seven Military Classics teaches Han "
+"commanders everything about planning battles, maintaining armies, and defeating one's "
+"enemies."
+msgstr "يعلّم هذا العمل الشهير، وهو أهم أعمال «الكلاسيكيات العسكرية السبع»، قادة هان كل ما يتصل بالتخطيط للمعارك وإعالة الجيوش وهزيمة الأعداء."
+
+#: simulation/data/technologies/art_of_war.json
+msgid "All Citizen-Soldiers −20% required promotion experience."
+msgstr "جميع الجنود المواطنين: −20% لخبرة الترقية المطلوبة."
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "Will to Fight"
+msgstr "إرادة القتال"
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "The will to fight is crucial to victory. Inspire your troops with higher pay."
+msgstr "إرادة القتال حاسمة للنصر. ألهم قواتك بأجور أعلى."
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "Soldiers, Siege Engines, and Ships +25% attack damage."
+msgstr "الجنود وآلات الحصار والسفن: +25% لضرر الهجوم."
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "Dynamis"
+msgstr "ديناميس"
+
+#: simulation/data/technologies/barracks_batch_training.json
+msgid ""
+"Decreases training time of infantry if they are trained in batches or companies. Large "
+"batches will benefit more than small batches.\n"
+"In mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "يقلّل وقت تدريب المشاة إذا دُرّبوا بالدفعات أو السرايا. تستفيد الدفعات الكبيرة أكثر من الدفعات الصغيرة.\nوبلغة الرياضيات: يُقسم وقت تدريب الدفعة الواحدة على `batchSize^0.1`."
+
+#: simulation/data/technologies/barracks_batch_training.json
+msgid "Decreases batch training time of units trained in Barracks."
+msgstr "يقلّل وقت التدريب بالدفعات للوحدات المدرَّبة في الثكنات."
+
+#: simulation/data/technologies/barracks_batch_training.json
+#: simulation/data/technologies/stable_batch_training.json
+msgid "Conscription"
+msgstr "التجنيد الإلزامي"
+
+#: simulation/data/technologies/cavalry_health.json
+msgid "Horse Breeding"
+msgstr "تربية الخيول"
+
+#: simulation/data/technologies/cavalry_health.json
+msgid "Selectively breed better war horses."
+msgstr "ربِّ خيول حرب أفضل بالانتقاء."
+
+#: simulation/data/technologies/cavalry_health.json
+msgid "Cavalry +10% health."
+msgstr "الفرسان: +10% للصحة."
+
+#: simulation/data/technologies/cavalry_movement_speed.json
+msgid "Horse Racing"
+msgstr "سباق الخيول"
+
+#: simulation/data/technologies/cavalry_movement_speed.json
+msgid "Train your horses to move faster."
+msgstr "درّب خيولك على التحرّك بسرعة أكبر."
+
+#: simulation/data/technologies/cavalry_movement_speed.json
+msgid "Cavalry +10% walk speed."
+msgstr "الفرسان: +10% لسرعة المشي."
+
+#: simulation/data/technologies/celtic_auxiliaries.json
+msgid "Celtic Auxiliaries"
+msgstr "القوات المساعدة السلتية"
+
+#: simulation/data/technologies/celtic_auxiliaries.json
+msgid "The Second Punic War, Celtic troops were mainly auxiliaries."
+msgstr "في الحرب البونية الثانية، كانت القوات السلتية في معظمها قوات مساعدة."
+
+#: simulation/data/technologies/celtic_auxiliaries.json
+msgid "Mercenaries −50% metal cost but +50 food cost."
+msgstr "المرتزقة: −50% لتكلفة المعدن، لكن +50 لتكلفة الغذاء."
+
+#: simulation/data/technologies/civbonuses/brit_woad_warriors.json
+msgid "Woad Warriors"
+msgstr "محاربو الوسمة"
+
+#: simulation/data/technologies/civbonuses/brit_woad_warriors.json
+msgid ""
+"Britons paint their bodies with Woad, which produces a blue color and gives them a "
+"fiercesome appearance in battle."
+msgstr "يصبغ البريطانيون أجسادهم بالوسمة، فتمنحهم لونًا أزرق ومظهرًا مرعبًا في المعركة."
+
+#: simulation/data/technologies/civbonuses/brit_woad_warriors.json
+msgid "All Infantry Units +5% movement speed, and gain +1 loot taking."
+msgstr "جميع وحدات المشاة: +5% لسرعة الحركة، وتكسب +1 من الغنيمة عند أخذها."
+
+#: simulation/data/technologies/civbonuses/cart_walls.json
+msgid "Triple Walls"
+msgstr "الأسوار الثلاثية"
+
+#: simulation/data/technologies/civbonuses/cart_walls.json
+msgid ""
+"Carthaginians built their city walls in three concentric circuits. These walls were "
+"never breached. Even when the city was taken by the Romans, it was via the city's "
+"harbor, not by storming its walls."
+msgstr "بنى القرطاجيون أسوار مدينتهم في ثلاث دوائر متحدة المركز. لم تُخترق هذه الأسوار قط؛ فحتى حين استولى الرومان على المدينة، دخلوها عبر مينائها لا باقتحام أسوارها."
+
+#: simulation/data/technologies/civbonuses/cart_walls.json
+msgid "City Walls +200% health, but +100% build time and stone cost."
+msgstr "أسوار المدينة: +200% للصحة، لكن +100% لوقت البناء وتكلفة الحجر."
+
+#: simulation/data/technologies/civbonuses/celt_structures.json
+msgid "Wooden Construction"
+msgstr "البناء بالخشب"
+
+#: simulation/data/technologies/civbonuses/celt_structures.json
+msgid "Celtic structures were mostly made of wood with rubble foundations."
+msgstr "كانت المباني السلتية تُبنى في معظمها من الخشب على أساسات من الركام."
+
+#: simulation/data/technologies/civbonuses/celt_structures.json
+msgid "Structures −20% build time, −20% health, and −20% capture points."
+msgstr "المباني: −20% لوقت البناء، و−20% للصحة، و−20% لنقاط الاستيلاء."
+
+#: simulation/data/technologies/civbonuses/delian_league.json
+msgid "Delian League"
+msgstr "حلف ديلوس"
+
+#: simulation/data/technologies/civbonuses/delian_league.json
+msgid ""
+"Shortly after the great naval victories at Salamis and Mykale, the Greek city-states "
+"instituted the so-called Delian League in 478 BC, whose purpose was to push the "
+"Persians out of the Aegean region. The allied states contributed ships and money, while"
+" the Athenians offered their entire navy."
+msgstr "بعد الانتصارات البحرية الكبرى في سلاميس وميكالي بوقت قصير، أنشأت دول المدن اليونانية ما عُرف بحلف ديلوس عام 478 ق.م، وكان هدفه إخراج الفرس من منطقة بحر إيجة. ساهمت الدول الحليفة بالسفن والمال، بينما قدّم الأثينيون أسطولهم بأكمله."
+
+#: simulation/data/technologies/civbonuses/delian_league.json
+msgid "Ships −25% construction time."
+msgstr "السفن: −25% لوقت البناء."
+
+#: simulation/data/technologies/civbonuses/gaul_cavalry.json
+msgid "Superior Cavalry"
+msgstr "فرسان متفوقون"
+
+#: simulation/data/technologies/civbonuses/gaul_cavalry.json
+msgid ""
+"The Gauls were well-known for their effective cavalry. Celtic mercenaries were in "
+"demand throughout the Mediterranean."
+msgstr "اشتهر الغال بفعالية فرسانهم، وكان المرتزقة السلتيون مطلوبين في أنحاء البحر المتوسط."
+
+#: simulation/data/technologies/civbonuses/gaul_cavalry.json
+msgid "Cavalry +10% melee attack damage."
+msgstr "الفرسان: +10% لضرر هجوم القتال القريب."
+
+#: simulation/data/technologies/civbonuses/germ_meat.json
+msgid "Bovine Tradition"
+msgstr "تقليد الماشية"
+
+#: simulation/data/technologies/civbonuses/germ_meat.json
+msgid ""
+"Germanic convoys brought livestock, in particular cattle, and placed great importance "
+"on these animals for religious sacrifices."
+msgstr "جلبت القوافل الجرمانية المواشي، ولا سيما الأبقار، وأولت هذه الحيوانات أهمية كبيرة في القرابين الدينية."
+
+#: simulation/data/technologies/civbonuses/germ_meat.json
+msgid "Civilians +100% meat gather rate."
+msgstr "المدنيون: +100% لمعدّل جمع اللحم."
+
+#: simulation/data/technologies/civbonuses/germ_women.json
+msgid "Cimbrian Caravans"
+msgstr "القوافل الكيمبرية"
+
+#: simulation/data/technologies/civbonuses/germ_women.json
+msgid "Women and children accompanied the Germanic armies on long-range migrations."
+msgstr "رافقت النساء والأطفال الجيوش الجرمانية في هجراتها البعيدة."
+
+#: simulation/data/technologies/civbonuses/germ_women.json
+msgid "Civilians +0.5 movement speed."
+msgstr "المدنيون: +0.5 لسرعة الحركة."
+
+#: simulation/data/technologies/civbonuses/greek_structures.json
+msgid "Hellenic Architecture"
+msgstr "العمارة اليونانية"
+
+#: simulation/data/technologies/civbonuses/greek_structures.json
+msgid "The Greeks used stone construction from early Mycenaean times."
+msgstr "استخدم اليونانيون البناء بالحجر منذ العصور الميسينية المبكرة."
+
+#: simulation/data/technologies/civbonuses/greek_structures.json
+msgid "Structures +10% health and +10% capture points."
+msgstr "المباني: +10% للصحة و+10% لنقاط الاستيلاء."
+
+#: simulation/data/technologies/civbonuses/han_population.json
+msgid "Federated States"
+msgstr "الدول المتحدة"
+
+#: simulation/data/technologies/civbonuses/han_population.json
+msgid ""
+"By uniting China under one emperor, the Han Dynasty ruled over 40 million people, one "
+"of the largest empires of antiquity by population."
+msgstr "بتوحيد الصين تحت إمبراطور واحد، حكمت أسرة هان أكثر من 40 مليون نسمة، فكانت إحدى أكبر إمبراطوريات العصور القديمة من حيث عدد السكان."
+
+#: simulation/data/technologies/civbonuses/han_population.json
+#: simulation/data/technologies/civbonuses/maur_population.json
+#: simulation/data/technologies/civbonuses/pers_population.json
+msgid "+10% maximum population limit."
+msgstr "+10% لحدّ السكان الأقصى."
+
+#: simulation/data/technologies/civbonuses/han_walls.json
+msgid "Great Wall"
+msgstr "السور العظيم"
+
+#: simulation/data/technologies/civbonuses/han_walls.json
+msgid ""
+"The Han built massive walls made from rammed earth. These were gigantic fortifications "
+"several meters thick and stretching for kilometers."
+msgstr "بنى الهان أسوارًا ضخمة من التراب المدكوك؛ تحصينات عملاقة بسماكة عدة أمتار وتمتد كيلومترات."
+
+#: simulation/data/technologies/civbonuses/han_walls.json
+msgid "City Walls +50% health."
+msgstr "أسوار المدينة: +50% للصحة."
+
+#: simulation/data/technologies/civbonuses/mace_storehouse.json
+msgid "Resource-Rich Economy"
+msgstr "اقتصاد غني بالموارد"
+
+#: simulation/data/technologies/civbonuses/mace_storehouse.json
+msgid "The Macedonian economy relied greatly on their vast natural resources."
+msgstr "اعتمد اقتصاد المقدونيين اعتمادًا كبيرًا على مواردهم الطبيعية الواسعة."
+
+#: simulation/data/technologies/civbonuses/mace_storehouse.json
+msgid "Storehouse technologies −100% research time."
+msgstr "تقنيات المخزن: −100% لوقت البحث."
+
+#: simulation/data/technologies/civbonuses/maur_elephants.json
+msgid "Elephant Tradition"
+msgstr "تقليد الفيلة"
+
+#: simulation/data/technologies/civbonuses/maur_elephants.json
+msgid ""
+"India is the land of the elephants. Elephant warfare originated in India and continued "
+"for millennia. It was also the source of elephants for the eastern Mediterranean. "
+"Indian kings were able to field large numbers of war elephants."
+msgstr "الهند أرض الفيلة؛ فقد نشأت حروب الفيلة فيها واستمرت آلاف السنين، وكانت أيضًا مصدر الفيلة لشرق البحر المتوسط، إذ استطاع ملوك الهند حشد أعداد كبيرة من فيلة الحرب."
+
+#: simulation/data/technologies/civbonuses/maur_elephants.json
+msgid "Elephants −30% training time."
+msgstr "الفيلة: −30% لوقت التدريب."
+
+#: simulation/data/technologies/civbonuses/maur_population.json
+msgid "Emperor of Emperors"
+msgstr "إمبراطور الأباطرة"
+
+#: simulation/data/technologies/civbonuses/maur_population.json
+msgid "Chakravarti Samrāt"
+msgstr "تشاكرافارتي سامرات"
+
+#: simulation/data/technologies/civbonuses/maur_population.json
+msgid ""
+"The Mauryan Empire encompassed dozens of formerly independent kingdoms over an area of "
+"5 million square kilometers, with a population of close to 60 million people. The "
+"Mauryan regents held the title Emperor of Emperors and commanded a standing army of "
+"600,000 infantry, 9000 elephants, 8000 chariots, and 30,000 cavalry, making it arguably"
+" the largest army of its time."
+msgstr "ضمت إمبراطورية الماوريا عشرات الممالك التي كانت مستقلة من قبل، على مساحة 5 ملايين كيلومتر مربع، وبعدد سكان يقارب 60 مليون نسمة. حمل حكام الماوريا لقب إمبراطور الأباطرة وقادوا جيشًا نظاميًا من 600,000 من المشاة و9000 فيل و8000 عربة و30,000 فارس، ما جعله على الأرجح أكبر جيوش عصره."
+
+#: simulation/data/technologies/civbonuses/maur_walls.json
+msgid "Wooden Walls"
+msgstr "الأسوار الخشبية"
+
+#: simulation/data/technologies/civbonuses/maur_walls.json
+msgid "The Mauryas built their city walls out of wood, an abundant natural resource in India."
+msgstr "بنى الماوريا أسوار مدنهم من الخشب، وهو مورد طبيعي وفير في الهند."
+
+#: simulation/data/technologies/civbonuses/maur_walls.json
+msgid "City Walls −20% build time and −20% health."
+msgstr "أسوار المدينة: −20% لوقت البناء و−20% للصحة."
+
+#: simulation/data/technologies/civbonuses/pers_population.json
+msgid "Great King's Levy"
+msgstr "تعبئة الملك العظيم"
+
+#: simulation/data/technologies/civbonuses/pers_population.json
+msgid ""
+"The Persians could and did levy a large number of infantry during wartime due to the "
+"sheer size of the Achaemenid Empire and the way in which it was set-up. In general the "
+"Persian infantry was well trained and fought with great tenacity. However while this "
+"was true the infantry were poor hand-to-hand, close combat fighters. Also, with the "
+"exception of the elite regiments, the Persian infantry was not a standing professional "
+"force."
+msgstr "استطاع الفرس تعبئة أعداد كبيرة من المشاة في زمن الحرب، وفعلوا ذلك فعلًا، بفضل ضخامة الإمبراطورية الأخمينية وطريقة تنظيمها. وكان المشاة الفرس عمومًا حسني التدريب ويقاتلون بعناد كبير، لكنهم كانوا ضعفاء في القتال القريب وجهًا لوجه، كما لم يكونوا، باستثناء أفواج النخبة، قوة نظامية محترفة."
+
+#: simulation/data/technologies/civbonuses/ptol_structures.json
+msgid "Sun-dried Mud Bricks"
+msgstr "الطوب اللبن المجفف بالشمس"
+
+#: simulation/data/technologies/civbonuses/ptol_structures.json
+msgid ""
+"Sun-dried mud bricks were a common building material in hot and dry areas, especially "
+"where wood was scarce. Although not as strong and durable as fired bricks or natural "
+"stone and vulnerable to constant rains and heavy floods, mud bricks have the advantage "
+"they are cheap and easy to produce."
+msgstr "كان الطوب اللبن المجفف بالشمس مادة بناء شائعة في المناطق الحارة والجافة، ولا سيما حيث ندر الخشب. ورغم أنه أقل قوة ومتانة من الطوب المحروق أو الحجر الطبيعي، وأكثر عرضة للأمطار المتواصلة والفيضانات الشديدة، فإن ميزته أنه رخيص وسهل الإنتاج."
+
+#: simulation/data/technologies/civbonuses/ptol_structures.json
+msgid ""
+"Houses and Economic Structures −40% wood cost, health, and capture points as well as "
+"+50% build time."
+msgstr "البيوت والمباني الاقتصادية: −40% لتكلفة الخشب والصحة ونقاط الاستيلاء، و+50% لوقت البناء."
+
+#: simulation/data/technologies/civbonuses/rome_siege.json
+msgid "Legionary Engineers"
+msgstr "مهندسو الفيالق"
+
+#: simulation/data/technologies/civbonuses/rome_siege.json
+msgid "Soldiers were well Trained to Operate Siege Engines."
+msgstr "كان الجنود مدرَّبين جيدًا على تشغيل آلات الحصار."
+
+#: simulation/data/technologies/civbonuses/rome_siege.json
+msgid "Siege Catapults and Onagers 10% faster fire rate and +20% movement speed."
+msgstr "منجنيقات الحصار والأوناغر: معدل إطلاق أسرع بنسبة 10% و+20% لسرعة الحركة."
+
+#: simulation/data/technologies/civbonuses/sele_farms.json
+msgid "Fertile Crescent"
+msgstr "الهلال الخصيب"
+
+#: simulation/data/technologies/civbonuses/sele_farms.json
+msgid ""
+"The Seleucid empire was located in a highly fertile region with productive soils. Farms"
+" are cheaper and faster to build."
+msgstr "قامت الإمبراطورية السلوقية في منطقة شديدة الخصوبة ذات تربة منتجة. المزارع أرخص وأسرع بناءً."
+
+#: simulation/data/technologies/civbonuses/sele_farms.json
+msgid "Farms −25% wood cost and −75% build time."
+msgstr "المزارع: −25% لتكلفة الخشب و−75% لوقت البناء."
+
+#: simulation/data/technologies/civil_engineering_01.json
+msgid "Improved Construction"
+msgstr "تحسين البناء"
+
+#: simulation/data/technologies/civil_engineering_01.json
+msgid "All structures −10% build time and −10% cost."
+msgstr "جميع المباني: −10% لوقت البناء و−10% للتكلفة."
+
+#: simulation/data/technologies/civil_engineering_01.json
+#: simulation/data/technologies/civil_engineering_02.json
+msgid "Gōngchéng"
+msgstr "غونغتشنغ"
+
+#: simulation/data/technologies/civil_engineering_02.json
+msgid "Robust Architecture"
+msgstr "عمارة متينة"
+
+#: simulation/data/technologies/civil_engineering_02.json
+msgid "All structures +20% health."
+msgstr "جميع المباني: +20% للصحة."
+
+#: simulation/data/technologies/civil_service_01.json
+msgid "Efficient Bureaucracy"
+msgstr "بيروقراطية فعّالة"
+
+#: simulation/data/technologies/civil_service_01.json
+msgid "Ministers −50% train time."
+msgstr "الوزراء: −50% لوقت التدريب."
+
+#: simulation/data/technologies/civil_service_01.json
+#: simulation/data/technologies/civil_service_02.json
+msgid "Guānliáo"
+msgstr "غوانلياو"
+
+#: simulation/data/technologies/civil_service_02.json
+msgid "Intensive Training"
+msgstr "التدريب المكثف"
+
+#: simulation/data/technologies/civil_service_02.json
+msgid "Ministers +50% health."
+msgstr "الوزراء: +50% للصحة."
+
+#: simulation/data/technologies/colonization.json
+msgid "Colonization"
+msgstr "الاستيطان"
+
+#: simulation/data/technologies/colonization.json
+msgid ""
+"Carthaginians established many trading centers as colonies and ultimately held dominion"
+" over 300 cities and towns in North Africa alone."
+msgstr "أسس القرطاجيون مراكز تجارية كثيرة كمستعمرات، وبسطوا في نهاية المطاف سيطرتهم على 300 مدينة وبلدة في شمال أفريقيا وحدها."
+
+#: simulation/data/technologies/colonization.json
+msgid "Civic Structures (Civic Center, Temples, and Houses) −25% build time and resource costs."
+msgstr "المباني المدنية (المركز المدني والمعابد والبيوت): −25% لوقت البناء وتكاليف الموارد."
+
+#: simulation/data/technologies/cost_healer.json
+msgid "Sacrificial Ritual"
+msgstr "طقوس القرابين"
+
+#: simulation/data/technologies/cost_healer.json
+msgid ""
+"Sacrificial rituals were quite common in ancient times, whether to satisfy the gods, "
+"calm natural disasters, or even improve harvests."
+msgstr "كانت طقوس القرابين شائعة جدًا في العصور القديمة، سواء لإرضاء الآلهة أو تهدئة الكوارث الطبيعية أو حتى تحسين المحاصيل."
+
+#: simulation/data/technologies/cost_healer.json
+msgid "Healers –40% training time, and the metal cost is removed."
+msgstr "المعالجون: –40% لوقت التدريب، وتُلغى تكلفة المعدن."
+
+#: simulation/data/technologies/crossbow_training.json
+msgid "Crossbow Training"
+msgstr "التدريب على القوس المستعرض"
+
+#: simulation/data/technologies/crossbow_training.json
+msgid "The Han had a penchant for using massed crossbowmen in battle."
+msgstr "مال الهان إلى حشد رماة القوس المستعرض في المعركة."
+
+#: simulation/data/technologies/crossbow_training.json
+msgid "Crossbow Infantry −20% train time."
+msgstr "مشاة القوس المستعرض: −20% لوقت التدريب."
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Shipwrights"
+msgstr "بناة السفن"
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Faber Navalis"
+msgstr "فابر نافاليس"
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Employ skilled shipwrights with specialized tools to speed up ship construction."
+msgstr "وظّف بناة سفن مهرة بأدوات متخصصة لتسريع بناء السفن."
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid ""
+"Docks work 20% faster (Ships −20% build time; Technologies −20% research time) and are "
+"built 20% faster. Unlocks special naval technologies for some civilizations."
+msgstr "تعمل الموانئ بسرعة أكبر بنسبة 20% (السفن: −20% لوقت البناء؛ التقنيات: −20% لوقت البحث) وتُبنى بسرعة أكبر بنسبة 20%. تفتح تقنيات بحرية خاصة لبعض الحضارات."
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Naupēgoi"
+msgstr "ناوبيغوي"
+
+#: simulation/data/technologies/equine_transports.json
+msgid "Equine Transports"
+msgstr "ناقلات الخيول"
+
+#: simulation/data/technologies/equine_transports.json
+msgid ""
+"Early Achaemenid rulers acted towards making Persia the first great Asian empire to "
+"rule the seas. The Great King behaved favourably towards the various sea peoples in "
+"order to secure their services, but also carried out various marine initiatives. During"
+" the reign of Darius the Great, for example, a canal was built in Egypt and a Persian "
+"navy was sent exploring the Indus river. According to Herodotus, some 300 ships in the "
+"Persian navy were retrofitted to carry horses and their riders."
+msgstr "عمل حكام الأخمينيين الأوائل على جعل فارس أول إمبراطورية آسيوية عظمى تسيطر على البحار. عامل الملك العظيم شعوب البحر المختلفة معاملة حسنة ليضمن خدماتها، وقام أيضًا بمبادرات بحرية متنوعة؛ ففي عهد دارا الكبير مثلًا حُفرت قناة في مصر وأُرسل أسطول فارسي لاستكشاف نهر السند. وبحسب هيرودوت، جُهّزت نحو 300 سفينة في الأسطول الفارسي لحمل الخيول وفرسانها."
+
+#: simulation/data/technologies/equine_transports.json
+msgid "Phoenician Triremes gain the ability to train Cavalry."
+msgstr "تكسب سفن الترايريم الفينيقية القدرة على تدريب الفرسان."
+
+#: simulation/data/technologies/exploration.json
+msgid "Exploration"
+msgstr "الاستكشاف"
+
+#: simulation/data/technologies/exploration.json
+msgid ""
+"Nobody knew better than the Carthaginians where in the ancient world they were going "
+"and going to go; their merchant traders had missions to everywhere. The Chinese were "
+"noted explorers, once sending a fleet of ships into the Indian Ocean to expand their "
+"knowledge and open up new trade routes."
+msgstr "لم يعرف أحد في العالم القديم وجهته وطريقه أفضل من القرطاجيين؛ فقد وصل تجارهم في مهماتهم إلى كل مكان. واشتهر الصينيون أيضًا بالاستكشاف، فأرسلوا ذات مرة أسطولًا إلى المحيط الهندي لتوسيع معارفهم وفتح طرق تجارية جديدة."
+
+#: simulation/data/technologies/exploration.json
+msgid "Unlocked in Village Phase. Requires “Lookouts.”"
+msgstr "تُفتح في مرحلة القرية. تتطلب «المراقبين»."
+
+#: simulation/data/technologies/exploration.json
+msgid "Traders and Ships +20% vision range."
+msgstr "التجار والسفن: +20% لمدى الرؤية."
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Salt Curing"
+msgstr "التمليح"
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Salting allows to preserve fish longer."
+msgstr "يتيح التمليح حفظ السمك مدة أطول."
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Unlocked in Village Phase. Requires “Fishing Nets.”"
+msgstr "تُفتح في مرحلة القرية. تتطلب «شباك الصيد»."
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Fishing Boats +20 food capacity."
+msgstr "قوارب الصيد: +20 لسعة الغذاء."
+
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+msgid "Fishing Nets"
+msgstr "شباك الصيد"
+
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+msgid "Use nets to improve the productivity of fishing boats."
+msgstr "استخدم الشباك لتحسين إنتاجية قوارب الصيد."
+
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+msgid "Fishing Boats +30% fish gather rate. Unlocks “Salt Curing.”"
+msgstr "قوارب الصيد: +30% لمعدّل جمع السمك. تفتح «التمليح»."
+
+#: simulation/data/technologies/garrison_heal.json
+msgid "Living Conditions"
+msgstr "ظروف المعيشة"
+
+#: simulation/data/technologies/garrison_heal.json
+msgid "Units regain health over time while garrisoned."
+msgstr "تستعيد الوحدات صحتها مع الوقت أثناء وجودها داخل الحامية."
+
+#: simulation/data/technologies/garrison_heal.json
+msgid "Structures +1 garrison heal rate."
+msgstr "المباني: +1 لمعدّل علاج الحامية."
+
+#: simulation/data/technologies/gather_ahimsa.json
+msgid "Ahimsa"
+msgstr "أهيمسا"
+
+#: simulation/data/technologies/gather_ahimsa.json
+msgid ""
+"Ahimsa is the ancient Indian principle of nonviolence which applies to actions towards "
+"all living beings. It is a key virtue in Indian religions like Jainism, Buddhism, "
+"Hinduism, and Sikhism."
+msgstr "الأهيمسا مبدأ هندي قديم يقوم على اللاعنف تجاه جميع الكائنات الحية، وهو فضيلة أساسية في ديانات هندية كالجاينية والبوذية والهندوسية والسيخية."
+
+#: simulation/data/technologies/gather_ahimsa.json
+msgid "Units +100% fruit gather rate, but −80% meat and fish gather."
+msgstr "الوحدات: +100% لمعدّل جمع الفاكهة، لكن −80% لجمع اللحم والسمك."
+
+#: simulation/data/technologies/gather_animals_stockbreeding.json
+msgid "Stockbreeding"
+msgstr "تربية المواشي"
+
+#: simulation/data/technologies/gather_animals_stockbreeding.json
+msgid "Breed livestock to slaughter for meat."
+msgstr "ربِّ المواشي لذبحها من أجل اللحم."
+
+#: simulation/data/technologies/gather_animals_stockbreeding.json
+msgid "Domestic Animals −25% breeding time."
+msgstr "الحيوانات الأليفة: −25% لوقت التربية."
+
+#: simulation/data/technologies/gather_capacity_basket.json
+msgid "Baskets"
+msgstr "السلال"
+
+#: simulation/data/technologies/gather_capacity_basket.json
+msgid "Workers use baskets. Increases shuttling capacity for all resources."
+msgstr "يستخدم العمال السلال، فتزداد سعة نقلهم لجميع الموارد."
+
+#: simulation/data/technologies/gather_capacity_basket.json
+#: simulation/data/technologies/gather_capacity_carts.json
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+msgid "Workers +5 resource capacity."
+msgstr "العمال: +5 لسعة الموارد."
+
+#: simulation/data/technologies/gather_capacity_carts.json
+msgid "Horse-drawn Carts"
+msgstr "العربات التي تجرها الخيول"
+
+#: simulation/data/technologies/gather_capacity_carts.json
+msgid "Workers use horse-drawn carts. Increases shuttling capacity for all resources."
+msgstr "يستخدم العمال عربات تجرها الخيول، فتزداد سعة نقلهم لجميع الموارد."
+
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+msgid "Wheelbarrow"
+msgstr "عربة اليد"
+
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+msgid "Workers use wheelbarrows. Increases shuttling capacity for all resources."
+msgstr "يستخدم العمال عربات اليد، فتزداد سعة نقلهم لجميع الموارد."
+
+#: simulation/data/technologies/gather_farming_chain_pump.json
+msgid "Chain Pump"
+msgstr "المضخة السلسلية"
+
+#: simulation/data/technologies/gather_farming_chain_pump.json
+msgid "Install a chain pump for improved irrigation."
+msgstr "ركّب مضخة سلسلية لتحسين الري."
+
+#: simulation/data/technologies/gather_farming_chain_pump.json
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+#: simulation/data/technologies/gather_farming_plows.json
+#: simulation/data/technologies/gather_farming_seed_drill.json
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+#: simulation/data/technologies/gather_farming_water_weeding.json
+msgid "Workers +20% grain gather rate."
+msgstr "العمال: +20% لمعدّل جمع الحبوب."
+
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+msgid "Fertilizer"
+msgstr "السماد"
+
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+msgid "Extra nutrients for farms."
+msgstr "عناصر غذائية إضافية للمزارع."
+
+#: simulation/data/technologies/gather_farming_harvester.json
+msgid "Harvesting Machine"
+msgstr "آلة الحصاد"
+
+#: simulation/data/technologies/gather_farming_harvester.json
+msgid "The Gauls invented an harvesting machine, making it much easier to harvest grain."
+msgstr "اخترع الغال آلة حصاد جعلت حصاد الحبوب أسهل بكثير."
+
+#: simulation/data/technologies/gather_farming_harvester.json
+msgid "Workers +10% grain gather rate."
+msgstr "العمال: +10% لمعدّل جمع الحبوب."
+
+#: simulation/data/technologies/gather_farming_plows.json
+msgid "Iron Plow"
+msgstr "المحراث الحديدي"
+
+#: simulation/data/technologies/gather_farming_plows.json
+msgid "Equip your workers with iron plows, animal-drawn instruments to turn the sod."
+msgstr "جهّز عمالك بمحاريث حديدية تجرها الحيوانات لقلب التربة."
+
+#: simulation/data/technologies/gather_farming_seed_drill.json
+msgid "Seed Drill"
+msgstr "بذّارة الحبوب"
+
+#: simulation/data/technologies/gather_farming_seed_drill.json
+msgid "Equip your workers with seed drills."
+msgstr "جهّز عمالك ببذّارات الحبوب."
+
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+msgid "Gather Training"
+msgstr "التدريب على الجمع"
+
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+msgid "Training for workers to increase farm gathering speed."
+msgstr "تدريب العمال على زيادة سرعة جمع المحاصيل من المزارع."
+
+#: simulation/data/technologies/gather_farming_water_weeding.json
+msgid "Water Weeding"
+msgstr "إزالة أعشاب الماء"
+
+#: simulation/data/technologies/gather_farming_water_weeding.json
+msgid "Remove water weeds to preserve nutrients for the rice plants."
+msgstr "أزل الأعشاب المائية للحفاظ على العناصر الغذائية لنباتات الأرز."
+
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+msgid "Iron Axe Heads"
+msgstr "رؤوس الفؤوس الحديدية"
+
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+msgid "Increases wood gathering rates for trees."
+msgstr "تزيد معدّلات جمع الخشب من الأشجار."
+
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+msgid "Workers +25% wood gather rate."
+msgstr "العمال: +25% لمعدّل جمع الخشب."
+
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+msgid "Sharp Axe Heads"
+msgstr "رؤوس الفؤوس الحادة"
+
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+msgid "Stronger Axe"
+msgstr "فأس أقوى"
+
+#: simulation/data/technologies/gather_mining_serfs.json
+msgid "Serfs"
+msgstr "الأقنان"
+
+#: simulation/data/technologies/gather_mining_serfs.json
+msgid "Heilōtes"
+msgstr "هيلوتيس"
+
+#: simulation/data/technologies/gather_mining_serfs.json
+msgid "Compel serfs to help your workers quarry stone. Increases stone gathering rates."
+msgstr "أجبر الأقنان على مساعدة عمالك في استخراج الحجر من المحاجر. تزيد معدّلات جمع الحجر."
+
+#: simulation/data/technologies/civbonuses/cart_stone_01.json
+#: simulation/data/technologies/civbonuses/cart_stone_02.json
+#: simulation/data/technologies/civbonuses/cart_stone_03.json
+#: simulation/data/technologies/gather_mining_serfs.json
+#: simulation/data/technologies/gather_mining_servants.json
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Workers +25% stone gather rate."
+msgstr "العمال: +25% لمعدّل جمع الحجر."
+
+#: simulation/data/technologies/civbonuses/cart_stone_01.json
+#: simulation/data/technologies/civbonuses/cart_stone_02.json
+#: simulation/data/technologies/civbonuses/cart_stone_03.json
+#: simulation/data/technologies/gather_mining_servants.json
+msgid "Servants"
+msgstr "الخدم"
+
+#: simulation/data/technologies/civbonuses/cart_stone_01.json
+#: simulation/data/technologies/civbonuses/cart_stone_02.json
+#: simulation/data/technologies/civbonuses/cart_stone_03.json
+#: simulation/data/technologies/gather_mining_servants.json
+msgid "Hire servants to help quarry stone. Increases stone gathering rates."
+msgstr "استأجر خدمًا للمساعدة في استخراج الحجر من المحاجر. تزيد معدّلات جمع الحجر."
+
+#: simulation/data/technologies/gather_mining_servants.json
+msgid "Douloi"
+msgstr "دولوي"
+
+#: simulation/data/technologies/gather_mining_shaftmining.json
+msgid "Shaft Mining"
+msgstr "التعدين بالآبار"
+
+#: simulation/data/technologies/gather_mining_shaftmining.json
+msgid "Develop shaft mining. Increases metal gathering rates."
+msgstr "طوّر التعدين بالآبار. يزيد معدّلات جمع المعدن."
+
+#: simulation/data/technologies/gather_mining_shaftmining.json
+#: simulation/data/technologies/gather_mining_silvermining.json
+#: simulation/data/technologies/gather_mining_wedgemallet.json
+msgid "Workers +25% metal gather rate."
+msgstr "العمال: +25% لمعدّل جمع المعدن."
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Silver Mining"
+msgstr "تعدين الفضة"
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Mines of Laureion"
+msgstr "مناجم لاوريون"
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Mines of Krenides"
+msgstr "مناجم كرينيدس"
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Strike a vein of precious silver. Increases metal gathering rates."
+msgstr "اعثر على عرق من الفضة الثمينة. يزيد معدّلات جمع المعدن."
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Slaves"
+msgstr "العبيد"
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Servi"
+msgstr "سيرفي"
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Buy slaves to help your workers quarry stone. Increases stone gathering rates."
+msgstr "اشترِ عبيدًا لمساعدة عمالك في استخراج الحجر من المحاجر. يزيد معدّلات جمع الحجر."
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Andrapoda"
+msgstr "أندرابودا"
+
+#: simulation/data/technologies/gather_mining_wedgemallet.json
+msgid "Wedge and Mallet"
+msgstr "الإسفين والمطرقة"
+
+#: simulation/data/technologies/gather_mining_wedgemallet.json
+msgid "Equip your workers with helpful tools. Increases metal gathering rates."
+msgstr "جهّز عمالك بأدوات مفيدة. يزيد معدّلات جمع المعدن."
+
+#: simulation/data/technologies/gather_wicker_baskets.json
+#: simulation/data/technologies/gather_wicker_baskets_maur.json
+msgid "Wicker Baskets"
+msgstr "السلال المنسوجة"
+
+#: simulation/data/technologies/gather_wicker_baskets.json
+#: simulation/data/technologies/gather_wicker_baskets_maur.json
+msgid "Equip your foragers with wicker baskets for foraging."
+msgstr "جهّز جامعي الثمار بسلال منسوجة لجمعها."
+
+#: simulation/data/technologies/gather_wicker_baskets.json
+#: simulation/data/technologies/gather_wicker_baskets_maur.json
+msgid "Workers +50% fruit gather rate."
+msgstr "العمال: +50% لمعدّل جمع الفاكهة."
+
+#: simulation/data/technologies/grove_of_fetters.json
+msgid "Grove of Fetters"
+msgstr "بستان القيود"
+
+#: simulation/data/technologies/grove_of_fetters.json
+msgid "Congregations held at specially adorned groves performed rites of sacrifice."
+msgstr "كانت التجمعات المنعقدة في بساتين مزيّنة خصيصًا تؤدي طقوس القرابين."
+
+#: simulation/data/technologies/grove_of_fetters.json
+msgid ""
+"Unlock the “Human Sacrifice” aura for the Seeress, doubling aura damage. Priests and "
+"Seeresses +50% Health."
+msgstr "افتح هالة «القربان البشري» للعرّافة، فتتضاعف أضرار الهالة. الكهنة والعرّافات: +50% للصحة."
+
+#: simulation/data/technologies/heal_range.json
+msgid "Healing Range"
+msgstr "مدى العلاج"
+
+#: simulation/data/technologies/heal_range.json
+msgid "Olympic Pantheon"
+msgstr "مجمع آلهة أولمبيا"
+
+#: simulation/data/technologies/heal_range.json
+#: simulation/data/technologies/heal_range_2.json
+msgid "Increases the healing and vision range of all healers."
+msgstr "يزيد مدى العلاج والرؤية لجميع المعالجين."
+
+#: simulation/data/technologies/heal_range.json
+#: simulation/data/technologies/heal_range_2.json
+msgid "Healers +5 healing range."
+msgstr "المعالجون: +5 لمدى العلاج."
+
+#: simulation/data/technologies/heal_range_2.json
+msgid "Healing Range 2"
+msgstr "مدى العلاج 2"
+
+#: simulation/data/technologies/heal_range_2.json
+msgid "Akadēmeia"
+msgstr "أكاديميا"
+
+#: simulation/data/technologies/heal_rate.json
+msgid "Healing Rate"
+msgstr "معدّل العلاج"
+
+#: simulation/data/technologies/heal_rate.json
+msgid "Sphagia"
+msgstr "سفاغيا"
+
+#: simulation/data/technologies/heal_rate.json simulation/data/technologies/heal_rate_2.json
+msgid "Increases the healing rate of all healers."
+msgstr "يزيد معدّل علاج جميع المعالجين."
+
+#: simulation/data/technologies/heal_rate.json simulation/data/technologies/heal_rate_2.json
+msgid "Healers −20% healing time."
+msgstr "المعالجون: −20% لوقت العلاج."
+
+#: simulation/data/technologies/heal_rate_2.json
+msgid "Healing Rate 2"
+msgstr "معدّل العلاج 2"
+
+#: simulation/data/technologies/heal_rate_2.json
+msgid "Hippocratic Oath"
+msgstr "قسم أبقراط"
+
+#: simulation/data/technologies/health_civilians_01.json
+msgid "Civilians +100% health."
+msgstr "المدنيون: +100% للصحة."
+
+#: simulation/data/technologies/health_civilians_01.json
+#: simulation/data/technologies/health_females_01.json
+msgid "The Loom"
+msgstr "النول"
+
+#: simulation/data/technologies/health_civilians_01.json
+#: simulation/data/technologies/health_females_01.json
+msgid ""
+"The loom allowed the creation of finer clothing for settlers. Women of the household "
+"were taught from a young age how to weave on the loom, and subsequently spent a large "
+"share of their lives working with it."
+msgstr "أتاح النول صنع ملابس أرقى للمستوطنين. وكانت نساء الأسرة يتعلمن منذ صغرهن النسج على النول، فيقضين بعد ذلك حصة كبيرة من حياتهن في العمل عليه."
+
+#: simulation/data/technologies/health_females_01.json
+msgid "Female Citizens +100% health."
+msgstr "المواطنات: +100% للصحة."
+
+#: simulation/data/technologies/health_regen_units.json
+msgid "Battlefield Medicine"
+msgstr "طب ساحة المعركة"
+
+#: simulation/data/technologies/health_regen_units.json
+msgid "Organic units will slowly regenerate health over time when idle."
+msgstr "تستعيد الوحدات الحية صحتها ببطء مع الوقت عند الخمول."
+
+#: simulation/data/technologies/health_regen_units.json
+msgid "Idle Organic units +0.5 health regeneration rate."
+msgstr "الوحدات الحية الخاملة: +0.5 لمعدّل تجدّد الصحة."
+
+#: simulation/data/technologies/hellenistic_metropolis.json
+msgid "Hellenistic Metropolis"
+msgstr "الحاضرة الهلنستية"
+
+#: simulation/data/technologies/hellenistic_metropolis.json
+msgid ""
+"Beginning with Alexander, the Hellenistic monarchs founded many cities throughout their"
+" empires, where Greek culture and art blended with local customs to create the motley "
+"Hellenistic civilization."
+msgstr "ابتداءً من الإسكندر، أسس الملوك الهلنستيون مدنًا كثيرة في أنحاء إمبراطورياتهم، امتزجت فيها الثقافة والفن اليونانيان بالعادات المحلية فنشأت الحضارة الهلنستية المتنوعة."
+
+#: simulation/data/technologies/hellenistic_metropolis.json
+msgid "Civic Centers +100% health and capture points, double default arrows."
+msgstr "المراكز المدنية: +100% للصحة ونقاط الاستيلاء، وضعف السهام الافتراضية."
+
+#: simulation/data/technologies/helot_economy.json
+msgid "Helot Economy"
+msgstr "اقتصاد الهيلوت"
+
+#: simulation/data/technologies/helot_economy.json
+msgid ""
+"Helots were the servants of Greece. Unlike slaves, helots were owned by the state, "
+"which managed economic production. Helots must give a reasonable portion of their "
+"harvest to support a warrior and his family or widow."
+msgstr "كان الهيلوت خدم اليونان؛ فبخلاف العبيد، كانوا ملكًا للدولة التي أدارت الإنتاج الاقتصادي. وكان على الهيلوت تقديم حصة معقولة من محصولهم لإعالة محارب وأسرته أو أرملته."
+
+#: simulation/data/technologies/helot_economy.json
+msgid "Infantry Javelineers +100% grain gather rate, but −10% ranged attack pierce damage."
+msgstr "رماة المزاريق من المشاة: +100% لمعدّل جمع الحبوب، لكن −10% لضرر اختراق الهجوم عن بُعد."
+
+#: simulation/data/technologies/hoplite_tradition.json
+msgid "Hoplite Tradition"
+msgstr "تقليد الهوبليت"
+
+#: simulation/data/technologies/hoplite_tradition.json
+msgid "Hoplite soldiers constituted most of the armies of Greece."
+msgstr "شكّل جنود الهوبليت معظم جيوش اليونان."
+
+#: simulation/data/technologies/hoplite_tradition.json
+msgid "Hoplites −25% training time, −50% promotion experience, and +10% health."
+msgstr "الهوبليت: −25% لوقت التدريب، و−50% لخبرة الترقية، و+10% للصحة."
+
+#: simulation/data/technologies/immortals.json
+msgid "Immortals"
+msgstr "الخالدون"
+
+#: simulation/data/technologies/immortals.json
+msgid ""
+"The Achaemenids maintained a 10,000-strong elite corps, referred to as Athanatoi "
+"(“Immortals”) by Greek authors."
+msgstr "احتفظ الأخمينيون بفيلق نخبة قوامه 10,000 جندي، أطلق عليه المؤلفون اليونانيون اسم أثاناتوي («الخالدون»)."
+
+#: simulation/data/technologies/immortals.json
+msgid "Immortals −50% training time."
+msgstr "الخالدون: −50% لوقت التدريب."
+
+#: simulation/data/technologies/iphicratean_reforms.json
+msgid "Iphicratean Reforms"
+msgstr "إصلاحات إفيكراتس"
+
+#: simulation/data/technologies/iphicratean_reforms.json
+msgid "Athenian gymnasium, docks and triremes can train Marines (Epibates Athenaikos)."
+msgstr "يمكن لصالة الألعاب الرياضية والموانئ وسفن الترايريم الأثينية تدريب مشاة البحرية (إبيباتس أثينايكوس)."
+
+#: simulation/data/technologies/iphicratean_reforms.json
+msgid "Athenian Docks and Triremes can train Marines and Cretan Mercenary Archers."
+msgstr "يمكن لموانئ أثينا وسفن الترايريم الأثينية تدريب مشاة البحرية ورماة المرتزقة الكريتيين."
+
+#: simulation/data/technologies/juggernauts.json
+msgid "Juggernauts"
+msgstr "العمالقة البحرية"
+
+#: simulation/data/technologies/juggernauts.json
+msgid "Tessarakonterēs"
+msgstr "تيساراكونتيريس"
+
+#: simulation/data/technologies/juggernauts.json
+msgid "Warships +25% health, but −10% speed."
+msgstr "السفن الحربية: +25% للصحة، لكن −10% للسرعة."
+
+#: simulation/data/technologies/krypteia.json
+msgid "Krypteia"
+msgstr "الكريبتيا"
+
+#: simulation/data/technologies/krypteia.json
+msgid ""
+"Krypteia was an Agoge rite of passage, during which soldiers learned how to camouflage "
+"themselves and gained combat experience. The Spartans declared war on the Helots "
+"annually, with no problem or guilt in murdering them. During this initiation, the "
+"youths slept during the day and roamed at night, murdering any Helot they encountered "
+"along the way."
+msgstr "كانت الكريبتيا طقس عبور في نظام الأغوغي، تعلّم فيه الجنود التمويه واكتسبوا خبرة قتالية. وكان الإسبرطيون يعلنون الحرب على الهيلوت كل عام، فلا يجدون مشكلة أو شعورًا بالذنب في قتلهم. وخلال هذا الطقس كان الشباب ينامون نهارًا ويجوبون ليلًا، فيقتلون أي هيلوت يصادفونه في طريقهم."
+
+#: simulation/data/technologies/krypteia.json
+msgid ""
+"Champion Hoplites +10% melee attack damage, but Citizen Infantry Javelineers +30% "
+"training time."
+msgstr "هوبليت النخبة: +10% لضرر هجوم القتال القريب، لكن رماة المزاريق من مشاة المواطنين: +30% لوقت التدريب."
+
+#: simulation/data/technologies/long_walls.json
+msgid "Athenian Long Walls"
+msgstr "أسوار أثينا الطويلة"
+
+#: simulation/data/technologies/long_walls.json
+msgid ""
+"The Long Walls of Athens were constructed under the auspices of the wily Themistocles "
+"and extended 6 km from the city to the port of Piraeus. This secured the city's sea "
+"supply routes and prevented an enemy from starving out the city during a siege."
+msgstr "بُنيت أسوار أثينا الطويلة برعاية ثيميستوكليس الماكر، وامتدت 6 كم من المدينة إلى ميناء بيرايوس. أمّنت هذه الأسوار طرق إمداد المدينة البحرية ومنعت العدو من تجويعها أثناء الحصار."
+
+#: simulation/data/technologies/long_walls.json
+msgid "Build Walls in own or neutral territory."
+msgstr "ابنِ الأسوار في أرضك أو في أرض محايدة."
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "Nisean War Horses"
+msgstr "خيول نيسايا الحربية"
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "Nisioi"
+msgstr "نيسيوي"
+
+#: simulation/data/technologies/nisean_horses.json
+msgid ""
+"The now-extinct Nisian breed of horse was one of the largest and robust horses of "
+"ancient times. They were highly sought after by the Seleucids and Persians as both "
+"rider and mount gained heavier armor as time progressed."
+msgstr "كانت سلالة خيول نيسايا المنقرضة الآن من أكبر خيول العصور القديمة وأقواها. وقد سعى إليها السلوقيون والفرس بشدة، إذ ازداد ثقل دروع الفارس والمطية مع مرور الوقت."
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "Champion Cavalry Spearmen +10% health, but +10% training time."
+msgstr "رمّاحو الفرسان من النخبة: +10% للصحة، لكن +10% لوقت التدريب."
+
+#: simulation/data/technologies/ostracism.json
+msgid "Ostracism"
+msgstr "النفي بالأوستراكا"
+
+#: simulation/data/technologies/ostracism.json
+msgid ""
+"In ancient Athens, ostracism was the process by which any citizen, including political "
+"leaders, could be expelled from the city-state for 10 years."
+msgstr "في أثينا القديمة، كان النفي بالأوستراكا إجراءً يمكن به طرد أي مواطن، بمن فيهم القادة السياسيون، من دولة المدينة لمدة 10 سنوات."
+
+#: simulation/data/technologies/ostracism.json
+msgid "Citizen soldiers +5% health, but Heroes −40% health."
+msgstr "الجنود المواطنون: +5% للصحة، لكن الأبطال: −40% للصحة."
+
+#: simulation/data/technologies/outpost_vision.json
+msgid "Carrier Pigeons"
+msgstr "الحمام الزاجل"
+
+#: simulation/data/technologies/outpost_vision.json
+msgid "Increases outpost vision."
+msgstr "يزيد رؤية المخافر."
+
+#: simulation/data/technologies/outpost_vision.json
+msgid "Outposts +33% vision range."
+msgstr "المخافر: +33% لمدى الرؤية."
+
+#: simulation/data/technologies/pair_gather_food_maur.json
+msgid "Wicker Basket vs Ahimsa"
+msgstr "السلة المنسوجة مقابل الأهيمسا"
+
+#: simulation/data/technologies/pair_unlock_champions_sele.json
+msgid "Traditional Army vs Reform Army"
+msgstr "الجيش التقليدي مقابل جيش الإصلاح"
+
+#: simulation/data/technologies/pair_unlock_civil_engineering_han.json
+msgid "Civil Engineering"
+msgstr "الهندسة المدنية"
+
+#: simulation/data/technologies/pair_unlock_civil_service_han.json
+msgid "Civil Service"
+msgstr "الخدمة المدنية"
+
+#: simulation/data/technologies/pair_unlock_cult_ptol.json
+msgid "Cult"
+msgstr "العبادة"
+
+#: simulation/data/technologies/parade_of_daphne.json
+msgid "Parade of Daphne"
+msgstr "موكب دافني"
+
+#: simulation/data/technologies/parade_of_daphne.json
+msgid ""
+"The festival at Daphne was a major event of the Seleucid Empire: tens of thousands of "
+"well-equipped troops participated in the opening procession."
+msgstr "كان مهرجان دافني حدثًا رئيسيًا في الإمبراطورية السلوقية؛ إذ شارك عشرات الآلاف من الجنود حسني التجهيز في الموكب الافتتاحي."
+
+#: simulation/data/technologies/parade_of_daphne.json
+msgid "Champions −20% training time."
+msgstr "وحدات النخبة: −20% لوقت التدريب."
+
+#: simulation/data/technologies/pharaonic_cult.json
+msgid "Pharaonic Cult"
+msgstr "عبادة الفرعون"
+
+#: simulation/data/technologies/pharaonic_cult.json
+msgid ""
+"The Pharaohs were worshipped as living gods. Their word was sacrosanct and beyond "
+"reproach, at least among the common people. The Ptolemaic dynasts certainly took "
+"advantage of this ancient custom to the fullest, to varying degrees of success."
+msgstr "كان الفراعنة يُعبدون كآلهة حية، وكانت كلمتهم مقدسة لا تقبل الاعتراض، على الأقل بين عامة الناس. وقد استغل ملوك البطالمة هذا التقليد القديم إلى أقصى حد، بدرجات متفاوتة من النجاح."
+
+#: simulation/data/technologies/pharaonic_cult.json
+msgid "Heroes +2 health/second self-regen rate."
+msgstr "الأبطال: +2 لصحة التجدّد الذاتي في الثانية."
+
+#: simulation/data/technologies/phase_city.json
+msgid ""
+"Dummy technology for use in templates requirements, replaced by phase_city_generic or "
+"phase_city_{civ}."
+msgstr "تقنية وهمية تُستخدم في متطلبات القوالب، وتُستبدل بـ phase_city_generic أو phase_city_{civ}."
+
+#: simulation/data/technologies/phase_city.json
+#: simulation/data/technologies/phase_city_athen.json
+#: simulation/data/technologies/phase_city_generic.json
+#: simulation/data/technologies/phase_city_pers.json
+msgid "City Phase"
+msgstr "مرحلة المدينة"
+
+#: simulation/data/technologies/phase_city_athen.json
+msgid ""
+"Advances from a bustling town to a veritable metropolis, full of the wonders of modern "
+"technology. This is the Athenian city phase, where metal gathering rates are boosted "
+"because of the 'Silver Owls' bonus."
+msgstr "تقدّم من بلدة نابضة بالحياة إلى حاضرة حقيقية، مليئة بعجائب التقنية الحديثة. هذه هي مرحلة المدينة الأثينية، حيث تتعزز معدّلات جمع المعدن بفضل ميزة «البوم الفضي»."
+
+#: simulation/data/technologies/phase_city_athen.json
+msgid ""
+"Advance to City Phase, which unlocks more entities and technologies. Civic Centers +25%"
+" territory influence radius. Structures +20% damage and +1 capture points regeneration "
+"rate for garrisoned units. Workers +10% metal gather rate."
+msgstr "تقدّم إلى مرحلة المدينة، التي تفتح كيانات وتقنيات إضافية. المراكز المدنية: +25% لنصف قطر النفوذ. المباني: +20% للضرر و+1 لمعدّل تجدّد نقاط الاستيلاء للوحدات داخل الحامية. العمال: +10% لمعدّل جمع المعدن."
+
+#: simulation/data/technologies/phase_city_athen.json
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Megalopolis"
+msgstr "ميغالوبوليس"
+
+#: simulation/data/technologies/phase_city_athen.json
+#: simulation/data/technologies/phase_city_generic.json
+#: simulation/data/technologies/phase_city_pers.json
+msgid "Requires three Town Structures."
+msgstr "تتطلب ثلاثة مبانٍ من مباني البلدة."
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Qart"
+msgstr "قارت"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Jùn"
+msgstr "جون"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Iltir"
+msgstr "إلتر"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Ri"
+msgstr "ري"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Pura"
+msgstr "بورا"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Urbs"
+msgstr "أوربس"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid ""
+"Advances from a bustling town to a veritable metropolis, full of the wonders of modern "
+"technology."
+msgstr "تقدّم من بلدة نابضة بالحياة إلى حاضرة حقيقية، مليئة بعجائب التقنية الحديثة."
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid ""
+"Advance to City Phase, which unlocks more entities and technologies. Civic Centers +25%"
+" territory influence radius. Structures +20% damage and +1 capture points regeneration "
+"rate for garrisoned units."
+msgstr "تقدّم إلى مرحلة المدينة، التي تفتح كيانات وتقنيات إضافية. المراكز المدنية: +25% لنصف قطر النفوذ. المباني: +20% للضرر و+1 لمعدّل تجدّد نقاط الاستيلاء للوحدات داخل الحامية."
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Dūnon"
+msgstr "دونون"
+
+#: simulation/data/technologies/phase_city_pers.json
+msgid "Vazaraka Vardana"
+msgstr "فازاراكا فاردانا"
+
+#: simulation/data/technologies/phase_city_pers.json
+msgid ""
+"Advances from a bustling town to a veritable metropolis, full of the wonders of modern "
+"technology. This is the Persian city phase.\n"
+"The 'Times of War' bonus decreases the batch training time in Stables. Large batches "
+"will benefit more than small batches.\n"
+"In mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "تقدّم من بلدة نابضة بالحياة إلى حاضرة حقيقية، مليئة بعجائب التقنية الحديثة. هذه هي مرحلة المدينة الفارسية.\nتقلّل ميزة «أزمنة الحرب» وقت التدريب بالدفعات في الإسطبلات. تستفيد الدفعات الكبيرة أكثر من الدفعات الصغيرة.\nوبلغة الرياضيات: يُقسم وقت تدريب الدفعة الواحدة على `batchSize^0.1`."
+
+#: simulation/data/technologies/phase_city_pers.json
+msgid ""
+"Advance to City Phase, which unlocks more entities and technologies. Civic Centers +25%"
+" territory influence radius. Structures +20% damage and +1 capture points regeneration "
+"rate for garrisoned units. Decrease batch training time of units trained in Stables."
+msgstr "تقدّم إلى مرحلة المدينة، التي تفتح كيانات وتقنيات إضافية. المراكز المدنية: +25% لنصف قطر النفوذ. المباني: +20% للضرر و+1 لمعدّل تجدّد نقاط الاستيلاء للوحدات داخل الحامية. قلّل وقت التدريب بالدفعات للوحدات المدرَّبة في الإسطبلات."
+
+#: simulation/data/technologies/phase_town.json
+msgid ""
+"Dummy technology for use in templates requirements, replaced by phase_town_generic or "
+"phase_town_{civ}."
+msgstr "تقنية وهمية تُستخدم في متطلبات القوالب، وتُستبدل بـ phase_town_generic أو phase_town_{civ}."
+
+#: simulation/data/technologies/phase_town.json
+#: simulation/data/technologies/phase_town_athen.json
+#: simulation/data/technologies/phase_town_generic.json
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Town Phase"
+msgstr "مرحلة البلدة"
+
+#: simulation/data/technologies/phase_town_athen.json
+msgid ""
+"Advances from a small village to a bustling town, ready to expand rapidly. This is the "
+"Athenian town phase, where metal gathering rates are boosted because of the 'Silver "
+"Owls' bonus."
+msgstr "تقدّم من قرية صغيرة إلى بلدة نابضة بالحياة، جاهزة للتوسع بسرعة. هذه هي مرحلة البلدة الأثينية، حيث تتعزز معدّلات جمع المعدن بفضل ميزة «البوم الفضي»."
+
+#: simulation/data/technologies/phase_town_athen.json
+msgid ""
+"Advance to Town Phase, which unlocks more entities and technologies. Civic Centers +25%"
+" territory influence radius. Structures +20% damage and +0.5 capture points "
+"regeneration rate for garrisoned units. Workers +10% metal gather rate."
+msgstr "تقدّم إلى مرحلة البلدة، التي تفتح كيانات وتقنيات إضافية. المراكز المدنية: +25% لنصف قطر النفوذ. المباني: +20% للضرر و+0.5 لمعدّل تجدّد نقاط الاستيلاء للوحدات داخل الحامية. العمال: +10% لمعدّل جمع المعدن."
+
+#: simulation/data/technologies/phase_town_athen.json
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Kōmopolis"
+msgstr "كوموبوليس"
+
+#: simulation/data/technologies/phase_town_athen.json
+#: simulation/data/technologies/phase_town_generic.json
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Requires five Village Structures."
+msgstr "تتطلب خمسة مبانٍ من مباني القرية."
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Ir"
+msgstr "إر"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Xìan"
+msgstr "شيان"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Contrebia"
+msgstr "كونتريبيا"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Dmj"
+msgstr "دمج"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Nayara"
+msgstr "نايارا"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Oppidum"
+msgstr "أوبيدوم"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Advances from a small village to a bustling town, ready to expand rapidly."
+msgstr "تقدّم من قرية صغيرة إلى بلدة نابضة بالحياة، جاهزة للتوسع بسرعة."
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid ""
+"Advance to Town Phase, which unlocks more entities and technologies. Civic Centers +25%"
+" territory influence radius. Structures +20% damage and +0.5 capture points "
+"regeneration rate for garrisoned units."
+msgstr "تقدّم إلى مرحلة البلدة، التي تفتح كيانات وتقنيات إضافية. المراكز المدنية: +25% لنصف قطر النفوذ. المباني: +20% للضرر و+0.5 لمعدّل تجدّد نقاط الاستيلاء للوحدات داخل الحامية."
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Bona"
+msgstr "بونا"
+
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Vardana"
+msgstr "فاردانا"
+
+#: simulation/data/technologies/phase_town_pers.json
+msgid ""
+"Advances from a small village to a bustling town, ready to expand rapidly. This is the "
+"Persian town phase.\n"
+"The 'Times of War' bonus dercreases the batch training time in Stables. Large batches "
+"will benefit more than small batches.\n"
+"In mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "تقدّم من قرية صغيرة إلى بلدة نابضة بالحياة، جاهزة للتوسع بسرعة. هذه هي مرحلة البلدة الفارسية.\nتقلّل ميزة «أزمنة الحرب» وقت التدريب بالدفعات في الإسطبلات. تستفيد الدفعات الكبيرة أكثر من الدفعات الصغيرة.\nوبلغة الرياضيات: يُقسم وقت تدريب الدفعة الواحدة على `batchSize^0.1`."
+
+#: simulation/data/technologies/phase_town_pers.json
+msgid ""
+"Advance to Town Phase, which unlocks more entities and technologies. Civic Centers +25%"
+" territory influence radius. Structures +20% damage and +0.5 capture points "
+"regeneration rate for garrisoned units. Decrease batch training time of units trained "
+"in Stables."
+msgstr "تقدّم إلى مرحلة البلدة، التي تفتح كيانات وتقنيات إضافية. المراكز المدنية: +25% لنصف قطر النفوذ. المباني: +20% للضرر و+0.5 لمعدّل تجدّد نقاط الاستيلاء للوحدات داخل الحامية. قلّل وقت التدريب بالدفعات للوحدات المدرَّبة في الإسطبلات."
+
+#: simulation/data/technologies/phase_village.json
+msgid "Village Phase"
+msgstr "مرحلة القرية"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Kapr"
+msgstr "كابر"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Xiāng"
+msgstr "شيانغ"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Treba"
+msgstr "تريبا"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Wḥyt"
+msgstr "واحيت"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Gāma"
+msgstr "غاما"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Āvahana"
+msgstr "أفاهانا"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Vicus"
+msgstr "فيكوس"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Kōmā"
+msgstr "كوما"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Ialon"
+msgstr "إيالون"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Kōmē"
+msgstr "كومي"
+
+#: simulation/data/technologies/pheidian_workshop.json
+msgid "Pheidian Workshop"
+msgstr "ورشة فيدياس"
+
+#: simulation/data/technologies/pheidian_workshop.json
+msgid ""
+"Pheidias was a Greek sculptor, painter and architect, who lived in the 5th century BC, "
+"and is commonly regarded as one of the greatest of all sculptors of Classical Greece: "
+"Phidias' Statue of Zeus at Olympia was one of the Seven Wonders of the Ancient World. "
+"Phidias designed the statues of the goddess Athena on the Athenian Acropolis, namely "
+"the Athena Parthenos inside the Parthenon and the Athena Promachos, a colossal bronze "
+"statue of Athena which stood between it and the Propylaea, a monumental gateway that "
+"served as the entrance to the Acropolis in Athens."
+msgstr "كان فيدياس نحّاتًا ورسّامًا ومعماريًا يونانيًا عاش في القرن 5 ق.م، ويُعدّ عمومًا من أعظم نحّاتي اليونان الكلاسيكية: فقد كان تمثاله لزيوس في أولمبيا إحدى عجائب الدنيا السبع في العالم القديم. وصمّم فيدياس تماثيل الإلهة أثينا على أكروبول أثينا، وهي أثينا بارثينوس داخل البارثينون وأثينا بروماخوس، وهو تمثال برونزي ضخم لأثينا كان يقف بينه وبين البروبيلايا، البوابة الضخمة التي كانت مدخل الأكروبول في أثينا."
+
+#: simulation/data/technologies/pheidian_workshop.json
+msgid "Temples and Wonder −50% stone cost and build time."
+msgstr "المعابد والأُعجوبة: −50% لتكلفة الحجر ووقت البناء."
+
+#: simulation/data/technologies/poison_arrows.json
+msgid "Poison Arrows"
+msgstr "السهام المسمومة"
+
+#: simulation/data/technologies/poison_arrows.json
+msgid "Ranged Soldiers +20% attack damage."
+msgstr "جنود الهجوم عن بُعد: +20% لضرر الهجوم."
+
+#: simulation/data/technologies/poison_blades.json
+msgid "Poison Blades"
+msgstr "النصال المسمومة"
+
+#: simulation/data/technologies/poison_blades.json
+msgid "Melee Soldiers +20% attack damage."
+msgstr "جنود القتال القريب: +20% لضرر الهجوم."
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Home Garden"
+msgstr "حديقة المنزل"
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Paradaidām"
+msgstr "باراديدام"
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Peristylium"
+msgstr "بيريستيليوم"
+
+#: simulation/data/technologies/pop_house_01.json
+msgid ""
+"Home gardens ranged from simple fenced-in areas to large manicured and colonnaded "
+"enclosures."
+msgstr "تراوحت حدائق المنازل من مساحات بسيطة مسيّجة إلى أفنية واسعة مشذّبة ومحاطة بالأعمدة."
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Peristylon"
+msgstr "بيريستيلون"
+
+#: simulation/data/technologies/pop_house_01.json
+#: simulation/data/technologies/pop_house_02.json
+msgid "Houses +20% population bonus."
+msgstr "البيوت: +20% لميزة السكان."
+
+#: simulation/data/technologies/pop_house_02.json
+msgid "Manors"
+msgstr "القصور الريفية"
+
+#: simulation/data/technologies/pop_house_02.json
+msgid "Insulae"
+msgstr "إنسولاي"
+
+#: simulation/data/technologies/pop_house_02.json
+msgid "Homes tended to expand as the wealth and population of a settlement grew."
+msgstr "كانت المنازل تتوسع مع نمو ثروة المستوطنة وعدد سكانها."
+
+#: simulation/data/technologies/reformed_army_sele.json
+msgid "Reform Army"
+msgstr "جيش الإصلاح"
+
+#: simulation/data/technologies/reformed_army_sele.json
+msgid "The Roman-style core of the Seleucid army."
+msgstr "نواة الجيش السلوقي على الطراز الروماني."
+
+#: simulation/data/technologies/reformed_army_sele.json
+msgid "Unlock the Champion Infantry Swordsman."
+msgstr "افتح السيّاف من مشاة النخبة."
+
+#: simulation/data/technologies/resettlement.json
+msgid "Migratory Resettlement"
+msgstr "إعادة التوطين بالهجرة"
+
+#: simulation/data/technologies/resettlement.json
+msgid ""
+"The migration of the Cimbrian Confederation into Gaul gave rise to independent "
+"communities and settlements."
+msgstr "أدّت هجرة الاتحاد الكيمبري إلى بلاد الغال إلى نشوء مجتمعات ومستوطنات مستقلة."
+
+#: simulation/data/technologies/resettlement.json
+msgid "All Structures except for walls do not decay to neutral or enemy territory."
+msgstr "جميع المباني، عدا الأسوار، لا تنحسر إلى أرض محايدة أو أرض العدو."
+
+#: simulation/data/technologies/roman_reforms.json
+msgid "Marian Reforms"
+msgstr "إصلاحات ماريوس"
+
+#: simulation/data/technologies/roman_reforms.json
+msgid ""
+"Regularize the army into a professional, organized force. The Marian reforms were a "
+"series of military reforms in the last century BC attributed to Gaius Marius involving "
+"the abolition of citzen cavalry, equipment changes, and standardization of the heavy "
+"infantry unit: the Legionary."
+msgstr "نظّم الجيش ليصبح قوة محترفة منظمة. كانت إصلاحات ماريوس سلسلة إصلاحات عسكرية في القرن الأخير ق.م نُسبت إلى غايوس ماريوس، وشملت إلغاء فرسان المواطنين وتغييرات في العتاد وتوحيد وحدة المشاة الثقيلة: الفيلقي."
+
+#: simulation/data/technologies/roman_reforms.json
+msgid ""
+"Convert Infantry to Marian Legionaries, and cavalry to Auxiliaries, and citizen "
+"spearmen to conscript infantry. Unlock Onagers and Centurions."
+msgstr "حوّل المشاة إلى فيلقيين ماريين، والفرسان إلى قوات مساعدة، ورمّاحي المواطنين إلى مشاة مجنّدين. افتح الأوناغر وقادة المائة."
+
+#: simulation/data/technologies/roman_roads.json
+msgid "Roman Roads"
+msgstr "الطرق الرومانية"
+
+#: simulation/data/technologies/roman_roads.json
+msgid "Viae Romanum"
+msgstr "فياي رومانوم"
+
+#: simulation/data/technologies/roman_roads.json
+msgid "All roads lead to Rome."
+msgstr "كل الطرق تؤدي إلى روما."
+
+#: simulation/data/technologies/roman_roads.json
+msgid "All Land Units +5% movement speed."
+msgstr "جميع الوحدات البرية: +5% لسرعة الحركة."
+
+#: simulation/data/technologies/serapis_cult.json
+msgid "Serapis Cult"
+msgstr "عبادة سيرابيس"
+
+#: simulation/data/technologies/serapis_cult.json
+msgid ""
+"The cult of Serapis was introduced during the 3rd century BC on the orders of Ptolemy I"
+" of Egypt as a means to unify the Greeks and Egyptians in his realm. The god was "
+"depicted as Greek in appearance, but with Egyptian trappings, and combined iconography "
+"from a great many cults, signifying both abundance and resurrection. A serapeion was "
+"any temple or religious precinct devoted to Serapis. The cult of Serapis was spread as "
+"a matter of deliberate policy by the Ptolemaic kings, who also built an immense "
+"serapeum in Alexandria."
+msgstr "أُدخلت عبادة سيرابيس خلال القرن 3 ق.م بأوامر بطليموس الأول ملك مصر، وسيلةً لتوحيد اليونانيين والمصريين في مملكته. صُوّر الإله بمظهر يوناني لكن بزينة مصرية، وجمع رموزًا من عبادات كثيرة جدًا تدل على الوفرة والبعث معًا. وكان السيرابيوم أي معبد أو حرم ديني مكرّس لسيرابيس. وقد نشر ملوك البطالمة عبادة سيرابيس سياسةً متعمدة، وبنوا أيضًا سيرابيومًا ضخمًا في الإسكندرية."
+
+#: simulation/data/technologies/serapis_cult.json
+msgid "+2.0 metal trickle per second."
+msgstr "+2.0 لتدفّق المعدن في الثانية."
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "Marines"
+msgstr "مشاة البحرية"
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "Marines were a vital part of ship defense and offense."
+msgstr "كان مشاة البحرية عنصرًا حيويًا في دفاع السفن وهجومها."
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "All Warships +40% capture resistance."
+msgstr "جميع السفن الحربية: +40% لمقاومة الاستيلاء."
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "Epibatai"
+msgstr "إبيباتاي"
+
+#: simulation/data/technologies/ship_health.json
+msgid "Reinforced Hull"
+msgstr "الهيكل المعزّز"
+
+#: simulation/data/technologies/ship_health.json
+msgid "Wooden reinforcement beams for ship hulls."
+msgstr "عوارض خشبية لتعزيز هياكل السفن."
+
+#: simulation/data/technologies/ship_health.json
+msgid "Ships +25% health, but −10% speed."
+msgstr "السفن: +25% للصحة، لكن −10% للسرعة."
+
+#: simulation/data/technologies/ship_health.json
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "Unlocked in Town Phase. Requires “Shipwrights.”"
+msgstr "تُفتح في مرحلة البلدة. تتطلب «بناة السفن»."
+
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "Phoenician Naval Tradition"
+msgstr "التقليد البحري الفينيقي"
+
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "The Phoenician cities had a tradition of seafaring which spanned a thousand years."
+msgstr "كان للمدن الفينيقية تقليد في الإبحار امتد ألف عام."
+
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "Ships +10% movement speed."
+msgstr "السفن: +10% لسرعة الحركة."
+
+#: simulation/data/technologies/ship_vision.json
+msgid "Lookouts"
+msgstr "المراقبون"
+
+#: simulation/data/technologies/ship_vision.json
+msgid ""
+"Lookouts aboard ship were important for sighting land, spotting navigational hazards, "
+"and directing fire in battle."
+msgstr "كان المراقبون على متن السفن مهمين لرصد اليابسة وكشف مخاطر الملاحة وتوجيه النيران في المعركة."
+
+#: simulation/data/technologies/ship_vision.json
+msgid ""
+"Ships and Boats +10% vision range; Scout Ships an additional +25% vision range. Unlocks"
+" “Exploration” for the Carthaginians and Han Chinese."
+msgstr "السفن والقوارب: +10% لمدى الرؤية؛ سفن الاستطلاع: +25% إضافية لمدى الرؤية. تفتح «الاستكشاف» للقرطاجيين وصينيي هان."
+
+#: simulation/data/technologies/ship_vision.json
+msgid "Prōratēs"
+msgstr "بروراتيس"
+
+#: simulation/data/technologies/siege_attack.json
+msgid "Advanced Siege"
+msgstr "الحصار المتقدم"
+
+#: simulation/data/technologies/siege_attack.json
+msgid "Advanced technologies improve siege efficiency."
+msgstr "تحسّن التقنيات المتقدمة كفاءة الحصار."
+
+#: simulation/data/technologies/siege_attack.json
+msgid "Siege Engines +25% attack crush damage."
+msgstr "آلات الحصار: +25% لضرر سحق الهجوم."
+
+#: simulation/data/technologies/siege_bolt_accuracy.json
+msgid "Bolt Accuracy"
+msgstr "دقة النبال"
+
+#: simulation/data/technologies/siege_bolt_accuracy.json
+msgid "Improvement to projectile accuracy."
+msgstr "تحسين دقة المقذوفات."
+
+#: simulation/data/technologies/siege_bolt_accuracy.json
+msgid "Bolt Shooters −20% ranged attack spread."
+msgstr "قاذفات النبال: −20% لتشتّت الهجوم عن بُعد."
+
+#: simulation/data/technologies/siege_cost_time.json
+msgid "Siegecraft"
+msgstr "فن الحصار"
+
+#: simulation/data/technologies/siege_cost_time.json
+msgid "The science or craft of laying or carrying out sieges."
+msgstr "علم فرض الحصار أو تنفيذه أو حرفته."
+
+#: simulation/data/technologies/siege_cost_time.json
+msgid "Siege Engines −20% construction time."
+msgstr "آلات الحصار: −20% لوقت البناء."
+
+#: simulation/data/technologies/siege_health.json
+msgid "Armor Plating"
+msgstr "التصفيح بالدروع"
+
+#: simulation/data/technologies/siege_health.json
+msgid "Cover the exterior with iron plates to protect against fire and projectiles."
+msgstr "غطِّ الخارج بصفائح حديدية للحماية من النار والمقذوفات."
+
+#: simulation/data/technologies/siege_health.json
+msgid "Battering Rams and Siege Towers +25% health."
+msgstr "كباش الحصار وأبراج الحصار: +25% للصحة."
+
+#: simulation/data/technologies/siege_pack_unpack.json
+msgid "Military Engineers"
+msgstr "المهندسون العسكريون"
+
+#: simulation/data/technologies/siege_pack_unpack.json
+msgid "Military engineers are responsible for improvements in siege engines."
+msgstr "المهندسون العسكريون مسؤولون عن تحسينات آلات الحصار."
+
+#: simulation/data/technologies/siege_pack_unpack.json
+msgid "Siege Engines –40% pack and unpack time."
+msgstr "آلات الحصار: –40% لوقت الفكّ والتجهيز."
+
+#: simulation/data/technologies/silk_road.json
+msgid "Silk Road"
+msgstr "طريق الحرير"
+
+#: simulation/data/technologies/silk_road.json
+msgid "Traders +20% international trade bonus."
+msgstr "التجار: +20% لميزة التجارة الدولية."
+
+#: simulation/data/technologies/silvershields.json
+msgid "Silver Shields Regiment"
+msgstr "فوج الدروع الفضية"
+
+#: simulation/data/technologies/silvershields.json
+msgid ""
+"The Silver Shields, or Argyraspidai, were the elite heavy infantry arm of the "
+"Macedonian army."
+msgstr "كان أصحاب الدروع الفضية، أو الأرغيراسبيداي، ذراع المشاة الثقيلة من النخبة في الجيش المقدوني."
+
+#: simulation/data/technologies/silvershields.json
+msgid ""
+"Upgrade Shield Bearer Champion Infantry to Silver Shields, with more health and attack "
+"damage."
+msgstr "رقِّ مشاة حاملي الدروع من النخبة إلى أصحاب الدروع الفضية، بصحة وضرر هجوم أكبر."
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Side Arms"
+msgstr "الأسلحة الجانبية"
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Pugio"
+msgstr "بوغيو"
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid ""
+"Often, a soldier would carry a secondary weapon in addition to his primary weapon of "
+"choice, to be drawn when the primary weapon has failed or been broken."
+msgstr "كثيرًا ما كان الجندي يحمل سلاحًا ثانويًا إلى جانب سلاحه الأساسي المفضل، ليستلّه إذا تعطّل السلاح الأساسي أو انكسر."
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Xiphos"
+msgstr "كسيفيوس"
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+#: simulation/data/technologies/soldier_attack_melee_02.json
+msgid "Soldiers +15% melee attack damage."
+msgstr "الجنود: +15% لضرر هجوم القتال القريب."
+
+#: simulation/data/technologies/soldier_attack_melee_02.json
+msgid "Iron Weapons"
+msgstr "الأسلحة الحديدية"
+
+#: simulation/data/technologies/soldier_attack_melee_02.json
+msgid "Using iron instead of bronze gave weapons additional power."
+msgstr "منح استخدام الحديد بدل البرونز الأسلحة قوة إضافية."
+
+#: simulation/data/technologies/soldier_attack_melee_03.json
+msgid "Carburization"
+msgstr "الكربنة"
+
+#: simulation/data/technologies/soldier_attack_melee_03.json
+msgid ""
+"By adding a small amount of carbon during the iron smelting process, a stronger "
+"material, steel, can be forged."
+msgstr "بإضافة كمية صغيرة من الكربون أثناء صهر الحديد، يمكن صياغة مادة أقوى: الفولاذ."
+
+#: simulation/data/technologies/soldier_attack_melee_03.json
+msgid "Soldiers +20% melee attack damage."
+msgstr "الجنود: +20% لضرر هجوم القتال القريب."
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Steel Working"
+msgstr "صناعة الفولاذ"
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Wootz Steel"
+msgstr "فولاذ ووتز"
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Toledo Steel"
+msgstr "فولاذ طليطلة"
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid ""
+"Secret steel working techniques give sword blades distinctive and beautiful markings. "
+"Not only that, but the steel's hardness is unparalleled."
+msgstr "تمنح تقنيات صناعة الفولاذ السرية نصال السيوف علامات مميزة وجميلة، وليس هذا فحسب، بل إن صلابة الفولاذ لا تُضاهى."
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Soldiers +20% melee attack damage. Swordsmen get an additional +20% bonus."
+msgstr "الجنود: +20% لضرر هجوم القتال القريب. السيّافون: ميزة إضافية +20%."
+
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+msgid "Improved Fletching"
+msgstr "تحسين ترييش السهام"
+
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+msgid ""
+"Improving the fletching of arrows increases their stability and speed, and thus their "
+"penetration."
+msgstr "تحسين ترييش السهام يزيد ثباتها وسرعتها، وبالتالي اختراقها."
+
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+msgid "Soldiers +15% ranged attack damage."
+msgstr "الجنود: +15% لضرر الهجوم عن بُعد."
+
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+msgid "Iron Arrowheads"
+msgstr "رؤوس السهام الحديدية"
+
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+msgid "Projectile points made of iron enable missiles to penetrate deeper."
+msgstr "تتيح رؤوس المقذوفات المصنوعة من الحديد للقذائف اختراقًا أعمق."
+
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+msgid "Trilobate Arrowheads"
+msgstr "رؤوس السهام ثلاثية الفصوص"
+
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+msgid "Arrowheads with three lobes instead of two inflict larger wounds."
+msgstr "تُحدث رؤوس السهام ذات الفصوص الثلاثة بدل اثنين جروحًا أكبر."
+
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+msgid "Soldiers +20% ranged attack damage."
+msgstr "الجنود: +20% لضرر الهجوم عن بُعد."
+
+#: simulation/data/technologies/soldier_ranged_experience.json
+msgid "Ranged Soldiers +25% promotion experience."
+msgstr "جنود الهجوم عن بُعد: +25% لخبرة الترقية."
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+msgid "Quilted Body Armor"
+msgstr "درع الجسم المبطّن"
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+msgid "Body armor made from quilted wool, linen, cotton, or leather."
+msgstr "درع جسم مصنوع من الصوف المبطّن أو الكتان أو القطن أو الجلد."
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+msgid "Spolas"
+msgstr "سبولاس"
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Soldiers +1 hack resistance."
+msgstr "الجنود: +1 لمقاومة القطع."
+
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Laminated Linen Body Armor"
+msgstr "درع الجسم من الكتان المصفّح"
+
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Body armor made from laminated linen."
+msgstr "درع جسم مصنوع من الكتان المصفّح."
+
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Linothōrax"
+msgstr "لينوثوراكس"
+
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+msgid "Mail Body Armor"
+msgstr "درع الجسم الزردي"
+
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+msgid "Body armor made of small metal rings linked together."
+msgstr "درع جسم مصنوع من حلقات معدنية صغيرة متشابكة."
+
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+msgid "Soldiers +2 hack resistance."
+msgstr "الجنود: +2 لمقاومة القطع."
+
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+msgid "Wooden Shield"
+msgstr "الترس الخشبي"
+
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+msgid ""
+"Wooden shields are heavier but much better able to resist projectiles and blows than "
+"wicker-frame shields."
+msgstr "التروس الخشبية أثقل، لكنها أقدر بكثير على مقاومة المقذوفات والضربات من التروس ذات الإطار المنسوج."
+
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+msgid "Soldiers +1 pierce resistance."
+msgstr "الجنود: +1 لمقاومة الاختراق."
+
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+msgid "Metal Rim"
+msgstr "الحافة المعدنية"
+
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+msgid "Strengthen shields with a metal rim or spine."
+msgstr "قوِّ التروس بحافة أو عمود معدني."
+
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+msgid "Improved Shield Alloys"
+msgstr "تحسين سبائك التروس"
+
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+msgid "Strengthen shields further with stronger metal alloys."
+msgstr "قوِّ التروس أكثر بسبائك معدنية أقوى."
+
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+msgid "Soldiers +2 pierce resistance."
+msgstr "الجنود: +2 لمقاومة الاختراق."
+
+#: simulation/data/technologies/spy_counter.json
+msgid "Counterintelligence"
+msgstr "مكافحة التجسس"
+
+#: simulation/data/technologies/spy_counter.json
+msgid "Recruit a network of informants to watch over your people."
+msgstr "جنّد شبكة مخبرين لمراقبة شعبك."
+
+#: simulation/data/technologies/spy_counter.json
+msgid "Make your units 50% more expensive to bribe."
+msgstr "اجعل رشوة وحداتك أغلى بنسبة 50%."
+
+#: simulation/data/technologies/stable_batch_training.json
+msgid ""
+"Decreases training time of cavalry if they are trained in batches or squadrons. Large "
+"batches will benefit more than small batches.\n"
+"In mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "يقلّل وقت تدريب الفرسان إذا دُرّبوا بالدفعات أو الأسراب. تستفيد الدفعات الكبيرة أكثر من الدفعات الصغيرة.\nوبلغة الرياضيات: يُقسم وقت تدريب الدفعة الواحدة على `batchSize^0.1`."
+
+#: simulation/data/technologies/stable_batch_training.json
+msgid "Decrease batch training time of units trained in Stables."
+msgstr "قلّل وقت التدريب بالدفعات للوحدات المدرَّبة في الإسطبلات."
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Subterranean Aqueducts"
+msgstr "القنوات الجوفية"
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Kārēz"
+msgstr "كاريز"
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Qanāt or Kārēz, a network of underground aqueducts connected to the yakhchal ice house."
+msgstr "القناة أو الكاريز: شبكة قنوات جوفية متصلة ببيت الثلج اليخچال."
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Ice House +1 trickle food rate per second."
+msgstr "بيت الثلج: +1 لمعدّل تدفّق الغذاء في الثانية."
+
+#: simulation/data/technologies/tower_crenellations.json
+msgid "Crenellations"
+msgstr "الشرفات المسنّنة"
+
+#: simulation/data/technologies/tower_crenellations.json
+msgid "Crenellations on the battlements allow soldiers wider range of fire in defending a keep."
+msgstr "تتيح الشرفات المسنّنة على الأسوار للجنود مجال إطلاق أوسع في الدفاع عن الحصن."
+
+#: simulation/data/technologies/tower_crenellations.json
+msgid "Sentry and Stone Towers +40% more arrows per garrisoned Soldier."
+msgstr "أبراج الحراسة والأبراج الحجرية: +40% سهام إضافية لكل جندي داخل الحامية."
+
+#: simulation/data/technologies/tower_garrison.json
+msgid "Professional Garrisons"
+msgstr "الحاميات المحترفة"
+
+#: simulation/data/technologies/tower_garrison.json
+msgid "Hire soldiers to hold defenses against enemies."
+msgstr "استأجر جنودًا للحفاظ على الدفاعات ضد الأعداء."
+
+#: simulation/data/technologies/tower_garrison.json
+msgid "Fortresses +6 default arrows."
+msgstr "الحصون: +6 سهام افتراضية."
+
+#: simulation/data/technologies/tower_health.json
+msgid "Sturdy Foundations"
+msgstr "الأساسات المتينة"
+
+#: simulation/data/technologies/tower_health.json
+msgid "Reinforce the foundations in preparation of an attack."
+msgstr "عزّز الأساسات استعدادًا لهجوم."
+
+#: simulation/data/technologies/tower_health.json
+msgid "Towers +25% health."
+msgstr "الأبراج: +25% للصحة."
+
+#: simulation/data/technologies/tower_murderholes.json
+msgid "Murder Holes"
+msgstr "فتحات القتل"
+
+#: simulation/data/technologies/tower_murderholes.json
+msgid "Murder holes allow hitting enemies at the foot of the tower."
+msgstr "تتيح فتحات القتل ضرب الأعداء عند قاعدة البرج."
+
+#: simulation/data/technologies/tower_murderholes.json
+msgid "Fortresses, Sentry Towers, and Stone Towers have 0 minimum attack range."
+msgstr "الحصون وأبراج الحراسة والأبراج الحجرية: 0 لمدى الهجوم الأدنى."
+
+#: simulation/data/technologies/tower_range.json
+msgid "Arrow Shooters"
+msgstr "قاذفات السهام"
+
+#: simulation/data/technologies/tower_range.json
+msgid "Arrow shooters increase the maximum range of the fire arrows."
+msgstr "تزيد قاذفات السهام المدى الأقصى لسهام النار."
+
+#: simulation/data/technologies/tower_range.json
+msgid "Sentry and Stone Towers +8 attack range."
+msgstr "أبراج الحراسة والأبراج الحجرية: +8 لمدى الهجوم."
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Sentries"
+msgstr "الحراس"
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Shàobīng"
+msgstr "شاوبينغ"
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Vigiles"
+msgstr "فيغيليس"
+
+#: simulation/data/technologies/tower_watch.json
+msgid "A night's watch increases vigilance."
+msgstr "حراسة الليل تزيد اليقظة."
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Sentry and Stone Towers +50% default arrow count."
+msgstr "أبراج الحراسة والأبراج الحجرية: +50% لعدد السهام الافتراضي."
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Nyktophylakes"
+msgstr "نيكتوفيليكيس"
+
+#: simulation/data/technologies/trade_commercial_treaty.json
+msgid "Commercial Treaty"
+msgstr "المعاهدة التجارية"
+
+#: simulation/data/technologies/trade_commercial_treaty.json
+msgid "Improve the international trading profit."
+msgstr "حسّن ربح التجارة الدولية."
+
+#: simulation/data/technologies/trade_commercial_treaty.json
+msgid "Traders +10% trade profit between allies."
+msgstr "التجار: +10% لربح التجارة بين الحلفاء."
+
+#: simulation/data/technologies/trade_gain_01.json
+msgid "Handicraft"
+msgstr "الحرف اليدوية"
+
+#: simulation/data/technologies/trade_gain_01.json
+#: simulation/data/technologies/trade_gain_02.json
+msgid "The progress in handicraft improves the trading profit."
+msgstr "تقدّم الحرف اليدوية يحسّن ربح التجارة."
+
+#: simulation/data/technologies/trade_gain_01.json
+#: simulation/data/technologies/trade_gain_02.json
+msgid "Traders +15% trade gain."
+msgstr "التجار: +15% لمكسب التجارة."
+
+#: simulation/data/technologies/trade_gain_02.json
+msgid "Advanced Handicraft"
+msgstr "الحرف اليدوية المتقدمة"
+
+#: simulation/data/technologies/trader_health.json
+msgid "Trade Caravan"
+msgstr "قافلة التجارة"
+
+#: simulation/data/technologies/trader_health.json
+msgid "Traders traveling together in caravans are less vulnerable."
+msgstr "التجار المسافرون معًا في قوافل أقل عرضة للخطر."
+
+#: simulation/data/technologies/trader_health.json
+msgid "Land Traders +50% health."
+msgstr "تجار البر: +50% للصحة."
+
+#: simulation/data/technologies/traditional_army_sele.json
+msgid "Traditional Army"
+msgstr "الجيش التقليدي"
+
+#: simulation/data/technologies/traditional_army_sele.json
+msgid "The Macedonian-style core of the Seleucid army."
+msgstr "نواة الجيش السلوقي على الطراز المقدوني."
+
+#: simulation/data/technologies/traditional_army_sele.json
+msgid "Unlock the Champion Infantry Pikeman."
+msgstr "افتح حمّال الرمح الطويل من مشاة النخبة."
+
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Tyrtean Paeans"
+msgstr "أناشيد تيرتايوس"
+
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid ""
+"Paeans were battle hymns that were sung by the Hoplites when they charged the enemy "
+"lines. One of the first known Paeans was composed by Tirteus, a warrior poet of Sparta,"
+" during the First Messenian War."
+msgstr "كانت الأناشيد ترانيم معركة يغنيها الهوبليت عند هجومهم على صفوف العدو. وقد ألّف تيرتايوس، الشاعر المحارب من إسبرطة، إحدى أوائل الأناشيد المعروفة خلال الحرب الميسينية الأولى."
+
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Champion Hoplites +10% movement speed."
+msgstr "هوبليت النخبة: +10% لسرعة الحركة."
+
+#: simulation/data/technologies/unit_advanced.json
+msgid ""
+"Advanced and Elite units +20% training time, +25% health, +0.7 capture attack strength,"
+" +20% loot, and −30% gather speed; Healers +5 healing strength and +3 healing range; "
+"Melee units +10% attack damage; Ranged units −20% spread."
+msgstr "الوحدات المتقدمة ووحدات النخبة: +20% لوقت التدريب، و+25% للصحة، و+0.7 لقوة هجوم الاستيلاء، و+20% للغنيمة، و−30% لسرعة الجمع؛ المعالجون: +5 لقوة العلاج و+3 لمدى العلاج؛ وحدات القتال القريب: +10% لضرر الهجوم؛ وحدات الهجوم عن بُعد: −20% للتشتّت."
+
+#: simulation/data/technologies/unit_elite.json
+msgid ""
+"Elite units +20% training time, +25% health, +0.8 capture attack strength, +20% loot, "
+"and −30% gather speed; Healers +5 healing strength and +3 healing range; Melee units "
+"+10% attack damage; Ranged units −20% spread."
+msgstr "وحدات النخبة: +20% لوقت التدريب، و+25% للصحة، و+0.8 لقوة هجوم الاستيلاء، و+20% للغنيمة، و−30% لسرعة الجمع؛ المعالجون: +5 لقوة العلاج و+3 لمدى العلاج؛ وحدات القتال القريب: +10% لضرر الهجوم؛ وحدات الهجوم عن بُعد: −20% للتشتّت."
+
+#: simulation/data/technologies/unlock_champion_cavalry.json
+msgid "Unlock Champion Cavalry"
+msgstr "فتح فرسان النخبة"
+
+#: simulation/data/technologies/unlock_champion_cavalry.json
+msgid "Unlock Champion Cavalry at the Stable."
+msgstr "افتح فرسان النخبة في الإسطبل."
+
+#: simulation/data/technologies/unlock_champion_cavalry.json
+#: simulation/data/technologies/unlock_champion_chariots.json
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid ""
+"Guard units (Champions) are professionals who wield the best weapons and have the best "
+"training."
+msgstr "وحدات الحرس (النخبة) محترفون يحملون أفضل الأسلحة وتلقّوا أفضل تدريب."
+
+#: simulation/data/technologies/unlock_champion_chariots.json
+msgid "Unlock Champion Chariots"
+msgstr "فتح عربات النخبة"
+
+#: simulation/data/technologies/unlock_champion_chariots.json
+msgid "Unlock Champion Chariots at the Stable."
+msgstr "افتح عربات النخبة في الإسطبل."
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Unlock Champion Infantry"
+msgstr "فتح مشاة النخبة"
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Regio Cohors"
+msgstr "ريغيو كوهورس"
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Unlock Champions Infantry at the Barracks."
+msgstr "افتح مشاة النخبة في الثكنات."
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Agēma"
+msgstr "أغيما"
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Thesmophoria"
+msgstr "ثيسموفوريا"
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_civilians_house_kush.json
+msgid "A festival to celebrate fertility."
+msgstr "مهرجان للاحتفال بالخصوبة."
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_civilians_house_kush.json
+msgid "Unlock the ability to train Civilians from houses."
+msgstr "افتح القدرة على تدريب المدنيين من البيوت."
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_civilians_house_kush.json
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Fertility Festival"
+msgstr "مهرجان الخصوبة"
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Bona Dea"
+msgstr "بونا ديا"
+
+#: simulation/data/technologies/unlock_females_house.json
+msgid "A festival attended by women-only, to celebrate female fertility."
+msgstr "مهرجان تحضره النساء فقط للاحتفال بخصوبة المرأة."
+
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Unlock the ability to train women from houses."
+msgstr "افتح القدرة على تدريب النساء من البيوت."
+
+#: simulation/data/technologies/unlock_neodamodes.json
+msgid "Unlock Neodamodes"
+msgstr "فتح النيوداموديس"
+
+#: simulation/data/technologies/unlock_neodamodes.json
+msgid ""
+"In ancient Sparta, the Helots who were freed by the state in reward for military "
+"service were known as Neodamodes."
+msgstr "في إسبرطة القديمة، كان الهيلوت الذين حرّرتهم الدولة مكافأةً على خدمتهم العسكرية يُعرفون بالنيوداموديس."
+
+#: simulation/data/technologies/unlock_neodamodes.json
+msgid "Unlock the ability to train Spearman Neodamodes at the Barracks."
+msgstr "افتح القدرة على تدريب رمّاحي النيوداموديس في الثكنات."
+
+#: simulation/data/technologies/unlock_shared_dropsites.json
+msgid "Diaspora"
+msgstr "الشتات"
+
+#: simulation/data/technologies/unlock_shared_dropsites.json
+msgid ""
+"The extension of trade leads to the permanent establishment of storekeepers and their "
+"families in foreign countries, allowing them to exploit the wealth of these countries."
+msgstr "يؤدي توسع التجارة إلى استقرار أصحاب المتاجر وأسرهم استقرارًا دائمًا في بلدان أجنبية، ما يتيح لهم استغلال ثروات هذه البلدان."
+
+#: simulation/data/technologies/unlock_shared_dropsites.json
+msgid "Allows using allied dropsites."
+msgstr "يتيح استخدام مواقع تسليم الموارد التابعة للحلفاء."
+
+#: simulation/data/technologies/unlock_shared_los.json
+msgid "Cartography"
+msgstr "رسم الخرائط"
+
+#: simulation/data/technologies/unlock_shared_los.json
+msgid ""
+"By means of trading and travelling people explored beyond the boundaries of their lands"
+" and drew maps of it in order to share and memorize their discoveries."
+msgstr "عن طريق التجارة والسفر استكشف الناس ما وراء حدود أراضيهم ورسموا خرائط لها لمشاركتها وحفظها في الذاكرة."
+
+#: simulation/data/technologies/unlock_shared_los.json
+msgid ""
+"See what your allies see, browse their summary and check their resources and population"
+" count in the top panel."
+msgstr "انظر ما يراه حلفاؤك، وتصفّح ملخصهم وتحقق من مواردهم وعدد سكانهم في اللوحة العلوية."
+
+#: simulation/data/technologies/unlock_spies.json
+msgid "Espionage"
+msgstr "التجسس"
+
+#: simulation/data/technologies/unlock_spies.json
+msgid ""
+"Merchants' first goal was trading, but they also gathered information about the "
+"countries they crossed."
+msgstr "كان هدف التجار الأول التجارة، لكنهم جمعوا أيضًا معلومات عن البلدان التي عبروها."
+
+#: simulation/data/technologies/unlock_spies.json
+msgid "Allows bribing the units of other players in order to share their vision."
+msgstr "يتيح رشوة وحدات اللاعبين الآخرين لمشاركة رؤيتهم."
+
+#: simulation/data/technologies/upgrade_rank_advanced_mercenary.json
+msgid "Expertise In War"
+msgstr "الخبرة في الحرب"
+
+#: simulation/data/technologies/upgrade_rank_advanced_mercenary.json
+msgid "Hire professional mercenaries to fight in your army."
+msgstr "استأجر مرتزقة محترفين للقتال في جيشك."
+
+#: simulation/data/technologies/upgrade_rank_advanced_mercenary.json
+msgid "Mercenaries start at Advanced rank."
+msgstr "يبدأ المرتزقة برتبة «متقدم»."
+
+#: simulation/data/technologies/wagon_trains.json
+msgid "Wagon Trains"
+msgstr "قطارات العربات"
+
+#: simulation/data/technologies/wagon_trains.json
+msgid ""
+"Long trains of wagons accompanied the Cimbri and Germanic peoples to provide shelter "
+"and transport goods"
+msgstr "رافقت قطارات طويلة من العربات شعوب الكيمبري والجرمان لتوفير المأوى ونقل البضائع."
+
+#: simulation/data/technologies/wagon_trains.json
+msgid ""
+"Supply Wagons +5 population space and Wagon Encampments +10 population space. Training "
+"Germanic Workers unlocked from the Supply Wagon as well."
+msgstr "عربات الإمداد: +5 لمساحة السكان، ومخيمات العربات: +10 لمساحة السكان. يُفتح أيضًا تدريب العمال الجرمان من عربة الإمداد."
+
+#: simulation/data/technologies/warship_arrow_attack.json
+msgid "Naval Oxybeles"
+msgstr "الأوكسيبيليس البحري"
+
+#: simulation/data/technologies/warship_arrow_attack.json
+msgid "Mounting bolt shooters onto ships helped give added firepower."
+msgstr "ساعد تركيب قاذفات النبال على السفن في منحها قوة نارية إضافية."
+
+#: simulation/data/technologies/warship_arrow_attack.json
+msgid "Arrow Ships +10 crush attack damage and +10% attack range."
+msgstr "سفن رماية السهام: +10 لضرر هجوم السحق و+10% لمدى الهجوم."
+
+#: simulation/data/technologies/warship_fireship_attack.json
+msgid "Burning Pitch"
+msgstr "القار المحترق"
+
+#: simulation/data/technologies/warship_fireship_attack.json
+msgid ""
+"Pitch can be made from petroleum, coal tar, or pine tar. It can be used to help seal "
+"the hulls of boats as well as assist in igniting enemy ships."
+msgstr "يمكن صنع القار من النفط أو قطران الفحم أو قطران الصنوبر. ويمكن استخدامه للمساعدة في سدّ هياكل القوارب وكذلك في إشعال سفن العدو."
+
+#: simulation/data/technologies/warship_fireship_attack.json
+msgid "Fire Ships +25% health and +25% attack damage."
+msgstr "سفن النار: +25% للصحة و+25% لضرر الهجوم."
+
+#: simulation/data/technologies/warship_health.json
+msgid "Undergirding Cables"
+msgstr "حبال التدعيم"
+
+#: simulation/data/technologies/warship_health.json
+msgid "The hypozomata brace the structure of a ship."
+msgstr "تدعّم الهيبوزوماتا هيكل السفينة."
+
+#: simulation/data/technologies/warship_health.json
+msgid "Arrow Ships and Ramming Ships +20% health."
+msgstr "سفن رماية السهام وسفن الصدم: +20% للصحة."
+
+#: simulation/data/technologies/warship_health.json
+msgid "Hypozomata"
+msgstr "هيبوزوماتا"
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "Bronze Ram"
+msgstr "منقار الصدم البرونزي"
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "A bronze beak at the prow of the ship, used for ramming enemy ships."
+msgstr "منقار برونزي في مقدمة السفينة يُستخدم لصدم سفن العدو."
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "Ramming Ships +30% attack damage."
+msgstr "سفن الصدم: +30% لضرر الهجوم."
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "Embolon"
+msgstr "إمبولون"
+
+#: simulation/data/technologies/warship_ranged_attack.json
+msgid "Flaming Projectiles"
+msgstr "المقذوفات المشتعلة"
+
+#: simulation/data/technologies/warship_ranged_attack.json
+msgid "Flaming munitions were very useful against wooden targets such as ships."
+msgstr "كانت الذخائر المشتعلة مفيدة جدًا ضد الأهداف الخشبية كالسفن."
+
+#: simulation/data/technologies/warship_ranged_attack.json
+msgid "Ranged Warships +10% attack damage."
+msgstr "السفن الحربية ذات الهجوم عن بُعد: +10% لضرر الهجوم."
+
+#: simulation/data/technologies/warship_siege_attack.json
+msgid "Naval Ballistae"
+msgstr "الباليستات البحرية"
+
+#: simulation/data/technologies/warship_siege_attack.json
+msgid "Mounting stronger catapults onto ships helped give added firepower."
+msgstr "ساعد تركيب منجنيقات أقوى على السفن في منحها قوة نارية إضافية."
+
+#: simulation/data/technologies/warship_siege_attack.json
+msgid "Siege Ships +20% attack range and vision range."
+msgstr "سفن الحصار: +20% لمدى الهجوم ومدى الرؤية."
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Glorious Expansion"
+msgstr "التوسع المجيد"
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "The wonder attracts many more people to your civilization."
+msgstr "تجذب الأُعجوبة مزيدًا من الناس إلى حضارتك."
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Enable the “Glorious Expansion” aura: +20% maximum population limit per Wonder owned."
+msgstr "فعّل هالة «التوسع المجيد»: +20% لحدّ السكان الأقصى عن كل أُعجوبة تملكها."
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Peristasis"
+msgstr "بيريستاسيس"

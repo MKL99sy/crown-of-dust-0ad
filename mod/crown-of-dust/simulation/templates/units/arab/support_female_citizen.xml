@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_female_citizen">
+  <Builder>
+    <Entities datatype="tokens">
+      structures/arab/pyramid_large
+      structures/arab/temple_amun
+      structures/arab/camp_blemmye
+      structures/arab/camp_noba
+    </Entities>
+  </Builder>
+  <Identity>
+    <Civ>arab</Civ>
+    <Lang>napatan</Lang>
+    <SpecificName>Shmt</SpecificName>
+    <GenericName>Kushite Woman</GenericName>
+    <Icon>units/kush/support_female_citizen.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>units/kushites/female_citizen.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sprites>
+	<sprite name="background-crown-of-dust">
+		<image
+			texture="pregame/backgrounds/cod_background.png"
+			fixed_h_aspect_ratio="1.7778"
+			round_coordinates="false"
+		/>
+	</sprite>
+</sprites>

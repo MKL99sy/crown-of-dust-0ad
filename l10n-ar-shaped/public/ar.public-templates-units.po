@@ -1,0 +1,3870 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2026 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2026-01-02 01:32+0000\n"
+"PO-Revision-Date: 2026-01-02 01:32+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: simulation/templates/template_unit_catafalque.xml:16
+msgid "Relic"
+msgstr "ﺱﺪّﻘﻣ ﺮﺛﺃ"
+
+#: simulation/templates/template_unit_catafalque.xml:17
+msgid "Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺟ ﻞﻤﺤﻣ"
+
+#: simulation/templates/template_unit_catafalque.xml:20
+msgid "A catafalque that holds the remains of a great leader."
+msgstr ".ﻢﻴﻈﻋ ﺪﺋﺎﻗ ﺕﺎﻓﺭ ﻢّﻀﻳ ﻱﺰﺋﺎﻨﺟ ﻞﻤﺤﻣ"
+
+#: simulation/templates/template_unit_cavalry.xml:5
+#: simulation/templates/template_unit_champion.xml:5
+#: simulation/templates/template_unit_hero.xml:5
+#: simulation/templates/template_unit_infantry.xml:5
+#: simulation/templates/template_unit_support_civilian.xml:5
+#: simulation/templates/units/han/support_minister.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Capture"
+msgstr "ﺀﻼﻴﺘﺳﻻﺍ"
+
+#: simulation/templates/template_unit_cavalry.xml:12
+#: simulation/templates/template_unit_infantry.xml:12
+#: simulation/templates/template_unit_support_civilian.xml:21
+#: simulation/templates/template_unit_support_female_citizen.xml:14
+msgctxt "Name of an attack, usually the weapon."
+msgid "Slaughter"
+msgstr "ﺢﺑﺬﻟﺍ"
+
+#: simulation/templates/template_unit_cavalry.xml:33
+#: simulation/templates/template_unit_cavalry.xml:36
+#: simulation/templates/template_unit_champion_cavalry.xml:25
+#: simulation/templates/template_unit_hero_cavalry.xml:19
+msgid "Cavalry"
+msgstr "ﻥﺎﺳﺮﻔﻟﺍ"
+
+#: simulation/templates/template_unit_cavalry.xml:34
+#: simulation/templates/template_unit_elephant.xml:9
+#: simulation/templates/template_unit_infantry.xml:41
+#: simulation/templates/template_unit_support_healer.xml:30
+#: simulation/templates/units/germ/support_healer_b.xml:9
+msgctxt "Rank"
+msgid "Basic"
+msgstr "ﺪﻨّﺠﻣ"
+
+#: simulation/templates/template_unit_cavalry.xml:36
+#: simulation/templates/template_unit_champion.xml:14
+#: simulation/templates/template_unit_elephant.xml:11
+#: simulation/templates/template_unit_hero.xml:25
+#: simulation/templates/template_unit_infantry.xml:40
+msgid "Soldier"
+msgstr "ﻱﺪﻨﺟ"
+
+#: simulation/templates/template_unit_cavalry.xml:36
+#: simulation/templates/template_unit_elephant.xml:11
+#: simulation/templates/template_unit_infantry.xml:40
+#: simulation/templates/template_unit_support_female_citizen.xml:38
+msgid "Citizen"
+msgstr "ﻦﻃﺍﻮﻣ"
+
+#: simulation/templates/template_unit_cavalry_melee.xml:7
+msgid "Melee Cavalry"
+msgstr "ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻥﺎﺳﺮﻓ"
+
+#: simulation/templates/template_unit_cavalry_melee.xml:8
+#: simulation/templates/template_unit_champion_cavalry_axeman.xml:20
+#: simulation/templates/template_unit_champion_cavalry_maceman.xml:21
+#: simulation/templates/template_unit_champion_cavalry_spearman.xml:28
+#: simulation/templates/template_unit_champion_cavalry_swordsman.xml:19
+#: simulation/templates/template_unit_champion_elephant_melee.xml:26
+#: simulation/templates/template_unit_champion_infantry_axeman.xml:20
+#: simulation/templates/template_unit_champion_infantry_maceman.xml:21
+#: simulation/templates/template_unit_champion_infantry_pikeman.xml:28
+#: simulation/templates/template_unit_champion_infantry_spearman.xml:28
+#: simulation/templates/template_unit_champion_infantry_swordsman.xml:19
+#: simulation/templates/template_unit_champion_infantry_trumpeter.xml:27
+#: simulation/templates/template_unit_dog.xml:34
+#: simulation/templates/template_unit_hero_cavalry_axeman.xml:17
+#: simulation/templates/template_unit_hero_cavalry_maceman.xml:17
+#: simulation/templates/template_unit_hero_cavalry_spearman.xml:25
+#: simulation/templates/template_unit_hero_cavalry_swordsman.xml:22
+#: simulation/templates/template_unit_hero_elephant_melee.xml:40
+#: simulation/templates/template_unit_hero_infantry_axeman.xml:17
+#: simulation/templates/template_unit_hero_infantry_maceman.xml:17
+#: simulation/templates/template_unit_hero_infantry_pikeman.xml:25
+#: simulation/templates/template_unit_hero_infantry_spearman.xml:25
+#: simulation/templates/template_unit_hero_infantry_swordsman.xml:22
+#: simulation/templates/template_unit_infantry_melee.xml:8
+#: simulation/templates/template_unit_ship_fire.xml:53
+#: simulation/templates/template_unit_ship_warship_ram.xml:48
+#: simulation/templates/template_unit_siege_ram.xml:41
+msgid "Melee"
+msgstr "ﺐﻳﺮﻗ ﻝﺎﺘﻗ"
+
+#: simulation/templates/template_unit_cavalry_melee_axeman.xml:5
+#: simulation/templates/template_unit_champion_cavalry_axeman.xml:5
+#: simulation/templates/template_unit_champion_infantry_axeman.xml:5
+#: simulation/templates/template_unit_hero_cavalry_axeman.xml:5
+#: simulation/templates/template_unit_hero_infantry_axeman.xml:5
+#: simulation/templates/template_unit_infantry_melee_axeman.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Axe"
+msgstr "ﺱﺄﻓ"
+
+#: simulation/templates/template_unit_cavalry_melee_axeman.xml:23
+msgid "Cavalry Axeman"
+msgstr "ﺱﺄﻓ ﻞﻣﺎﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_melee_axeman.xml:24
+#: simulation/templates/template_unit_champion_cavalry_axeman.xml:20
+#: simulation/templates/template_unit_champion_infantry_axeman.xml:20
+#: simulation/templates/template_unit_hero_cavalry_axeman.xml:17
+#: simulation/templates/template_unit_hero_infantry_axeman.xml:17
+#: simulation/templates/template_unit_infantry_melee_axeman.xml:23
+#: simulation/templates/template_unit_infantry_melee_axeman.xml:24
+msgid "Axeman"
+msgstr "ﺱﺄﻓ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_cavalry_melee_maceman.xml:5
+#: simulation/templates/template_unit_champion_cavalry_maceman.xml:5
+#: simulation/templates/template_unit_champion_infantry_maceman.xml:5
+#: simulation/templates/template_unit_hero_cavalry_maceman.xml:5
+#: simulation/templates/template_unit_hero_infantry_maceman.xml:5
+#: simulation/templates/template_unit_infantry_melee_maceman.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Mace"
+msgstr "ﺱﻮﺑﺩ"
+
+#: simulation/templates/template_unit_cavalry_melee_maceman.xml:22
+msgid "Cavalry Maceman"
+msgstr "ﺱﻮﺑﺩ ﻞﻣﺎﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_melee_maceman.xml:23
+#: simulation/templates/template_unit_champion_cavalry_maceman.xml:21
+#: simulation/templates/template_unit_champion_infantry_maceman.xml:21
+#: simulation/templates/template_unit_hero_cavalry_maceman.xml:17
+#: simulation/templates/template_unit_hero_infantry_maceman.xml:17
+#: simulation/templates/template_unit_infantry_melee_maceman.xml:23
+msgid "Maceman"
+msgstr "ﺱﻮﺑﺩ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_cavalry_melee_spearman.xml:5
+#: simulation/templates/template_unit_champion_cavalry_spearman.xml:5
+#: simulation/templates/template_unit_champion_infantry_spearman.xml:5
+#: simulation/templates/template_unit_hero_cavalry_spearman.xml:5
+#: simulation/templates/template_unit_hero_infantry_spearman.xml:5
+#: simulation/templates/template_unit_infantry_melee_spearman.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Spear"
+msgstr "ﺢﻣﺭ"
+
+#: simulation/templates/template_unit_cavalry_melee_spearman.xml:28
+msgid "Cavalry Spearman"
+msgstr "ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_melee_spearman.xml:29
+#: simulation/templates/template_unit_champion_cavalry_spearman.xml:27
+#: simulation/templates/template_unit_hero_cavalry_spearman.xml:24
+msgid "Counters: 1.75× vs Cavalry."
+msgstr ".ﻥﺎﺳﺮﻔﻟﺍ ﺪﺿ ×1.75 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/template_unit_cavalry_melee_spearman.xml:30
+#: simulation/templates/template_unit_champion_cavalry_spearman.xml:28
+#: simulation/templates/template_unit_champion_infantry_spearman.xml:28
+#: simulation/templates/template_unit_hero_cavalry_spearman.xml:25
+#: simulation/templates/template_unit_hero_infantry_spearman.xml:25
+#: simulation/templates/template_unit_infantry_melee_spearman.xml:28
+#: simulation/templates/template_unit_infantry_melee_spearman.xml:30
+msgid "Spearman"
+msgstr "ﺡﺎﻣّﺭ"
+
+#: simulation/templates/template_unit_cavalry_melee_swordsman.xml:5
+#: simulation/templates/template_unit_champion_cavalry_swordsman.xml:5
+#: simulation/templates/template_unit_champion_infantry_swordsman.xml:5
+#: simulation/templates/template_unit_champion_infantry_trumpeter.xml:5
+#: simulation/templates/template_unit_hero_cavalry_swordsman.xml:5
+#: simulation/templates/template_unit_hero_infantry_swordsman.xml:5
+#: simulation/templates/template_unit_infantry_melee_swordsman.xml:5
+msgctxt "Name of an attack using a double-edged sword."
+msgid "Sword"
+msgstr "ﻒﻴﺳ"
+
+#: simulation/templates/template_unit_cavalry_melee_swordsman.xml:22
+msgid "Cavalry Swordsman"
+msgstr "ﻑﺎﻴّﺳ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_melee_swordsman.xml:23
+#: simulation/templates/template_unit_champion_cavalry_swordsman.xml:19
+#: simulation/templates/template_unit_champion_infantry_swordsman.xml:19
+#: simulation/templates/template_unit_hero_cavalry_swordsman.xml:22
+#: simulation/templates/template_unit_hero_infantry_swordsman.xml:22
+#: simulation/templates/template_unit_infantry_melee_swordsman.xml:22
+#: simulation/templates/template_unit_infantry_melee_swordsman.xml:23
+msgid "Swordsman"
+msgstr "ﻑﺎﻴّﺳ"
+
+#: simulation/templates/template_unit_cavalry_ranged.xml:7
+#: simulation/templates/template_unit_champion_cavalry_archer.xml:23
+#: simulation/templates/template_unit_champion_cavalry_crossbowman.xml:24
+#: simulation/templates/template_unit_champion_cavalry_javelineer.xml:24
+#: simulation/templates/template_unit_champion_infantry_archer.xml:26
+#: simulation/templates/template_unit_champion_infantry_crossbowman.xml:27
+#: simulation/templates/template_unit_champion_infantry_javelineer.xml:27
+#: simulation/templates/template_unit_elephant_archer.xml:35
+#: simulation/templates/template_unit_hero_cavalry_archer.xml:23
+#: simulation/templates/template_unit_hero_cavalry_crossbowman.xml:24
+#: simulation/templates/template_unit_hero_cavalry_javelineer.xml:24
+#: simulation/templates/template_unit_hero_infantry_archer.xml:23
+#: simulation/templates/template_unit_hero_infantry_crossbowman.xml:24
+#: simulation/templates/template_unit_hero_infantry_javelineer.xml:24
+#: simulation/templates/template_unit_infantry_ranged.xml:7
+#: simulation/templates/template_unit_infantry_ranged.xml:8
+#: simulation/templates/template_unit_ship_warship_arrow.xml:39
+#: simulation/templates/template_unit_ship_warship_scout.xml:32
+#: simulation/templates/template_unit_siege_boltshooter.xml:52
+#: simulation/templates/template_unit_siege_stonethrower.xml:53
+#: simulation/templates/template_unit_siege_tower.xml:62
+msgid "Ranged"
+msgstr "ﺔﻳﺎﻣﺭ"
+
+#: simulation/templates/template_unit_cavalry_ranged.xml:8
+msgid "Ranged Cavalry"
+msgstr "ﺔﻳﺎﻣﺮﻟﺍ ﻥﺎﺳﺮﻓ"
+
+#: simulation/templates/template_unit_cavalry_ranged_archer.xml:5
+#: simulation/templates/template_unit_champion_cavalry_archer.xml:5
+#: simulation/templates/template_unit_champion_infantry_archer.xml:5
+#: simulation/templates/template_unit_elephant_archer.xml:5
+#: simulation/templates/template_unit_hero_cavalry_archer.xml:5
+#: simulation/templates/template_unit_hero_infantry_archer.xml:5
+#: simulation/templates/template_unit_infantry_ranged_archer.xml:5
+#: simulation/templates/template_unit_siege_tower.xml:5
+#: simulation/templates/units/maur/champion_maiden_archer.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Bow"
+msgstr "ﺱﻮﻗ"
+
+#: simulation/templates/template_unit_cavalry_ranged_archer.xml:28
+#: simulation/templates/template_unit_champion_cavalry_archer.xml:23
+#: simulation/templates/template_unit_champion_infantry_archer.xml:26
+#: simulation/templates/template_unit_elephant_archer.xml:35
+#: simulation/templates/template_unit_hero_cavalry_archer.xml:23
+#: simulation/templates/template_unit_hero_infantry_archer.xml:23
+#: simulation/templates/template_unit_infantry_ranged_archer.xml:29
+#: simulation/templates/template_unit_infantry_ranged_archer.xml:30
+msgid "Archer"
+msgstr "ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_cavalry_ranged_archer.xml:29
+msgid "Cavalry Archer"
+msgstr "ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_ranged_crossbowman.xml:5
+#: simulation/templates/template_unit_champion_cavalry_crossbowman.xml:5
+#: simulation/templates/template_unit_champion_infantry_crossbowman.xml:5
+#: simulation/templates/template_unit_hero_cavalry_crossbowman.xml:5
+#: simulation/templates/template_unit_hero_infantry_crossbowman.xml:5
+#: simulation/templates/template_unit_infantry_ranged_crossbowman.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Crossbow"
+msgstr "ﺏﺎﺸّﻧ"
+
+#: simulation/templates/template_unit_cavalry_ranged_crossbowman.xml:28
+msgid "Cavalry Crossbowman"
+msgstr "ﺏﺎﺸّﻧ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_ranged_crossbowman.xml:29
+#: simulation/templates/template_unit_champion_cavalry_crossbowman.xml:24
+#: simulation/templates/template_unit_champion_infantry_crossbowman.xml:27
+#: simulation/templates/template_unit_hero_cavalry_crossbowman.xml:24
+#: simulation/templates/template_unit_hero_infantry_crossbowman.xml:24
+#: simulation/templates/template_unit_infantry_ranged_crossbowman.xml:29
+msgid "Crossbowman"
+msgstr "ﺏﺎﺸّﻧ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_cavalry_ranged_javelineer.xml:5
+#: simulation/templates/template_unit_champion_cavalry_javelineer.xml:5
+#: simulation/templates/template_unit_champion_infantry_javelineer.xml:5
+#: simulation/templates/template_unit_hero_cavalry_javelineer.xml:5
+#: simulation/templates/template_unit_hero_infantry_javelineer.xml:5
+#: simulation/templates/template_unit_infantry_ranged_javelineer.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Javelin"
+msgstr "ﻕﺍﺭﺰﻣ"
+
+#: simulation/templates/template_unit_cavalry_ranged_javelineer.xml:28
+msgid "Cavalry Javelineer"
+msgstr "ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_cavalry_ranged_javelineer.xml:29
+#: simulation/templates/template_unit_champion_cavalry_javelineer.xml:24
+#: simulation/templates/template_unit_champion_infantry_javelineer.xml:27
+#: simulation/templates/template_unit_hero_cavalry_javelineer.xml:24
+#: simulation/templates/template_unit_hero_infantry_javelineer.xml:24
+#: simulation/templates/template_unit_infantry_ranged_javelineer.xml:29
+msgid "Javelineer"
+msgstr "ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_champion.xml:14
+#: simulation/templates/units/germ/champion_infantry_maceman.xml:15
+msgid "Champion"
+msgstr "ﺔﺒﺨﻨﻟﺍ"
+
+#: simulation/templates/template_unit_champion.xml:15
+msgid "Champion Unit"
+msgstr "ﺔﺒﺨﻧ ﺓﺪﺣﻭ"
+
+#: simulation/templates/template_unit_champion_cavalry.xml:26
+msgid "Champion Cavalry"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_archer.xml:24
+msgid "Champion Cavalry Archer"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_axeman.xml:21
+msgid "Champion Cavalry Axeman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺱﺄﻓ ﻞﻣﺎﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_crossbowman.xml:23
+msgid "Champion Cavalry Crossbowman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺏﺎﺸّﻧ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_javelineer.xml:23
+msgid "Champion Cavalry Javelineer"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_maceman.xml:20
+msgid "Champion Cavalry Maceman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺱﻮﺑﺩ ﻞﻣﺎﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_spearman.xml:26
+msgid "Champion Cavalry Spearman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_cavalry_swordsman.xml:20
+msgid "Champion Cavalry Swordsman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻑﺎﻴّﺳ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_champion_elephant.xml:19
+#: simulation/templates/template_unit_elephant.xml:8
+msgid "War Elephant"
+msgstr "ﺏﺮﺣ ﻞﻴﻓ"
+
+#: simulation/templates/template_unit_champion_elephant.xml:20
+#: simulation/templates/template_unit_elephant.xml:11
+#: simulation/templates/template_unit_fauna_hunt_passive-defensive_elephant.xml:4
+#: simulation/templates/template_unit_fauna_hunt_skittish_elephant_infant.xml:4
+#: simulation/templates/template_unit_hero_elephant_melee.xml:40
+#: simulation/templates/template_unit_support_elephant.xml:18
+msgid "Elephant"
+msgstr "ﻞﻴﻓ"
+
+#: simulation/templates/template_unit_champion_elephant_melee.xml:6
+#: simulation/templates/template_unit_hero_elephant_melee.xml:6
+msgctxt "Name of an attack, usually the weapon."
+msgid "Trunk"
+msgstr "ﻡﻮﻃﺮﺧ"
+
+#: simulation/templates/template_unit_champion_elephant_melee.xml:12
+#: simulation/templates/template_unit_hero_elephant_melee.xml:12
+#: simulation/templates/template_unit_ship_warship_siege.xml:30
+#: simulation/templates/template_unit_siege_flamethrower.xml:35
+#: simulation/templates/template_unit_siege_stonethrower.xml:29
+#: simulation/templates/template_unit_siege_stonethrower_onager.xml:17
+msgid "Circular"
+msgstr "ﻱﺮﺋﺍﺩ"
+
+#: simulation/templates/template_unit_champion_infantry.xml:18
+#: simulation/templates/template_unit_hero_infantry.xml:17
+#: simulation/templates/template_unit_infantry.xml:38
+#: simulation/templates/template_unit_infantry.xml:40
+msgid "Infantry"
+msgstr "ﺓﺎﺸﻤﻟﺍ"
+
+#: simulation/templates/template_unit_champion_infantry.xml:19
+msgid "Champion Infantry"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/templates/template_unit_champion_infantry_archer.xml:27
+msgid "Champion Archer"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_champion_infantry_axeman.xml:21
+msgid "Champion Axeman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺱﺄﻓ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_champion_infantry_crossbowman.xml:26
+msgid "Champion Infantry Crossbowman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﺏﺎﺸّﻧ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_champion_infantry_javelineer.xml:26
+msgid "Champion Infantry Javelineer"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_champion_infantry_maceman.xml:20
+msgid "Champion Infantry Maceman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﺱﻮﺑﺩ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_champion_infantry_pikeman.xml:5
+#: simulation/templates/template_unit_hero_infantry_pikeman.xml:5
+#: simulation/templates/template_unit_infantry_melee_pikeman.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Pike"
+msgstr "ﻞﻳﻮﻃ ﺢﻣﺭ"
+
+#: simulation/templates/template_unit_champion_infantry_pikeman.xml:26
+msgid "Champion Pikeman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_champion_infantry_pikeman.xml:27
+#: simulation/templates/template_unit_champion_infantry_spearman.xml:27
+#: simulation/templates/template_unit_hero_infantry_spearman.xml:24
+#: simulation/templates/template_unit_infantry_melee_pikeman.xml:29
+#: simulation/templates/template_unit_infantry_melee_spearman.xml:29
+msgid "Counters: 2.5× vs Cavalry."
+msgstr ".ﻥﺎﺳﺮﻔﻟﺍ ﺪﺿ ×2.5 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/template_unit_champion_infantry_pikeman.xml:28
+#: simulation/templates/template_unit_hero_infantry_pikeman.xml:25
+#: simulation/templates/template_unit_infantry_melee_pikeman.xml:28
+#: simulation/templates/template_unit_infantry_melee_pikeman.xml:30
+msgid "Pikeman"
+msgstr "ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_champion_infantry_spearman.xml:26
+msgid "Champion Spearman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/template_unit_champion_infantry_swordsman.xml:20
+msgid "Champion Swordsman"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/template_unit_champion_infantry_trumpeter.xml:27
+msgid "Trumpeter"
+msgstr "ﻕﺍﻮّﺑ"
+
+#: simulation/templates/template_unit_champion_infantry_trumpeter.xml:28
+msgid "Champion Infantry Trumpeter"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﻕﺍﻮّﺑ"
+
+#: simulation/templates/template_unit_champion_support_healer.xml:27
+msgid "Champion Healer"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺞﻟﺎﻌﻣ"
+
+#: simulation/templates/template_unit_champion_support_healer.xml:28
+#: simulation/templates/template_unit_hero_healer.xml:27
+#: simulation/templates/template_unit_support_healer.xml:27
+#: simulation/templates/template_unit_support_healer.xml:28
+msgid "Healer"
+msgstr "ﺞﻟﺎﻌﻣ"
+
+#: simulation/templates/template_unit_dog.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Fangs"
+msgstr "ﺏﺎﻴﻧﺃ"
+
+#: simulation/templates/template_unit_dog.xml:31
+msgid "War Dog"
+msgstr "ﺏﺮﺣ ﺐﻠﻛ"
+
+#: simulation/templates/template_unit_dog.xml:32
+msgid "Cannot attack Structures, Ships, or Siege Engines."
+msgstr ".ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁ ﻭﺃ ﻦﻔﺴﻟﺍ ﻭﺃ ﻲﻧﺎﺒﻤﻟﺍ ﺔﻤﺟﺎﻬﻣ ﻊﻴﻄﺘﺴﻳ ﻻ"
+
+#: simulation/templates/template_unit_dog.xml:34
+msgid "Dog"
+msgstr "ﺐﻠﻛ"
+
+#: simulation/templates/template_unit_elephant_archer.xml:34
+#: simulation/templates/units/maur/elephant_archer_b.xml:5
+msgid "Elephant Archer"
+msgstr "ﻞﻴﻓ ﻰﻠﻋ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_fauna_herd.xml:4
+#: simulation/templates/template_unit_fauna_hunt.xml:4
+msgid "Kill to gather meat for food."
+msgstr ".ﺀًﺍﺬﻏ ﻪﻤﺤﻟ ﻊﻤﺠﻟ ﻪﻠﺘﻗﺍ"
+
+#: simulation/templates/template_unit_fauna_herd_domestic.xml:5
+msgid "Kill to gather meat for quick food."
+msgstr ".ﺎﻌًﻳﺮﺳ ﺀًﺍﺬﻏ ﻪﻤﺤﻟ ﻊﻤﺠﻟ ﻪﻠﺘﻗﺍ"
+
+#: simulation/templates/template_unit_fauna_hunt_whale.xml:8
+msgid "Kill to butcher for food."
+msgstr ".ﺀﺍﺬﻐﻠﻟ ﻪﺤﺑﺫﺍﻭ ﻪﻠﺘﻗﺍ"
+
+#: simulation/templates/template_unit_hero.xml:25
+#: simulation/templates/template_unit_hero.xml:26
+#: simulation/templates/template_unit_hero_infantry.xml:18
+msgid "Hero"
+msgstr "ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_cavalry.xml:20
+msgid "Hero Cavalry"
+msgstr "ﻞﻄﺑ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_archer.xml:24
+msgid "Hero Cavalry Archer"
+msgstr "ﻞﻄﺑ ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_axeman.xml:18
+msgid "Hero Cavalry Axeman"
+msgstr "ﻞﻄﺑ ﺱﺄﻓ ﻞﻣﺎﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_crossbowman.xml:23
+msgid "Hero Cavalry Crossbowman"
+msgstr "ﻞﻄﺑ ﺏﺎﺸّﻧ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_javelineer.xml:23
+msgid "Hero Cavalry Javelineer"
+msgstr "ﻞﻄﺑ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_maceman.xml:16
+msgid "Hero Cavalry Maceman"
+msgstr "ﻞﻄﺑ ﺱﻮﺑﺩ ﻞﻣﺎﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_spearman.xml:23
+msgid "Hero Cavalry Spearman"
+msgstr "ﻞﻄﺑ ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_cavalry_swordsman.xml:23
+msgid "Hero Cavalry Swordsman"
+msgstr "ﻞﻄﺑ ﻑﺎﻴّﺳ ﺱﺭﺎﻓ"
+
+#: simulation/templates/template_unit_hero_elephant_melee.xml:39
+msgid "Hero Elephant"
+msgstr "ﻞﻄﺑ ﻞﻴﻓ"
+
+#: simulation/templates/template_unit_hero_healer.xml:27
+#: simulation/templates/template_unit_support.xml:5
+#: simulation/templates/template_unit_support.xml:6
+msgid "Support"
+msgstr "ﻢﻋﺩ"
+
+#: simulation/templates/template_unit_hero_infantry_archer.xml:24
+msgid "Hero Archer"
+msgstr "ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_axeman.xml:18
+msgid "Hero Axeman"
+msgstr "ﺱﺄﻓ ﻞﻣﺎﺣ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_crossbowman.xml:23
+msgid "Hero Infantry Crossbowman"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﺏﺎﺸّﻧ ﻲﻣﺍﺭ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_javelineer.xml:23
+msgid "Hero Infantry Javelineer"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_maceman.xml:16
+msgid "Hero Infantry Maceman"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﺱﻮﺑﺩ ﻞﻣﺎﺣ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_pikeman.xml:23
+msgid "Hero Pikeman"
+msgstr "ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_pikeman.xml:24
+msgid "Counters: 3× vs Cavalry."
+msgstr ".ﻥﺎﺳﺮﻔﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/template_unit_hero_infantry_spearman.xml:23
+msgid "Hero Spearman"
+msgstr "ﺡﺎﻣّﺭ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_hero_infantry_swordsman.xml:23
+msgid "Hero Swordsman"
+msgstr "ﻑﺎﻴّﺳ ﻞﻄﺑ"
+
+#: simulation/templates/template_unit_infantry.xml:40
+#: simulation/templates/template_unit_support_civilian.xml:47
+#: simulation/templates/template_unit_support_female_citizen.xml:38
+#: simulation/templates/template_unit_support_slave.xml:21
+msgid "Worker"
+msgstr "ﻞﻣﺎﻋ"
+
+#: simulation/templates/template_unit_infantry_melee.xml:7
+msgid "Melee Infantry"
+msgstr "ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/templates/template_unit_infantry_melee_maceman.xml:22
+msgid "Infantry Maceman"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﺱﻮﺑﺩ ﻞﻣﺎﺣ"
+
+#: simulation/templates/template_unit_infantry_ranged_crossbowman.xml:28
+msgid "Infantry Crossbowman"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﺏﺎﺸّﻧ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_infantry_ranged_javelineer.xml:28
+msgid "Infantry Javelineer"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_infantry_ranged_slinger.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Sling"
+msgstr "ﻉﻼﻘﻣ"
+
+#: simulation/templates/template_unit_infantry_ranged_slinger.xml:30
+#: simulation/templates/template_unit_infantry_ranged_slinger.xml:31
+msgid "Slinger"
+msgstr "ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/template_unit_ship.xml:28
+#: simulation/templates/template_unit_ship.xml:30
+msgid "Ship"
+msgstr "ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_fire.xml:15
+msgctxt "Name of an attack, usually the weapon."
+msgid "Flames"
+msgstr "ﺐﻬﻟ"
+
+#: simulation/templates/template_unit_ship_fire.xml:51
+msgid "Fire Ship"
+msgstr "ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_fire.xml:52
+msgid ""
+"Counters: 3× vs Ships and Buildings. Cannot be garrisoned, and, after ignition, cannot "
+"be repaired. Strong against Ram Ships."
+msgstr ".ﻡﺪﺼﻟﺍ ﻦﻔﺳ ﺪﺿ ﺔﻳﻮﻗ .ﺎﻬﻟﺎﻌﺷﺇ ﺪﻌﺑ ﺎﻬﺣﻼﺻﺇ ﻻﻭ ،ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺣ ﻊﺿﻭ ﻦﻜﻤﻳ ﻻ .ﻲﻧﺎﺒﻤﻟﺍﻭ ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/template_unit_ship_fire.xml:53
+msgid "Fireship"
+msgstr "ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_fire.xml:53
+#: simulation/templates/template_unit_ship_warship.xml:31
+#: simulation/templates/template_unit_ship_warship.xml:32
+msgid "Warship"
+msgstr "ﺔﻴﺑﺮﺣ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_fire.xml:84
+msgid "Add fuel to send the Fire Ship into a massive blaze, causing area damage."
+msgstr ".ﺔﻌﺳﺍﻭ ﺔﻘﻄﻨﻤﺑ ﺍﺭًﺮﺿ ﻖﺤﻠﻳُ ﻞﺋﺎﻫ ﺐﻴﻬﻟ ﻲﻓ ﺔﻳﺭﺎﻨﻟﺍ ﺔﻨﻴﻔﺴﻟﺍ ﻝﺎﻌﺷﻹ ﺩﻮﻗﻮﻟﺍ ﻒﺿﺃ"
+
+#: simulation/templates/template_unit_ship_fishing.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Harpoon"
+msgstr "ﺪﻴﺻ ﺔﺑﺮﺣ"
+
+#: simulation/templates/template_unit_ship_fishing.xml:28
+#: simulation/templates/units/kush/ship_fishing.xml:9
+msgid "Fishing Boat"
+msgstr "ﺪﻴﺻ ﺏﺭﺎﻗ"
+
+#: simulation/templates/template_unit_ship_fishing.xml:30
+msgid "Fish the waters for food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﻩﺎﻴﻤﻟﺍ ﻲﻓ ﺪﻄﺻﺍ"
+
+#: simulation/templates/template_unit_ship_fishing.xml:32
+msgid "FishingBoat"
+msgstr "ﺪﻴﺻ ﺏﺭﺎﻗ"
+
+#: simulation/templates/template_unit_ship_merchant.xml:17
+msgid "Merchantman"
+msgstr "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_merchant.xml:19
+msgid ""
+"Trade between docks. Garrison a Trader aboard for additional profit (+20% for each "
+"garrisoned). Gather profitable aquatic treasures. Improve sea trading at the Market."
+msgstr ".ﻕﻮﺴﻟﺍ ﻲﻓ ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻦﺴّﺣ .ﺔﺤﺑﺮﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺯﻮﻨﻛ ﻊﻤﺟﺍ .(ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺮﺟﺎﺗ ﻞﻛ ﻦﻋ +20%) ﻲﻓﺎﺿﺇ ﺢﺑﺮﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺍﺮًﺟﺎﺗ ﻊﺿ .ﺊﻧﺍﻮﻤﻟﺍ ﻦﻴﺑ ﺮﺟﺎﺗ"
+
+#: simulation/templates/template_unit_ship_merchant.xml:21
+#: simulation/templates/template_unit_support_trader.xml:15
+msgid "Bribable"
+msgstr "ﺓﻮﺷﺮﻠﻟ ﻞﺑﺎﻗ"
+
+#: simulation/templates/template_unit_ship_merchant.xml:21
+#: simulation/templates/template_unit_support_trader.xml:15
+#: simulation/templates/template_unit_support_trader.xml:16
+msgid "Trader"
+msgstr "ﺮﺟﺎﺗ"
+
+#: simulation/templates/template_unit_ship_warship.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Arrow"
+msgstr "ﻢﻬﺳ"
+
+#: simulation/templates/template_unit_ship_warship_arrow.xml:38
+msgid "Arrow Ship"
+msgstr "ﻡﺎﻬﺳ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_warship_arrow.xml:39
+msgid "ArrowShip"
+msgstr "ﻡﺎﻬﺳ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_warship_arrow.xml:41
+msgid "Counters: 3× vs Ships. Garrison units for transport across water."
+msgstr ".ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ .ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/template_unit_ship_warship_ram.xml:6
+msgctxt "Name of an attack, usually the weapon."
+msgid "Naval Ram"
+msgstr "ﻱﺮﺤﺑ ﺶﺒﻛ"
+
+#: simulation/templates/template_unit_ship_warship_ram.xml:46
+msgid "Ramming Ship"
+msgstr "ﻡﺪﺻ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_warship_ram.xml:47
+msgid "Garrison units for transport across water."
+msgstr ".ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ"
+
+#: simulation/templates/template_unit_ship_warship_ram.xml:48
+msgid "NavalRam"
+msgstr "ﻱﺮﺤﺑ ﺶﺒﻛ"
+
+#: simulation/templates/template_unit_ship_warship_scout.xml:31
+msgid "Scout Ship"
+msgstr "ﻉﻼﻄﺘﺳﺍ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_warship_scout.xml:32
+msgid "ScoutShip"
+msgstr "ﻉﻼﻄﺘﺳﺍ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_warship_scout.xml:34
+msgid "Counters: 3× vs Ships. Scout for coastlines. Garrison units for transport across water."
+msgstr ".ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿﻭ ،ﻞﺣﺍﻮﺴﻟﺍ ﻊﻠﻄﺘﺳﺍ .ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/template_unit_ship_warship_siege.xml:5
+#: simulation/templates/template_unit_siege_stonethrower.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Stone"
+msgstr "ﺮﺠﺣ"
+
+#: simulation/templates/template_unit_ship_warship_siege.xml:59
+msgid "Siege Ship"
+msgstr "ﺭﺎﺼﺣ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/template_unit_ship_warship_siege.xml:60
+msgid "Garrison units for transport across water. Good against Ships and Structures."
+msgstr ".ﻲﻧﺎﺒﻤﻟﺍﻭ ﻦﻔﺴﻟﺍ ﺪﺿ ﺔﻟﺎﻌّﻓ .ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ"
+
+#: simulation/templates/template_unit_ship_warship_siege.xml:61
+msgid "NavalSiege"
+msgstr "ﻱﺮﺤﺑ ﺭﺎﺼﺣ"
+
+#: simulation/templates/template_unit_ship_warship_siege.xml:61
+msgid "Heavy"
+msgstr "ﻞﻴﻘﺛ"
+
+#: simulation/templates/template_unit_siege.xml:17
+#: simulation/templates/template_unit_siege.xml:18
+msgid "Siege"
+msgstr "ﺭﺎﺼﺣ ﺕﻻﺁ"
+
+#: simulation/templates/template_unit_siege_boltshooter.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Bolt"
+msgstr "ﻞﻴﻘﺛ ﻢﻬﺳ"
+
+#: simulation/templates/template_unit_siege_boltshooter.xml:27
+msgid "Linear"
+msgstr "ﻲﻄّﺧ"
+
+#: simulation/templates/template_unit_siege_boltshooter.xml:52
+msgid "BoltShooter"
+msgstr "ﺔﻠﻴﻘﺛ ﻡﺎﻬﺳ ﺔﻓﺫﺎﻗ"
+
+#: simulation/templates/template_unit_siege_boltshooter.xml:53
+msgid "Bolt Shooter"
+msgstr "ﺔﻠﻴﻘﺛ ﻡﺎﻬﺳ ﺔﻓﺫﺎﻗ"
+
+#: simulation/templates/template_unit_siege_flamethrower.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Fire"
+msgstr "ﺭﺎﻧ"
+
+#: simulation/templates/template_unit_siege_flamethrower.xml:46
+msgid "Flamethrower"
+msgstr "ﺐﻬﻟ ﺔﻓﺫﺎﻗ"
+
+#: simulation/templates/template_unit_siege_ram.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Ram"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺶﺒﻛ"
+
+#: simulation/templates/template_unit_siege_ram.xml:39
+msgid "Battering Ram"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺶﺒﻛ"
+
+#: simulation/templates/template_unit_siege_ram.xml:40
+msgid "Cannot attack Fields or Organic Units."
+msgstr ".ﺔﻴﺤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻭﺃ ﻝﻮﻘﺤﻟﺍ ﺔﻤﺟﺎﻬﻣ ﻊﻴﻄﺘﺴﻳ ﻻ"
+
+#: simulation/templates/template_unit_siege_ram.xml:41
+msgid "Ram"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﺶﺒﻛ"
+
+#: simulation/templates/template_unit_siege_stonethrower.xml:53
+msgid "StoneThrower"
+msgstr "ﺓﺭﺎﺠﺣ ﺔﻓﺫﺎﻗ"
+
+#: simulation/templates/template_unit_siege_stonethrower.xml:54
+msgid "Siege Catapult"
+msgstr "ﺭﺎﺼﺣ ﻖﻴﻨﺠﻨﻣ"
+
+#: simulation/templates/template_unit_siege_tower.xml:62
+msgid "SiegeTower"
+msgstr "ﺭﺎﺼﺣ ﺝﺮﺑ"
+
+#: simulation/templates/template_unit_siege_tower.xml:63
+msgid "Siege Tower"
+msgstr "ﺭﺎﺼﺣ ﺝﺮﺑ"
+
+#: simulation/templates/template_unit_siege_tower.xml:64
+msgid "Garrison units for transport and to increase firepower."
+msgstr ".ﺔﻳﺭﺎﻨﻟﺍ ﻪﺗﻮﻗ ﺓﺩﺎﻳﺯﻭ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﻪﻠﺧﺍﺩ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ"
+
+#: simulation/templates/template_unit_support_civilian.xml:12
+#: simulation/templates/template_unit_support_female_citizen.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Dagger"
+msgstr "ﺮﺠﻨﺧ"
+
+#: simulation/templates/template_unit_support_civilian.xml:41
+#: simulation/templates/template_unit_support_civilian.xml:47
+msgid "Civilian"
+msgstr "ﻲﻧﺪﻣ"
+
+#: simulation/templates/template_unit_support_elephant.xml:17
+msgid "Worker Elephant"
+msgstr "ﻞﻣﺎﻋ ﻞﻴﻓ"
+
+#: simulation/templates/template_unit_support_female_citizen.xml:35
+msgid "Female Citizen"
+msgstr "ﺔﻨﻃﺍﻮﻣ"
+
+#: simulation/templates/template_unit_support_healer.xml:31
+msgid "Heal units."
+msgstr ".ﺕﺍﺪﺣﻮﻟﺍ ﺞﻟﺎﻌﻳ"
+
+#: simulation/templates/template_unit_support_slave.xml:18
+#: simulation/templates/template_unit_support_slave.xml:21
+#: simulation/templates/units/rome/infantry_swordsman_slave.xml:19
+msgid "Slave"
+msgstr "ﺪﺒﻋ"
+
+#: simulation/templates/template_unit_support_slave.xml:20
+msgid "Gatherer with a finite life span. Bonused at mining and lumbering."
+msgstr ".ﺏﺎﺸﺧﻷﺍ ﻊﻄﻗﻭ ﻦﻳﺪﻌﺘﻟﺍ ﻲﻓ ﻕﻮّﻔﺘﻳ ،ﺩﻭﺪﺤﻣ ﺮﻤﻋ ﻭﺫ ﺩﺭﺍﻮﻣ ﻊﻣﺎﺟ"
+
+#: simulation/templates/template_unit_support_trader.xml:18
+msgid "Trade resources between your own markets and those of your allies."
+msgstr ".ﻚﺋﺎﻔﻠﺣ ﻕﺍﻮﺳﺃﻭ ﻚﻗﺍﻮﺳﺃ ﻦﻴﺑ ﺩﺭﺍﻮﻤﻟﺎﺑ ﺮﺟﺎﺗ"
+
+#: simulation/templates/template_unit_support_wagon.xml:19
+msgid "Wagon"
+msgstr "ﺔﺑﺮﻋ"
+
+#: simulation/templates/template_unit_support_wagon.xml:19
+msgid "Dropsite"
+msgstr "ﻎﻳﺮﻔﺗ ﻊﻗﻮﻣ"
+
+#: simulation/templates/template_unit_support_wagon.xml:20
+msgid "Supply Wagon"
+msgstr "ﺩﺍﺪﻣﺇ ﺔﺑﺮﻋ"
+
+#: simulation/templates/template_unit_support_wagon.xml:21
+msgid "Mobile Dropsite"
+msgstr "ﻞﻘّﻨﺘﻣ ﻎﻳﺮﻔﺗ ﻊﻗﻮﻣ"
+
+#: simulation/templates/template_unit_support_wagon.xml:23
+msgid "Mobile dropsite for all resources."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻊﻴﻤﺠﻟ ﻞﻘّﻨﺘﻣ ﻎﻳﺮﻔﺗ ﻊﻗﻮﻣ"
+
+#: simulation/templates/units/athen/catafalque.xml:9
+msgid "Athenian Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﺎﻨﻴﺛﺃ ﻞﻤﺤﻣ"
+
+#: simulation/templates/units/athen/catafalque.xml:10
+msgid "Solon"
+msgstr "ﻥﻮﻟﻮﺻ"
+
+#: simulation/templates/units/athen/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/athen/cavalry_swordsman_a.xml:4
+#: simulation/templates/units/athen/infantry_archer_a.xml:4
+#: simulation/templates/units/athen/infantry_archer_a_dock.xml:4
+#: simulation/templates/units/athen/infantry_javelineer_a.xml:4
+#: simulation/templates/units/athen/infantry_marine_archer_a.xml:4
+#: simulation/templates/units/athen/infantry_slinger_a.xml:4
+#: simulation/templates/units/athen/infantry_spearman_a.xml:4
+#: simulation/templates/units/athen/support_healer_a.xml:4
+#: simulation/templates/units/brit/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/brit/cavalry_swordsman_a.xml:4
+#: simulation/templates/units/brit/infantry_javelineer_a.xml:4
+#: simulation/templates/units/brit/infantry_slinger_a.xml:4
+#: simulation/templates/units/brit/infantry_spearman_a.xml:4
+#: simulation/templates/units/brit/support_healer_a.xml:4
+#: simulation/templates/units/cart/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/cart/cavalry_spearman_ital_a.xml:4
+#: simulation/templates/units/cart/cavalry_swordsman_gaul_a.xml:4
+#: simulation/templates/units/cart/cavalry_swordsman_iber_a.xml:4
+#: simulation/templates/units/cart/infantry_archer_a.xml:4
+#: simulation/templates/units/cart/infantry_javelineer_iber_a.xml:4
+#: simulation/templates/units/cart/infantry_slinger_iber_a.xml:4
+#: simulation/templates/units/cart/infantry_spearman_a.xml:4
+#: simulation/templates/units/cart/infantry_spearman_ital_a.xml:4
+#: simulation/templates/units/cart/infantry_swordsman_gaul_a.xml:4
+#: simulation/templates/units/cart/infantry_swordsman_ital_a.xml:4
+#: simulation/templates/units/cart/support_healer_a.xml:4
+#: simulation/templates/units/gaul/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/gaul/cavalry_swordsman_a.xml:4
+#: simulation/templates/units/gaul/infantry_javelineer_a.xml:4
+#: simulation/templates/units/gaul/infantry_slinger_a.xml:4
+#: simulation/templates/units/gaul/infantry_spearman_a.xml:4
+#: simulation/templates/units/gaul/support_healer_a.xml:4
+#: simulation/templates/units/germ/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/germ/cavalry_spearman_a.xml:4
+#: simulation/templates/units/germ/infantry_javelineer_a.xml:4
+#: simulation/templates/units/germ/infantry_slinger_a.xml:4
+#: simulation/templates/units/germ/infantry_spearman_a.xml:4
+#: simulation/templates/units/germ/infantry_swordsman_a.xml:4
+#: simulation/templates/units/germ/support_healer_a.xml:4
+#: simulation/templates/units/han/cavalry_archer_a.xml:4
+#: simulation/templates/units/han/cavalry_crossbowman_a.xml:4
+#: simulation/templates/units/han/cavalry_spearman_a.xml:4
+#: simulation/templates/units/han/cavalry_swordsman_a.xml:4
+#: simulation/templates/units/han/infantry_archer_a.xml:4
+#: simulation/templates/units/han/infantry_crossbowman_a.xml:4
+#: simulation/templates/units/han/infantry_pikeman_a.xml:4
+#: simulation/templates/units/han/infantry_spearman_a.xml:4
+#: simulation/templates/units/han/infantry_swordsman_special_a.xml:4
+#: simulation/templates/units/han/support_healer_a.xml:4
+#: simulation/templates/units/iber/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/iber/cavalry_spearman_a.xml:4
+#: simulation/templates/units/iber/infantry_javelineer_a.xml:4
+#: simulation/templates/units/iber/infantry_slinger_a.xml:4
+#: simulation/templates/units/iber/infantry_spearman_a.xml:4
+#: simulation/templates/units/iber/infantry_swordsman_a.xml:4
+#: simulation/templates/units/iber/support_healer_a.xml:4
+#: simulation/templates/units/kush/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/kush/cavalry_javelineer_merc_a.xml:4
+#: simulation/templates/units/kush/cavalry_spearman_a.xml:4
+#: simulation/templates/units/kush/infantry_archer_a.xml:4
+#: simulation/templates/units/kush/infantry_javelineer_merc_a.xml:4
+#: simulation/templates/units/kush/infantry_maceman_merc_a.xml:4
+#: simulation/templates/units/kush/infantry_pikeman_a.xml:4
+#: simulation/templates/units/kush/infantry_spearman_a.xml:4
+#: simulation/templates/units/kush/infantry_swordsman_a.xml:4
+#: simulation/templates/units/kush/support_healer_a.xml:4
+#: simulation/templates/units/mace/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/mace/cavalry_spearman_a.xml:4
+#: simulation/templates/units/mace/infantry_archer_a.xml:4
+#: simulation/templates/units/mace/infantry_javelineer_a.xml:4
+#: simulation/templates/units/mace/infantry_pikeman_a.xml:4
+#: simulation/templates/units/mace/infantry_slinger_a.xml:4
+#: simulation/templates/units/mace/support_healer_a.xml:4
+#: simulation/templates/units/maur/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/maur/cavalry_swordsman_a.xml:4
+#: simulation/templates/units/maur/elephant_archer_a.xml:4
+#: simulation/templates/units/maur/infantry_archer_a.xml:4
+#: simulation/templates/units/maur/infantry_spearman_a.xml:4
+#: simulation/templates/units/maur/infantry_swordsman_a.xml:4
+#: simulation/templates/units/maur/support_healer_a.xml:4
+#: simulation/templates/units/pers/cavalry_archer_a.xml:4
+#: simulation/templates/units/pers/cavalry_axeman_a.xml:4
+#: simulation/templates/units/pers/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/pers/cavalry_spearman_a.xml:4
+#: simulation/templates/units/pers/infantry_archer_a.xml:4
+#: simulation/templates/units/pers/infantry_javelineer_a.xml:4
+#: simulation/templates/units/pers/infantry_spearman_a.xml:4
+#: simulation/templates/units/pers/support_healer_a.xml:4
+#: simulation/templates/units/ptol/cavalry_archer_a.xml:4
+#: simulation/templates/units/ptol/cavalry_javelineer_merc_a.xml:4
+#: simulation/templates/units/ptol/cavalry_spearman_merc_a.xml:4
+#: simulation/templates/units/ptol/infantry_archer_a.xml:4
+#: simulation/templates/units/ptol/infantry_javelineer_a.xml:4
+#: simulation/templates/units/ptol/infantry_pikeman_a.xml:4
+#: simulation/templates/units/ptol/infantry_slinger_a.xml:4
+#: simulation/templates/units/ptol/infantry_spearman_merc_a.xml:4
+#: simulation/templates/units/ptol/infantry_swordsman_merc_a.xml:4
+#: simulation/templates/units/ptol/support_healer_a.xml:4
+#: simulation/templates/units/rome/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/rome/cavalry_javelineer_auxiliary_a.xml:4
+#: simulation/templates/units/rome/cavalry_spearman_a.xml:4
+#: simulation/templates/units/rome/cavalry_spearman_auxiliary_a.xml:4
+#: simulation/templates/units/rome/infantry_javelineer_a.xml:4
+#: simulation/templates/units/rome/infantry_spearman_a.xml:4
+#: simulation/templates/units/rome/infantry_swordsman_a.xml:4
+#: simulation/templates/units/rome/support_healer_a.xml:4
+#: simulation/templates/units/sele/cavalry_archer_a.xml:4
+#: simulation/templates/units/sele/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/sele/cavalry_spearman_merc_a.xml:4
+#: simulation/templates/units/sele/infantry_archer_merc_a.xml:4
+#: simulation/templates/units/sele/infantry_javelineer_a.xml:4
+#: simulation/templates/units/sele/infantry_pikeman_a.xml:4
+#: simulation/templates/units/sele/infantry_spearman_a.xml:4
+#: simulation/templates/units/sele/infantry_swordsman_merc_a.xml:4
+#: simulation/templates/units/sele/support_healer_a.xml:4
+#: simulation/templates/units/spart/cavalry_javelineer_a.xml:4
+#: simulation/templates/units/spart/cavalry_spearman_a.xml:4
+#: simulation/templates/units/spart/infantry_javelineer_a.xml:4
+#: simulation/templates/units/spart/infantry_spearman_a.xml:4
+#: simulation/templates/units/spart/support_healer_a.xml:4
+msgctxt "Rank"
+msgid "Advanced"
+msgstr "ﻡﺮﻀﺨﻣ"
+
+#: simulation/templates/units/athen/cavalry_javelineer_b.xml:5
+msgid "Pródromos"
+msgstr "ﺱﻮﻣﻭﺭﺩﻭﺮﺑ"
+
+#: simulation/templates/units/athen/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/athen/cavalry_swordsman_e.xml:4
+#: simulation/templates/units/athen/infantry_archer_e.xml:4
+#: simulation/templates/units/athen/infantry_javelineer_e.xml:4
+#: simulation/templates/units/athen/infantry_marine_archer_e.xml:4
+#: simulation/templates/units/athen/infantry_slinger_e.xml:4
+#: simulation/templates/units/athen/infantry_spearman_e.xml:4
+#: simulation/templates/units/athen/support_healer_e.xml:4
+#: simulation/templates/units/brit/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/brit/cavalry_swordsman_e.xml:4
+#: simulation/templates/units/brit/infantry_javelineer_e.xml:4
+#: simulation/templates/units/brit/infantry_slinger_e.xml:4
+#: simulation/templates/units/brit/infantry_spearman_e.xml:4
+#: simulation/templates/units/brit/support_healer_e.xml:4
+#: simulation/templates/units/cart/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/cart/cavalry_spearman_ital_e.xml:4
+#: simulation/templates/units/cart/cavalry_swordsman_gaul_e.xml:4
+#: simulation/templates/units/cart/cavalry_swordsman_iber_e.xml:4
+#: simulation/templates/units/cart/infantry_archer_e.xml:4
+#: simulation/templates/units/cart/infantry_javelineer_iber_e.xml:4
+#: simulation/templates/units/cart/infantry_slinger_iber_e.xml:4
+#: simulation/templates/units/cart/infantry_spearman_e.xml:4
+#: simulation/templates/units/cart/infantry_spearman_ital_e.xml:4
+#: simulation/templates/units/cart/infantry_swordsman_gaul_e.xml:4
+#: simulation/templates/units/cart/infantry_swordsman_ital_e.xml:4
+#: simulation/templates/units/cart/support_healer_e.xml:4
+#: simulation/templates/units/gaul/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/gaul/cavalry_swordsman_e.xml:4
+#: simulation/templates/units/gaul/infantry_javelineer_e.xml:4
+#: simulation/templates/units/gaul/infantry_slinger_e.xml:4
+#: simulation/templates/units/gaul/infantry_spearman_e.xml:4
+#: simulation/templates/units/gaul/support_healer_e.xml:4
+#: simulation/templates/units/germ/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/germ/cavalry_spearman_e.xml:4
+#: simulation/templates/units/germ/infantry_javelineer_e.xml:4
+#: simulation/templates/units/germ/infantry_slinger_e.xml:4
+#: simulation/templates/units/germ/infantry_spearman_e.xml:4
+#: simulation/templates/units/germ/infantry_swordsman_e.xml:4
+#: simulation/templates/units/germ/support_healer_e.xml:4
+#: simulation/templates/units/han/cavalry_archer_e.xml:4
+#: simulation/templates/units/han/cavalry_crossbowman_e.xml:4
+#: simulation/templates/units/han/cavalry_spearman_e.xml:4
+#: simulation/templates/units/han/cavalry_swordsman_e.xml:4
+#: simulation/templates/units/han/infantry_archer_e.xml:4
+#: simulation/templates/units/han/infantry_crossbowman_e.xml:4
+#: simulation/templates/units/han/infantry_pikeman_e.xml:4
+#: simulation/templates/units/han/infantry_spearman_e.xml:4
+#: simulation/templates/units/han/infantry_swordsman_special_e.xml:4
+#: simulation/templates/units/han/support_healer_e.xml:4
+#: simulation/templates/units/iber/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/iber/cavalry_spearman_e.xml:4
+#: simulation/templates/units/iber/infantry_javelineer_e.xml:4
+#: simulation/templates/units/iber/infantry_slinger_e.xml:4
+#: simulation/templates/units/iber/infantry_spearman_e.xml:4
+#: simulation/templates/units/iber/infantry_swordsman_e.xml:4
+#: simulation/templates/units/iber/support_healer_e.xml:4
+#: simulation/templates/units/kush/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/kush/cavalry_javelineer_merc_e.xml:4
+#: simulation/templates/units/kush/cavalry_spearman_e.xml:4
+#: simulation/templates/units/kush/infantry_archer_e.xml:4
+#: simulation/templates/units/kush/infantry_javelineer_merc_e.xml:4
+#: simulation/templates/units/kush/infantry_maceman_merc_e.xml:4
+#: simulation/templates/units/kush/infantry_pikeman_e.xml:4
+#: simulation/templates/units/kush/infantry_spearman_e.xml:4
+#: simulation/templates/units/kush/infantry_swordsman_e.xml:4
+#: simulation/templates/units/kush/support_healer_e.xml:4
+#: simulation/templates/units/mace/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/mace/cavalry_spearman_e.xml:4
+#: simulation/templates/units/mace/infantry_archer_e.xml:4
+#: simulation/templates/units/mace/infantry_javelineer_e.xml:4
+#: simulation/templates/units/mace/infantry_pikeman_e.xml:4
+#: simulation/templates/units/mace/infantry_slinger_e.xml:4
+#: simulation/templates/units/mace/support_healer_e.xml:4
+#: simulation/templates/units/maur/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/maur/cavalry_swordsman_e.xml:4
+#: simulation/templates/units/maur/elephant_archer_e.xml:4
+#: simulation/templates/units/maur/infantry_archer_e.xml:4
+#: simulation/templates/units/maur/infantry_spearman_e.xml:4
+#: simulation/templates/units/maur/infantry_swordsman_e.xml:4
+#: simulation/templates/units/maur/support_healer_e.xml:4
+#: simulation/templates/units/pers/cavalry_archer_e.xml:4
+#: simulation/templates/units/pers/cavalry_axeman_e.xml:4
+#: simulation/templates/units/pers/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/pers/cavalry_spearman_e.xml:4
+#: simulation/templates/units/pers/infantry_archer_e.xml:4
+#: simulation/templates/units/pers/infantry_javelineer_e.xml:4
+#: simulation/templates/units/pers/infantry_spearman_e.xml:4
+#: simulation/templates/units/pers/support_healer_e.xml:4
+#: simulation/templates/units/ptol/cavalry_archer_e.xml:4
+#: simulation/templates/units/ptol/cavalry_javelineer_merc_e.xml:4
+#: simulation/templates/units/ptol/cavalry_spearman_merc_e.xml:4
+#: simulation/templates/units/ptol/infantry_archer_e.xml:4
+#: simulation/templates/units/ptol/infantry_javelineer_e.xml:4
+#: simulation/templates/units/ptol/infantry_pikeman_e.xml:4
+#: simulation/templates/units/ptol/infantry_slinger_e.xml:4
+#: simulation/templates/units/ptol/infantry_spearman_merc_e.xml:4
+#: simulation/templates/units/ptol/infantry_swordsman_merc_e.xml:4
+#: simulation/templates/units/ptol/support_healer_e.xml:4
+#: simulation/templates/units/rome/cavalry_javelineer_auxiliary_e.xml:4
+#: simulation/templates/units/rome/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/rome/cavalry_spearman_auxiliary_e.xml:4
+#: simulation/templates/units/rome/cavalry_spearman_e.xml:4
+#: simulation/templates/units/rome/champion_infantry_spear_gladiator.xml:22
+#: simulation/templates/units/rome/champion_infantry_sword_gladiator.xml:22
+#: simulation/templates/units/rome/infantry_antesignanus.xml:24
+#: simulation/templates/units/rome/infantry_javelineer_e.xml:4
+#: simulation/templates/units/rome/infantry_legionary.xml:24
+#: simulation/templates/units/rome/infantry_spearman_e.xml:4
+#: simulation/templates/units/rome/infantry_swordsman_e.xml:4
+#: simulation/templates/units/rome/support_healer_e.xml:4
+#: simulation/templates/units/sele/cavalry_archer_e.xml:4
+#: simulation/templates/units/sele/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/sele/cavalry_spearman_merc_e.xml:4
+#: simulation/templates/units/sele/infantry_archer_merc_e.xml:4
+#: simulation/templates/units/sele/infantry_javelineer_e.xml:4
+#: simulation/templates/units/sele/infantry_pikeman_e.xml:4
+#: simulation/templates/units/sele/infantry_spearman_e.xml:4
+#: simulation/templates/units/sele/infantry_swordsman_merc_e.xml:4
+#: simulation/templates/units/sele/support_healer_e.xml:4
+#: simulation/templates/units/spart/cavalry_javelineer_e.xml:4
+#: simulation/templates/units/spart/cavalry_spearman_e.xml:4
+#: simulation/templates/units/spart/champion_infantry_swordsman.xml:27
+#: simulation/templates/units/spart/infantry_javelineer_e.xml:4
+#: simulation/templates/units/spart/infantry_spearman_e.xml:4
+#: simulation/templates/units/spart/support_healer_e.xml:4
+msgctxt "Rank"
+msgid "Elite"
+msgstr "ﺔﺒﺨﻧ"
+
+#: simulation/templates/units/athen/cavalry_swordsman_b.xml:5
+#: simulation/templates/units/cart/cavalry_swordsman_iber_b.xml:5
+#: simulation/templates/units/cart/hero_hamilcar.xml:5
+#: simulation/templates/units/iber/champion_infantry_swordsman.xml:5
+#: simulation/templates/units/iber/infantry_swordsman_b.xml:5
+#: simulation/templates/units/kush/champion_infantry_amun.xml:5
+#: simulation/templates/units/mace/hero_alexander_iii.xml:5
+#: simulation/templates/units/mace/hero_craterus.xml:5
+#: simulation/templates/units/mace/hero_demetrius_i.xml:5
+#: simulation/templates/units/maur/infantry_swordsman_b.xml:5
+msgctxt "Name of an attack using a single-edged sword."
+msgid "Sword"
+msgstr "ﻒﻴﺳ"
+
+#: simulation/templates/units/athen/cavalry_swordsman_b.xml:10
+msgid "Greek Cavalry"
+msgstr "ﻲﻧﺎﻧﻮﻳ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/athen/cavalry_swordsman_b.xml:11
+msgid "Hippeús"
+msgstr "ﺱﻮﻴﺒﻴﻫ"
+
+#: simulation/templates/units/athen/champion_infantry.xml:4
+msgid "City Guard"
+msgstr "ﺔﻨﻳﺪﻤﻟﺍ ﺱﺭﺎﺣ"
+
+#: simulation/templates/units/athen/champion_infantry.xml:5
+msgid "Epílektos"
+msgstr "ﺱﻮﺘﻜﻴﻠﻴﺑﺇ"
+
+#: simulation/templates/units/athen/champion_marine.xml:11
+msgid "Athenian Marine"
+msgstr "ﻲﻨﻴﺛﺃ ﺔﻳﺮﺤﺑ ﻱﺪﻨﺟ"
+
+#: simulation/templates/units/athen/champion_marine.xml:12
+msgid "Epibátēs Athēnaîos"
+msgstr "ﺱﻮﻳﺎﻨﻴﺛﺃ ﺲﻴﺗﺎﺒﻴﺑﺇ"
+
+#: simulation/templates/units/athen/champion_ranged.xml:4
+msgid "Scythian Archer"
+msgstr "ﻲﺜﻴﻜﺳ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/athen/champion_ranged.xml:5
+msgid "Speusínios"
+msgstr "ﺱﻮﻴﻨﻴﺳﻮﻴﺒﺳ"
+
+#: simulation/templates/units/athen/hero_hippocrates.xml:12
+#: simulation/templates/units/athen/hero_hippocrates.xml:13
+msgid "Hippocrates"
+msgstr "ﻁﺍﺮﻘﺑﺃ"
+
+#: simulation/templates/units/athen/hero_iphicrates.xml:8
+msgid "Iphicrates"
+msgstr "ﺲﻴﺗﺍﺮﻜﻴﻓﺇ"
+
+#: simulation/templates/units/athen/hero_iphicrates.xml:9
+msgid "Iphikratēs"
+msgstr "ﺲﻴﺗﺍﺮﻜﻴﻓﺇ"
+
+#: simulation/templates/units/athen/hero_pericles.xml:8
+msgid "Pericles"
+msgstr "ﺲﻴﻠﻜﻳﺮﺑ"
+
+#: simulation/templates/units/athen/hero_pericles.xml:9
+msgid "Periklēs"
+msgstr "ﺲﻴﻠﻜﻳﺮﺑ"
+
+#: simulation/templates/units/athen/hero_themistocles.xml:8
+msgid "Themistocles"
+msgstr "ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ"
+
+#: simulation/templates/units/athen/hero_themistocles.xml:9
+msgid "Themistoklēs"
+msgstr "ﺲﻴﻠﻛﻮﺘﺴﻴﻤﻴﺛ"
+
+#: simulation/templates/units/athen/hero_xenophon.xml:4
+msgid "Xenophon"
+msgstr "ﻥﻮﻓﻮﻨﻳﺯ"
+
+#: simulation/templates/units/athen/hero_xenophon.xml:5
+msgid "Xenophōn"
+msgstr "ﻥﻮﻓﻮﻨﻳﺯ"
+
+#: simulation/templates/units/athen/infantry_archer_b.xml:5
+#: simulation/templates/units/athen/infantry_marine_archer_b.xml:5
+#: simulation/templates/units/mace/infantry_archer_b.xml:7
+#: simulation/templates/units/ptol/infantry_archer_b.xml:13
+msgid "Cretan Mercenary Archer"
+msgstr "ﺖﻳﺮﻛ ﻦﻣ ﻕﺰﺗﺮﻣ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/athen/infantry_archer_b.xml:6
+#: simulation/templates/units/athen/infantry_marine_archer_b.xml:6
+#: simulation/templates/units/mace/infantry_archer_b.xml:8
+#: simulation/templates/units/ptol/infantry_archer_b.xml:14
+msgid "Toxótēs Krētikós"
+msgstr "ﺱﻮﻜﻴﺘﻳﺮﻛ ﺲﻴﺗﻮﺴﻛﻮﺗ"
+
+#: simulation/templates/units/athen/infantry_javelineer_b.xml:5
+msgid "Thracian Peltast"
+msgstr "ﻲﻗﺍﺮﺗ ﺖﺳﺎﺘﻠﻴﺑ"
+
+#: simulation/templates/units/athen/infantry_javelineer_b.xml:6
+msgid "Peltastḗs Thrâx"
+msgstr "ﺲﻛﺍﺮﺛ ﺲﻴﺘﺳﺎﺘﻠﻴﺑ"
+
+#: simulation/templates/units/athen/infantry_slinger_b.xml:5
+msgid "Athenian Slinger Militia"
+msgstr "ﺎﻴﺸﻴﻠﻴﻤﻟﺍ ﻦﻣ ﻲﻨﻴﺛﺃ ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/athen/infantry_slinger_b.xml:6
+msgid "Psilòs Athēnaîos"
+msgstr "ﺱﻮﻳﺎﻨﻴﺛﺃ ﺱﻮﻠﻴﺴﺑ"
+
+#: simulation/templates/units/athen/infantry_spearman_b.xml:5
+msgid "Athenian Hoplite"
+msgstr "ﻲﻨﻴﺛﺃ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/athen/infantry_spearman_b.xml:6
+msgid "Hoplítēs Athēnaîos"
+msgstr "ﺱﻮﻳﺎﻨﻴﺛﺃ ﺲﻴﺘﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/athen/ship_arrow.xml:8
+#: simulation/templates/units/athen/ship_ram.xml:8
+msgid "Triḗrēs Athēnaía"
+msgstr "ﺎﻳﺎﻨﻴﺛﺃ ﺲﻳﺮﻴﻳﺮﺗ"
+
+#: simulation/templates/units/athen/ship_fishing.xml:8
+#: simulation/templates/units/mace/ship_fishing.xml:9
+#: simulation/templates/units/ptol/ship_fishing.xml:9
+#: simulation/templates/units/sele/ship_fishing.xml:9
+#: simulation/templates/units/spart/ship_fishing.xml:9
+msgid "Ploîon Halieutikón"
+msgstr "ﻥﻮﻜﻴﺗﻮﻴﻴﻟﺎﻫ ﻥﻮﻳﻮﻠﺑ"
+
+#: simulation/templates/units/athen/ship_merchant.xml:8
+#: simulation/templates/units/mace/ship_merchant.xml:9
+#: simulation/templates/units/ptol/ship_merchant.xml:9
+#: simulation/templates/units/sele/ship_merchant.xml:9
+#: simulation/templates/units/spart/ship_merchant.xml:9
+msgid "Ploîon Phortēgikón"
+msgstr "ﻥﻮﻜﻴﻐﻴﺗﺭﻮﻓ ﻥﻮﻳﻮﻠﺑ"
+
+#: simulation/templates/units/athen/ship_scout.xml:8
+#: simulation/templates/units/spart/ship_scout.xml:10
+msgid "Pentēkóntoros"
+msgstr "ﺱﻭﺭﻮﺘﻧﻮﻜﻴﺘﻨﺑ"
+
+#: simulation/templates/units/athen/siege_lithobolos_packed.xml:4
+#: simulation/templates/units/mace/siege_lithobolos_packed.xml:5
+#: simulation/templates/units/ptol/siege_lithobolos_packed.xml:5
+#: simulation/templates/units/sele/siege_lithobolos_packed.xml:5
+msgid "Lithobólos"
+msgstr "ﺱﻮﻟﻮﺑﻮﺜﻴﻟ"
+
+#: simulation/templates/units/athen/siege_oxybeles_packed.xml:4
+#: simulation/templates/units/cart/siege_oxybeles_packed.xml:5
+#: simulation/templates/units/mace/siege_oxybeles_packed.xml:5
+#: simulation/templates/units/spart/siege_oxybeles_packed.xml:5
+msgid "Oxybelḗs"
+msgstr "ﺲﻴﻠﻴﺒﻴﺴﻛﻭﺃ"
+
+#: simulation/templates/units/athen/siege_ram.xml:4
+#: simulation/templates/units/mace/siege_ram.xml:8
+#: simulation/templates/units/ptol/siege_ram.xml:8
+#: simulation/templates/units/sele/siege_ram.xml:8
+#: simulation/templates/units/spart/siege_ram.xml:5
+msgid "Krios"
+msgstr "ﺱﻮﻳﺮﻛ"
+
+#: simulation/templates/units/athen/support_civilian.xml:5
+msgid "Athenian Artisan"
+msgstr "ﻲﻨﻴﺛﺃ ﻲﻓﺮﺣ"
+
+#: simulation/templates/units/athen/support_civilian.xml:6
+msgid "Thēs"
+msgstr "ﺲﻴﺛ"
+
+#: simulation/templates/units/athen/support_female_citizen.xml:4
+msgid "Gýnē Athēnaía"
+msgstr "ﺎﻳﺎﻨﻴﺛﺃ ﻲﻨﻴﻏ"
+
+#: simulation/templates/units/athen/support_female_citizen.xml:5
+msgid "Athenian Woman"
+msgstr "ﺔﻴﻨﻴﺛﺃ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/athen/support_healer_b.xml:4
+#: simulation/templates/units/mace/support_healer_b.xml:6
+#: simulation/templates/units/ptol/support_healer_b.xml:5
+#: simulation/templates/units/sele/support_healer_b.xml:6
+#: simulation/templates/units/spart/support_healer_b.xml:6
+msgid "Surgeon"
+msgstr "ﺡﺍﺮّﺟ"
+
+#: simulation/templates/units/athen/support_healer_b.xml:5
+#: simulation/templates/units/mace/support_healer_b.xml:7
+#: simulation/templates/units/ptol/support_healer_b.xml:6
+#: simulation/templates/units/sele/support_healer_b.xml:7
+#: simulation/templates/units/spart/support_healer_b.xml:7
+msgid "Iatros"
+msgstr "ﺱﻭﺮﺗﺎﻳﺇ"
+
+#: simulation/templates/units/athen/support_slave.xml:4
+msgid "Doûlos"
+msgstr "ﺱﻮﻟﻭﺩ"
+
+#: simulation/templates/units/athen/support_trader.xml:8
+#: simulation/templates/units/mace/support_trader.xml:10
+#: simulation/templates/units/ptol/support_trader.xml:9
+#: simulation/templates/units/sele/support_trader.xml:10
+msgid "Émporos"
+msgstr "ﺱﻭﺭﻮﺒﻣﺇ"
+
+#: simulation/templates/units/brit/catafalque.xml:9
+msgid "Briton Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﺎﻴﻧﻮﻄﻳﺮﺑ ﻞﻤﺤﻣ"
+
+#: simulation/templates/units/brit/catafalque.xml:10
+msgid "Cassiuellaunos"
+msgstr "ﺱﻮﻧﻮﻴﻠﻳﻮﻴﺳﺎﻛ"
+
+#: simulation/templates/units/brit/cavalry_javelineer_b.xml:6
+#: simulation/templates/units/gaul/cavalry_javelineer_b.xml:6
+msgid "Marcacos"
+msgstr "ﺱﻮﻛﺎﻛﺭﺎﻣ"
+
+#: simulation/templates/units/brit/cavalry_javelineer_b.xml:7
+msgid "Raiding Cavalry"
+msgstr "ﺕﺍﺭﺎﻏ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/brit/cavalry_swordsman_b.xml:6
+#: simulation/templates/units/gaul/cavalry_swordsman_b.xml:6
+msgid "Eporedos"
+msgstr "ﺱﻭﺪﻳﺭﻮﺑﺇ"
+
+#: simulation/templates/units/brit/cavalry_swordsman_b.xml:7
+msgid "Celtic Cavalry"
+msgstr "ﻲﺘﻠﻛ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/brit/champion_chariot.xml:9
+msgid "Celtic Chariot"
+msgstr "ﺔﻴﺘﻠﻛ ﺔﻴﺑﺮﺣ ﺔﺑﺮﻋ"
+
+#: simulation/templates/units/brit/champion_chariot.xml:10
+msgid "Essedon"
+msgstr "ﻥﻭﺪﻴﺳﺇ"
+
+#: simulation/templates/units/brit/champion_infantry_swordsman.xml:5
+msgid "Brythonic Champion"
+msgstr "ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﻲﻧﻮﺜﻳﺮﺑ ﻞﺗﺎﻘﻣ"
+
+#: simulation/templates/units/brit/champion_infantry_swordsman.xml:6
+msgid "Argos"
+msgstr "ﺱﻮﻏﺭﺃ"
+
+#: simulation/templates/units/brit/hero_boudicca.xml:13
+#: simulation/templates/units/brit/hero_boudicca_cavalry_javelineer.xml:8
+#: simulation/templates/units/brit/hero_boudicca_sword.xml:8
+msgid "Boudicca"
+msgstr "ﺎﻜﻳﺩﻮﺑ"
+
+#: simulation/templates/units/brit/hero_boudicca.xml:14
+#: simulation/templates/units/brit/hero_boudicca_cavalry_javelineer.xml:9
+#: simulation/templates/units/brit/hero_boudicca_sword.xml:9
+msgid "Boudica"
+msgstr "ﺎﻜﻳﺩﻮﺑ"
+
+#: simulation/templates/units/brit/hero_caratacos.xml:8
+msgid "Caratacus"
+msgstr "ﺱﻮﻛﺎﺗﺍﺭﺎﻛ"
+
+#: simulation/templates/units/brit/hero_caratacos.xml:9
+msgid "Caratacos"
+msgstr "ﺱﻮﻛﺎﺗﺍﺭﺎﻛ"
+
+#: simulation/templates/units/brit/hero_cunobelin.xml:8
+#: simulation/templates/units/brit/hero_cunobelin_infantry.xml:8
+msgid "Cunobeline"
+msgstr "ﻦﻴﻠﻴﺑﻮﻧﻮﻛ"
+
+#: simulation/templates/units/brit/hero_cunobelin.xml:9
+#: simulation/templates/units/brit/hero_cunobelin_infantry.xml:9
+msgid "Cunobelinos"
+msgstr "ﺱﻮﻨﻴﻠﻴﺑﻮﻧﻮﻛ"
+
+#: simulation/templates/units/brit/infantry_javelineer_b.xml:13
+#: simulation/templates/units/gaul/infantry_javelineer_b.xml:11
+msgid "Adretos"
+msgstr "ﺱﻮﺘﻳﺭﺩﺃ"
+
+#: simulation/templates/units/brit/infantry_slinger_b.xml:6
+msgid "Celtic Slinger"
+msgstr "ﻲﺘﻠﻛ ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/brit/infantry_slinger_b.xml:7
+#: simulation/templates/units/gaul/infantry_slinger_b.xml:11
+msgid "Talmoris"
+msgstr "ﺲﻳﺭﻮﻤﻟﺎﺗ"
+
+#: simulation/templates/units/brit/infantry_spearman_b.xml:6
+msgid "Celtic Spearman"
+msgstr "ﻲﺘﻠﻛ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/brit/infantry_spearman_b.xml:7
+#: simulation/templates/units/gaul/infantry_spearman_b.xml:11
+msgid "Catucos"
+msgstr "ﺱﻮﻛﻮﺗﺎﻛ"
+
+#: simulation/templates/units/brit/ship_arrow.xml:18
+#: simulation/templates/units/gaul/ship_arrow.xml:18
+msgid "Pontos"
+msgstr "ﺱﻮﺘﻧﻮﺑ"
+
+#: simulation/templates/units/brit/ship_fire.xml:5
+msgid "Briton Fire Ship"
+msgstr "ﺔﻴﻧﻮﻄﻳﺮﺑ ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/brit/ship_fishing.xml:9
+#: simulation/templates/units/gaul/ship_fishing.xml:9
+msgid "Longos"
+msgstr "ﺱﻮﻐﻧﻮﻟ"
+
+#: simulation/templates/units/brit/ship_merchant.xml:9
+#: simulation/templates/units/gaul/ship_merchant.xml:9
+msgid "Nauson"
+msgstr "ﻥﻮﺳﻭﺎﻧ"
+
+#: simulation/templates/units/brit/ship_scout.xml:9
+#: simulation/templates/units/gaul/ship_scout.xml:9
+#: simulation/templates/units/iber/ship_scout.xml:9
+msgid "Skiff"
+msgstr "ﺮﻴﻐﺻ ﺏﺭﺎﻗ"
+
+#: simulation/templates/units/brit/siege_ram.xml:5
+#: simulation/templates/units/gaul/siege_ram.xml:5
+msgid "Molton"
+msgstr "ﻥﻮﺘﻟﻮﻣ"
+
+#: simulation/templates/units/brit/support_civilian.xml:5
+msgid "Briton Countryman"
+msgstr "ﻲﻧﻮﻄﻳﺮﺑ ﻲﻔﻳﺭ"
+
+#: simulation/templates/units/brit/support_civilian.xml:6
+#: simulation/templates/units/gaul/support_civilian.xml:11
+msgid "Ambactos"
+msgstr "ﺱﻮﺘﻛﺎﺒﻣﺃ"
+
+#: simulation/templates/units/brit/support_female_citizen.xml:5
+#: simulation/templates/units/gaul/support_female_citizen.xml:10
+msgid "Celtic Woman"
+msgstr "ﺔﻴﺘﻠﻛ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/brit/support_female_citizen.xml:6
+#: simulation/templates/units/gaul/support_female_citizen.xml:11
+msgid "Bena"
+msgstr "ﺎﻨﻴﺑ"
+
+#: simulation/templates/units/brit/support_healer_b.xml:8
+#: simulation/templates/units/brit/support_healer_b.xml:9
+#: simulation/templates/units/gaul/support_healer_b.xml:8
+#: simulation/templates/units/gaul/support_healer_b.xml:9
+msgid "Druid"
+msgstr "ﺪﻳﻭﺭﺩ"
+
+#: simulation/templates/units/brit/support_trader.xml:9
+#: simulation/templates/units/gaul/support_trader.xml:9
+msgid "Uogition"
+msgstr "ﻥﻮﻴﺴﻴﻏﻮﻓ"
+
+#: simulation/templates/units/brit/war_dog.xml:5
+msgid "Agrocuna"
+msgstr "ﺎﻧﻮﻛﻭﺮﻏﺃ"
+
+#: simulation/templates/units/cart/catafalque.xml:8
+msgid "Carthaginian Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﺝﺎﻃﺮﻗ ﻞﻤﺤﻣ"
+
+#: simulation/templates/units/cart/catafalque.xml:9
+msgid "Hasdrubal (Quartermaster)"
+msgstr "(ﻦﻳﻮﻤﺘﻟﺍ ﻝﻭﺆﺴﻣ) ﻞﻌﺑﺭﺪﺻ"
+
+#: simulation/templates/units/cart/cavalry_javelineer_b.xml:6
+msgid "Numidian Cavalry"
+msgstr "ﺎﻳﺪﻴﻣﻮﻧ ﻥﺎﺳﺮﻓ"
+
+#: simulation/templates/units/cart/cavalry_javelineer_b.xml:7
+msgid "Ḥayyāl Raḫūv Masili"
+msgstr "ﻲﻠﻴﺳﺎﻣ ﻑﻮﺣﺭ ﻝﺎﻴﺣ"
+
+#: simulation/templates/units/cart/cavalry_spearman_ital_b.xml:5
+msgid "Italic Cavalry"
+msgstr "ﻲﻘﻴﻟﺎﻄﻳﺇ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/cart/cavalry_spearman_ital_b.xml:6
+msgid "Ḥayyāl Romaḥ Raḫūv"
+msgstr "ﻑﻮﺣﺭ ﺢﻣﻭﺭ ﻝﺎﻴﺣ"
+
+#: simulation/templates/units/cart/cavalry_swordsman_gaul_b.xml:5
+msgid "Gallic Mercenary Cavalry"
+msgstr "ﻲﻟﺎﻏ ﻕﺰﺗﺮﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/cart/cavalry_swordsman_gaul_b.xml:6
+#: simulation/templates/units/cart/cavalry_swordsman_iber_b.xml:11
+msgid "Ḥayyāl Ḥerev Raḫūv"
+msgstr "ﻑﻮﺣﺭ ﻒﻳﺮﻴﺣ ﻝﺎﻴﺣ"
+
+#: simulation/templates/units/cart/cavalry_swordsman_iber_b.xml:10
+msgid "Iberian Heavy Cavalry"
+msgstr "ﻱﺮﻴﺒﻳﺃ ﻞﻴﻘﺛ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/cart/champion_cavalry.xml:5
+msgid "Sacred Band Cavalry"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﺔﻗﺮﻔﻟﺍ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/cart/champion_cavalry.xml:6
+msgid "Sacred Band of Astarte"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﺕﺭﺎﺘﺸﻋ ﺔﻗﺮﻓ"
+
+#: simulation/templates/units/cart/champion_elephant.xml:5
+msgid "North African War Elephant"
+msgstr "ﺎﻴﻘﻳﺮﻓﺃ ﻝﺎﻤﺷ ﻦﻣ ﺏﺮﺣ ﻞﻴﻓ"
+
+#: simulation/templates/units/cart/champion_elephant.xml:6
+msgid "Pil Malḥamit"
+msgstr "ﺖﻴﻣﺎﺤﻠﻣ ﻞﻴﺑ"
+
+#: simulation/templates/units/cart/champion_infantry.xml:5
+msgid "Sacred Band Infantry"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﺔﻗﺮﻔﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/templates/units/cart/champion_infantry.xml:6
+msgid "Sacred Band of Ba'al"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﻞﻌﺑ ﺔﻗﺮﻓ"
+
+#: simulation/templates/units/cart/champion_pikeman.xml:5
+msgid "Sacred Band Pikeman"
+msgstr "ﺔﺳﺪّﻘﻤﻟﺍ ﺔﻗﺮﻔﻟﺍ ﻦﻣ ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/cart/champion_pikeman.xml:6
+msgid "Mašal"
+msgstr "ﻝﺎﺷﺎﻣ"
+
+#: simulation/templates/units/cart/hero_hamilcar.xml:14
+msgid "Hamilcar Barca"
+msgstr "ﺎﻗﺮﺑ ﺭﺎﻘﻠﻤﺣ"
+
+#: simulation/templates/units/cart/hero_hamilcar.xml:15
+msgid "Ḥimelqart Baraq"
+msgstr "ﻕﺮﺑ ﺕﺮﻘﻠﻴﻤﻴﺣ"
+
+#: simulation/templates/units/cart/hero_hannibal.xml:8
+msgid "Hannibal Barca"
+msgstr "ﺎﻗﺮﺑ ﻞﻌﺒﻨﺣ"
+
+#: simulation/templates/units/cart/hero_hannibal.xml:9
+msgid "Ḥannibaʿal Baraq"
+msgstr "ﻕﺮﺑ ﻞﻌﺒﻴﻨﺣ"
+
+#: simulation/templates/units/cart/hero_maharbal.xml:8
+msgid "Maharbal"
+msgstr "ﻞﻌﺑﺮﻬﻣ"
+
+#: simulation/templates/units/cart/hero_maharbal.xml:9
+msgid "Maharbaʿal"
+msgstr "ﻞﻌﺑﺮﻬﻣ"
+
+#: simulation/templates/units/cart/infantry_archer_b.xml:14
+msgid "Mauritanian Archer"
+msgstr "ﻲﻧﺎﻄﻳﺭﻮﻣ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/cart/infantry_archer_b.xml:15
+msgid "Qešet"
+msgstr "ﺖﻴﺸﻴﻗ"
+
+#: simulation/templates/units/cart/infantry_javelineer_iber_b.xml:32
+msgid "Iberian Mercenary Skirmisher"
+msgstr "ﻱﺮﻴﺒﻳﺃ ﻕﺰﺗﺮﻣ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/cart/infantry_javelineer_iber_b.xml:33
+msgid "Sǝḫīr Kidōn"
+msgstr "ﻥﻭﺪﻴﻛ ﺮﻴﺨﺳ"
+
+#: simulation/templates/units/cart/infantry_slinger_iber_b.xml:31
+msgid "Balearic Slinger"
+msgstr "ﺭﺎﻴﻠﺒﻟﺍ ﺭﺰﺟ ﻦﻣ ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/cart/infantry_slinger_iber_b.xml:32
+msgid "Qallāʿ Ibušimi"
+msgstr "ﻲﻤﻴﺷﻮﺒﻳﺇ ﻉﻼﻗ"
+
+#: simulation/templates/units/cart/infantry_spearman_b.xml:14
+msgid "Libyan Spearman"
+msgstr "ﻲﺒﻴﻟ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/cart/infantry_spearman_b.xml:15
+msgid "Sǝḫīr Ḥanīt"
+msgstr "ﺖﻴﻧﺎﺣ ﺮﻴﺨﺳ"
+
+#: simulation/templates/units/cart/infantry_spearman_ital_b.xml:14
+#: simulation/templates/units/cart/infantry_swordsman_ital_b.xml:14
+msgid "Seḫīr Romaḥ"
+msgstr "ﺢﻣﻭﺭ ﺮﻴﺨﺳ"
+
+#: simulation/templates/units/cart/infantry_swordsman_gaul_b.xml:13
+#: simulation/templates/units/ptol/infantry_swordsman_merc_b.xml:12
+msgid "Gallic Mercenary Swordsman"
+msgstr "ﻲﻟﺎﻏ ﻕﺰﺗﺮﻣ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/cart/infantry_swordsman_gaul_b.xml:14
+msgid "Seḫīr Ḥerev"
+msgstr "ﻒﻳﺮﻴﺣ ﺮﻴﺨﺳ"
+
+#: simulation/templates/units/cart/ship_arrow.xml:9
+#: simulation/templates/units/cart/ship_ram.xml:9
+msgid "Tlat-Mašōt"
+msgstr "ﺕﻮﺷﺎﻣ-ﺙﻼﺛ"
+
+#: simulation/templates/units/cart/ship_fishing.xml:9
+msgid "Noon-Mašōt"
+msgstr "ﺕﻮﺷﺎﻣ-ﻥﻮﻧ"
+
+#: simulation/templates/units/cart/ship_merchant.xml:9
+msgid "Seḥer"
+msgstr "ﺮﺤﻴﺳ"
+
+#: simulation/templates/units/cart/ship_merchant.xml:10
+msgid ""
+"Trade between docks. Garrison a Trader aboard for additional profit (+20% for each "
+"garrisoned). Gather profitable aquatic treasures. Carthaginians have +25% sea trading "
+"bonus."
+msgstr ".ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻲﻓ +25% ﺓﺄﻓﺎﻜﻣ ﻦﻴﻴﺟﺎﻃﺮﻘﻠﻟ .ﺔﺤﺑﺮﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺯﻮﻨﻛ ﻊﻤﺟﺍ .(ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺮﺟﺎﺗ ﻞﻛ ﻦﻋ +20%) ﻲﻓﺎﺿﺇ ﺢﺑﺮﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺍﺮًﺟﺎﺗ ﻊﺿ .ﺊﻧﺍﻮﻤﻟﺍ ﻦﻴﺑ ﺮﺟﺎﺗ"
+
+#: simulation/templates/units/cart/ship_scout.xml:9
+msgid "Du-Mašōt"
+msgstr "ﺕﻮﺷﺎﻣ-ﻭﺩ"
+
+#: simulation/templates/units/cart/ship_siege.xml:5
+msgid "Ḥameš-Mašōt"
+msgstr "ﺕﻮﺷﺎﻣ-ﺶﻴﻣﺎﺣ"
+
+#: simulation/templates/units/cart/siege_ballista_packed.xml:5
+#: simulation/templates/units/rome/siege_ballista_packed.xml:9
+msgid "Ballista"
+msgstr "ﺎﺘﺴﻴﻟﺎﺑ"
+
+#: simulation/templates/units/cart/support_civilian.xml:13
+msgid "Carthaginian Artisan"
+msgstr "ﻲﺟﺎﻃﺮﻗ ﻲﻓﺮﺣ"
+
+#: simulation/templates/units/cart/support_civilian.xml:14
+msgid "Ḥaroš"
+msgstr "ﺵﻭﺭﺎﺣ"
+
+#: simulation/templates/units/cart/support_female_citizen.xml:13
+msgid "Aštāh"
+msgstr "ﻩﺎﺘﺷﺃ"
+
+#: simulation/templates/units/cart/support_female_citizen.xml:14
+msgid "Carthaginian Woman"
+msgstr "ﺔﻴﺟﺎﻃﺮﻗ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/cart/support_healer_b.xml:6
+msgid "Kehinit"
+msgstr "ﺖﻴﻨﻴﻬﻴﻛ"
+
+#: simulation/templates/units/cart/support_trader.xml:9
+msgid "Mekir"
+msgstr "ﺮﻴﻜﻴﻣ"
+
+#: simulation/templates/units/gaul/catafalque.xml:9
+msgid "Gallic Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻝﺎﻐﻟﺍ ﻞﻤﺤﻣ"
+
+#: simulation/templates/units/gaul/catafalque.xml:10
+msgid "Ambiorix"
+msgstr "ﺲﻜﻳﺭﻮﻴﺒﻣﺃ"
+
+#: simulation/templates/units/gaul/champion_cavalry.xml:5
+msgid "Gallic Noble Cavalry"
+msgstr "ﻲﻟﺎﻏ ﻞﻴﺒﻧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/gaul/champion_cavalry.xml:6
+msgid "Uerouicos"
+msgstr "ﺱﻮﻜﻳﻭﻭﺮﻳﻭ"
+
+#: simulation/templates/units/gaul/champion_fanatic.xml:12
+msgid "Naked Fanatic"
+msgstr "ﺭٍﺎﻋ ﺐﺼّﻌﺘﻣ"
+
+#: simulation/templates/units/gaul/champion_fanatic.xml:13
+msgid "Bariogaisatos"
+msgstr "ﺱﻮﺗﺎﺴﻳﺎﻏﻮﻳﺭﺎﺑ"
+
+#: simulation/templates/units/gaul/champion_infantry_swordsman.xml:5
+msgid "Soliduros"
+msgstr "ﺱﻭﺭﻭﺪﻴﻟﻮﺳ"
+
+#: simulation/templates/units/gaul/champion_infantry_trumpeter.xml:8
+msgid "Carnucos"
+msgstr "ﺱﻮﻛﻮﻧﺭﺎﻛ"
+
+#: simulation/templates/units/gaul/hero_brennus.xml:8
+msgid "Brennus"
+msgstr "ﺱﻮﻨﻳﺮﺑ"
+
+#: simulation/templates/units/gaul/hero_brennus.xml:9
+msgid "Brennos"
+msgstr "ﺱﻮﻨﻳﺮﺑ"
+
+#: simulation/templates/units/gaul/hero_vercingetorix.xml:8
+#: simulation/templates/units/gaul/hero_vercingetorix_infantry.xml:8
+msgid "Vercingetorix"
+msgstr "ﺲﻜﻳﺭﻮﺘﻴﺠﻨﻴﺳﺮﻓ"
+
+#: simulation/templates/units/gaul/hero_vercingetorix.xml:9
+#: simulation/templates/units/gaul/hero_vercingetorix_infantry.xml:9
+msgid "Uercingetorix"
+msgstr "ﺲﻜﻳﺭﻮﺘﻴﻐﻨﻴﺳﺮﻳﻭ"
+
+#: simulation/templates/units/gaul/hero_viridomarus.xml:8
+msgid "Viridomarus"
+msgstr "ﺱﻭﺭﺎﻣﻭﺪﻳﺮﻴﻓ"
+
+#: simulation/templates/units/gaul/hero_viridomarus.xml:9
+msgid "Britomaros"
+msgstr "ﺱﻭﺭﺎﻣﻮﺘﻳﺮﺑ"
+
+#: simulation/templates/units/gaul/ship_fire.xml:5
+msgid "Gallic Fire Ship"
+msgstr "ﺔﻴﻟﺎﻏ ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/gaul/support_civilian.xml:10
+msgid "Gallic Laborer"
+msgstr "ﻲﻟﺎﻏ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/germ/catafalque.xml:9
+msgid "Ganna the Seeress"
+msgstr "ﺔﻓﺍﺮّﻌﻟﺍ ﺎﻧﺎﻏ"
+
+#: simulation/templates/units/germ/cavalry_javelineer_b.xml:6
+msgid "Tigurinian Light Cavalry"
+msgstr "ﻲﻨﻳﺭﻮﻐﻴﺗ ﻒﻴﻔﺧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/germ/cavalry_javelineer_b.xml:7
+msgid "Skeutazridjô"
+msgstr "ﻮﺟﺪﻳﺭﺯﺎﺗﻮﻴﻜﺳ"
+
+#: simulation/templates/units/germ/cavalry_spearman_b.xml:5
+msgid "Cimbrian Spear Cavalry"
+msgstr "ﻱﺮﺒﻤﻴﻛ ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/germ/cavalry_spearman_b.xml:6
+msgid "Gaizazridjô"
+msgstr "ﻮﺟﺪﻳﺭﺯﺍﺰﻳﺎﻏ"
+
+#: simulation/templates/units/germ/champion_cavalry.xml:5
+msgid "Cimbrian Noble Cavalry"
+msgstr "ﻱﺮﺒﻤﻴﻛ ﻞﻴﺒﻧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/germ/champion_cavalry.xml:6
+msgid "Aþalazridjô"
+msgstr "ﻮﺟﺪﻳﺭﺯﻻﺎﺛﺃ"
+
+#: simulation/templates/units/germ/champion_healer.xml:12
+msgid "Vǫlva"
+msgstr "ﺎﻔﻟﻮﻓ"
+
+#: simulation/templates/units/germ/champion_healer.xml:13
+msgid "Seeress"
+msgstr "ﺔﻓﺍﺮّﻋ"
+
+#: simulation/templates/units/germ/champion_infantry_axeman.xml:14
+msgid "Cimbri Raider"
+msgstr "ﻱﺮﺒﻤﻴﻛ ﺮﻴّﻐﻣ"
+
+#: simulation/templates/units/germ/champion_infantry_axeman.xml:15
+msgid "Slōgijanōz"
+msgstr "ﺯﻮﻧﺎﻴﻏﻮﻠﺳ"
+
+#: simulation/templates/units/germ/champion_infantry_axeman.xml:16
+#: simulation/templates/units/germ/infantry_spearman_b.xml:8
+msgid "Guerilla"
+msgstr "ﺕﺎﺑﺎﺼﻋ ﻞﺗﺎﻘﻣ"
+
+#: simulation/templates/units/germ/champion_infantry_maceman.xml:13
+msgid "Cimbrian Clubman"
+msgstr "ﻱﺮﺒﻤﻴﻛ ﺓﻭﺍﺮﻫ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/germ/champion_infantry_maceman.xml:14
+msgid "Kulbawigô"
+msgstr "ﻮﻐﻳﻭﺎﺒﻟﻮﻛ"
+
+#: simulation/templates/units/germ/hero_boiorix.xml:9
+msgid "Boiorix"
+msgstr "ﺲﻜﻳﺭﻮﻳﻮﺑ"
+
+#: simulation/templates/units/germ/hero_lugius.xml:9
+msgid "Lugius"
+msgstr "ﺱﻮﻴﻏﻮﻟ"
+
+#: simulation/templates/units/germ/hero_teutobod.xml:12
+msgid "Teutobod"
+msgstr "ﺩﻮﺑﻮﺗﻮﻴﺗ"
+
+#: simulation/templates/units/germ/infantry_javelineer_b.xml:5
+msgid "Ambronian Skirmisher"
+msgstr "ﻲﻧﻭﺮﺒﻣﺃ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/germ/infantry_javelineer_b.xml:6
+msgid "Gaizawerpanaz"
+msgstr "ﺯﺎﻧﺎﺑﺮﻳﻭﺍﺰﻳﺎﻏ"
+
+#: simulation/templates/units/germ/infantry_slinger_b.xml:6
+msgid "Celto-Germanic Slinger"
+msgstr "ﻲﻧﺎﻣﺮﺟ-ﻲﺘﻠﻛ ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/germ/infantry_slinger_b.xml:7
+msgid "Slingwanaz"
+msgstr "ﺯﺎﻧﺍﻮﻐﻨﻴﻠﺳ"
+
+#: simulation/templates/units/germ/infantry_spearman_b.xml:6
+msgid "Cimbrian Spearman"
+msgstr "ﻱﺮﺒﻤﻴﻛ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/germ/infantry_spearman_b.xml:7
+msgid "Gaizamannaz"
+msgstr "ﺯﺎﻧﺎﻣﺍﺰﻳﺎﻏ"
+
+#: simulation/templates/units/germ/infantry_swordsman_b.xml:5
+msgid "Teutonic Swordsman"
+msgstr "ﻲﻧﻮﺗﻮﻴﺗ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/germ/infantry_swordsman_b.xml:6
+msgid "Swerdamannaz"
+msgstr "ﺯﺎﻧﺎﻣﺍﺩﺮﻳﻮﺳ"
+
+#: simulation/templates/units/germ/ship_arrow.xml:10
+msgid "Harjaskipą"
+msgstr "ﺎﺒﻴﻜﺳﺎﻳﺭﺎﻫ"
+
+#: simulation/templates/units/germ/ship_fire.xml:5
+msgid "Germanic Fire Ship"
+msgstr "ﺔﻴﻧﺎﻣﺮﺟ ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/germ/ship_fire.xml:6
+msgid "Brandabaitaz"
+msgstr "ﺯﺎﺘﻳﺎﺑﺍﺪﻧﺍﺮﺑ"
+
+#: simulation/templates/units/germ/ship_fishing.xml:9
+msgid "Germanic Fisherman"
+msgstr "ﻲﻧﺎﻣﺮﺟ ﺩﺎﻴّﺻ"
+
+#: simulation/templates/units/germ/ship_fishing.xml:10
+msgid "Fiskārijaz"
+msgstr "ﺯﺎﻳﺭﺎﻜﺴﻴﻓ"
+
+#: simulation/templates/units/germ/ship_merchant.xml:9
+msgid "Rhineland Merchantman"
+msgstr "ﺪﻧﻼﻨﻳﺍﺮﻟﺍ ﻦﻣ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/germ/ship_merchant.xml:10
+msgid "Mangārī"
+msgstr "ﻱﺭﺎﻐﻧﺎﻣ"
+
+#: simulation/templates/units/germ/ship_scout.xml:9
+msgid "Skeutabaitaz"
+msgstr "ﺯﺎﺘﻳﺎﺑﺎﺗﻮﻴﻜﺳ"
+
+#: simulation/templates/units/germ/siege_ram.xml:41
+msgid "Log Ram"
+msgstr "ﺓﺮﺠﺷ ﻉﺬﺟ ﻦﻣ ﺶﺒﻛ"
+
+#: simulation/templates/units/germ/siege_ram.xml:42
+msgid "Rammabagmaz"
+msgstr "ﺯﺎﻤﻏﺎﺑﺎﻣﺍﺭ"
+
+#: simulation/templates/units/germ/siege_ram_covered.xml:9
+msgid "Covered Gate Smasher"
+msgstr "ﻰﻄّﻐﻣ ﺏﺍﻮﺑﺃ ﻢﻄّﺤﻣ"
+
+#: simulation/templates/units/germ/siege_ram_covered.xml:10
+msgid "Gataslahanaz"
+msgstr "ﺯﺎﻧﺎﻫﻼﺳﺎﺗﺎﻏ"
+
+#: simulation/templates/units/germ/support_civilian.xml:5
+msgid "Germanic Worker"
+msgstr "ﻲﻧﺎﻣﺮﺟ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/germ/support_civilian.xml:6
+msgid "Būraz"
+msgstr "ﺯﺍﺭﻮﺑ"
+
+#: simulation/templates/units/germ/support_healer_b.xml:6
+msgid "Germanic Priest"
+msgstr "ﻲﻧﺎﻣﺮﺟ ﻦﻫﺎﻛ"
+
+#: simulation/templates/units/germ/support_healer_b.xml:7
+msgid "Gudjô"
+msgstr "ﻮﺟﺩﻮﻏ"
+
+#: simulation/templates/units/germ/support_trader.xml:5
+msgid "Germanic Trader"
+msgstr "ﻲﻧﺎﻣﺮﺟ ﺮﺟﺎﺗ"
+
+#: simulation/templates/units/germ/support_trader.xml:6
+msgid "Kaupô"
+msgstr "ﻮﺑﻭﺎﻛ"
+
+#: simulation/templates/units/germ/support_wagon.xml:15
+msgid "Wagnaz"
+msgstr "ﺯﺎﻨﻏﺍﻭ"
+
+#: simulation/templates/units/han/catafalque.xml:9
+msgid "Han Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻥﺎﻬﻟﺍ ﻞﻤﺤﻣ"
+
+#: simulation/templates/units/han/catafalque.xml:10
+msgid "Emperor Wǔ (Liu Che)"
+msgstr "(ﻪﺸﺗ ﻮﻴﻟ) ﻭﻭ ﺭﻮﻃﺍﺮﺒﻣﻹﺍ"
+
+#: simulation/templates/units/han/cavalry_archer_b.xml:6
+msgid "Gōng Qíbīng"
+msgstr "ﻎﻨﻴﺒﻴﺸﺗ ﻎﻧﻮﻏ"
+
+#: simulation/templates/units/han/cavalry_crossbowman_b.xml:6
+msgid "Han Cavalry Crossbowman"
+msgstr "ﻥﺎﻬﻟﺍ ﻦﻣ ﺏﺎﺸّﻧ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/han/cavalry_spearman_b.xml:6
+msgid "Máo Qíbīng"
+msgstr "ﻎﻨﻴﺒﻴﺸﺗ ﻭﺎﻣ"
+
+#: simulation/templates/units/han/cavalry_swordsman_b.xml:6
+msgid "Dāo Qíbīng"
+msgstr "ﻎﻨﻴﺒﻴﺸﺗ ﻭﺍﺩ"
+
+#: simulation/templates/units/han/champion_cavalry_spearman_academy.xml:5
+msgid "Youzhou Cavalry"
+msgstr "ﻮﺸﺗﻮﻳ ﻥﺎﺳﺮﻓ"
+
+#: simulation/templates/units/han/champion_cavalry_spearman_academy.xml:6
+msgid "Yōuzhōu Tūqí"
+msgstr "ﻲﺸﺗﻮﺗ ﻮﺸﺗﻮﻳ"
+
+#: simulation/templates/units/han/champion_chariot_academy.xml:9
+msgid "Han War Chariot"
+msgstr "ﻥﺎﻬﻟﺍ ﻦﻣ ﺔﻴﺑﺮﺣ ﺔﺑﺮﻋ"
+
+#: simulation/templates/units/han/champion_chariot_academy.xml:10
+msgid "Zhanche"
+msgstr "ﻪﺸﻧﺎﺸﺗ"
+
+#: simulation/templates/units/han/champion_infantry_archer_academy.xml:5
+msgid "Palace Guard Archer"
+msgstr "ﺮﺼﻘﻟﺍ ﺱﺮﺣ ﻦﻣ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/han/champion_infantry_archer_academy.xml:6
+msgid "Yǔ Lín"
+msgstr "ﻦﻴﻟ ﻮﻳ"
+
+#: simulation/templates/units/han/champion_infantry_crossbowman_academy.xml:5
+msgid "Juezhang"
+msgstr "ﻎﻧﺎﺸﺘﻳﻮﺟ"
+
+#: simulation/templates/units/han/champion_infantry_spearman_academy.xml:5
+msgid "Tiger Guard Spearman"
+msgstr "ﺮﻤﻨﻟﺍ ﺱﺮﺣ ﻦﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/han/champion_infantry_spearman_academy.xml:6
+msgid "Hǔ Bēn"
+msgstr "ﻦﺑ ﻮﻫ"
+
+#: simulation/templates/units/han/hero_han_xin.xml:9
+#: simulation/templates/units/han/hero_han_xin_horse.xml:9
+msgid "Hán Xìn"
+msgstr "ﻦﻴﺷ ﻥﺎﻫ"
+
+#: simulation/templates/units/han/hero_liu_bang.xml:9
+#: simulation/templates/units/han/hero_liu_bang_horse.xml:9
+msgid "Liú Bāng"
+msgstr "ﻎﻧﺎﺑ ﻮﻴﻟ"
+
+#: simulation/templates/units/han/hero_wei_qing.xml:16
+#: simulation/templates/units/han/hero_wei_qing_chariot.xml:20
+#: simulation/templates/units/han/hero_wei_qing_horse.xml:16
+msgid "Wèi Qīng"
+msgstr "ﻎﻨﻴﺸﺗ ﻱﻭ"
+
+#: simulation/templates/units/han/infantry_archer_b.xml:11
+msgid "Shè Shǒu"
+msgstr "ﻮﺷ ﻪﺷ"
+
+#: simulation/templates/units/han/infantry_crossbowman_b.xml:11
+msgid "Nǔ Shǒu"
+msgstr "ﻮﺷ ﻮﻧ"
+
+#: simulation/templates/units/han/infantry_pikeman_b.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Ji"
+msgstr "ﻲﺟ"
+
+#: simulation/templates/units/han/infantry_pikeman_b.xml:20
+msgid "Halberdier"
+msgstr "ﺩﺮﻄﻣ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/han/infantry_pikeman_b.xml:21
+msgid "Jǐ Bīng"
+msgstr "ﻎﻨﻴﺑ ﻲﺟ"
+
+#: simulation/templates/units/han/infantry_spearman_b.xml:11
+msgid "Máo Bīng"
+msgstr "ﻎﻨﻴﺑ ﻭﺎﻣ"
+
+#: simulation/templates/units/han/infantry_swordsman_special_b.xml:11
+msgid "Dāo Bīng"
+msgstr "ﻎﻨﻴﺑ ﻭﺍﺩ"
+
+#: simulation/templates/units/han/ship_arrow.xml:9
+msgid "Lóu Chuán"
+msgstr "ﻥﺍﻮﺸﺗ ﻮﻟ"
+
+#: simulation/templates/units/han/ship_fishing.xml:9
+msgid "Yú Chuán"
+msgstr "ﻥﺍﻮﺸﺗ ﻮﻳ"
+
+#: simulation/templates/units/han/ship_merchant.xml:9
+msgid "Shāng Chuán"
+msgstr "ﻥﺍﻮﺸﺗ ﻎﻧﺎﺷ"
+
+#: simulation/templates/units/han/ship_scout.xml:9
+msgid "Zhàn Chuán"
+msgstr "ﻥﺍﻮﺸﺗ ﻥﺎﺸﺗ"
+
+#: simulation/templates/units/han/ship_siege.xml:9
+msgid "Dà Lóu Chuán"
+msgstr "ﻥﺍﻮﺸﺗ ﻮﻟ ﺍﺩ"
+
+#: simulation/templates/units/han/siege_mangonel_packed.xml:5
+msgid "Mangonel"
+msgstr "ﻞﻴﻧﻮﻐﻧﺎﻣ"
+
+#: simulation/templates/units/han/siege_mangonel_packed.xml:6
+msgid "Pào"
+msgstr "ﻭﺎﺑ"
+
+#: simulation/templates/units/han/siege_ram.xml:5
+msgid "Gōngchéng Chuí"
+msgstr "ﻱﻮﺸﺗ ﻎﻨﻴﺸﺘﻐﻧﻮﻏ"
+
+#: simulation/templates/units/han/siege_shoushe.xml:9
+msgid "Nǔ Chē"
+msgstr "ﻪﺸﺗ ﻮﻧ"
+
+#: simulation/templates/units/han/siege_tower.xml:9
+msgid "Gōngchéng Tǎ"
+msgstr "ﺎﺗ ﻎﻨﻴﺸﺘﻐﻧﻮﻏ"
+
+#: simulation/templates/units/han/support_civilian.xml:10
+msgid "Han Farmer"
+msgstr "ﻥﺎﻬﻟﺍ ﻦﻣ ﻉﺭﺍﺰﻣ"
+
+#: simulation/templates/units/han/support_civilian.xml:11
+msgid "Nóng"
+msgstr "ﻎﻧﻮﻧ"
+
+#: simulation/templates/units/han/support_female_citizen.xml:10
+msgid "Fù Nǚ"
+msgstr "ﻱﻮﻧ ﻮﻓ"
+
+#: simulation/templates/units/han/support_healer_b.xml:6
+msgid "Yīshī"
+msgstr "ﻲﺸﻴﻳ"
+
+#: simulation/templates/units/han/support_minister.xml:29
+msgid "Imperial Minister"
+msgstr "ﻱﺭﻮﻃﺍﺮﺒﻣﺇ ﺮﻳﺯﻭ"
+
+#: simulation/templates/units/han/support_minister.xml:30
+msgid "Qīng"
+msgstr "ﻎﻨﻴﺸﺗ"
+
+#: simulation/templates/units/han/support_minister.xml:31
+msgid "Use to boost the efficiency of nearby units and buildings."
+msgstr ".ﺔﺒﻳﺮﻘﻟﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﺕﺍﺪﺣﻮﻟﺍ ﺓﺀﺎﻔﻛ ﻊﻓﺮﻟ ﻪﻣﺪﺨﺘﺳﺍ"
+
+#: simulation/templates/units/han/support_minister.xml:33
+msgid "Minister"
+msgstr "ﺮﻳﺯﻭ"
+
+#: simulation/templates/units/han/support_trader.xml:9
+msgid "Shāngrén"
+msgstr "ﻥﺮﻐﻧﺎﺷ"
+
+#: simulation/templates/units/iber/catafalque.xml:9
+msgid "Iberian Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻱﺮﻴﺒﻳﻷﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/iber/catafalque.xml:10
+msgid "Mandonius"
+msgstr "ﺱﻮﻴﻧﻭﺪﻧﺎﻣ"
+
+#: simulation/templates/units/iber/cavalry_javelineer_b.xml:6
+msgid "Kantabriako Zaldun"
+msgstr "ﻥﻭﺪﻟﺍﺯ ﻮﻛﺎﻳﺮﺑﺎﺘﻧﺎﻛ"
+
+#: simulation/templates/units/iber/cavalry_spearman_b.xml:6
+msgid "Lantzari"
+msgstr "ﻱﺭﺍﺰﺘﻧﻻ"
+
+#: simulation/templates/units/iber/champion_cavalry.xml:26
+msgid "Leial Zalduneria"
+msgstr "ﺎﻳﺮﻴﻧﻭﺪﻟﺍﺯ ﻝﺎﻴﻟ"
+
+#: simulation/templates/units/iber/champion_infantry_swordsman.xml:10
+msgid "Leial Ezpatari"
+msgstr "ﻱﺭﺎﺗﺎﺑﺯﺇ ﻝﺎﻴﻟ"
+
+#: simulation/templates/units/iber/hero_caros.xml:9
+msgid "Caros"
+msgstr "ﺱﻭﺭﺎﻛ"
+
+#: simulation/templates/units/iber/hero_indibil.xml:8
+#: simulation/templates/units/iber/hero_indibil_infantry.xml:8
+msgid "Indibil"
+msgstr "ﻞﻴﺒﻳﺪﻧﺇ"
+
+#: simulation/templates/units/iber/hero_viriato.xml:9
+msgid "Viriato"
+msgstr "ﻮﺗﺎﻳﺮﻴﻓ"
+
+#: simulation/templates/units/iber/infantry_javelineer_b.xml:11
+msgid "Lusitano Ezpatari"
+msgstr "ﻱﺭﺎﺗﺎﺑﺯﺇ ﻮﻧﺎﺘﻴﺳﻮﻟ"
+
+#: simulation/templates/units/iber/infantry_slinger_b.xml:11
+msgid "Habailari"
+msgstr "ﻱﺭﻼﻳﺎﺑﺎﻫ"
+
+#: simulation/templates/units/iber/infantry_spearman_b.xml:11
+msgid "Ezkutari"
+msgstr "ﻱﺭﺎﺗﻮﻛﺯﺇ"
+
+#: simulation/templates/units/iber/infantry_swordsman_b.xml:16
+msgid "Ezpatari"
+msgstr "ﻱﺭﺎﺗﺎﺑﺯﺇ"
+
+#: simulation/templates/units/iber/ship_arrow.xml:18
+msgid "Ponti"
+msgstr "ﻲﺘﻧﻮﺑ"
+
+#: simulation/templates/units/iber/ship_fire.xml:5
+msgid "Iberian Fire Ship"
+msgstr "ﺔﻳﺮﻴﺒﻳﺃ ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/iber/ship_fishing.xml:9
+msgid "Arrantza Ontzi"
+msgstr "ﻱﺰﺘﻧﻭﺃ ﺎﺴﺘﻧﺍﺭﺃ"
+
+#: simulation/templates/units/iber/ship_merchant.xml:9
+msgid "Merkataritza Itsasontzi"
+msgstr "ﻱﺰﺘﻧﻭﺎﺴﺗﺇ ﺎﺴﺘﻳﺭﺎﺗﺎﻛﺮﻴﻣ"
+
+#: simulation/templates/units/iber/siege_ram.xml:5
+msgid "Ahariburu"
+msgstr "ﻭﺭﻮﺒﻳﺭﺎﻫﺃ"
+
+#: simulation/templates/units/iber/support_civilian.xml:10
+msgid "Iberian Townsperson"
+msgstr "ﻱﺮﻴﺒﻳﺃ ﺓﺪﻠﺑ ﻦﺑﺍ"
+
+#: simulation/templates/units/iber/support_civilian.xml:11
+msgid "Iltiŕse"
+msgstr "ﻪﺳﺮﻴﺘﻠﻳﺇ"
+
+#: simulation/templates/units/iber/support_female_citizen.xml:10
+msgid "Emazteki"
+msgstr "ﻲﻜﻴﺗﺯﺎﻣﺇ"
+
+#: simulation/templates/units/iber/support_female_citizen.xml:11
+msgid "Iberian Woman"
+msgstr "ﺔﻳﺮﻴﺒﻳﺃ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/iber/support_healer_b.xml:6
+msgid "Priestess of Ataekina"
+msgstr "ﺎﻨﻴﻜﻳﺎﺗﺃ ﺔﻨﻫﺎﻛ"
+
+#: simulation/templates/units/iber/support_healer_b.xml:7
+msgid "Emakumezko Apaiz de Ataekina"
+msgstr "ﺎﻨﻴﻜﻳﺎﺗﺃ ﻱﺩ ﺰﻳﺎﺑﺃ ﻮﻛﺰﻴﻣﻮﻛﺎﻣﺇ"
+
+#: simulation/templates/units/iber/support_trader.xml:9
+msgid "Merkatari"
+msgstr "ﻱﺭﺎﺗﺎﻛﺮﻴﻣ"
+
+#: simulation/templates/units/kush/catafalque.xml:9
+msgid "Kushite Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﺷﻮﻜﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/kush/catafalque.xml:11
+msgid "Shanakdakheto"
+msgstr "ﻮﺘﻴﺧﺍﺪﻛﺎﻧﺎﺷ"
+
+#: simulation/templates/units/kush/cavalry_javelineer_b.xml:7
+msgid "Iry hr ssmwtt"
+msgstr "ﺕﻮﻤﺴﺳ ﺮﻫ ﻱﺮﻳﺇ"
+
+#: simulation/templates/units/kush/cavalry_javelineer_b.xml:8
+msgid "Napatan Light Cavalry"
+msgstr "ﺔﺘﺒﻧ ﻦﻣ ﻒﻴﻔﺧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/kush/cavalry_javelineer_merc_b.xml:17
+msgid "Blemmye Desert Raider"
+msgstr "ﻲﻤﻴﻠﺑ ﻱﻭﺍﺮﺤﺻ ﺮﻴّﻐﻣ"
+
+#: simulation/templates/units/kush/cavalry_javelineer_merc_b.xml:18
+msgid "Nhw Bulahau gml"
+msgstr "ﻞﻤﻏ ﻭﺎﻫﻻﻮﺑ ﻮﻬﻧ"
+
+#: simulation/templates/units/kush/cavalry_javelineer_merc_b.xml:19
+#: simulation/templates/units/ptol/cavalry_archer_b.xml:15
+msgid "Camel"
+msgstr "ﻞﻤﺟ"
+
+#: simulation/templates/units/kush/cavalry_spearman_b.xml:7
+msgid "Meroitic Heavy Cavalry"
+msgstr "ﻱﻭﺮﻣ ﻞﻴﻘﺛ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/kush/cavalry_spearman_b.xml:8
+msgid "Htr"
+msgstr "ﺮﺘﻫ"
+
+#: simulation/templates/units/kush/champion_cavalry.xml:6
+msgid "Noble Cavalry"
+msgstr "ﻞﻴﺒﻧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/kush/champion_cavalry.xml:7
+msgid "Htr Msʿ n mh-ib"
+msgstr "ﺏﺇ-ﻪﻣ ﻥ ﻊﺴﻣ ﺮﺘﻫ"
+
+#: simulation/templates/units/kush/champion_elephant.xml:6
+msgid "Meroitic War Elephant"
+msgstr "ﻱﻭﺮﻣ ﺏﺮﺣ ﻞﻴﻓ"
+
+#: simulation/templates/units/kush/champion_elephant.xml:7
+msgid "Abore ʿhȝ"
+msgstr "ﺎﺤﻋ ﻱﺭﻮﺑﺃ"
+
+#: simulation/templates/units/kush/champion_infantry_amun.xml:12
+msgid "Napatan Temple Guard"
+msgstr "ﺔﺘﺒﻧ ﻦﻣ ﺪﺒﻌﻣ ﺱﺭﺎﺣ"
+
+#: simulation/templates/units/kush/champion_infantry_amun.xml:13
+msgid "Rs ʿImn"
+msgstr "ﻦﻤﻴﻋ ﺱﺭ"
+
+#: simulation/templates/units/kush/champion_infantry_apedemak.xml:6
+msgid "Meroitic Temple Guard"
+msgstr "ﻱﻭﺮﻣ ﺪﺒﻌﻣ ﺱﺭﺎﺣ"
+
+#: simulation/templates/units/kush/champion_infantry_apedemak.xml:7
+msgid "Rs ʿIprmk"
+msgstr "ﻚﻣﺮﺒﻴﻋ ﺱﺭ"
+
+#: simulation/templates/units/kush/champion_infantry_archer.xml:6
+msgid "Noble Archer"
+msgstr "ﻞﻴﺒﻧ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/kush/champion_infantry_archer.xml:7
+msgid "Hry pdty"
+msgstr "ﻲﺗﺪﺑ ﻱﺮﻫ"
+
+#: simulation/templates/units/kush/hero_amanirenas.xml:14
+#: simulation/templates/units/kush/hero_amanirenas_infantry.xml:9
+msgid "Amanirenas"
+msgstr "ﺱﺎﻨﻳﺮﻴﻧﺎﻣﺃ"
+
+#: simulation/templates/units/kush/hero_amanirenas.xml:15
+#: simulation/templates/units/kush/hero_amanirenas_infantry.xml:10
+msgid "Amnirense qore li kdwe li"
+msgstr "ﻲﻟ ﻱﻭﺪﻛ ﻲﻟ ﻱﺭﻮﻗ ﻲﺴﻨﻳﺮﻴﻨﻣﺃ"
+
+#: simulation/templates/units/kush/hero_arakamani.xml:10
+msgid "Arakamani"
+msgstr "ﻲﻧﺎﻣﺎﻛﺍﺭﺃ"
+
+#: simulation/templates/units/kush/hero_arakamani.xml:11
+msgid "I͗rk-k-I͗mn H̱nm-ı͗-Rʿ"
+msgstr "ﻉﺭ-ﻱ-ﻢﻨﺧ ﻦﻤﻴﻋ-ﻙ-ﻙﺭﺇ"
+
+#: simulation/templates/units/kush/hero_harsiotef.xml:6
+msgid "Harsiotef"
+msgstr "ﻒﻴﺗﻮﻴﺳﺭﺎﻫ"
+
+#: simulation/templates/units/kush/hero_harsiotef.xml:7
+msgid "Ḥr-sȝ-it.f Sȝ-mrı͗-I͗mn"
+msgstr "ﻦﻤﻴﻋ-ﻱﺮﻣ-ﺎﺳ ﻒﺗﺇ-ﺎﺳ-ﺮﺣ"
+
+#: simulation/templates/units/kush/hero_nastasen.xml:10
+msgid "Nastasen"
+msgstr "ﻦﺳﺎﺘﺳﺎﻧ"
+
+#: simulation/templates/units/kush/hero_nastasen.xml:11
+msgid "N-ı͗-s-tȝ-s-nn Kȝ-ʿnḫ-Rʿ"
+msgstr "ﻉﺭ-ﺦﻨﻋ-ﺎﻛ ﻦﻧ-ﺱ-ﺎﺗ-ﺱ-ﻱ-ﻥ"
+
+#: simulation/templates/units/kush/infantry_archer_b.xml:15
+msgid "Nubian Archer"
+msgstr "ﻲﺑﻮﻧ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/kush/infantry_archer_b.xml:16
+msgid "Pdty Nhsyw"
+msgstr "ﻮﻴﺴﻬﻧ ﻲﺗﺪﺑ"
+
+#: simulation/templates/units/kush/infantry_javelineer_merc_b.xml:15
+msgid "Noba Skirmisher"
+msgstr "ﺎﺑﻮﻧ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/kush/infantry_javelineer_merc_b.xml:16
+msgid "Nhw ʿhȝw Noba"
+msgstr "ﺎﺑﻮﻧ ﻭﺎﺤﻋ ﻮﻬﻧ"
+
+#: simulation/templates/units/kush/infantry_maceman_merc_b.xml:15
+msgid "Noba Maceman"
+msgstr "ﺎﺑﻮﻧ ﺱﻮﺑﺩ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/kush/infantry_maceman_merc_b.xml:16
+msgid "Nhw Noba"
+msgstr "ﺎﺑﻮﻧ ﻮﻬﻧ"
+
+#: simulation/templates/units/kush/infantry_pikeman_b.xml:15
+msgid "Meroitic Pikeman"
+msgstr "ﻱﻭﺮﻣ ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/kush/infantry_pikeman_b.xml:16
+msgid "Siȝwrd"
+msgstr "ﺩﺭﻭﺎﻴﺳ"
+
+#: simulation/templates/units/kush/infantry_spearman_b.xml:15
+msgid "Nubian Spearman"
+msgstr "ﻲﺑﻮﻧ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/kush/infantry_spearman_b.xml:16
+msgid "Iry-rdwy Nhsyw"
+msgstr "ﻮﻴﺴﻬﻧ ﻱﻭﺩﺭ-ﻱﺮﻳﺇ"
+
+#: simulation/templates/units/kush/infantry_swordsman_b.xml:15
+msgid "Meroitic Swordsman"
+msgstr "ﻱﻭﺮﻣ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/kush/infantry_swordsman_b.xml:16
+msgid "Knw hps"
+msgstr "ﺲﺒﻫ ﻮﻨﻛ"
+
+#: simulation/templates/units/kush/ship_arrow.xml:10
+msgid "Shry ʿȝ"
+msgstr "ﺎﻋ ﻱﺮﺷ"
+
+#: simulation/templates/units/kush/ship_fishing.xml:10
+msgid "Whʿ-rmw"
+msgstr "ﻮﻣﺭ-ﻊﺣﻭ"
+
+#: simulation/templates/units/kush/ship_merchant.xml:9
+msgid "Nile Trading Barge"
+msgstr "ﺔﻴﻠﻴﻧ ﺔﻳﺭﺎﺠﺗ ﺔﺟﺭﺎﺑ"
+
+#: simulation/templates/units/kush/ship_merchant.xml:10
+msgid "Dȝy sbt"
+msgstr "ﺖﺒﺳ ﻱﺍﺩ"
+
+#: simulation/templates/units/kush/siege_tower.xml:5
+msgid "Kushite Siege Tower"
+msgstr "ﻲﺷﻮﻛ ﺭﺎﺼﺣ ﺝﺮﺑ"
+
+#: simulation/templates/units/kush/siege_tower.xml:6
+msgid "Iwn n ms"
+msgstr "ﺲﻣ ﻥ ﻥﻮﻳ"
+
+#: simulation/templates/units/kush/support_civilian.xml:14
+msgid "Kushite Laborer"
+msgstr "ﻲﺷﻮﻛ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/kush/support_civilian.xml:15
+msgid "Sḫtj"
+msgstr "ﻲﺘﺨﺳ"
+
+#: simulation/templates/units/kush/support_female_citizen.xml:14
+msgid "Shmt"
+msgstr "ﺖﻤﺷ"
+
+#: simulation/templates/units/kush/support_female_citizen.xml:15
+msgid "Kushite Woman"
+msgstr "ﺔﻴﺷﻮﻛ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/kush/support_healer_b.xml:6
+msgid "Priest"
+msgstr "ﻦﻫﺎﻛ"
+
+#: simulation/templates/units/kush/support_healer_b.xml:7
+msgid "Wʿb nsw"
+msgstr "ﻮﺴﻧ ﺐﻋﻭ"
+
+#: simulation/templates/units/kush/support_trader.xml:10
+msgid "Nilotic Merchant"
+msgstr "ﻲﻠﻴﻧ ﺮﺟﺎﺗ"
+
+#: simulation/templates/units/kush/support_trader.xml:11
+msgid "Rmt sbt"
+msgstr "ﺖﺒﺳ ﺖﻣﺭ"
+
+#: simulation/templates/units/mace/catafalque.xml:9
+msgid "Macedonian Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﻧﻭﺪﻘﻤﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/mace/catafalque.xml:10
+msgid "Philip V"
+msgstr "ﺲﻣﺎﺨﻟﺍ ﺐﻴﻠﻴﻓ"
+
+#: simulation/templates/units/mace/cavalry_javelineer_b.xml:7
+msgid "Odrysian Skirmish Cavalry"
+msgstr "ﻲﺴﻳﺭﺩﻭﺃ ﺵﻭﺎﻨﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/mace/cavalry_javelineer_b.xml:8
+msgid "Hippakontistḕs Odrysós"
+msgstr "ﺱﻮﺴﻳﺭﺩﻭﺃ ﺲﻴﺘﺴﻴﺘﻧﻮﻛﺎﺒﻴﻫ"
+
+#: simulation/templates/units/mace/cavalry_spearman_b.xml:7
+msgid "Thessalian Lancer"
+msgstr "ﻲﻟﺎﺴﻴﺛ ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/mace/cavalry_spearman_b.xml:8
+msgid "Xystophóros Thessalikós"
+msgstr "ﺱﻮﻜﻴﻟﺎﺴﻴﺛ ﺱﻭﺭﻮﻓﻮﺘﺴﻴﺴﻛ"
+
+#: simulation/templates/units/mace/champion_cavalry.xml:6
+#: simulation/templates/units/sele/cavalry_spearman_merc_b.xml:7
+msgid "Companion Cavalry"
+msgstr "ﻕﺎﻓﺮﻟﺍ ﻦﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/mace/champion_cavalry.xml:7
+msgid "Hetaîros"
+msgstr "ﺱﻭﺮﻳﺎﺘﻴﻫ"
+
+#: simulation/templates/units/mace/champion_infantry_crossbowman.xml:6
+msgid "Gastraphetophoros"
+msgstr "ﺱﻭﺭﻮﻓﻮﺘﻴﻓﺍﺮﺘﺳﺎﻏ"
+
+#: simulation/templates/units/mace/champion_infantry_spearman.xml:6
+msgid "Macedonian Shield Bearer"
+msgstr "ﻲﻧﻭﺪﻘﻣ ﻉﺭﺩ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/mace/champion_infantry_spearman.xml:7
+msgid "Hypaspistḗs"
+msgstr "ﺲﻴﺘﺴﻴﺒﺳﺎﺒﻴﻫ"
+
+#: simulation/templates/units/mace/champion_infantry_spearman_02.xml:15
+msgid "Hypaspistḗs Argyraspídi"
+msgstr "ﻱﺪﻴﺒﺳﺍﺮﻴﻏﺭﺃ ﺲﻴﺘﺴﻴﺒﺳﺎﺒﻴﻫ"
+
+#: simulation/templates/units/mace/champion_infantry_swordsman.xml:12
+msgid "Rhomphaiaphoros"
+msgstr "ﺱﻭﺭﻮﻓﺎﻳﺎﻔﻣﻭﺭ"
+
+#: simulation/templates/units/mace/hero_alexander_iii.xml:22
+msgid "Alexander III the Great"
+msgstr "ﺮﺒﻛﻷﺍ ﺚﻟﺎﺜﻟﺍ ﺭﺪﻨﻜﺳﻹﺍ"
+
+#: simulation/templates/units/mace/hero_alexander_iii.xml:23
+msgid "Alexandros ho Megas"
+msgstr "ﺱﺎﻐﻴﻣ ﻮﻫ ﺱﻭﺭﺪﻨﺴﻜﻟﺃ"
+
+#: simulation/templates/units/mace/hero_alexander_iii.xml:24
+msgid "Counters: 1.2× vs Heroes."
+msgstr ".ﻝﺎﻄﺑﻷﺍ ﺪﺿ ×1.2 :ﻕﻮّﻔﺘﻳ"
+
+#: simulation/templates/units/mace/hero_craterus.xml:14
+msgid "Craterus"
+msgstr "ﺱﻭﺮﻴﺗﺍﺮﻛ"
+
+#: simulation/templates/units/mace/hero_craterus.xml:15
+msgid "Krateros"
+msgstr "ﺱﻭﺮﻴﺗﺍﺮﻛ"
+
+#: simulation/templates/units/mace/hero_demetrius_i.xml:14
+msgid "Demetrius I the Besieger"
+msgstr "ﺮﺻِﺎﺤﻤﻟﺍ ﻝﻭﻷﺍ ﺱﻮﻳﺮﺘﻤﻳﺩ"
+
+#: simulation/templates/units/mace/hero_demetrius_i.xml:15
+msgid "Dēmētrios Poliorkētēs"
+msgstr "ﺲﻴﺘﻴﻛﺭﻮﻴﻟﻮﺑ ﺱﻮﻳﺮﺘﻴﻤﻳﺩ"
+
+#: simulation/templates/units/mace/hero_philip_ii.xml:9
+#: simulation/templates/units/mace/hero_philip_ii_pike.xml:9
+msgid "Philip II of Macedon"
+msgstr "ﻲﻧﻭﺪﻘﻤﻟﺍ ﻲﻧﺎﺜﻟﺍ ﺐﻴﻠﻴﻓ"
+
+#: simulation/templates/units/mace/hero_philip_ii.xml:10
+#: simulation/templates/units/mace/hero_philip_ii_pike.xml:10
+msgid "Philippos B' ho Makedōn"
+msgstr "ﻥﻭﺪﻴﻛﺎﻣ ﻮﻫ ﻲﻧﺎﺜﻟﺍ ﺱﻮﺒﻴﻠﻴﻓ"
+
+#: simulation/templates/units/mace/hero_pyrrhus_i.xml:9
+msgid "Pyrrhus I of Epirus"
+msgstr "ﺱﻭﺮﻴﺑﺇ ﻦﻣ ﻝﻭﻷﺍ ﺱﻭﺮﻴﺑ"
+
+#: simulation/templates/units/mace/hero_pyrrhus_i.xml:10
+msgid "Pyrrhos ho Epeiros"
+msgstr "ﺱﻭﺮﻴﺑﺇ ﻮﻫ ﺱﻭﺮﻴﺑ"
+
+#: simulation/templates/units/mace/infantry_javelineer_b.xml:7
+msgid "Agrianian Peltast"
+msgstr "ﻲﻧﺎﻳﺮﻏﺃ ﺖﺳﺎﺘﻠﻴﺑ"
+
+#: simulation/templates/units/mace/infantry_javelineer_b.xml:8
+msgid "Peltastḗs Agrías"
+msgstr "ﺱﺎﻳﺮﻏﺃ ﺲﻴﺘﺳﺎﺘﻠﻴﺑ"
+
+#: simulation/templates/units/mace/infantry_pikeman_b.xml:7
+msgid "Foot Companion"
+msgstr "ﺓﺎﺸﻤﻟﺍ ﻦﻣ ﻖﻴﻓﺭ"
+
+#: simulation/templates/units/mace/infantry_pikeman_b.xml:8
+msgid "Pezétairos"
+msgstr "ﺱﻭﺮﻳﺎﺘﻳﺰﻴﺑ"
+
+#: simulation/templates/units/mace/infantry_slinger_b.xml:7
+msgid "Rhodian Slinger"
+msgstr "ﻲﺳﺩﻭﺭ ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/mace/infantry_slinger_b.xml:8
+msgid "Sphendonḗtēs Rhódios"
+msgstr "ﺱﻮﻳﺩﻭﺭ ﺲﻴﺘﻴﻧﻭﺪﻨﻔﺳ"
+
+#: simulation/templates/units/mace/ship_arrow.xml:10
+#: simulation/templates/units/ptol/ship_arrow.xml:9
+msgid "Tetrērēs"
+msgstr "ﺲﻳﺮﻳﺮﺘﺗ"
+
+#: simulation/templates/units/mace/ship_ram.xml:10
+msgid "Triḗrēs Makedonikḗ"
+msgstr "ﻲﻜﻴﻧﻭﺪﻴﻛﺎﻣ ﺲﻳﺮﻴﻳﺮﺗ"
+
+#: simulation/templates/units/mace/ship_scout.xml:10
+msgid "Hemiolos"
+msgstr "ﺱﻮﻟﻮﻴﻤﻴﻫ"
+
+#: simulation/templates/units/mace/siege_tower.xml:5
+#: simulation/templates/units/ptol/siege_tower.xml:5
+#: simulation/templates/units/sele/siege_tower.xml:5
+msgid "Helépolis"
+msgstr "ﺲﻴﻟﻮﺒﻴﻠﻴﻫ"
+
+#: simulation/templates/units/mace/support_civilian.xml:6
+msgid "Macedonian Laborer"
+msgstr "ﻲﻧﻭﺪﻘﻣ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/mace/support_civilian.xml:7
+msgid "Geōrgos Makedonikos"
+msgstr "ﺱﻮﻜﻴﻧﻭﺪﻴﻛﺎﻣ ﺱﻮﻏﺭﻮﻴﻏ"
+
+#: simulation/templates/units/mace/support_female_citizen.xml:5
+msgid "Gýnē Makedonikḗ"
+msgstr "ﻲﻜﻴﻧﻭﺪﻴﻛﺎﻣ ﻲﻨﻴﻏ"
+
+#: simulation/templates/units/mace/support_female_citizen.xml:6
+msgid "Macedonian Woman"
+msgstr "ﺔﻴﻧﻭﺪﻘﻣ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/maur/catafalque.xml:9
+msgid "Mauryan Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻱﺭﻭﺎﻤﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/maur/catafalque.xml:10
+#: simulation/templates/units/maur/hero_bindusara_infantry.xml:5
+#: simulation/templates/units/maur/hero_bindusara_infantry.xml:6
+msgid "Bindusara"
+msgstr "ﺍﺭﺎﺳﻭﺪﻨﻴﺑ"
+
+#: simulation/templates/units/maur/cavalry_javelineer_b.xml:6
+msgid "Indian Light Cavalry"
+msgstr "ﻱﺪﻨﻫ ﻒﻴﻔﺧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/maur/cavalry_javelineer_b.xml:7
+msgid "Ashwarohi"
+msgstr "ﻲﻫﻭﺭﺍﻮﺷﺃ"
+
+#: simulation/templates/units/maur/cavalry_swordsman_b.xml:6
+msgid "Indian Raiding Cavalry"
+msgstr "ﻱﺪﻨﻫ ﺕﺍﺭﺎﻏ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/maur/cavalry_swordsman_b.xml:7
+msgid "Aśvārohagaṇaḥ"
+msgstr "ﻩﺎﻧﺎﻏﺎﻫﻭﺭﺍﻮﺷﺃ"
+
+#: simulation/templates/units/maur/champion_chariot.xml:9
+msgid "War Chariot"
+msgstr "ﺔﻴﺑﺮﺣ ﺔﺑﺮﻋ"
+
+#: simulation/templates/units/maur/champion_chariot.xml:10
+msgid "Rath"
+msgstr "ﺙﺍﺭ"
+
+#: simulation/templates/units/maur/champion_elephant.xml:5
+#: simulation/templates/units/pers/champion_elephant.xml:6
+msgid "Indian War Elephant"
+msgstr "ﻱﺪﻨﻫ ﺏﺮﺣ ﻞﻴﻓ"
+
+#: simulation/templates/units/maur/champion_elephant.xml:6
+msgid "Gajendra"
+msgstr "ﺍﺭﺪﻨﻴﺟﺎﻏ"
+
+#: simulation/templates/units/maur/champion_infantry_maceman.xml:5
+msgid "Warrior"
+msgstr "ﺏﺭﺎﺤﻣ"
+
+#: simulation/templates/units/maur/champion_infantry_maceman.xml:6
+msgid "Yōddha"
+msgstr "ﺎﻫﺩﻮﻳ"
+
+#: simulation/templates/units/maur/champion_maiden.xml:16
+msgid "Maiden Guard"
+msgstr "ﺀﺍﺭﺬﻋ ﺔﺳﺭﺎﺣ"
+
+#: simulation/templates/units/maur/champion_maiden.xml:17
+#: simulation/templates/units/maur/champion_maiden_archer.xml:46
+msgid "Visha Kanya"
+msgstr "ﺎﻴﻧﺎﻛ ﺎﺸﻴﻓ"
+
+#: simulation/templates/units/maur/champion_maiden_archer.xml:45
+msgid "Maiden Guard Archer"
+msgstr "ﻱﺭﺬﻌﻟﺍ ﺱﺮﺤﻟﺍ ﻦﻣ ﻡﺎﻬﺳ ﺔﻴﻣﺍﺭ"
+
+#: simulation/templates/units/maur/champion_maiden_archer.xml:47
+msgid "Strong versus heavily armored units."
+msgstr ".ﻉﻭﺭﺪﻟﺍ ﺔﻠﻴﻘﺛ ﺕﺍﺪﺣﻮﻟﺍ ﺪﺿ ﺔﻳﻮﻗ"
+
+#: simulation/templates/units/maur/elephant_archer_b.xml:6
+msgid "Vachii Gaja"
+msgstr "ﺎﺟﺎﻏ ﻲﺷﺎﻓ"
+
+#: simulation/templates/units/maur/hero_ashoka.xml:12
+#: simulation/templates/units/maur/hero_ashoka_infantry.xml:8
+msgid "Ashoka the Great"
+msgstr "ﺮﺒﻛﻷﺍ ﺎﻛﻮﺷﺃ"
+
+#: simulation/templates/units/maur/hero_ashoka.xml:13
+#: simulation/templates/units/maur/hero_ashoka_infantry.xml:9
+msgid "Aśoka Devānāmpriya"
+msgstr "ﺎﻳﺮﺒﻣﺎﻧﺎﻔﻳﺩ ﺎﻛﻮﺷﺃ"
+
+#: simulation/templates/units/maur/hero_ashoka_infantry.xml:11
+msgid ""
+"Hero Special: \"Edicts of Ashoka\" - Edict Pillars of Ashoka can be built during "
+"Ashoka's lifetime."
+msgstr ".ﺎﻛﻮﺷﺃ ﺓﺎﻴﺣ ﻲﻓ ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ ﺓﺪﻤﻋﺃ ﺀﺎﻨﺑ ﻦﻜﻤﻳ — «ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ» :ﻞﻄﺒﻟﺍ ﺔﻴﺻﺎﺧ"
+
+#: simulation/templates/units/maur/hero_chanakya.xml:9
+msgid "Acharya Chanakya"
+msgstr "ﺎﻴﻛﺎﻧﺎﺸﺗ ﺎﻳﺭﺎﺷﺃ"
+
+#: simulation/templates/units/maur/hero_chanakya.xml:10
+msgid "Acharya Chāṇakya"
+msgstr "ﺎﻴﻛﺎﻧﺎﺸﺗ ﺎﻳﺭﺎﺷﺃ"
+
+#: simulation/templates/units/maur/hero_chandragupta.xml:9
+#: simulation/templates/units/maur/hero_chandragupta.xml:10
+#: simulation/templates/units/maur/hero_chandragupta_infantry.xml:5
+#: simulation/templates/units/maur/hero_chandragupta_infantry.xml:6
+msgid "Chandragupta Maurya"
+msgstr "ﺎﻳﺭﻭﺎﻣ ﺎﺘﺑﻮﻏﺍﺭﺪﻧﺎﺸﺗ"
+
+#: simulation/templates/units/maur/hero_chandragupta_infantry.xml:12
+msgid "This gives Chandragupta Maurya his War Elephant."
+msgstr ".ﻪﺑﺮﺣ ﻞﻴﻓ ﺎﻳﺭﻭﺎﻣ ﺎﺘﺑﻮﻏﺍﺭﺪﻧﺎﺸﺗ ﺢﻨﻤﻳ ﺍﺬﻫ"
+
+#: simulation/templates/units/maur/infantry_archer_b.xml:12
+msgid "Longbowman"
+msgstr "ﻞﻳﻮﻃ ﺱﻮﻗ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/maur/infantry_archer_b.xml:13
+msgid "Dhanurdhar"
+msgstr "ﺭﺎﻫﺩﺭﻮﻧﺎﻫﺩ"
+
+#: simulation/templates/units/maur/infantry_spearman_b.xml:12
+msgid "Bamboo Spearman"
+msgstr "ﻥﺍﺭﺰﻴﺧ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/maur/infantry_spearman_b.xml:13
+msgid "Kauntika"
+msgstr "ﺎﻜﻴﺘﻧﻭﺎﻛ"
+
+#: simulation/templates/units/maur/infantry_swordsman_b.xml:17
+msgid "Indian Swordsman"
+msgstr "ﻱﺪﻨﻫ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/maur/infantry_swordsman_b.xml:18
+msgid "Khadagdhari"
+msgstr "ﻱﺭﺎﻫﺪﻏﺍﺩﺎﺧ"
+
+#: simulation/templates/units/maur/ship_arrow.xml:18
+#: simulation/templates/units/maur/ship_scout.xml:9
+msgid "Yudhpot"
+msgstr "ﺕﻮﺒﻫﺩﻮﻳ"
+
+#: simulation/templates/units/maur/ship_fishing.xml:9
+msgid "Fisherman"
+msgstr "ﻚﻤﺳ ﺩﺎﻴّﺻ"
+
+#: simulation/templates/units/maur/ship_fishing.xml:10
+msgid "Matsyapalak"
+msgstr "ﻙﻻﺎﺑﺎﻴﺴﺗﺎﻣ"
+
+#: simulation/templates/units/maur/ship_merchant.xml:9
+msgid "Trading Ship"
+msgstr "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/maur/ship_merchant.xml:10
+msgid "Vanijyik Nauka"
+msgstr "ﺎﻛﻭﺎﻧ ﻚﻴﺠﻴﻧﺎﻓ"
+
+#: simulation/templates/units/maur/support_civilian.xml:11
+msgid "Indian Laborer"
+msgstr "ﻱﺪﻨﻫ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/maur/support_civilian.xml:12
+msgid "Kammakara"
+msgstr "ﺍﺭﺎﻛﺎﻣﺎﻛ"
+
+#: simulation/templates/units/maur/support_elephant.xml:5
+msgid "Karmākara Gaja"
+msgstr "ﺎﺟﺎﻏ ﺍﺭﺎﻛﺎﻣﺭﺎﻛ"
+
+#: simulation/templates/units/maur/support_female_citizen.xml:11
+msgid "Naari"
+msgstr "ﻱﺭﺎﻧ"
+
+#: simulation/templates/units/maur/support_female_citizen.xml:12
+msgid "Indian Woman"
+msgstr "ﺔﻳﺪﻨﻫ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/maur/support_healer_b.xml:5
+msgid "Brahmin Priest"
+msgstr "ﻲﻧﺎﻤﻫﺍﺮﺑ ﻦﻫﺎﻛ"
+
+#: simulation/templates/units/maur/support_healer_b.xml:6
+msgid "Brāhmaṇa Pujari"
+msgstr "ﻱﺭﺎﺟﻮﺑ ﺎﻧﺎﻤﻫﺍﺮﺑ"
+
+#: simulation/templates/units/maur/support_trader.xml:9
+msgid "Vaishya"
+msgstr "ﺎﻴﺸﻳﺎﻓ"
+
+#: simulation/templates/units/mace/champion_infantry_swordsman.xml:5
+#: simulation/templates/units/merc_black_cloak.xml:5
+#: simulation/templates/units/sele/infantry_swordsman_merc_b.xml:5
+msgctxt ""
+"Name of an attack using a rhomphaia (ῥομφαία), a Thracian two-handed weapon capable of "
+"both thrusting and slashing."
+msgid "Rhomphaia"
+msgstr "ﺎﻳﺎﻔﻣﻭﺭ"
+
+#: simulation/templates/units/mace/champion_infantry_swordsman.xml:11
+#: simulation/templates/units/merc_black_cloak.xml:10
+msgid "Thracian Black Cloak"
+msgstr "ﻲﻗﺍﺮﺘﻟﺍ ﺀﺍﺩﻮﺴﻟﺍ ﺓﺀﺎﺒﻌﻟﺍ ﻭﺫ"
+
+#: simulation/templates/units/merc_black_cloak.xml:11
+msgid "Rhomphaiophoros"
+msgstr "ﺱﻭﺭﻮﻓﻮﻳﺎﻔﻣﻭﺭ"
+
+#: simulation/templates/units/merc_thorakites.xml:12
+msgid "Armored Swordsman"
+msgstr "ﻉﺭّﺪﻣ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/merc_thorakites.xml:13
+msgid "Thōrakitēs"
+msgstr "ﺲﻴﺘﻴﻛﺍﺭﻮﺛ"
+
+#: simulation/templates/units/merc_thureophoros.xml:5
+msgid "Heavy Skirmisher"
+msgstr "ﻞﻴﻘﺛ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/merc_thureophoros.xml:6
+msgid "Thyreophoros"
+msgstr "ﺱﻭﺭﻮﻓﻮﻳﺮﻴﺛ"
+
+#: simulation/templates/units/noldor_warship.xml:8
+msgid "Mankar Cirya"
+msgstr "ﺎﻳﺮﻴﻛ ﺭﺎﻜﻧﺎﻣ"
+
+#: simulation/templates/units/pers/arstibara.xml:13
+msgid "Persian Apple Bearer"
+msgstr "ﻲﺳﺭﺎﻔﻟﺍ ﺡﺎﻔﺘﻟﺍ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/pers/arstibara.xml:14
+msgid "Arštibara"
+msgstr "ﺍﺭﺎﺒﻴﺘﺷﺭﺃ"
+
+#: simulation/templates/units/pers/catafalque.xml:8
+msgid "Persian Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﺳﺭﺎﻔﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/pers/catafalque.xml:10
+msgid "Artaxšaçā"
+msgstr "ﺎﺸﺗﺎﺸﺧﺎﺗﺭﺃ"
+
+#: simulation/templates/units/pers/cavalry_archer_b.xml:7
+msgid "Parthian Horse Archer"
+msgstr "ﻲﺛﺭﺎﺑ ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/pers/cavalry_archer_b.xml:8
+msgid "Asabāra Parθava"
+msgstr "ﺎﻓﺎﺛﺭﺎﺑ ﺍﺭﺎﺑﺎﺳﺃ"
+
+#: simulation/templates/units/pers/cavalry_axeman_b.xml:7
+msgid "Hyrcanian Cavalry"
+msgstr "ﻲﻧﺎﻛﺮﻴﻫ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/pers/cavalry_axeman_b.xml:8
+msgid "Asabāra Varkaniya"
+msgstr "ﺎﻴﻧﺎﻛﺭﺎﻓ ﺍﺭﺎﺑﺎﺳﺃ"
+
+#: simulation/templates/units/pers/cavalry_javelineer_b.xml:7
+msgid "Median Light Cavalry"
+msgstr "ﻱﺪﻴﻣ ﻒﻴﻔﺧ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/pers/cavalry_javelineer_b.xml:8
+msgid "Asabāra Māda"
+msgstr "ﺍﺩﺎﻣ ﺍﺭﺎﺑﺎﺳﺃ"
+
+#: simulation/templates/units/pers/cavalry_spearman_b.xml:7
+msgid "Cappadocian Cavalry"
+msgstr "ﻲﻛﻭﺩﺎﺒﻛ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/pers/cavalry_spearman_b.xml:8
+msgid "Asabāra Katpatuka"
+msgstr "ﺎﻛﻮﺗﺎﺒﺗﺎﻛ ﺍﺭﺎﺑﺎﺳﺃ"
+
+#: simulation/templates/units/pers/champion_cavalry.xml:6
+msgid "Bactrian Heavy Lancer"
+msgstr "ﻱﺮﺘﺧﺎﺑ ﻞﻴﻘﺛ ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/pers/champion_cavalry.xml:7
+#: simulation/templates/units/pers/champion_cavalry_archer.xml:7
+msgid "Asabāra Baxtriš"
+msgstr "ﺶﻳﺮﺘﺧﺎﺑ ﺍﺭﺎﺑﺎﺳﺃ"
+
+#: simulation/templates/units/pers/champion_cavalry_archer.xml:6
+msgid "Bactrian Heavy Cavalry Archer"
+msgstr "ﻱﺮﺘﺧﺎﺑ ﻞﻴﻘﺛ ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/pers/champion_chariot.xml:10
+msgid "Babylonian Scythed Chariot"
+msgstr "ﻞﺟﺎﻨﻣ ﺕﺍﺫ ﺔﻴﻠﺑﺎﺑ ﺔﻴﺑﺮﺣ ﺔﺑﺮﻋ"
+
+#: simulation/templates/units/pers/champion_chariot.xml:11
+msgid "Raθa Bābiruviya"
+msgstr "ﺎﻴﻓﻭﺮﻴﺑﺎﺑ ﺎﺛﺍﺭ"
+
+#: simulation/templates/units/pers/champion_elephant.xml:7
+msgid "Pila Hinduya"
+msgstr "ﺎﻳﻭﺪﻨﻴﻫ ﻼﻴﺑ"
+
+#: simulation/templates/units/pers/champion_infantry.xml:17
+#: simulation/templates/units/pers/champion_infantry_archer_upgrade.xml:16
+msgid "Persian Immortal"
+msgstr "ﻲﺳﺭﺎﻓ ﺪﻟﺎﺧ"
+
+#: simulation/templates/units/pers/champion_infantry.xml:18
+#: simulation/templates/units/pers/champion_infantry_archer_upgrade.xml:17
+msgid "Anušiya"
+msgstr "ﺎﻴﺷﻮﻧﺃ"
+
+#: simulation/templates/units/pers/champion_infantry.xml:19
+#: simulation/templates/units/pers/champion_infantry_archer_upgrade.xml:18
+msgid "Immortal"
+msgstr "ﺪﻟﺎﺧ"
+
+#: simulation/templates/units/pers/champion_infantry.xml:48
+msgid "Switch to using the bow and arrow."
+msgstr ".ﻢﻬﺴﻟﺍﻭ ﺱﻮﻘﻟﺍ ﻰﻟﺇ ﻝﺪّﺑ"
+
+#: simulation/templates/units/pers/champion_infantry_archer_upgrade.xml:46
+msgid "Switch to using a spear and shield."
+msgstr ".ﻉﺭﺪﻟﺍﻭ ﺢﻣﺮﻟﺍ ﻰﻟﺇ ﻝﺪّﺑ"
+
+#: simulation/templates/units/pers/hero_cyrus_ii.xml:9
+msgid "Cyrus II The Great"
+msgstr "ﺮﺒﻛﻷﺍ ﻲﻧﺎﺜﻟﺍ ﺵﺭﻮﻗ"
+
+#: simulation/templates/units/pers/hero_cyrus_ii.xml:10
+msgid "Kuruš"
+msgstr "ﺵﻭﺭﻮﻛ"
+
+#: simulation/templates/units/pers/hero_darius_i.xml:13
+msgid "Darius I the Great"
+msgstr "ﺮﺒﻛﻷﺍ ﻝﻭﻷﺍ ﺍﺭﺍﺩ"
+
+#: simulation/templates/units/pers/hero_darius_i.xml:14
+msgid "Dārayavahuš"
+msgstr "ﺵﻮﻫﺎﻓﺎﻳﺍﺭﺍﺩ"
+
+#: simulation/templates/units/pers/hero_xerxes_i.xml:10
+#: simulation/templates/units/pers/hero_xerxes_i_chariot.xml:14
+msgid "Xerxes I"
+msgstr "ﻝﻭﻷﺍ ﺎﺷﺭﺎﻳﺎﺸﺧ"
+
+#: simulation/templates/units/pers/hero_xerxes_i.xml:11
+#: simulation/templates/units/pers/hero_xerxes_i_chariot.xml:15
+msgid "Xšayāršā"
+msgstr "ﺎﺷﺭﺎﻳﺎﺸﺧ"
+
+#: simulation/templates/units/pers/infantry_archer_b.xml:7
+msgid "Sogdian Archer"
+msgstr "ﻱﺪﻐﺻ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/pers/infantry_archer_b.xml:8
+msgid "Θanuvaniya Suguda"
+msgstr "ﺍﺩﻮﻏﻮﺳ ﺎﻴﻧﺎﻓﻮﻧﺎﺛ"
+
+#: simulation/templates/units/pers/infantry_javelineer_b.xml:7
+msgid "Lydian Auxiliary"
+msgstr "ﻱﺪﻴﻟ ﺪﻋﺎﺴﻣ"
+
+#: simulation/templates/units/pers/infantry_javelineer_b.xml:8
+msgid "Pastiš Spardiya"
+msgstr "ﺎﻳﺩﺭﺎﺒﺳ ﺶﻴﺘﺳﺎﺑ"
+
+#: simulation/templates/units/pers/infantry_spearman_b.xml:7
+msgid "Shield Bearer"
+msgstr "ﻉﺭﺩ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/pers/infantry_spearman_b.xml:8
+msgid "Sparabara"
+msgstr "ﺍﺭﺎﺑﺍﺭﺎﺒﺳ"
+
+#: simulation/templates/units/pers/kardakes_hoplite.xml:6
+msgid "Cardaces Hoplite"
+msgstr "ﺲﻴﻛﺍﺩﺭﺎﻛ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/pers/kardakes_hoplite.xml:7
+msgid "Hoplites Kardakes"
+msgstr "ﺲﻴﻛﺍﺩﺭﺎﻛ ﺲﻴﺘﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/pers/kardakes_skirmisher.xml:6
+msgid "Cardaces Skirmisher"
+msgstr "ﺲﻴﻛﺍﺩﺭﺎﻛ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/pers/kardakes_skirmisher.xml:7
+msgid "Peltastes Kardakes"
+msgstr "ﺲﻴﻛﺍﺩﺭﺎﻛ ﺲﻴﺘﺳﺎﺘﻠﻴﺑ"
+
+#: simulation/templates/units/pers/ship_arrow.xml:10
+#: simulation/templates/units/pers/ship_ram.xml:10
+msgid "Hamaraniyanava Vazarka"
+msgstr "ﺎﻛﺭﺍﺯﺎﻓ ﺎﻓﺎﻧﺎﻴﻧﺍﺭﺎﻣﺎﻫ"
+
+#: simulation/templates/units/pers/ship_fishing.xml:10
+msgid "Masiyakara"
+msgstr "ﺍﺭﺎﻛﺎﻴﺳﺎﻣ"
+
+#: simulation/templates/units/pers/ship_merchant.xml:10
+msgid "Ionian Trade Ship"
+msgstr "ﺔﻴﻧﻮﻳﺃ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/pers/ship_merchant.xml:11
+msgid "Nauš Yauna"
+msgstr "ﺎﻧﻭﺎﻳ ﺵﻭﺎﻧ"
+
+#: simulation/templates/units/pers/ship_scout.xml:10
+msgid "Hamaraniyanava"
+msgstr "ﺎﻓﺎﻧﺎﻴﻧﺍﺭﺎﻣﺎﻫ"
+
+#: simulation/templates/units/pers/siege_ram.xml:20
+msgid "Assyrian Siege Ram"
+msgstr "ﻱﺭﻮﺷﺁ ﺭﺎﺼﺣ ﺶﺒﻛ"
+
+#: simulation/templates/units/pers/siege_ram.xml:21
+msgid "Hamaranakuba Aθuriya"
+msgstr "ﺎﻳﺭﻮﺛﺃ ﺎﺑﻮﻛﺎﻧﺍﺭﺎﻣﺎﻫ"
+
+#: simulation/templates/units/pers/support_civilian.xml:6
+msgid "Persian Laborer"
+msgstr "ﻲﺳﺭﺎﻓ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/pers/support_civilian.xml:7
+msgid "Martiyā"
+msgstr "ﺎﻴﻴﺗﺭﺎﻣ"
+
+#: simulation/templates/units/pers/support_female_citizen.xml:6
+msgid "Banu Miyanrudani"
+msgstr "ﻲﻧﺍﺩﻭﺮﻧﺎﻴﻣ ﻮﻧﺎﺑ"
+
+#: simulation/templates/units/pers/support_female_citizen.xml:7
+msgid "Mesopotamian Woman"
+msgstr "ﻦﻳﺪﻓﺍﺮﻟﺍ ﺩﻼﺑ ﻦﻣ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/pers/support_healer_b.xml:6
+msgid "Median Magus"
+msgstr "ﻱﺪﻴﻣ ﻲﺳﻮﺠﻣ"
+
+#: simulation/templates/units/pers/support_healer_b.xml:7
+msgid "Maguš Māda"
+msgstr "ﺍﺩﺎﻣ ﺵﻮﻏﺎﻣ"
+
+#: simulation/templates/units/pers/support_trader.xml:10
+msgid "Aramaean Merchant"
+msgstr "ﻲﻣﺍﺭﺁ ﺮﺟﺎﺗ"
+
+#: simulation/templates/units/pers/support_trader.xml:11
+msgid "Tamkarum Arami"
+msgstr "ﻲﻣﺍﺭﺁ ﻡﻭﺭﺎﻜﻣﺎﺗ"
+
+#: simulation/templates/units/pers/support_trader.xml:13
+msgid ""
+"Trade resources between your own markets and those of your allies. Persians have a +25%"
+" land trading bonus."
+msgstr ".ﺔﻳﺮﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻲﻓ +25% ﺓﺄﻓﺎﻜﻣ ﺱﺮﻔﻠﻟ .ﻚﺋﺎﻔﻠﺣ ﻕﺍﻮﺳﺃﻭ ﻚﻗﺍﻮﺳﺃ ﻦﻴﺑ ﺩﺭﺍﻮﻤﻟﺎﺑ ﺮﺟﺎﺗ"
+
+#: simulation/templates/units/pirates/ship_arrow.xml:8
+msgid "Rhodian Marauder"
+msgstr "ﻲﺳﺩﻭﺭ ﺮﻴّﻐﻣ"
+
+#: simulation/templates/units/pirates/ship_merchant.xml:9
+msgid "Blockade Runner"
+msgstr "ﺭﺎﺼﺤﻟﺍ ﻕﺮﺘﺨﻣ"
+
+#: simulation/templates/units/pirates/ship_merchant.xml:10
+msgid "Treasure Ship"
+msgstr "ﺰﻨﻛ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/pirates/ship_merchant.xml:11
+msgid "Destroy this ship to loot its large amount of treasure."
+msgstr ".ﺮﻴﺒﻜﻟﺍ ﺎﻫﺰﻨﻛ ﺐﻬﻨﻟ ﺔﻨﻴﻔﺴﻟﺍ ﻩﺬﻫ ﺮﻣّﺩ"
+
+#: simulation/templates/units/pirates/ship_scout.xml:8
+msgid "Cilician Pirate Ship"
+msgstr "ﺔﻴﻘﻴﻠﻴﻗ ﺔﻨﺻﺍﺮﻗ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/plane.xml:5
+msgctxt "Name of an attack of a World War II fighter plane."
+msgid "Machine Guns"
+msgstr "ﺕﺎﺷﺎﺷﺭ"
+
+#: simulation/templates/units/plane.xml:47
+msgid "P-51 Mustang"
+msgstr "ﻎﻧﺎﺘﺳﻮﻣ P-51"
+
+#: simulation/templates/units/plane.xml:48
+msgid "A World War II American fighter plane."
+msgstr ".ﺔﻴﻧﺎﺜﻟﺍ ﺔﻴﻤﻟﺎﻌﻟﺍ ﺏﺮﺤﻟﺍ ﻦﻣ ﺔﻴﻜﻳﺮﻣﺃ ﺔﻠﺗﺎﻘﻣ ﺓﺮﺋﺎﻃ"
+
+#: simulation/templates/units/ptol/catafalque.xml:8
+msgid "Ptolemaic Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﻤﻠﻄﺒﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/ptol/catafalque.xml:9
+msgid "Ptolemy III Euergetes (Benefactor)"
+msgstr "(ﻦﺴﺤﻤﻟﺍ) ﺲﻴﺘﻴﻏﺭﻮﻳ ﺚﻟﺎﺜﻟﺍ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/templates/units/ptol/cavalry_archer_b.xml:17
+msgid "Nabataean Camel Archer"
+msgstr "ﻞﻤﺟ ﻰﻠﻋ ﻲﻄﺒﻧ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/ptol/cavalry_archer_b.xml:18
+msgid "Mutsābiq Gamal Nabatu"
+msgstr "ﻮﻄﺒﻧ ﻞﻤﺟ ﻖﺑﺎﺴﺗﻮﻣ"
+
+#: simulation/templates/units/ptol/cavalry_javelineer_merc_b.xml:6
+msgid "Tarantine Settler Cavalry"
+msgstr "ﻲﻨﻴﺘﻧﺍﺭﺎﺗ ﻦﻃﻮﺘﺴﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/ptol/cavalry_javelineer_merc_b.xml:7
+msgid "Hippeús Tarantînos"
+msgstr "ﺱﻮﻨﻴﺘﻧﺍﺭﺎﺗ ﺱﻮﻴﺒﻴﻫ"
+
+#: simulation/templates/units/ptol/cavalry_spearman_merc_b.xml:6
+msgid "Macedonian Settler Cavalry"
+msgstr "ﻲﻧﻭﺪﻘﻣ ﻦﻃﻮﺘﺴﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/ptol/cavalry_spearman_merc_b.xml:7
+msgid "Hippeús Makedonikós"
+msgstr "ﺱﻮﻜﻴﻧﻭﺪﻴﻛﺎﻣ ﺱﻮﻴﺒﻴﻫ"
+
+#: simulation/templates/units/ptol/champion_cavalry.xml:5
+msgid "Royal Guard Cavalry"
+msgstr "ﻲﻜﻠﻤﻟﺍ ﺱﺮﺤﻟﺍ ﻦﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/ptol/champion_cavalry.xml:6
+msgid "Ágēma Basiléōs"
+msgstr "ﺱﻮﻴﻠﻴﺳﺎﺑ ﺎﻤﻴﻏﺃ"
+
+#: simulation/templates/units/ptol/champion_elephant.xml:5
+msgid "Towered War Elephant"
+msgstr "ﺝﺮﺑ ﻭﺫ ﺏﺮﺣ ﻞﻴﻓ"
+
+#: simulation/templates/units/ptol/champion_elephant.xml:6
+msgid "Polémou Eléphantos"
+msgstr "ﺱﻮﺘﻧﺎﻔﻴﻟﺇ ﻮﻤﻴﻟﻮﺑ"
+
+#: simulation/templates/units/ptol/champion_infantry_pikeman.xml:6
+msgid "Royal Guard Infantry"
+msgstr "ﻲﻜﻠﻤﻟﺍ ﺱﺮﺤﻟﺍ ﺓﺎﺸﻣ"
+
+#: simulation/templates/units/ptol/champion_infantry_pikeman.xml:7
+msgid "Phalangitès Agema"
+msgstr "ﺎﻤﻴﻏﺃ ﺲﻴﺘﻴﻐﻧﻻﺎﻓ"
+
+#: simulation/templates/units/ptol/champion_juggernaut.xml:24
+msgid "Juggernaut"
+msgstr "ﺔﻗﻼﻤﻋ ﺔﻨﻴﻔﺳ"
+
+#: simulation/templates/units/ptol/champion_juggernaut.xml:25
+msgid "Tessarakonterēs"
+msgstr "ﺲﻳﺮﻴﺘﻧﻮﻛﺍﺭﺎﺴﻴﺗ"
+
+#: simulation/templates/units/ptol/hero_cleopatra_vii.xml:11
+msgid "Cleopatra VII"
+msgstr "ﺔﻌﺑﺎﺴﻟﺍ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/templates/units/ptol/hero_cleopatra_vii.xml:12
+msgid "Kleopatra H' Philopatōr"
+msgstr "ﺭﻮﺗﺎﺑﻮﻠﻴﻓ ﺔﻌﺑﺎﺴﻟﺍ ﺍﺮﺗﺎﺑﻮﻴﻠﻛ"
+
+#: simulation/templates/units/ptol/hero_ptolemy_i.xml:9
+msgid "Ptolemy I"
+msgstr "ﻝﻭﻷﺍ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/templates/units/ptol/hero_ptolemy_i.xml:10
+msgid "Ptolemaios A' Sōter"
+msgstr "ﺮﻴﺗﻮﺳ ﻝﻭﻷﺍ ﺱﻮﻳﺎﻤﻴﻠﻄﺑ"
+
+#: simulation/templates/units/ptol/hero_ptolemy_iv.xml:9
+msgid "Ptolemy IV"
+msgstr "ﻊﺑﺍﺮﻟﺍ ﺱﻮﻤﻴﻠﻄﺑ"
+
+#: simulation/templates/units/ptol/hero_ptolemy_iv.xml:10
+msgid "Ptolemaios D' Philopatōr"
+msgstr "ﺭﻮﺗﺎﺑﻮﻠﻴﻓ ﻊﺑﺍﺮﻟﺍ ﺱﻮﻳﺎﻤﻴﻠﻄﺑ"
+
+#: simulation/templates/units/ptol/infantry_javelineer_b.xml:13
+msgid "Mercenary Thureos Skirmisher"
+msgstr "ﺱﻮﻳﺭﻮﺛ ﻉﺭﺩ ﻭﺫ ﻕﺰﺗﺮﻣ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/ptol/infantry_javelineer_b.xml:14
+msgid "Thureophóros Akrobolistḗs"
+msgstr "ﺲﻴﺘﺴﻴﻟﻮﺑﻭﺮﻛﺃ ﺱﻭﺭﻮﻓﻮﻳﺭﻮﺛ"
+
+#: simulation/templates/units/ptol/infantry_pikeman_b.xml:13
+msgid "Egyptian Pikeman"
+msgstr "ﻱﺮﺼﻣ ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/ptol/infantry_pikeman_b.xml:14
+msgid "Phalaggomákhimos"
+msgstr "ﺱﻮﻤﻴﺧﺎﻣﻮﻏﻻﺎﻓ"
+
+#: simulation/templates/units/ptol/infantry_slinger_b.xml:13
+msgid "Judean Slinger"
+msgstr "ﻱﺩﻮﻬﻳ ﻉﻼﻘﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/ptol/infantry_slinger_b.xml:14
+msgid "Hebraikós Sphendonḗtēs"
+msgstr "ﺲﻴﺘﻴﻧﻭﺪﻨﻔﺳ ﺱﻮﻜﻳﺍﺮﺒﻴﻫ"
+
+#: simulation/templates/units/ptol/infantry_spearman_merc_b.xml:13
+msgid "Mercenary Thureos Spearman"
+msgstr "ﺱﻮﻳﺭﻮﺛ ﻉﺭﺩ ﻭﺫ ﻕﺰﺗﺮﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/ptol/infantry_spearman_merc_b.xml:14
+msgid "Thureophóros Misthophóros"
+msgstr "ﺱﻭﺭﻮﻓﻮﺘﺴﻴﻣ ﺱﻭﺭﻮﻓﻮﻳﺭﻮﺛ"
+
+#: simulation/templates/units/ptol/infantry_swordsman_merc_b.xml:13
+msgid "Gallikós Mistophorós"
+msgstr "ﺱﻭﺭﻮﻓﻮﺘﺴﻴﻣ ﺱﻮﻜﻴﻟﺎﻏ"
+
+#: simulation/templates/units/ptol/ship_ram.xml:10
+msgid "Pentērēs"
+msgstr "ﺲﻳﺮﻴﺘﻨﺑ"
+
+#: simulation/templates/units/ptol/ship_scout.xml:9
+#: simulation/templates/units/sele/ship_scout.xml:10
+#: simulation/templates/units/spart/ship_arrow.xml:10
+msgid "Dierēs"
+msgstr "ﺲﻳﺮﻴﻳﺩ"
+
+#: simulation/templates/units/ptol/ship_siege.xml:5
+msgid "Octērēs"
+msgstr "ﺲﻳﺮﻴﺘﻛﻭﺃ"
+
+#: simulation/templates/units/ptol/siege_polybolos_packed.xml:19
+msgid "Polybolos"
+msgstr "ﺱﻮﻟﻮﺒﻴﻟﻮﺒﻟﺍ"
+
+#: simulation/templates/units/ptol/support_civilian.xml:13
+msgid "Egyptian Laborer"
+msgstr "ﻱﺮﺼﻣ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/ptol/support_civilian.xml:14
+msgid "Geōrgos Aigyptios"
+msgstr "ﺱﻮﺘﺒﻴﻐﻳﺃ ﺱﻮﻏﺭﻮﻴﻏ"
+
+#: simulation/templates/units/ptol/support_female_citizen.xml:12
+msgid "Gýnē Aigýptia"
+msgstr "ﺎﻴﺘﺒﻴﻐﻳﺃ ﻲﻨﻴﻏ"
+
+#: simulation/templates/units/ptol/support_female_citizen.xml:13
+msgid "Egyptian Woman"
+msgstr "ﺔﻳﺮﺼﻣ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/rome/catafalque.xml:9
+msgid "Roman Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﻧﺎﻣﻭﺮﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/rome/catafalque.xml:10
+msgid "Lūcius Iūnius Brūtus"
+msgstr "ﺱﻮﺗﻭﺮﺑ ﺱﻮﻴﻧﻮﻳ ﺱﻮﻴﻛﻮﻟ"
+
+#: simulation/templates/units/rome/cavalry_javelineer_auxiliary_b.xml:6
+msgid "Auxiliary Cavalry Javelineer"
+msgstr "ﺪﻋﺎﺴﻣ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/rome/cavalry_javelineer_auxiliary_b.xml:7
+msgid "Eques Alaris Numidarum"
+msgstr "ﻡﻭﺭﺍﺪﻴﻣﻮﻧ ﺲﻳﺭﻻﺃ ﺰﻳﻮﻛﺇ"
+
+#: simulation/templates/units/rome/cavalry_javelineer_auxiliary_b.xml:8
+#: simulation/templates/units/rome/cavalry_spearman_auxiliary_b.xml:8
+msgid "Auxiliary"
+msgstr "ﺓﺪﻋﺎﺴﻣ ﺕﺍﻮﻗ"
+
+#: simulation/templates/units/rome/cavalry_javelineer_b.xml:6
+msgid "Allied Cavalry"
+msgstr "ﻒﻴﻠﺣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/rome/cavalry_javelineer_b.xml:7
+msgid "Eques Socius"
+msgstr "ﺱﻮﻴﺳﻮﺳ ﺰﻳﻮﻛﺇ"
+
+#: simulation/templates/units/rome/cavalry_spearman_auxiliary_b.xml:6
+msgid "Auxiliary Cavalry Spearman"
+msgstr "ﺪﻋﺎﺴﻣ ﺡﺎﻣّﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/rome/cavalry_spearman_auxiliary_b.xml:7
+msgid "Eques Alaris"
+msgstr "ﺲﻳﺭﻻﺃ ﺰﻳﻮﻛﺇ"
+
+#: simulation/templates/units/rome/cavalry_spearman_b.xml:7
+msgid "Roman Cavalry"
+msgstr "ﻲﻧﺎﻣﻭﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/rome/cavalry_spearman_b.xml:8
+msgid "Eques Rōmānus"
+msgstr "ﺱﻮﻧﺎﻣﻭﺭ ﺰﻳﻮﻛﺇ"
+
+#: simulation/templates/units/rome/champion_cavalry.xml:6
+msgid "Eques Cōnsulāris"
+msgstr "ﺲﻳﺭﻻﻮﺴﻧﻮﻛ ﺰﻳﻮﻛﺇ"
+
+#: simulation/templates/units/rome/champion_cavalry.xml:7
+msgid "Consular Bodyguard"
+msgstr "ﻲﻠﺼﻨﻗ ﺱﺭﺎﺣ"
+
+#: simulation/templates/units/rome/champion_infantry_spear_gladiator.xml:17
+#: simulation/templates/units/rome/champion_infantry_sword_gladiator.xml:17
+msgid "Gladiator"
+msgstr "ﺪﻟﺎﺠﻣ"
+
+#: simulation/templates/units/rome/champion_infantry_spear_gladiator.xml:20
+msgid "Gladiator Spearman"
+msgstr "ﺡﺎﻣّﺭ ﺪﻟﺎﺠﻣ"
+
+#: simulation/templates/units/rome/champion_infantry_spear_gladiator.xml:21
+msgid "Hoplomachus"
+msgstr "ﺱﻮﺧﺎﻣﻮﻠﺑﻮﻫ"
+
+#: simulation/templates/units/rome/champion_infantry_sword_gladiator.xml:20
+msgid "Gladiator Swordsman"
+msgstr "ﻑﺎﻴّﺳ ﺪﻟﺎﺠﻣ"
+
+#: simulation/templates/units/rome/champion_infantry_sword_gladiator.xml:21
+msgid "Murmillo"
+msgstr "ﻮﻠﻴﻣﺭﻮﻣ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman.xml:12
+msgid "Italic Heavy Infantry"
+msgstr "ﻲﻘﻴﻟﺎﻄﻳﺇ ﻞﻴﻘﺛ ﺓﺎﺸﻣ ﻱﺪﻨﺟ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman.xml:13
+msgid "Extrāōrdinārius"
+msgstr "ﺱﻮﻳﺭﺎﻨﻳﺩﺭﻭﺍﺮﺘﺴﻛﺇ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_02.xml:4
+#: simulation/templates/units/rome/champion_infantry_swordsman_03.xml:11
+#: simulation/templates/units/rome/infantry_legionary.xml:21
+msgid "Marian Legionary"
+msgstr "ﻲﻧﺎﻳﺭﺎﻣ ﻖﻠﻴﻓ ﻱﺪﻨﺟ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_02.xml:5
+#: simulation/templates/units/rome/champion_infantry_swordsman_03.xml:12
+#: simulation/templates/units/rome/infantry_legionary.xml:23
+msgid "Legiōnārius"
+msgstr "ﺱﻮﻳﺭﺎﻧﻮﻴﻐﻴﻟ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_04.xml:14
+#: simulation/templates/units/rome/champion_infantry_swordsman_centurion.xml:21
+msgid "Roman Centurion"
+msgstr "ﻲﻧﺎﻣﻭﺭ ﺔﺋﺎﻣ ﺪﺋﺎﻗ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_04.xml:15
+#: simulation/templates/units/rome/champion_infantry_swordsman_centurion.xml:22
+msgid "Centuriō"
+msgstr "ﻮﻳﺭﻮﺘﻨﺳ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_05.xml:14
+msgid "Praetorian Guard"
+msgstr "ﻱﺭﻮﺘﻳﺮﺑ ﺱﺭﺎﺣ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_05.xml:15
+msgid "Praetorianus"
+msgstr "ﺱﻮﻧﺎﻳﺭﻮﺘﻳﺮﺑ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_centurion.xml:24
+msgid ""
+"Centurions may be promoted from elite melee citizen infantry, and train from the "
+"Fortress after Marian Reforms."
+msgstr ".ﺱﻮﻳﺭﺎﻣ ﺕﺎﺣﻼﺻﺇ ﺪﻌﺑ ﻦﺼﺤﻟﺍ ﻦﻣ ﻢﻬﺒﻳﺭﺪﺗﻭ ،ﺔﺒﺨﻨﻟﺍ ﺔﺒﺗﺭ ﻦﻣ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻠﻟ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_centurion.xml:25
+msgid "Centurion"
+msgstr "ﺔﺋﺎﻣ ﺪﺋﺎﻗ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_first.xml:12
+msgid "First Cohort Legionary"
+msgstr "ﻰﻟﻭﻷﺍ ﺔﺒﻴﺘﻜﻟﺍ ﻦﻣ ﻖﻠﻴﻓ ﻱﺪﻨﺟ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_first.xml:13
+msgid "Cohors Prima Legiōnārius"
+msgstr "ﺱﻮﻳﺭﺎﻧﻮﻴﻐﻴﻟ ﺎﻤﻳﺮﺑ ﺱﺭﻮﻫﻮﻛ"
+
+#: simulation/templates/units/rome/champion_infantry_swordsman_first.xml:15
+#: simulation/templates/units/rome/infantry_antesignanus.xml:23
+#: simulation/templates/units/rome/infantry_legionary.xml:26
+msgid "Legionary"
+msgstr "ﻖﻠﻴﻓ ﻱﺪﻨﺟ"
+
+#: simulation/templates/units/rome/hero_marcellus.xml:10
+#: simulation/templates/units/rome/hero_marcellus_infantry.xml:10
+msgid "Mārcus Claudius Mārcellus"
+msgstr "ﺱﻮﻠﻴﺳﺭﺎﻣ ﺱﻮﻳﺩﻭﻼﻛ ﺱﻮﻛﺭﺎﻣ"
+
+#: simulation/templates/units/rome/hero_maximus.xml:9
+#: simulation/templates/units/rome/hero_maximus_infantry.xml:9
+msgid "Quīntus Fabius Maximus Verrūcōsus Cūnctātor"
+msgstr "ﺭﻮﺗﺎﺘﻜﻧﻮﻛ ﺱﻮﺳﻮﻛﻭﺮﻴﻓ ﺱﻮﻤﻴﺴﻛﺎﻣ ﺱﻮﻴﺑﺎﻓ ﺱﻮﺘﻨﻳﻮﻛ"
+
+#: simulation/templates/units/rome/hero_scipio.xml:9
+#: simulation/templates/units/rome/hero_scipio_infantry.xml:9
+msgid "Pūblius Cornēlius Scīpiō Āfricānus"
+msgstr "ﺱﻮﻧﺎﻜﻳﺮﻓﺃ ﻮﻴﺒﻴﻜﺳ ﺱﻮﻴﻠﻴﻧﺭﻮﻛ ﺱﻮﻴﻠﺑﻮﺑ"
+
+#: simulation/templates/units/rome/infantry_antesignanus.xml:21
+msgid "Legionary Skirmisher"
+msgstr "ﻖﻟﺎﻴﻔﻟﺍ ﻦﻣ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/rome/infantry_antesignanus.xml:22
+msgid "Antesignānus"
+msgstr "ﺱﻮﻧﺎﻨﻐﻴﺴﻴﺘﻧﺃ"
+
+#: simulation/templates/units/rome/infantry_javelineer_b.xml:13
+msgid "Roman Skirmisher"
+msgstr "ﻲﻧﺎﻣﻭﺭ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/rome/infantry_javelineer_b.xml:14
+msgid "Vēles"
+msgstr "ﺲﻴﻠﻴﻓ"
+
+#: simulation/templates/units/rome/infantry_spearman_b.xml:19
+msgid "Veteran Spearman"
+msgstr "ﻡﺮﻀﺨﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/rome/infantry_spearman_b.xml:20
+msgid "Triārius"
+msgstr "ﺱﻮﻳﺭﺎﻳﺮﺗ"
+
+#: simulation/templates/units/rome/infantry_spearman_b.xml:25
+msgid "Elite rank Spearmen can be promoted to champion Centurions."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺔﺋﺎﻣ ﺓﺩﺎﻗ ﻰﻟﺇ ﺔﺒﺨﻨﻟﺍ ﺔﺒﺗﺭ ﻦﻣ ﻦﻴﺣﺎﻣّﺮﻟﺍ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ"
+
+#: simulation/templates/units/rome/infantry_spearman_conscript.xml:19
+msgid "Levy Auxiliary Spearman"
+msgstr "ﻦﻳﺪﻨّﺠﻤﻟﺍ ﻦﻣ ﺪﻋﺎﺴﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/rome/infantry_spearman_conscript.xml:20
+msgid "Peditatus Auxilia"
+msgstr "ﺎﻴﻠﻴﺴﻛﻭﺃ ﺱﻮﺗﺎﺘﻳﺪﻴﺑ"
+
+#: simulation/templates/units/rome/infantry_spearman_conscript.xml:25
+msgid "Conscript spearmen cannot promote."
+msgstr ".ﻦﻳﺪﻨّﺠﻤﻟﺍ ﻦﻴﺣﺎﻣّﺮﻟﺍ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ ﻻ"
+
+#: simulation/templates/units/rome/infantry_spearman_e.xml:9
+#: simulation/templates/units/rome/infantry_swordsman_e.xml:9
+msgid "Give this combat veteran the rank of Centurion."
+msgstr ".ﺔﺋﺎﻣ ﺪﺋﺎﻗ ﺔﺒﺗﺭ ﻡﺮﻀﺨﻤﻟﺍ ﺏﺭﺎﺤﻤﻟﺍ ﺍﺬﻫ ﺢﻨﻣﺍ"
+
+#: simulation/templates/units/rome/infantry_swordsman_b.xml:19
+msgid "Roman Swordsman"
+msgstr "ﻲﻧﺎﻣﻭﺭ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/rome/infantry_swordsman_b.xml:20
+msgid "Hastātus"
+msgstr "ﺱﻮﺗﺎﺘﺳﺎﻫ"
+
+#: simulation/templates/units/rome/infantry_swordsman_b.xml:22
+msgid "Elite rank Swordsmen can be promoted to champion Centurions."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺔﺋﺎﻣ ﺓﺩﺎﻗ ﻰﻟﺇ ﺔﺒﺨﻨﻟﺍ ﺔﺒﺗﺭ ﻦﻣ ﻦﻴﻓﺎﻴّﺴﻟﺍ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ"
+
+#: simulation/templates/units/rome/infantry_swordsman_slave.xml:20
+msgid "Servus"
+msgstr "ﺱﻮﻓﺮﻴﺳ"
+
+#: simulation/templates/units/rome/ship_arrow.xml:9
+msgid "Trirēmis Rōmāna"
+msgstr "ﺎﻧﺎﻣﻭﺭ ﺲﻴﻤﻳﺮﻳﺮﺗ"
+
+#: simulation/templates/units/rome/ship_fishing.xml:9
+msgid "Nāvicula Piscātōria"
+msgstr "ﺎﻳﺭﻮﺗﺎﻜﺴﻴﺑ ﻻﻮﻜﻴﻓﺎﻧ"
+
+#: simulation/templates/units/rome/ship_merchant.xml:9
+msgid "Corbīta"
+msgstr "ﺎﺘﻴﺑﺭﻮﻛ"
+
+#: simulation/templates/units/rome/ship_ram.xml:9
+msgid "Quadrirēmis Rōmāna"
+msgstr "ﺎﻧﺎﻣﻭﺭ ﺲﻴﻤﻳﺮﻳﺭﺩﺍﻮﻛ"
+
+#: simulation/templates/units/rome/ship_scout.xml:9
+msgid "Liburna"
+msgstr "ﺎﻧﺭﻮﺒﻴﻟ"
+
+#: simulation/templates/units/rome/ship_siege.xml:5
+msgid "Quīnquerēmis Rōmāna"
+msgstr "ﺎﻧﺎﻣﻭﺭ ﺲﻴﻤﻳﺮﻳﻮﻜﻨﻳﻮﻛ"
+
+#: simulation/templates/units/rome/siege_onager_packed.xml:9
+#: simulation/templates/units/rome/siege_onager_unpacked.xml:9
+msgid "Onager"
+msgstr "ﺮﻏﺎﻧﻭﺃ"
+
+#: simulation/templates/units/rome/siege_ram.xml:8
+msgid "Ariēs"
+msgstr "ﺲﻴﻳﺭﺃ"
+
+#: simulation/templates/units/rome/siege_scorpio_packed.xml:8
+msgid "Scorpiō"
+msgstr "ﻮﻴﺑﺭﻮﻜﺳ"
+
+#: simulation/templates/units/rome/support_civilian.xml:12
+msgid "Plebeian"
+msgstr "ﻲﻣّﺎﻋ"
+
+#: simulation/templates/units/rome/support_civilian.xml:13
+msgid "Plebeius"
+msgstr "ﺱﻮﻴﺒﻴﻠﺑ"
+
+#: simulation/templates/units/rome/support_female_citizen.xml:12
+msgid "Rōmāna"
+msgstr "ﺎﻧﺎﻣﻭﺭ"
+
+#: simulation/templates/units/rome/support_female_citizen.xml:13
+msgid "Roman Woman"
+msgstr "ﺔﻴﻧﺎﻣﻭﺭ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/rome/support_healer_b.xml:6
+msgid "Doctor"
+msgstr "ﺐﻴﺒﻃ"
+
+#: simulation/templates/units/rome/support_healer_b.xml:7
+msgid "Medicus"
+msgstr "ﺱﻮﻜﻳﺪﻴﻣ"
+
+#: simulation/templates/units/rome/support_trader.xml:10
+msgid "Plebeian Merchant"
+msgstr "ﻲﻣّﺎﻋ ﺮﺟﺎﺗ"
+
+#: simulation/templates/units/rome/support_trader.xml:11
+msgid "Mercātor"
+msgstr "ﺭﻮﺗﺎﻛﺮﻴﻣ"
+
+#: simulation/templates/units/samnite_skirmisher.xml:4
+#: simulation/templates/units/samnite_skirmisher.xml:5
+msgid "Samnite Skirmisher"
+msgstr "ﻲﺘﻴﻨﻣﺎﺳ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/cart/infantry_spearman_ital_b.xml:13
+#: simulation/templates/units/samnite_spearman.xml:4
+#: simulation/templates/units/samnite_spearman.xml:5
+msgid "Samnite Spearman"
+msgstr "ﻲﺘﻴﻨﻣﺎﺳ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/cart/infantry_swordsman_ital_b.xml:13
+#: simulation/templates/units/samnite_swordsman.xml:4
+#: simulation/templates/units/samnite_swordsman.xml:5
+msgid "Samnite Swordsman"
+msgstr "ﻲﺘﻴﻨﻣﺎﺳ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/sele/catafalque.xml:10
+msgid "Seleucid Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﻗﻮﻠﺴﻟﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/sele/catafalque.xml:11
+msgid "Antiochus I Soter (Savior)"
+msgstr "(ﺬﻘﻨﻤﻟﺍ) ﺮﻴﺗﻮﺳ ﻝﻭﻷﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/templates/units/sele/cavalry_archer_b.xml:7
+msgid "Dahae Horse Archer"
+msgstr "ﻲﻫﺍﺩ ﻡﺎﻬﺳ ﻲﻣﺍﺭ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/sele/cavalry_archer_b.xml:8
+msgid "Hippotoxotès Dahae"
+msgstr "ﻲﻫﺍﺩ ﺲﻴﺗﻮﺴﻛﻮﺗﻮﺒﻴﻫ"
+
+#: simulation/templates/units/sele/cavalry_javelineer_b.xml:7
+msgid "Militia Cavalry"
+msgstr "ﺎﻴﺸﻴﻠﻴﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/sele/cavalry_javelineer_b.xml:8
+msgid "Hippakontistès Politès"
+msgstr "ﺲﻴﺘﻴﻟﻮﺑ ﺲﻴﺘﺴﻴﺘﻧﻮﻛﺎﺒﻴﻫ"
+
+#: simulation/templates/units/sele/cavalry_spearman_merc_b.xml:8
+msgid "Hippos Hetairike"
+msgstr "ﻲﻜﻳﺮﻳﺎﺘﻴﻫ ﺱﻮﺒﻴﻫ"
+
+#: simulation/templates/units/sele/champion_cavalry.xml:6
+msgid "Seleucid Cataphract"
+msgstr "ﻲﻗﻮﻠﺳ ﻉﺭّﺪﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/sele/champion_cavalry.xml:7
+msgid "Seleukidón Kataphraktos"
+msgstr "ﺱﻮﺘﻛﺍﺮﻓﺎﺗﺎﻛ ﻥﻭﺪﻴﻛﻮﻠﻴﺳ"
+
+#: simulation/templates/units/sele/champion_chariot.xml:10
+msgid "Scythed Chariot"
+msgstr "ﻞﺟﺎﻨﻣ ﺕﺍﺫ ﺔﻴﺑﺮﺣ ﺔﺑﺮﻋ"
+
+#: simulation/templates/units/sele/champion_chariot.xml:11
+msgid "Drepanèphoros"
+msgstr "ﺱﻭﺭﻮﻔﻴﻧﺎﺒﻳﺭﺩ"
+
+#: simulation/templates/units/sele/champion_elephant.xml:6
+msgid "Armored War Elephant"
+msgstr "ﻉﺭّﺪﻣ ﺏﺮﺣ ﻞﻴﻓ"
+
+#: simulation/templates/units/sele/champion_elephant.xml:7
+msgid "Thorakisménos Eléphantos"
+msgstr "ﺱﻮﺘﻧﺎﻔﻴﻟﺇ ﺱﻮﻨﻴﻤﺴﻴﻛﺍﺭﻮﺛ"
+
+#: simulation/templates/units/sele/champion_infantry_pikeman.xml:6
+msgid "Silver Shield"
+msgstr "ﻲﻀﻔﻟﺍ ﻉﺭﺪﻟﺍ ﻭﺫ"
+
+#: simulation/templates/units/sele/champion_infantry_pikeman.xml:7
+msgid "Argyraspis"
+msgstr "ﺲﻴﺒﺳﺍﺮﻴﻏﺭﺃ"
+
+#: simulation/templates/units/sele/champion_infantry_swordsman.xml:6
+msgid "Romanized Heavy Swordsman"
+msgstr "ﻲﻧﺎﻣﻭﺮﻟﺍ ﺯﺍﺮﻄﻟﺍ ﻰﻠﻋ ﻞﻴﻘﺛ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/sele/champion_infantry_swordsman.xml:7
+msgid "Thorakitès Rhomaïkós"
+msgstr "ﺱﻮﻜﻳﺎﻣﻭﺭ ﺲﻴﺘﻴﻛﺍﺭﻮﺛ"
+
+#: simulation/templates/units/sele/hero_antiochus_iii.xml:9
+msgid "Antiochus III the Great"
+msgstr "ﺮﺒﻛﻷﺍ ﺚﻟﺎﺜﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/templates/units/sele/hero_antiochus_iii.xml:10
+msgid "Antiokhos G' Megas"
+msgstr "ﺱﺎﻐﻴﻣ ﺚﻟﺎﺜﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/templates/units/sele/hero_antiochus_iv.xml:9
+msgid "Antiochus IV"
+msgstr "ﻊﺑﺍﺮﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/templates/units/sele/hero_antiochus_iv.xml:10
+msgid "Antiokhos D' Epiphanēs"
+msgstr "ﺲﻴﻧﺎﻔﻴﺑﺇ ﻊﺑﺍﺮﻟﺍ ﺱﻮﺧﻮﻴﻄﻧﺃ"
+
+#: simulation/templates/units/sele/hero_seleucus_i.xml:9
+msgid "Seleucus I"
+msgstr "ﻝﻭﻷﺍ ﺲﻗﻮﻠﺳ"
+
+#: simulation/templates/units/sele/hero_seleucus_i.xml:10
+msgid "Seleukos A' Nikatōr"
+msgstr "ﺭﻮﺗﺎﻜﻴﻧ ﻝﻭﻷﺍ ﺱﻮﻛﻮﻠﻴﺳ"
+
+#: simulation/templates/units/sele/infantry_archer_merc_b.xml:7
+msgid "Syrian Archer"
+msgstr "ﻱﺭﻮﺳ ﻡﺎﻬﺳ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/sele/infantry_archer_merc_b.xml:8
+msgid "Toxótēs Syrías"
+msgstr "ﺱﺎﻳﺮﻴﺳ ﺲﻴﺗﻮﺴﻛﻮﺗ"
+
+#: simulation/templates/units/sele/infantry_javelineer_b.xml:7
+msgid "Arab Javelineer"
+msgstr "ﻲﺑﺮﻋ ﻖﻳﺭﺍﺰﻣ ﻲﻣﺍﺭ"
+
+#: simulation/templates/units/sele/infantry_javelineer_b.xml:8
+msgid "Pezakontistès Aravikós"
+msgstr "ﺱﻮﻜﻴﻓﺍﺭﺃ ﺲﻴﺘﺴﻴﺘﻧﻮﻛﺍﺰﻴﺑ"
+
+#: simulation/templates/units/sele/infantry_pikeman_b.xml:7
+msgid "Phalangite"
+msgstr "ﻲﺘﻴﻐﻧﻻﺎﻓ"
+
+#: simulation/templates/units/sele/infantry_pikeman_b.xml:8
+msgid "Phalangitēs"
+msgstr "ﺲﻴﺘﻴﻐﻧﻻﺎﻓ"
+
+#: simulation/templates/units/sele/infantry_spearman_b.xml:7
+msgid "Militia Thureos Spearman"
+msgstr "ﺱﻮﻳﺭﻮﺛ ﻉﺭﺩ ﻭﺫ ﺎﻴﺸﻴﻠﻴﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/sele/infantry_spearman_b.xml:8
+msgid "Thureophóros Politès"
+msgstr "ﺲﻴﺘﻴﻟﻮﺑ ﺱﻭﺭﻮﻓﻮﻳﺭﻮﺛ"
+
+#: simulation/templates/units/sele/infantry_swordsman_merc_b.xml:12
+msgid "Thracian Mercenary Swordsman"
+msgstr "ﻲﻗﺍﺮﺗ ﻕﺰﺗﺮﻣ ﻑﺎﻴّﺳ"
+
+#: simulation/templates/units/sele/infantry_swordsman_merc_b.xml:13
+msgid "Rhomphaiaphoros Thrakikós"
+msgstr "ﺱﻮﻜﻴﻛﺍﺮﺛ ﺱﻭﺭﻮﻓﺎﻳﺎﻔﻣﻭﺭ"
+
+#: simulation/templates/units/sele/ship_arrow.xml:10
+msgid "Seleukidó̱n Triērēs"
+msgstr "ﺲﻳﺮﻴﻳﺮﺗ ﻥﻭﺪﻴﻛﻮﻠﻴﺳ"
+
+#: simulation/templates/units/sele/ship_ram.xml:10
+msgid "Seleukidó̱n Tetrērēs"
+msgstr "ﺲﻳﺮﻳﺮﺘﺗ ﻥﻭﺪﻴﻛﻮﻠﻴﺳ"
+
+#: simulation/templates/units/sele/ship_siege.xml:6
+msgid "Pentères"
+msgstr "ﺲﻳﺮﻴﺘﻨﺑ"
+
+#: simulation/templates/units/sele/support_civilian.xml:6
+msgid "Syrian Laborer"
+msgstr "ﻱﺭﻮﺳ ﻞﻣﺎﻋ"
+
+#: simulation/templates/units/sele/support_civilian.xml:7
+msgid "Geōrgos Syrikos"
+msgstr "ﺱﻮﻜﻳﺮﻴﺳ ﺱﻮﻏﺭﻮﻴﻏ"
+
+#: simulation/templates/units/sele/support_female_citizen.xml:6
+msgid "Syrías Gýnē"
+msgstr "ﻲﻨﻴﻏ ﺱﺎﻳﺮﻴﺳ"
+
+#: simulation/templates/units/sele/support_female_citizen.xml:7
+msgid "Syrian Woman"
+msgstr "ﺔﻳﺭﻮﺳ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/spart/catafalque.xml:10
+msgid "Spartan Catafalque"
+msgstr "ﻱﺰﺋﺎﻨﺠﻟﺍ ﻲﻃﺮﺒﺳﻹﺍ ﻞﻤﺤﻤﻟﺍ"
+
+#: simulation/templates/units/spart/catafalque.xml:11
+msgid "Lycurgus"
+msgstr "ﺱﻮﻏﺭﻮﻜﻴﻟ"
+
+#: simulation/templates/units/spart/cavalry_javelineer_b.xml:7
+msgid "Perioikoi Cavalryman"
+msgstr "ﻱﻮﻛﻮﻳﺮﻴﺒﻟﺍ ﻦﻣ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/spart/cavalry_javelineer_b.xml:8
+msgid "Pródromos Perioïkós"
+msgstr "ﺱﻮﻜﻳﻮﻳﺮﻴﺑ ﺱﻮﻣﻭﺭﺩﻭﺮﺑ"
+
+#: simulation/templates/units/spart/cavalry_spearman_b.xml:7
+msgid "Greek Allied Cavalry"
+msgstr "ﻒﻴﻠﺣ ﻲﻧﺎﻧﻮﻳ ﺱﺭﺎﻓ"
+
+#: simulation/templates/units/spart/cavalry_spearman_b.xml:8
+msgid "Hippeús Symmakhikós"
+msgstr "ﺱﻮﻜﻴﺧﺎﻤﻴﺳ ﺱﻮﻴﺒﻴﻫ"
+
+#: simulation/templates/units/spart/champion_infantry_pike.xml:6
+msgid "Spartan Pikeman"
+msgstr "ﻲﻃﺮﺒﺳﺇ ﻞﻳﻮﻃ ﺢﻣﺭ ﻞﻣﺎﺣ"
+
+#: simulation/templates/units/spart/champion_infantry_pike.xml:7
+msgid "Phalangites Spartiatis"
+msgstr "ﺲﻴﺗﺎﻴﺗﺭﺎﺒﺳ ﺲﻴﺘﻴﻐﻧﻻﺎﻓ"
+
+#: simulation/templates/units/spart/champion_infantry_spear.xml:11
+msgid "Spartan Hoplite"
+msgstr "ﻲﻃﺮﺒﺳﺇ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/spart/champion_infantry_spear.xml:12
+msgid "Spartiátēs"
+msgstr "ﺲﻴﺗﺎﻴﺗﺭﺎﺒﺳ"
+
+#: simulation/templates/units/spart/champion_infantry_spear_olympian.xml:15
+msgid "Spartan Olympic Hoplite"
+msgstr "ﻲﺒﻤﻟﻭﺃ ﻲﻃﺮﺒﺳﺇ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/spart/champion_infantry_swordsman.xml:25
+msgid "Skiritai Commando"
+msgstr "ﻱﺎﺘﻳﺮﻴﻜﺳ ﺭﺍﻮﻐﻣ"
+
+#: simulation/templates/units/spart/champion_infantry_swordsman.xml:26
+msgid "Ékdromos Skirítēs"
+msgstr "ﺲﻴﺘﻳﺮﻴﻜﺳ ﺱﻮﻣﻭﺭﺪﻛﺇ"
+
+#: simulation/templates/units/spart/hero_agis.xml:10
+msgid "Agis III"
+msgstr "ﺚﻟﺎﺜﻟﺍ ﺲﻴﻏﺃ"
+
+#: simulation/templates/units/spart/hero_agis.xml:11
+msgid "Agis"
+msgstr "ﺲﻴﻏﺃ"
+
+#: simulation/templates/units/spart/hero_brasidas.xml:9
+#: simulation/templates/units/spart/hero_brasidas.xml:10
+msgid "Brasidas"
+msgstr "ﺱﺍﺪﻴﺳﺍﺮﺑ"
+
+#: simulation/templates/units/spart/hero_leonidas.xml:9
+msgid "Leonidas I"
+msgstr "ﻝﻭﻷﺍ ﺱﺍﺪﻴﻧﻮﻴﻟ"
+
+#: simulation/templates/units/spart/hero_leonidas.xml:10
+msgid "Leōnidēs"
+msgstr "ﺲﻳﺪﻴﻧﻮﻴﻟ"
+
+#: simulation/templates/units/spart/infantry_javelineer_b.xml:14
+msgid "Helot Skirmisher"
+msgstr "ﻲﺗﻮﻠﻴﻫ ﺵﻭﺎﻨﻣ"
+
+#: simulation/templates/units/spart/infantry_javelineer_b.xml:15
+msgid "Akontistḗs Heílōs"
+msgstr "ﺱﻮﻠﻴﻫ ﺲﻴﺘﺴﻴﺘﻧﻮﻛﺃ"
+
+#: simulation/templates/units/spart/infantry_spearman_b.xml:14
+msgid "Perioikoi Hoplite"
+msgstr "ﻱﻮﻛﻮﻳﺮﻴﺒﻟﺍ ﻦﻣ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/spart/infantry_spearman_b.xml:15
+msgid "Hoplítēs Períoikos"
+msgstr "ﺱﻮﻜﻳﻮﻳﺮﻴﺑ ﺲﻴﺘﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/spart/infantry_spearman_neodamodes.xml:16
+msgid "Neodamodes Hoplite"
+msgstr "ﺲﻳﺩﻮﻣﺍﺩﻮﻴﻧ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/spart/infantry_spearman_neodamodes.xml:17
+msgid "Neodamōdeis"
+msgstr "ﺲﻳﺩﻮﻣﺍﺩﻮﻴﻧ"
+
+#: simulation/templates/units/spart/ship_ram.xml:10
+msgid "Triḗrēs"
+msgstr "ﺲﻳﺮﻴﻳﺮﺗ"
+
+#: simulation/templates/units/spart/support_civilian.xml:26
+msgid "Helot"
+msgstr "ﻲﺗﻮﻠﻴﻫ"
+
+#: simulation/templates/units/spart/support_civilian.xml:27
+msgid "Heilōs"
+msgstr "ﺱﻮﻠﻴﻫ"
+
+#: simulation/templates/units/spart/support_female_citizen.xml:26
+msgid "Spartan Woman"
+msgstr "ﺔﻴﻃﺮﺒﺳﺇ ﺓﺃﺮﻣﺍ"
+
+#: simulation/templates/units/spart/support_female_citizen.xml:27
+msgid "Spartiâtis"
+msgstr "ﺲﻴﺗﺎﻴﺗﺭﺎﺒﺳ"
+
+#: simulation/templates/units/spart/support_trader.xml:9
+msgid "Émporos Períoikos"
+msgstr "ﺱﻮﻜﻳﻮﻳﺮﻴﺑ ﺱﻭﺭﻮﺒﻣﺇ"
+
+#: simulation/templates/units/theb_sacred_band.xml:5
+msgid "Theban Sacred Band Hoplite"
+msgstr "ﺔﻴﺒﻴﻄﻟﺍ ﺔﺳﺪّﻘﻤﻟﺍ ﺔﻗﺮﻔﻟﺍ ﺖﻴﻠﺑﻮﻫ"
+
+#: simulation/templates/units/theb_sacred_band.xml:6
+msgid "Hieroû Thebaíou Lókhou Hoplítai"
+msgstr "ﻱﺎﺘﻴﻠﺑﻮﻫ ﻮﺧﻮﻟ ﻮﻳﺎﺒﻴﺛ ﻭﺮﻴﻫ"
+
+#: simulation/templates/units/theb_sacred_band.xml:7
+msgid "Champion Spearman."
+msgstr ".ﺔﺒﺨﻨﻟﺍ ﻦﻣ ﺡﺎﻣّﺭ"
+
+#: simulation/templates/units/theb_siege_fireraiser.xml:8
+msgid "Fire Raiser"
+msgstr "ﺭﺎﻨﻟﺍ ﻞﻌِﺸﻣ"
+
+#: simulation/templates/units/theb_siege_fireraiser.xml:9
+msgid "Pyrobolos"
+msgstr "ﺱﻮﻟﻮﺑﻭﺮﻴﺑ"
+
+#: simulation/templates/units/thesp_melanochitones.xml:5
+msgid "Thespian Black Cloak"
+msgstr "ﻲﺒﺴﻴﺜﻟﺍ ﺀﺍﺩﻮﺴﻟﺍ ﺓﺀﺎﺒﻌﻟﺍ ﻭﺫ"
+
+#: simulation/templates/units/thesp_melanochitones.xml:6
+msgid "Melanochitones"
+msgstr "ﺲﻴﻧﻮﺘﻴﺧﻮﻧﻼﻴﻣ"
+
+#: simulation/templates/units/viking_longship.xml:8
+msgid "Longship"
+msgstr "ﺔﻠﻳﻮﻃ ﺔﻨﻴﻔﺳ"

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <Auras datatype="tokens">
+    teambonuses/arab_player_teambonus
+  </Auras>
+  <Identity>
+    <Civ>arab</Civ>
+    <GenericName>Arabs (Nabataeans)</GenericName>
+    <History>The Nabataean Arabs rose from the sandstone canyons of Petra to control the legendary Incense Road linking Southern Arabia, Egypt, and the Mediterranean from the 4th century BCE to the 2nd century CE. Masters of desert hydraulics, rock-cut architecture, and long-distance camel caravans, they built thriving oasis cities like Petra and Hegra under kings such as Aretas IV.</History>
+    <Icon>emblems/emblem_arab.png</Icon>
+  </Identity>
+  <Player>
+    <Formations datatype="tokens">
+      special/formations/syntagma
+    </Formations>
+  </Player>
+</Entity>

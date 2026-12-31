@@ -1,0 +1,32 @@
+{
+	"genericName": "Rock-Cut Cisterns",
+	"cost": {
+		"wood": 250,
+		"stone": 200
+	},
+	"requirements": {
+		"all": [
+			{
+				"tech": "phase_village"
+			},
+			{
+				"civ": "arab"
+			}
+		]
+	},
+	"requirementsTooltip": "Unlocked in Village Phase.",
+	"icon": "irrigation.png",
+	"researchTime": 35,
+	"tooltip": "Civilians +15% farming gather rate and structures +10% health.",
+	"modifications": [
+		{
+			"value": "ResourceGatherer/Rates/food.grain",
+			"multiply": 1.15
+		}
+	],
+	"affects": [
+		"FemaleCitizen",
+		"Civilian"
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

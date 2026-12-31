@@ -1,0 +1,769 @@
+# Translation template for 0 A.D. — Empires Ascendant.
+# Copyright (C) 2025 Wildfire Games
+# This file is distributed under the same license as the 0 A.D. — Empires Ascendant
+# project.
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. — Empires Ascendant\n"
+"POT-Creation-Date: 2025-11-01 01:29+0000\n"
+"PO-Revision-Date: 2025-11-01 01:29+0000\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#: maps/tutorials/introductory_tutorial.js:3
+msgid "Welcome to the 0 A.D. tutorial."
+msgstr "A.D. 0 ﺔﺒﻌﻠﻟ ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﻲﻓ ﻚﺑ ﺎﺒًﺣﺮﻣ"
+
+#: maps/tutorials/introductory_tutorial.js:6
+msgid ""
+"Left-click on a Civilian and then right-click on a berry bush to make that Civilian "
+"gather food. Civilians gather vegetables faster than other units."
+msgstr ".ﻯﺮﺧﻷﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻉﺮﺳﺃ ﺕﺍﻭﺮﻀﺨﻟﺍ ﻥﻮﻴﻧﺪﻤﻟﺍ ﻊﻤﺠﻳ .ﺀﺍﺬﻐﻟﺍ ﻊﻤﺠﻳ ﻲﻧﺪﻤﻟﺍ ﻚﻟﺫ ﻞﻌﺠﺘﻟ ﺕﻮﺗ ﺓﺮﻴﺠﺷ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ ﻢﺛ ،ﻲﻧﺪﻣ ﻰﻠﻋ ﺮﺴﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:15
+msgid ""
+"Select the Citizen Soldier, right-click on a tree near the Civic Center to begin "
+"gathering wood. Citizen Soldiers gather wood faster than Civilians."
+msgstr ".ﻦﻴﻴﻧﺪﻤﻟﺍ ﻦﻣ ﻉﺮﺳﺃ ﺐﺸﺨﻟﺍ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻊﻤﺠﻳ .ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﺀﺪﺒﻟ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺏﺮﻗ ﺓﺮﺠﺷ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ ،ﻦﻃﺍﻮﻤﻟﺍ ﻱﺪﻨﺠﻟﺍ ﺩﺪّﺣ"
+
+#: maps/tutorials/introductory_tutorial.js:26
+#, javascript-format
+msgid ""
+"Select the Civic Center building and hold %(hotkey)s while clicking on the Hoplite icon"
+" once to begin training a batch of Hoplites."
+msgstr ".ﺖﻴﻠﺑﻮﻬﻟﺍ ﻦﻣ ﺔﻌﻓﺩ ﺐﻳﺭﺪﺗ ﺀﺪﺒﻟ ﺖﻴﻠﺑﻮﻬﻟﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﺮﻘﻨﻟﺍ ﺀﺎﻨﺛﺃ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍﻭ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻰﻨﺒﻣ ﺩﺪّﺣ"
+
+#: maps/tutorials/introductory_tutorial.js:37 maps/tutorials/introductory_tutorial.js:79
+#: maps/tutorials/introductory_tutorial.js:161 maps/tutorials/introductory_tutorial.js:245
+msgid ""
+"Do not forget to press the batch training hotkey while clicking to produce multiple "
+"units."
+msgstr ".ﺓﺩﺪﻌﺘﻣ ﺕﺍﺪﺣﻭ ﺝﺎﺘﻧﻹ ﺮﻘﻨﻟﺍ ﺀﺎﻨﺛﺃ ﺕﺎﻌﻓﺪﻟﺎﺑ ﺐﻳﺭﺪﺘﻟﺍ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﺲَﻨﺗ ﻻ"
+
+#: maps/tutorials/introductory_tutorial.js:38 maps/tutorials/introductory_tutorial.js:162
+msgid "Click on the Hoplite icon."
+msgstr ".ﺖﻴﻠﺑﻮﻬﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:46
+msgid ""
+"Select the two idle Civilians and build a House nearby by selecting the House icon. "
+"Place the House by left-clicking on a piece of land."
+msgstr ".ﺽﺭﺃ ﺔﻌﻄﻗ ﻰﻠﻋ ﺮﺴﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺎﺑ ﻝﺰﻨﻤﻟﺍ ﻊﺿ .ﻝﺰﻨﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺪﻳﺪﺤﺘﺑ ﺎﺒًﻳﺮﻗ ﻻًﺰﻨﻣ ﻦِﺑﺍﻭ ﻦﻴﻠﻣﺎﺨﻟﺍ ﻦﻴﻴَّﻧﺪﻤﻟﺍ ﺩﺪّﺣ"
+
+#: maps/tutorials/introductory_tutorial.js:54
+msgid ""
+"When they are ready, select the newly trained Hoplites and assign them to build a "
+"Storehouse beside some nearby trees. They will begin to gather wood when it's "
+"constructed."
+msgstr ".ﻪﺋﺎﻨﺑ ﻝﺎﻤﺘﻛﺍ ﺪﻨﻋ ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﻥﻭﺅﺪﺒﻴﺳﻭ .ﺔﺒﻳﺮﻘﻟﺍ ﺭﺎﺠﺷﻷﺍ ﺾﻌﺑ ﺭﺍﻮﺠﺑ ﻥﺰﺨﻣ ﺀﺎﻨﺒﺑ ﻢﻬﻔﻠّﻛﻭ ﻢﻫﺩﺪّﺣ ،ﺎﺜًﻳﺪﺣ ﻥﻮﺑﺭَّﺪﻤﻟﺍ ﺖﻴﻠﺑﻮﻬﻟﺍ ﺰﻬﺠﻳ ﺎﻣﺪﻨﻋ"
+
+#: maps/tutorials/introductory_tutorial.js:64
+#, javascript-format
+msgid ""
+"Train a batch of Skirmishers by holding %(hotkey)s and clicking on the Skirmisher icon "
+"in the Civic Center."
+msgstr ".ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻲﻓ ﺵﻭﺎﻨﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺍﻭ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺎﺑ ﻦﻴﺷﻭﺎﻨﻤﻟﺍ ﻦﻣ ﺔﻌﻓﺩ ﺏﺭّﺩ"
+
+#: maps/tutorials/introductory_tutorial.js:80
+msgid "Click on the Skirmisher icon."
+msgstr ".ﺵﻭﺎﻨﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:88
+msgid "Build a Farmstead in an open space beside the Civic Center using any idle builders."
+msgstr ".ﻦﻴﻠﻣﺎﺧ ﻦﻴﺋﺎﻨّﺑ ﻱﺃ ﻡﺍﺪﺨﺘﺳﺎﺑ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺭﺍﻮﺠﺑ ﺔﺣﻮﺘﻔﻣ ﺔﺣﺎﺴﻣ ﻲﻓ ﺔﻋﺭﺰﻣ ﻦِﺑﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:100
+msgid "Let's wait for the Farmstead to be built."
+msgstr ".ﺔﻋﺭﺰﻤﻟﺍ ﺀﺎﻨﺑ ﺮﻈﺘﻨﻨﻟ"
+
+#: maps/tutorials/introductory_tutorial.js:112
+msgid ""
+"Once the Farmstead is constructed, its builders will automatically begin gathering food"
+" if there is any nearby. Select the builders and instead make them construct a Field "
+"beside the Farmstead."
+msgstr ".ﺔﻋﺭﺰﻤﻟﺍ ﺭﺍﻮﺠﺑ ﻼًﻘﺣ ﻥﻮﻨﺒﻳ ﻚﻟﺫ ﻦﻣ ﻻًﺪﺑ ﻢﻬﻠﻌﺟﺍﻭ ﻦﻴﺋﺎﻨّﺒﻟﺍ ﺩﺪّﺣ .ﺎﺒًﻳﺮﻗ ﻪﻨﻣ ﺀﻲﺷ ﺪﺟﻭُ ﻥﺇ ﺀﺍﺬﻐﻟﺍ ﻊﻤﺟ ﺎﻴًﺋﺎﻘﻠﺗ ﺎﻫﻭﺅﺎﻨّﺑ ﺃﺪﺒﻴﺳ ،ﺔﻋﺭﺰﻤﻟﺍ ﺀﺎﻨﺑ ﻝﺎﻤﺘﻛﺍ ﺪﻨﻋ"
+
+#: maps/tutorials/introductory_tutorial.js:136
+msgid ""
+"The Field's builders will now automatically begin gathering food from the Field. Using "
+"the newly created group of skirmishers, get them to build another House nearby."
+msgstr ".ﺎﺒًﻳﺮﻗ ﺮﺧﺁ ﻻًﺰﻨﻣ ﻥﻮﻨﺒﻳ ﻢﻬﻠﻌﺟﺍ ،ﺎﺜًﻳﺪﺣ ﺓﺄﺸﻨﻤﻟﺍ ﻦﻴﺷﻭﺎﻨﻤﻟﺍ ﺔﻋﻮﻤﺠﻣ ﻡﺍﺪﺨﺘﺳﺎﺑﻭ .ﺎﻴًﺋﺎﻘﻠﺗ ﻞﻘﺤﻟﺍ ﻦﻣ ﺀﺍﺬﻐﻟﺍ ﻊﻤﺟ ﻥﻵﺍ ﻞﻘﺤﻟﺍ ﻭﺅﺎﻨّﺑ ﺃﺪﺒﻴﺳ"
+
+#: maps/tutorials/introductory_tutorial.js:144
+msgid ""
+"Train a batch of Hoplites at the Civic Center. Select the Civic Center and with it "
+"selected right-click on a tree nearby. Units from the Civic Center will now "
+"automatically gather wood."
+msgstr ".ﺎﻴًﺋﺎﻘﻠﺗ ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻦﻣ ﺔﺟﺭﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺃﺪﺒﺘﺳﻭ .ﺔﺒﻳﺮﻗ ﺓﺮﺠﺷ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ ﺩﺪّﺤﻣ ﻮﻫ ﺎﻤﻨﻴﺑﻭ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ .ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻲﻓ ﺖﻴﻠﺑﻮﻬﻟﺍ ﻦﻣ ﺔﻌﻓﺩ ﺏﺭّﺩ"
+
+#: maps/tutorials/introductory_tutorial.js:176
+msgid ""
+"Select the Civic Center, then hover the cursor over the tree and right-click when you "
+"see your cursor change into a wood icon."
+msgstr ".ﺐﺸﺧ ﺔﻧﻮﻘﻳﺃ ﻰﻟﺇ ﻝﻮّﺤﺘﻳ ﻙﺮﺷﺆﻣ ﻯﺮﺗ ﺎﻣﺪﻨﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ ﺓﺮﺠﺸﻟﺍ ﻕﻮﻓ ﺮﺷﺆﻤﻟﺍ ﺭﺮّﻣ ﻢﺛ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ"
+
+#: maps/tutorials/introductory_tutorial.js:185
+msgid ""
+"Build a Barracks nearby. Whenever your population limit is reached, build an extra "
+"House using any available builder units. This will be the fifth Village Phase structure"
+" that you have built, allowing you to advance to the Town Phase."
+msgstr ".ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻡﺪّﻘﺘﻟﺍ ﻚﻟ ﺢﻴﺘﻳ ﺎﻣ ،ﻪﻴﻨﺒﺗ ﺔﻳﺮﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻧﺎﺒﻣ ﻦﻣ ﻰﻨﺒﻣ ﺲﻣﺎﺧ ﺍﺬﻫ ﻥﻮﻜﻴﺳﻭ .ﺔﺣﺎﺘﻣ ﺓﺀﺎﻨّﺑ ﺕﺍﺪﺣﻭ ﻱﺃ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺎﻴًﻓﺎﺿﺇ ﻻًﺰﻨﻣ ﻦِﺑﺍ ،ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﺖﻐﻠﺑ ﺎﻤﻠﻛﻭ .ﺔﺒﻳﺮﻗ ﺕﺎﻨﻜﺛ ﻦِﺑﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:193
+msgid ""
+"Select the Civic Center again and advance to Town Phase by clicking on the II icon (you"
+" have to wait for the barracks to be built first). This will allow Town Phase buildings"
+" to be constructed."
+msgstr ".ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻧﺎﺒﻣ ﺀﺎﻨﺑ ﻚﻟﺫ ﺢﻴﺘﻴﺳﻭ .(ﻻًﻭﺃ ﺕﺎﻨﻜﺜﻟﺍ ﻰﻨﺒﺗُ ﻰﺘﺣ ﺭﺎﻈﺘﻧﻻﺍ ﻚﻴﻠﻋ) II ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺎﺑ ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻡﺪّﻘﺗﻭ ﺍﺩًﺪﺠﻣ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ"
+
+#: maps/tutorials/introductory_tutorial.js:205
+msgid ""
+"While waiting for the phasing up, you may reassign your idle workers to gathering the "
+"resources you are short of."
+msgstr ".ﺀﻲﺷ ﺎﻬﻨﻣ ﻚﺼﻘﻨﻳ ﻲﺘﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺠﺑ ﻦﻴﻠﻣﺎﺨﻟﺍ ﻚﻟﺎﻤﻋ ﻒﻴﻠﻜﺗ ﺓﺩﺎﻋﺇ ﻚﻨﻜﻤﻳ ،ﺔﻠﺣﺮﻤﻟﺍ ﻲﻓ ﻡﺪّﻘﺘﻟﺍ ﺭﺎﻈﺘﻧﺍ ﺀﺎﻨﺛﺃ"
+
+#: maps/tutorials/introductory_tutorial.js:220
+msgid ""
+"Order the idle Skirmishers to build an outpost to the north east at the edge of your "
+"territory."
+msgstr ".ﻙﺫﻮﻔﻧ ﺩﻭﺪﺣ ﺪﻨﻋ ﻲﻗﺮﺸﻟﺍ ﻝﺎﻤﺸﻟﺍ ﻲﻓ ﻲﻣﺎﻣﺃ ﺮﻔﺨﻣ ﺀﺎﻨﺒﺑ ﻦﻴﻠﻣﺎﺨﻟﺍ ﻦﻴﺷﻭﺎﻨﻤﻟﺍ ﺮﻣُ"
+
+#: maps/tutorials/introductory_tutorial.js:228
+msgid ""
+"Start training a batch of Civilians in the Civic Center and set its rally point to the "
+"Field (right click on it)."
+msgstr ".(ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﻪﻴﻠﻋ ﺮﻘﻧﺍ) ﻞﻘﺤﻟﺍ ﺪﻨﻋ ﻪﻌﻤّﺠﺗ ﺔﻄﻘﻧ ﻦﻴّﻋﻭ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻲﻓ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻦﻣ ﺔﻌﻓﺩ ﺐﻳﺭﺪﺗ ﺃﺪﺑﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:246
+#: maps/tutorials/starting_economy_walkthrough.js:365
+msgid "Click on the Civilian icon."
+msgstr ".ﻲﻧﺪﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:266
+msgid ""
+"Prepare for an attack by an enemy player. Train more soldiers using the Barracks, and "
+"get idle soldiers to build a Tower near your Outpost."
+msgstr ".ﻲﻣﺎﻣﻷﺍ ﻙﺮﻔﺨﻣ ﺏﺮﻗ ﺎﺟًﺮﺑ ﻥﻮﻨﺒﻳ ﻦﻴﻠﻣﺎﺨﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻞﻌﺟﺍﻭ ،ﺕﺎﻨﻜﺜﻟﺍ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺩﻮﻨﺠﻟﺍ ﻦﻣ ﺍﺪًﻳﺰﻣ ﺏﺭّﺩ .ﻭﺪﻋ ﺐﻋﻻ ﻦﻣ ﻡﻮﺠﻬﻟ ﺪﻌﺘﺳﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:274
+msgid ""
+"Build a Forge and research the Infantry Training technology (sword icon) to improve "
+"infantry hack attack."
+msgstr ".ﺓﺎﺸﻤﻟﺍ ﻯﺪﻟ ﻊﻄﻘﻟﺍ ﻡﻮﺠﻫ ﻦﻴﺴﺤﺘﻟ (ﻒﻴﺴﻟﺍ ﺔﻧﻮﻘﻳﺃ) ﺓﺎﺸﻤﻟﺍ ﺐﻳﺭﺪﺗ ﺔﻴﻨﻘﺗ ﺚﺤﺑﺍﻭ ﺓﺩﺍﺪﺣ ﺔﺷﺭﻭ ﻦِﺑﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:282
+msgid "The enemy is coming. Train more soldiers to fight off the enemies."
+msgstr ".ﺀﺍﺪﻋﻷﺍ ﺪّﺼﻟ ﺩﻮﻨﺠﻟﺍ ﻦﻣ ﺍﺪًﻳﺰﻣ ﺏﺭّﺩ .ﻡﺩﺎﻗ ﻭﺪﻌﻟﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:290
+msgid "Try to repel the attack."
+msgstr ".ﻡﻮﺠﻬﻟﺍ ﺪّﺻ ﻝﻭﺎﺣ"
+
+#: maps/tutorials/introductory_tutorial.js:300
+msgid ""
+"The enemy attack has been thwarted. Now build a market and a temple while you assign "
+"new units to gather required resources."
+msgstr ".ﺔﺑﻮﻠﻄﻤﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺠﺑ ﺓﺪﻳﺪﺟ ﺕﺍﺪﺣﻭ ﻒﻠّﻜﺗ ﺎﻤﻨﻴﺑ ﺍﺪًﺒﻌﻣﻭ ﺎﻗًﻮﺳ ﻥﻵﺍ ﻦِﺑﺍ .ﻭﺪﻌﻟﺍ ﻡﻮﺠﻫ ﻂﺒﺣﺃُ"
+
+#: maps/tutorials/introductory_tutorial.js:321
+msgid ""
+"Once you meet the City Phase requirements, select your Civic Center and advance to City"
+" Phase."
+msgstr ".ﺔﻨﻳﺪﻤﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻡﺪّﻘﺗﻭ ﻲﻧﺪﻤﻟﺍ ﻙﺰﻛﺮﻣ ﺩﺪّﺣ ،ﺔﻨﻳﺪﻤﻟﺍ ﺔﻠﺣﺮﻣ ﺕﺎﺒﻠﻄﺘﻣ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ"
+
+#: maps/tutorials/introductory_tutorial.js:333
+msgid "While waiting for the phase change, you may train more soldiers at the Barracks."
+msgstr ".ﺕﺎﻨﻜﺜﻟﺍ ﻲﻓ ﺩﻮﻨﺠﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﺐﻳﺭﺪﺗ ﻚﻨﻜﻤﻳ ،ﺔﻠﺣﺮﻤﻟﺍ ﺮﻴّﻐﺗ ﺭﺎﻈﺘﻧﺍ ﺀﺎﻨﺛﺃ"
+
+#: maps/tutorials/introductory_tutorial.js:345
+msgid ""
+"Now that you are in City Phase, build the Arsenal nearby and then use it to construct 2"
+" Battering Rams."
+msgstr ".ﺭﺎﺼﺤﻟﺍ ﺵﺎﺒﻛ ﻦﻣ 2 ﺀﺎﻨﺒﻟ ﺎﻬﻣﺪﺨﺘﺳﺍ ﻢﺛ ﺎﺒًﻳﺮﻗ ﺔﻧﺎﺳﺮﺘﻟﺍ ﻦِﺑﺍ ،ﺔﻨﻳﺪﻤﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﺖﺤﺒﺻﺃ ﺪﻗﻭ ﻥﻵﺍ"
+
+#: maps/tutorials/introductory_tutorial.js:367
+msgid ""
+"Stop all your soldiers gathering resources and instead task small groups to find the "
+"enemy Civic Center on the map. Once the enemy's base has been spotted, send your Siege "
+"Engines and all remaining soldiers to destroy it.\n"
+msgstr ""
+".ﺎﻫﺮﻴﻣﺪﺘﻟ ﻦﻴﻗﺎﺒﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻊﻴﻤﺟﻭ ﺭﺎﺼﺤﻟﺍ ﺕﻻﺁ ﻞﺳﺭﺃ ،ﻭﺪﻌﻟﺍ ﺓﺪﻋﺎﻗ ﺪﺻﺭ ﺪﻨﻋﻭ .ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﻭﺪﻌﻠﻟ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺎﺑ ﺓﺮﻴﻐﺻ ﺕﺎﻋﻮﻤﺠﻣ ﻚﻟﺫ ﻦﻣ ﻻًﺪﺑ ﻒﻠّﻛﻭ ،ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺟ ﻦﻋ ﻙﺩﻮﻨﺟ ﻊﻴﻤﺟ ﻒﻗﻭﺃ\n"
+""
+
+#: maps/tutorials/introductory_tutorial.js:368
+msgid "Civilians should continue to gather resources."
+msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺟ ﻥﻮﻴﻧﺪﻤﻟﺍ ﻞﺻﺍﻮﻳ ﻥﺃ ﻲﻐﺒﻨﻳ"
+
+#: maps/tutorials/introductory_tutorial.js:379
+msgid "The enemy has been defeated. These tutorial tasks are now completed."
+msgstr ".ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﺍﺬﻫ ﻡﺎﻬﻣ ﻥﻵﺍ ﺖﻠﻤﺘﻛﺍ .ﻭﺪﻌﻟﺍ ﻡﺰﻫُ"
+
+#: maps/tutorials/introductory_tutorial.xml:39
+msgid "This is a basic tutorial to get you started playing 0 A.D."
+msgstr "A.D. 0 ﺐﻌﻟ ﺀﺪﺒﻟ ﻚﺌﻴّﻬﻳ ﻲﺳﺎﺳﺃ ﻲﻤﻴﻠﻌﺗ ﺱﺭﺩ ﺍﺬﻫ"
+
+#: maps/tutorials/introductory_tutorial.xml:39
+msgid "Introductory Tutorial"
+msgstr "ﻱﺪﻴﻬﻤﺘﻟﺍ ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ"
+
+#: maps/tutorials/introductory_tutorial.xml:39
+msgid "Player 2"
+msgstr "2 ﺐﻋﻼﻟﺍ"
+
+#: maps/tutorials/introductory_tutorial.xml:39
+#: maps/tutorials/starting_economy_walkthrough.xml:39
+msgid "Player 1"
+msgstr "1 ﺐﻋﻼﻟﺍ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:4
+msgid ""
+"This tutorial will teach the basics of developing your economy. Typically, you will "
+"start with a Civic Center and a couple units in Village Phase and ultimately, your goal"
+" will be to develop and expand your empire, often by evolving to Town Phase and City "
+"Phase afterward.\n"
+msgstr ""
+".ﻚﻟﺫ ﺪﻌﺑ ﺔﻨﻳﺪﻤﻟﺍ ﺔﻠﺣﺮﻣ ﻢﺛ ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﺭﻮّﻄﺘﻟﺎﺑ ﺎﺒًﻟﺎﻏ ،ﺎﻬﻌﻴﺳﻮﺗﻭ ﻚﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺮﻳﻮﻄﺗ ﺔﻳﺎﻬﻨﻟﺍ ﻲﻓ ﻚﻓﺪﻫ ﻥﻮﻜﻴﺳﻭ ،ﺔﻳﺮﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﻦﻴﺗﺪﺣﻭﻭ ﻲﻧﺪﻣ ﺰﻛﺮﻤﺑ ﺃﺪﺒﺘﺳ ﺓًﺩﺎﻋ .ﻙﺩﺎﺼﺘﻗﺍ ﺮﻳﻮﻄﺗ ﺕﺎﻴﺳﺎﺳﺃ ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﺍﺬﻫ ﻚﻤﻠّﻌﻴﺳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:6
+#, javascript-format
+msgid ""
+"\n"
+"Before starting, you can toggle between fullscreen and windowed mode using %(hotkey)s."
+msgstr ""
+"\n"
+".%(hotkey)s ﻡﺍﺪﺨﺘﺳﺎﺑ ﺓﺬﻓﺎﻨﻟﺍ ﻊﺿﻭﻭ ﺔﺷﺎﺸﻟﺍ ﺀﻞﻣ ﻊﺿﻭ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ ﻚﻨﻜﻤﻳ ،ﺀﺪﺒﻟﺍ ﻞﺒﻗ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:9
+msgid ""
+"You can change the level of zoom using the mouse wheel and the camera view using any of"
+" your keyboard's arrow keys.\n"
+msgstr ""
+".ﺢﻴﺗﺎﻔﻤﻟﺍ ﺔﺣﻮﻟ ﻲﻓ ﻢﻬﺳﻷﺍ ﺢﻴﺗﺎﻔﻣ ﻦﻣ ﻱﺄﺑ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺽﺮﻋﻭ ،ﺓﺭﺄﻔﻟﺍ ﺔﻠﺠﻌﺑ ﺮﻴﺒﻜﺘﻟﺍ ﻯﻮﺘﺴﻣ ﺮﻴﻴﻐﺗ ﻚﻨﻜﻤﻳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:10
+msgid "Adjust the game window to your preferences.\n"
+msgstr ""
+".ﻚﺗﻼﻴﻀﻔﺗ ﻖﻓﻭ ﺔﺒﻌﻠﻟﺍ ﺓﺬﻓﺎﻧ ﻂﺒﺿﺍ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:12
+#, javascript-format
+msgid ""
+"\n"
+"You may also toggle between showing and hiding this tutorial panel at any moment using "
+"%(hotkey)s.\n"
+msgstr ""
+"\n"
+".%(hotkey)s ﻡﺍﺪﺨﺘﺳﺎﺑ ﺔﻈﺤﻟ ﻱﺃ ﻲﻓ ﺎﻬﺋﺎﻔﺧﺇﻭ ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﺍﺬﻫ ﺔﺣﻮﻟ ﺭﺎﻬﻇﺇ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ ﺎﻀًﻳﺃ ﻚﻨﻜﻤﻳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:19
+msgid ""
+"To start off, select your building, the Civic Center, by clicking on it. A selection "
+"ring in the color of your player will be displayed after clicking."
+msgstr ".ﺮﻘﻨﻟﺍ ﺪﻌﺑ ﻚﺒﻋﻻ ﻥﻮﻠﺑ ﺪﻳﺪﺤﺗ ﺔﻘﻠﺣ ﺮﻬﻈﺘﺳﻭ .ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ،ﻙﺎﻨﺒﻣ ﺩﺪّﺣ ،ﺀﺪﺒﻠﻟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:24
+msgid ""
+"Now that the Civic Center is selected, you will notice that a production panel will "
+"appear on the lower right of your screen detailing the actions that the buildings "
+"supports. For the production panel, available actions are not masked in any color, "
+"while an icon masked in gray indicates that the action has not been unlocked and a red "
+"mask indicates that you do not have sufficient resources to perform that action. "
+"Additionally, you can hover the cursor over any icon to show a tooltip with more "
+"details.\n"
+msgstr ""
+".ﻞﻴﺻﺎﻔﺘﻟﺍ ﻦﻣ ﺪﻳﺰﻤﺑ ﺢﻴﻤﻠﺗ ﺭﺎﻬﻇﻹ ﺔﻧﻮﻘﻳﺃ ﻱﺃ ﻕﻮﻓ ﺮﺷﺆﻤﻟﺍ ﺮﻳﺮﻤﺗ ﻚﻨﻜﻤﻳ ،ﻚﻟﺫ ﻦﻋ ﻼًﻀﻓﻭ .ﺀﺍﺮﺟﻹﺍ ﻚﻟﺫ ﺬﻴﻔﻨﺘﻟ ﺔﻴﻓﺎﻛ ﺩﺭﺍﻮﻣ ﻚﻳﺪﻟ ﺖﺴﻴﻟ ﻪﻧﺃ ﻰﻠﻋ ﺮﻤﺣﻷﺍ ﺐﺠﺤﻟﺍ ﻝﺪﻳﻭ ،ﺪﻌﺑ ﺢﺘﻔﻳُ ﻢﻟ ﺀﺍﺮﺟﻹﺍ ﻥﺃ ﻰﻠﻋ ﻱﺩﺎﻣﺮﻟﺎﺑ ﺔﺑﻮﺠﺤﻤﻟﺍ ﺔﻧﻮﻘﻳﻷﺍ ﻝﺪﺗ ﺎﻤﻨﻴﺑ ،ﻥﻮﻟ ﻱﺄﺑ ﺔﺣﺎﺘﻤﻟﺍ ﺕﺍﺀﺍﺮﺟﻹﺍ ﺐﺠﺤﺗُ ﻻ ،ﺝﺎﺘﻧﻹﺍ ﺔﺣﻮﻟ ﻲﻓﻭ .ﻰﻨﺒﻤﻟﺍ ﺎﻬﻤﻋﺪﻳ ﻲﺘﻟﺍ ﺕﺍﺀﺍﺮﺟﻹﺍ ﺢﺿّﻮﺗ ﻚﺘﺷﺎﺷ ﻦﻴﻤﻳ ﻞﻔﺳﺃ ﻲﻓ ﺝﺎﺘﻧﺇ ﺔﺣﻮﻟ ﺭﻮﻬﻇ ﻆﺣﻼﺘﺳ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣُ ﺪﻗﻭ ﻥﻵﺍ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:25
+msgid ""
+"The top row of buttons contains portraits of units that may be trained at the building "
+"while the bottom one or two rows will have researchable technologies. Hover the cursor "
+"over the II icon. The tooltip will tell us that advancing to Town Phase requires both "
+"more constructed structures as well as more food and wood resources."
+msgstr ".ﺎﻌًﻣ ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ ﻦﻣ ﺮﺜﻛﺃ ﺩﺭﺍﻮﻣﻭ ﺓﺪﻴّﺸﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻦﻣ ﺍﺪًﻳﺰﻣ ﺐﻠﻄﺘﻳ ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻡﺪّﻘﺘﻟﺍ ﻥﺄﺑ ﺢﻴﻤﻠﺘﻟﺍ ﺎﻧﺮﺒﺨﻴﺳﻭ .II ﺔﻧﻮﻘﻳﺃ ﻕﻮﻓ ﺮﺷﺆﻤﻟﺍ ﺭﺮّﻣ .ﺚﺤﺒﻠﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺕﺎﻴﻨﻘﺘﻟﺍ ﻰﻠﻋ ﻥﺎﻴﻠﻔﺴﻟﺍ ﻥﺎﻔﺼﻟﺍ ﻭﺃ ﻒﺼﻟﺍ ﻱﻮﺘﺤﻳ ﺎﻤﻨﻴﺑ ،ﻰﻨﺒﻤﻟﺍ ﻲﻓ ﺎﻬﺒﻳﺭﺪﺗ ﻦﻜﻤﻳ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺭﻮﺻ ﻰﻠﻋ ﺭﺍﺭﺯﻷﺍ ﻦﻣ ﻱﻮﻠﻌﻟﺍ ﻒﺼﻟﺍ ﻱﻮﺘﺤﻳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:30
+msgid ""
+"You have two main types of starting units: Civilians and Citizen Soldiers. Civilians "
+"are purely economic units; they have low health and little to no attack. Citizen "
+"Soldiers are workers by default, but in times of need, can utilize a weapon to fight. "
+"You have two categories of Citizen Soldiers: Infantry and Cavalry. Civilians and "
+"Infantry Citizen Soldiers can gather any land resources while Cavalry Citizen Soldiers "
+"can only gather meat from animals.\n"
+msgstr ""
+".ﺕﺎﻧﺍﻮﻴﺤﻟﺍ ﻦﻣ ﻢﺤﻠﻟﺍ ﻊﻤﺟ ﻻﺇ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﻥﺎﺳﺮﻔﻟﺍ ﺩﻮﻨﺟ ﻊﻴﻄﺘﺴﻳ ﻻ ﺎﻤﻨﻴﺑ ،ﺔﻳﺮﺑ ﺩﺭﺍﻮﻣ ﻱﺃ ﻊﻤﺟ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻤﻟﺍ ﺩﻮﻨﺟﻭ ﻥﻮﻴﻧﺪﻤﻟﺍ ﻊﻴﻄﺘﺴﻳﻭ .ﻥﺎﺳﺮﻔﻟﺍﻭ ﺓﺎﺸﻤﻟﺍ :ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻦﻣ ﻥﺎﺘﺌﻓ ﻚﻳﺪﻟﻭ .ﻝﺎﺘﻘﻠﻟ ﺡﻼﺳ ﻡﺍﺪﺨﺘﺳﺍ ﻥﻮﻌﻴﻄﺘﺴﻳ ﺔﺟﺎﺤﻟﺍ ﺪﻨﻋ ﻢﻬﻨﻜﻟ ،ﺎﻴًﺿﺍﺮﺘﻓﺍ ﻝﺎﻤﻋ ﻢﻬﻓ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﺎﻣﺃ .ﻡﻭﺪﻌﻣ ﻭﺃ ﻞﻴﺌﺿ ﻢﻬﻣﻮﺠﻫﻭ ﺔﻀﻔﺨﻨﻣ ﻢﻬﺘﺤﺻ ؛ﺔﺘﺤﺑ ﺔﻳﺩﺎﺼﺘﻗﺍ ﺕﺍﺪﺣﻭ ﻥﻮﻴﻧﺪﻤﻟﺍ .ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍﻭ ﻥﻮﻴﻧﺪﻤﻟﺍ :ﺔﻳﺍﺪﺒﻟﺍ ﺕﺍﺪﺣﻭ ﻦﻣ ﻥﺎﻴﺴﻴﺋﺭ ﻥﺎﻋﻮﻧ ﻚﻳﺪﻟ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:35
+msgid ""
+"As a general rule of thumb, left-clicking represents selection while right-clicking "
+"with an entity selected represents an order (gather, build, fight, etc.).\n"
+msgstr ""
+".(ﺦﻟﺇ ،ﻝﺎﺘﻗ ،ﺀﺎﻨﺑ ،ﻊﻤﺟ) ﺍﺮًﻣﺃ ﺎﻣ ﻥﺎﻴﻛ ﺪﻳﺪﺤﺗ ﻊﻣ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺍ ﻞﺜّﻤﻳ ﺎﻤﻨﻴﺑ ،ﺪﻳﺪﺤﺘﻟﺍ ﺮﺴﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺍ ﻞﺜّﻤﻳ ،ﺔﻣﺎﻋ ﺓﺪﻋﺎﻘﻛ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:40
+msgid ""
+"At this point, food and wood are the most important resources for developing your "
+"economy, so let's start with gathering food. Civilians gather vegetables faster than "
+"other units.\n"
+msgstr ""
+".ﻯﺮﺧﻷﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻉﺮﺳﺃ ﺕﺍﻭﺮﻀﺨﻟﺍ ﻥﻮﻴﻧﺪﻤﻟﺍ ﻊﻤﺠﻳ .ﺀﺍﺬﻐﻟﺍ ﻊﻤﺠﺑ ﺃﺪﺒﻨﻠﻓ ،ﻙﺩﺎﺼﺘﻗﺍ ﺮﻳﻮﻄﺘﻟ ﻦﻳﺩﺭﻮﻣ ﻢﻫﺃ ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ ،ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻫ ﻲﻓ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:41
+msgid "There are primarily three ways to select units:\n"
+msgstr ""
+":ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﻕﺮﻃ ﺙﻼﺛ ﺎﺳًﺎﺳﺃ ﻙﺎﻨﻫ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:42
+msgid ""
+"1) Hold the left mouse button and drag a selection rectangle that encloses the units "
+"you want to select.\n"
+msgstr ""
+".ﺎﻫﺪﻳﺪﺤﺗ ﺪﻳﺮﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺎﺑ ﻂﻴﺤﻳ ﺪﻳﺪﺤﺗ ﻞﻴﻄﺘﺴﻣ ﺐﺤﺳﺍﻭ ﺮﺴﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺯ ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍ (1\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:44
+#, javascript-format
+msgid ""
+"2) Click on one of them and then add additional units to your selection by holding "
+"%(hotkey)s and clicking each additional unit (or also via the above selection "
+"rectangle).\n"
+msgstr ""
+".(ﻩﻼﻋﺃ ﺭﻮﻛﺬﻤﻟﺍ ﺪﻳﺪﺤﺘﻟﺍ ﻞﻴﻄﺘﺴﻤﺑ ﺎﻀًﻳﺃ ﻭﺃ) ﺔﻴﻓﺎﺿﺇ ﺓﺪﺣﻭ ﻞﻛ ﻰﻠﻋ ﺮﻘﻨﻟﺍﻭ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺎﺑ ﻙﺪﻳﺪﺤﺗ ﻰﻟﺇ ﺔﻴﻓﺎﺿﺇ ﺕﺍﺪﺣﻭ ﻒﺿﺃ ﻢﺛ ﺎﻫﺍﺪﺣﺇ ﺮﻘﻧﺍ (2\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:48
+#, javascript-format
+msgid ""
+"3) Double-click on a unit. This will select every unit of the same type as the "
+"specified unit in your visible window. %(hotkey)s+double-click will select all units of"
+" the same type on the entire map.\n"
+msgstr ""
+".ﺎﻬﻠﻤﻛﺄﺑ ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﻪﺴﻔﻧ ﻉﻮﻨﻟﺍ ﻦﻣ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﺩﺪّﺤﻴﺴﻓ ﺝﻭﺩﺰﻤﻟﺍ ﺮﻘﻨﻟﺍ+%(hotkey)s ﺎﻣﺃ .ﺔﻴﺋﺮﻤﻟﺍ ﻚﺗﺬﻓﺎﻧ ﻲﻓ ﻪﺴﻔﻧ ﻉﻮﻨﻟﺍ ﻦﻣ ﺓﺪﺣﻭ ﻞﻛ ﻚﻟﺫ ﺩﺪّﺤﻴﺳﻭ .ﺓﺪﺣﻭ ﻰﻠﻋ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍ (3\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:51
+msgid ""
+"You can click on an empty space on the map to reset the selection. Try each of these "
+"methods before tasking all of your Civilians to gather the berries to the southeast of "
+"your Civic Center by right-clicking on the berries when you have all the Civilians "
+"selected."
+msgstr ".ﻚﻳﺪﻟ ﻦﻳﺩﺪّﺤﻣ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻊﻴﻤﺟ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺕﻮﺘﻟﺍ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺎﺑ ﻚﻟﺫﻭ ،ﻲﻧﺪﻤﻟﺍ ﻙﺰﻛﺮﻣ ﻦﻣ ﻲﻗﺮﺸﻟﺍ ﺏﻮﻨﺠﻟﺍ ﻲﻓ ﺕﻮﺘﻟﺍ ﻊﻤﺠﺑ ﻚﻴﻴﻧﺪﻣ ﻊﻴﻤﺟ ﻒﻴﻠﻜﺗ ﻞﺒﻗ ﻕﺮﻄﻟﺍ ﻩﺬﻫ ﻦﻣ ﺔﻘﻳﺮﻃ ﻞﻛ ﺏﺮّﺟ .ﺪﻳﺪﺤﺘﻟﺍ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﻹ ﺔﻄﻳﺮﺨﻟﺍ ﻲﻓ ﺔﻴﻟﺎﺧ ﺔﺣﺎﺴﻣ ﻰﻠﻋ ﺮﻘﻨﻟﺍ ﻚﻨﻜﻤﻳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:62
+msgid ""
+"Now, let's gather some wood with your Infantry Citizen Soldiers. Select your Infantry "
+"Citizen Soldiers and order them to gather wood by right-clicking on the nearest tree."
+msgstr ".ﺓﺮﺠﺷ ﺏﺮﻗﺃ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺎﺑ ﺐﺸﺨﻟﺍ ﻊﻤﺠﺑ ﻢﻫﺮﻣُﻭ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻤﻟﺍ ﺩﻮﻨﺟ ﺩﺪّﺣ .ﻚﻳﺪﻟ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻤﻟﺍ ﺩﻮﻨﺠﺑ ﺐﺸﺨﻟﺍ ﺾﻌﺑ ﻊﻤﺠﻨﻟ ﻥﻵﺍ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:73
+msgid ""
+"Cavalry Citizen Soldiers are good for hunting. Select your Cavalry and order him to "
+"slaughter the chickens around your Civic Center in similar fashion."
+msgstr ".ﺎﻬﺴﻔﻧ ﺔﻘﻳﺮﻄﻟﺎﺑ ﻲﻧﺪﻤﻟﺍ ﻙﺰﻛﺮﻣ ﻝﻮﺣ ﺝﺎﺟﺪﻟﺍ ﺢﺑﺬﺑ ﻩﺮﻣُﻭ ﻚﺳﺭﺎﻓ ﺩﺪّﺣ .ﺪﻴﺼﻟﺍ ﻲﻓ ﻥﻭﺪﻴﺟ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﻥﺎﺳﺮﻔﻟﺍ ﺩﻮﻨﺟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:84
+msgid "All your units are now gathering resources. We should train more units!\n"
+msgstr ""
+"!ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﺍﺪًﻳﺰﻣ ﺏﺭّﺪﻧ ﻥﺃ ﻲﻐﺒﻨﻳ .ﻥﻵﺍ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺠﺗ ﻚﺗﺍﺪﺣﻭ ﻊﻴﻤﺟ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:85
+msgid ""
+"First, let's set a rally point. Setting a rally point on a building that can train "
+"units will automatically designate a task to the new unit upon completion of training. "
+"We want to send the newly trained units to gather wood on the group of trees to the "
+"south of the Civic Center. To do so, select the Civic Center by clicking on it and then"
+" right-click on one of the trees.\n"
+msgstr ""
+".ﺭﺎﺠﺷﻷﺍ ﻯﺪﺣﺇ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ ﻢﺛ ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ ،ﻚﻟﺬﺑ ﻡﺎﻴﻘﻠﻟﻭ .ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺏﻮﻨﺟ ﺭﺎﺠﺷﻷﺍ ﺔﻋﻮﻤﺠﻣ ﻦﻣ ﺐﺸﺨﻟﺍ ﻊﻤﺠﻟ ﺎﺜًﻳﺪﺣ ﺔﺑﺭَّﺪﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﺳﺭﺇ ﺪﻳﺮﻧ .ﺎﻬﺒﻳﺭﺪﺗ ﻝﺎﻤﺘﻛﺍ ﺪﻨﻋ ﺔﻤﻬﻤﺑ ﺎﻴًﺋﺎﻘﻠﺗ ﺓﺪﻳﺪﺠﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻒﻠّﻜﻴﺳ ﺕﺍﺪﺣﻮﻟﺍ ﺐﻳﺭﺪﺗ ﻊﻴﻄﺘﺴﻳ ﻰﻨﺒﻤﻟ ﻊﻤّﺠﺗ ﺔﻄﻘﻧ ﻦﻴﻴﻌﺗ ﻥﺇ .ﻊﻤّﺠﺗ ﺔﻄﻘﻧ ﻦﻴّﻌﻨﻟ ،ﻻًﻭﺃ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:86
+msgid "Rally points are indicated by a small flag at the end of the blue line."
+msgstr ".ﻕﺭﺯﻷﺍ ﻂﺨﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﺓﺮﻴﻐﺻ ﺔﻳﺍﺭ ﻊﻤّﺠﺘﻟﺍ ﻁﺎﻘﻧ ﻰﻠﻋ ﻝﺪﺗ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:94
+msgid ""
+"Select the Civic Center, then hover the cursor over a tree and right-click when you see"
+" the cursor change into a wood icon."
+msgstr ".ﺐﺸﺧ ﺔﻧﻮﻘﻳﺃ ﻰﻟﺇ ﻝﻮّﺤﺘﻳ ﻙﺮﺷﺆﻣ ﻯﺮﺗ ﺎﻣﺪﻨﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ ﺓﺮﺠﺷ ﻕﻮﻓ ﺮﺷﺆﻤﻟﺍ ﺭﺮّﻣ ﻢﺛ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:103
+msgid ""
+"Now that the rally point is set, we can produce additional units and they will do their"
+" assigned task automatically.\n"
+msgstr ""
+".ﺎﻴًﺋﺎﻘﻠﺗ ﺎﻬﺑ ﺔﻔﻠّﻜﻤﻟﺍ ﺎﻬﺘﻤﻬﻣ ﻱﺩﺆﺘﺳﻭ ﺔﻴﻓﺎﺿﺇ ﺕﺍﺪﺣﻭ ﺝﺎﺘﻧﺇ ﺎﻨﻨﻜﻤﻳ ،ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻧ ﺖﻨﻴّﻋُ ﺪﻗﻭ ﻥﻵﺍ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:105
+#, javascript-format
+msgid ""
+"Citizen Soldiers gather wood faster than Civilians. Select the Civic Center and, while "
+"holding %(hotkey)s, click on the second unit icon, the Hoplites (holding %(hotkey)s "
+"trains a batch of five units). You can also train units individually by simply "
+"clicking, but training 5 units together takes less time than training 5 units "
+"individually."
+msgstr ".ﻯﺩﺍﺮﻓ ﺕﺍﺪﺣﻭ 5 ﺐﻳﺭﺪﺗ ﻦﻣ ﻞﻗﺃ ﺎﺘًﻗﻭ ﻕﺮﻐﺘﺴﻳ ﺎﻌًﻣ ﺕﺍﺪﺣﻭ 5 ﺐﻳﺭﺪﺗ ﻦﻜﻟ ،ﺮﻘﻨﻟﺍ ﺩﺮﺠﻤﺑ ﻯﺩﺍﺮﻓ ﺕﺍﺪﺣﻮﻟﺍ ﺐﻳﺭﺪﺗ ﺎﻀًﻳﺃ ﻚﻨﻜﻤﻳﻭ .(ﺕﺍﺪﺣﻭ ﺲﻤﺧ ﻦﻣ ﺔﻌﻓﺩ ﺏﺭّﺪﻳ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺍ) ﺖﻴﻠﺑﻮﻬﻟﺍ ،ﺔﻴﻧﺎﺜﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﺗ ﺎﻤﻨﻴﺑﻭ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ .ﻦﻴﻴﻧﺪﻤﻟﺍ ﻦﻣ ﻉﺮﺳﺃ ﺐﺸﺨﻟﺍ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﻊﻤﺠﻳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:117
+msgid "Do not forget to hold the hotkey while clicking to train several units."
+msgstr ".ﺕﺍﺪﺣﻭ ﺓﺪﻋ ﺐﻳﺭﺪﺘﻟ ﺮﻘﻨﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺍ ﺲَﻨﺗ ﻻ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:118
+msgid "The second icon represents the Hoplites."
+msgstr ".ﺖﻴﻠﺑﻮﻬﻟﺍ ﺔﻴﻧﺎﺜﻟﺍ ﺔﻧﻮﻘﻳﻷﺍ ﻞﺜّﻤﺗ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:127
+msgid "Let's wait for the units to be trained.\n"
+msgstr ""
+".ﺕﺍﺪﺣﻮﻟﺍ ﺐﻳﺭﺪﺗ ﺮﻈﺘﻨﻨﻟ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:128
+msgid ""
+"While waiting, direct your attention to the panel at the top of your screen. On the "
+"upper left, you will see your current resource supply (food, wood, stone, and metal). "
+"As each worker brings resources back to the Civic Center (or another dropsite), you "
+"will see the amount of the corresponding resource increase.\n"
+msgstr ""
+".ﺩﺍﺩﺰﺗ ﻞﺑﺎﻘﻤﻟﺍ ﺩﺭﻮﻤﻟﺍ ﺔﻴﻤﻛ ﻯﺮﺘﺳ ،(ﺮﺧﺁ ﺩﺭﺍﻮﻣ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻭﺃ) ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻰﻟﺇ ﺩﺭﺍﻮﻣ ﻞﻣﺎﻋ ﺩﺎﻋﺃ ﺎﻤﻠﻛﻭ .(ﻥﺪﻌﻤﻟﺍﻭ ﺮﺠﺤﻟﺍﻭ ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ) ﻲﻟﺎﺤﻟﺍ ﻙﺩﺭﺍﻮﻣ ﻥﻭﺰﺨﻣ ﻯﺮﺘﺳ ،ﺭﺎﺴﻴﻟﺍ ﻰﻟﺇ ﻰﻠﻋﻷﺍ ﻲﻓ .ﻚﺘﺷﺎﺷ ﻰﻠﻋﺃ ﺔﺣﻮﻠﻟﺍ ﻰﻟﺇ ﻚﻫﺎﺒﺘﻧﺍ ﻪﺟّﻭ ،ﺭﺎﻈﺘﻧﻻﺍ ﺀﺎﻨﺛﺃ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:129
+msgid ""
+"This is a very important concept to keep in mind: gathered resources have to be brought"
+" back to a dropsite to be accounted, and you should always try to minimize the distance"
+" between resource and nearest dropsite to improve your gathering efficiency."
+msgstr ".ﻚﻳﺪﻟ ﻊﻤﺠﻟﺍ ﺓﺀﺎﻔﻛ ﻦﻴﺴﺤﺘﻟ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﺏﺮﻗﺃﻭ ﺩﺭﻮﻤﻟﺍ ﻦﻴﺑ ﺔﻓﺎﺴﻤﻟﺍ ﻞﻴﻠﻘﺗ ﺎﻤًﺋﺍﺩ ﻝﻭﺎﺤﺗ ﻥﺃ ﻲﻐﺒﻨﻳﻭ ،ﺎﻬﺑﺎﺴﺘﺣﻻ ﺩﺭﺍﻮﻣ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻰﻟﺇ ﺔﻋﻮﻤﺠﻤﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ ﺓﺩﺎﻋﺇ ﺐﺠﻳ :ﻩﺮﻛّﺬﺗ ﻲﻐﺒﻨﻳ ﺍﺪًﺟ ﻢﻬﻣ ﻡﻮﻬﻔﻣ ﺍﺬﻫ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:138
+msgid "The newly trained units automatically go to the trees and start gathering wood.\n"
+msgstr ""
+".ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﺃﺪﺒﺗﻭ ﺭﺎﺠﺷﻷﺍ ﻰﻟﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺎﺜًﻳﺪﺣ ﺔﺑﺭَّﺪﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻪﺠﺘﺗ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:139
+msgid ""
+"But as they have to bring it back to the Civic Center to deposit it, their gathering "
+"efficiency suffers from the distance. To fix that, we can build a Storehouse, a "
+"dropsite for wood, stone, and metal, close to the trees. To do so, select your five "
+"newly trained Citizen Soldiers and look for the construction panel on the bottom right,"
+" click on the Storehouse icon, move the mouse as close as possible to the trees you "
+"want to gather and click on a valid place to build the dropsite.\n"
+msgstr ""
+".ﻢﻴﻠﺴﺘﻟﺍ ﻊﻗﻮﻣ ﺀﺎﻨﺒﻟ ﺎﺤًﻟﺎﺻ ﺎﻌًﺿﻮﻣ ﺮﻘﻧﺍﻭ ﺎﻬﻌﻤﺟ ﺪﻳﺮﺗ ﻲﺘﻟﺍ ﺭﺎﺠﺷﻷﺍ ﻰﻟﺇ ﻦﻜﻤﻳ ﺎﻣ ﺏﺮﻗﺃ ﺓﺭﺄﻔﻟﺍ ﻙﺮّﺣﻭ ،ﻥﺰﺨﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍﻭ ،ﻦﻴﻤﻴﻟﺍ ﻞﻔﺳﺃ ﻲﻓ ﺀﺎﻨﺒﻟﺍ ﺔﺣﻮﻟ ﻦﻋ ﺚﺤﺑﺍﻭ ﺎﺜًﻳﺪﺣ ﻦﻴﺑﺭَّﺪﻤﻟﺍ ﺔﺴﻤﺨﻟﺍ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﻙﺩﻮﻨﺟ ﺩﺪّﺣ ،ﻚﻟﺬﺑ ﻡﺎﻴﻘﻠﻟﻭ .ﺭﺎﺠﺷﻷﺍ ﺏﺮﻗ ،ﻥﺪﻌﻤﻟﺍﻭ ﺮﺠﺤﻟﺍﻭ ﺐﺸﺨﻠﻟ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻮﻫﻭ ،ﻥﺰﺨﻣ ﺀﺎﻨﺑ ﺎﻨﻨﻜﻤﻳ ،ﻚﻟﺫ ﺡﻼﺻﻹﻭ .ﺔﻓﺎﺴﻤﻟﺍ ﺐﺒﺴﺑ ﺎﻬﻌﻤﺟ ﺓﺀﺎﻔﻛ ﺭﺮﻀﺘﺗ ،ﻪﻋﺍﺪﻳﻹ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻰﻟﺇ ﻪﺗﺩﺎﻋﺇ ﺎﻬﻴﻠﻋ ﻥﺃ ﺎﻤﺑ ﻦﻜﻟ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:140
+msgid "Invalid (obstructed) positions will show the building preview overlay in red."
+msgstr ".ﺮﻤﺣﻷﺍ ﻥﻮﻠﻟﺎﺑ ﻰﻨﺒﻤﻟﺍ ﺔﻨﻳﺎﻌﻣ ﺔﻘﺒﻃ (ﺔﻗﺎﻌﻤﻟﺍ) ﺔﺤﻟﺎﺼﻟﺍ ﺮﻴﻏ ﻊﺿﺍﻮﻤﻟﺍ ﺮﻬﻈﺘُﺳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:150
+msgid ""
+"The selected Citizens will automatically start constructing the building once you place"
+" the foundation."
+msgstr ".ﺱﺎﺳﻷﺍ ﻚﻌﺿﻭ ﺪﻨﻋ ﺎﻴًﺋﺎﻘﻠﺗ ﻰﻨﺒﻤﻟﺍ ﺪﻴﻴﺸﺗ ﻥﻭﺩﺪّﺤﻤﻟﺍ ﻥﻮﻨﻃﺍﻮﻤﻟﺍ ﺃﺪﺒﻴﺳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:161
+msgid "When construction finishes, the builders default to gathering wood automatically.\n"
+msgstr ""
+".ﺎﻴًﺿﺍﺮﺘﻓﺍ ﺎﻴًﺋﺎﻘﻠﺗ ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﻥﻭﺅﺎﻨّﺒﻟﺍ ﺃﺪﺒﻳ ،ﺀﺎﻨﺒﻟﺍ ﺀﺎﻬﺘﻧﺍ ﺪﻨﻋ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:162
+msgid ""
+"In the meantime, we seem to have enough workers gathering wood. We should remove the "
+"current rally point of the Civic Center away from gathering wood. For that purpose, "
+"right-click on the Civic Center when it is selected (and the flag icon indicating the "
+"rally point is crossed out)."
+msgstr ".(ﺔﺑﻮﻄﺸﻣ ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻧ ﻰﻠﻋ ﺔﻟﺍﺪﻟﺍ ﺔﻳﺍﺮﻟﺍ ﺔﻧﻮﻘﻳﺃ ﻥﻮﻜﺗﻭ) ﺍﺩًﺪّﺤﻣ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ ،ﺽﺮﻐﻟﺍ ﺍﺬﻬﻟﻭ .ﺐﺸﺨﻟﺍ ﻊﻤﺟ ﻦﻋ ﺔﻴﻟﺎﺤﻟﺍ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻊﻤّﺠﺗ ﺔﻄﻘﻧ ﻞﻳﺰﻧ ﻥﺃ ﻲﻐﺒﻨﻳ .ﺐﺸﺨﻟﺍ ﻥﻮﻌﻤﺠﻳ ﻦﻴﻓﺎﻛ ﻻًﺎﻤﻋ ﺎﻨﻳﺪﻟ ﻥﺃ ﻭﺪﺒﻳ ،ﺀﺎﻨﺛﻷﺍ ﻩﺬﻫ ﻲﻓ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:177
+#, javascript-format
+msgid ""
+"Let's train some Civilians to gather more food. Select the Civic Center, hold "
+"%(hotkey)s and click on the Civilian icon to train five Civilians."
+msgstr ".ﻦﻴﻴﻧﺪﻣ ﺔﺴﻤﺧ ﺐﻳﺭﺪﺘﻟ ﻲﻧﺪﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍﻭ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍﻭ ،ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ .ﺀﺍﺬﻐﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﻊﻤﺠﻟ ﻦﻴﻴﻧﺪﻤﻟﺍ ﺾﻌﺑ ﺏﺭّﺪﻨﻟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:193
+msgid "Do not forget to hold the hotkey and click to train several units."
+msgstr ".ﺕﺍﺪﺣﻭ ﺓﺪﻋ ﺐﻳﺭﺪﺘﻟ ﺮﻘﻨﻟﺍﻭ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺍ ﺲَﻨﺗ ﻻ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:194
+msgid "The first icon represents the Civilians."
+msgstr ".ﻦﻴﻴﻧﺪﻤﻟﺍ ﻰﻟﻭﻷﺍ ﺔﻧﻮﻘﻳﻷﺍ ﻞﺜّﻤﺗ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:203
+msgid "The units should be ready soon.\n"
+msgstr ""
+".ﺎﺒًﻳﺮﻗ ﺕﺍﺪﺣﻮﻟﺍ ﺰﻬﺠﺗ ﻥﺃ ﻲﻐﺒﻨﻳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:204
+msgid ""
+"In the meantime, direct your attention to your population count on the top panel. It is"
+" the fifth item from the left, after the resources. It would be prudent to keep an eye "
+"on it. It indicates your current population (including those being trained) and the "
+"current population limit, which is determined by your built structures."
+msgstr ".ﺓﺪﻴّﺸﻤﻟﺍ ﻚﻴﻧﺎﺒﻣ ﻩﺩﺪّﺤﺗ ﻱﺬﻟﺍ ،ﻲﻟﺎﺤﻟﺍ ﻥﺎﻜﺴﻟﺍ ﺪّﺣﻭ (ﻢﻬﺒﻳﺭﺪﺗ ﻱﺮﺠﻳ ﻦﻣ ﻢﻬﻴﻓ ﺎﻤﺑ) ﻦﻴﻴﻟﺎﺤﻟﺍ ﻚﻧﺎﻜﺳ ﻦﻴّﺒﻳ ﻮﻬﻓ .ﻪﺘﺒﻗﺍﺮﻣ ﺔﻤﻜﺤﻟﺍ ﻦﻣﻭ .ﺩﺭﺍﻮﻤﻟﺍ ﺪﻌﺑ ،ﺭﺎﺴﻴﻟﺍ ﻦﻣ ﺲﻣﺎﺨﻟﺍ ﺮﺼﻨﻌﻟﺍ ﻪﻧﺇ .ﺔﻳﻮﻠﻌﻟﺍ ﺔﺣﻮﻠﻟﺍ ﻲﻓ ﻚﻧﺎﻜﺳ ﺩﺪﻋ ﻰﻟﺇ ﻚﻫﺎﺒﺘﻧﺍ ﻪﺟّﻭ ،ﺀﺎﻨﺛﻷﺍ ﻩﺬﻫ ﻲﻓ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:217
+msgid ""
+"As you have nearly reached the population limit, you must increase it by building some "
+"new structures if you want to train more units. The most cost effective structure to "
+"increase your population limit is the House.\n"
+msgstr ""
+".ﻝﺰﻨﻤﻟﺍ ﻮﻫ ﻚﻧﺎﻜﺳ ﺪّﺣ ﺓﺩﺎﻳﺰﻟ ﺔﻔﻠﻜﺘﻟﺍ ﺚﻴﺣ ﻦﻣ ﺔﻴﻠﻋﺎﻓ ﻰﻨﺒﻣ ﺮﺜﻛﺃﻭ .ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﺐﻳﺭﺪﺗ ﺕﺩﺭﺃ ﻥﺇ ﺓﺪﻳﺪﺠﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﺾﻌﺑ ﺀﺎﻨﺒﺑ ﻩﺪﻳﺰﺗ ﻥﺃ ﺐﺠﻳ ،ﻥﺎﻜﺴﻟﺍ ﺪّﺣ ﻎﻠﺒﺗ ﺕﺪﻛ ﻚﻧﺃ ﺎﻤﺑ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:218
+msgid "Now that the units are ready, let's see how to build several Houses in a row."
+msgstr ".ﻲﻟﺍﻮﺘﻟﺍ ﻰﻠﻋ ﻝﺯﺎﻨﻣ ﺓﺪﻋ ﺀﺎﻨﺑ ﺔﻴﻔﻴﻛ ﺮَﻨﻟ ،ﺕﺍﺪﺣﻮﻟﺍ ﺕﺰﻬﺟ ﺪﻗﻭ ﻥﻵﺍ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:224
+#, javascript-format
+msgid ""
+"Select two of your newly-trained Civilians and order them to build these Houses in the "
+"empty space to the east of the Civic Center. Click on the House icon in the bottom "
+"right panel. While holding %(hotkey)s click on positions on the map where you want to "
+"build Houses. The Civilians will then start to build the houses in order. (When you "
+"give a command while holding %(hotkey)s, you put the command in a queue; units "
+"automatically switch to the next command in their queue when they finish their current "
+"command). Press Escape to get rid of the House cursor so you don't spam Houses all over"
+" the map.\n"
+msgstr ""
+".ﻝﺯﺎﻨﻤﻟﺎﺑ ﺔﻄﻳﺮﺨﻟﺍ ﻸﻤﺗ ﻻ ﻰﺘﺣ ﻝﺰﻨﻤﻟﺍ ﺮﺷﺆﻣ ﻦﻣ ﺺﻠﺨﺘﻠﻟ Escape ﻂﻐﺿﺍ .(ﻲﻟﺎﺤﻟﺍ ﺎﻫﺮﻣﺃ ﺀﺎﻬﻧﺇ ﺪﻨﻋ ﺎﻫﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﻲﻟﺎﺘﻟﺍ ﺮﻣﻷﺍ ﻰﻟﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺕﺍﺪﺣﻮﻟﺍ ﻞﻘﺘﻨﺗﻭ ؛ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺮﻣﻷﺍ ﻊﻀﺗ ،%(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺍ ﺀﺎﻨﺛﺃ ﺍﺮًﻣﺃ ﻚﺋﺎﻄﻋﺇ ﺪﻨﻋ) .ﺐﻴﺗﺮﺘﻟﺎﺑ ﻝﺯﺎﻨﻤﻟﺍ ﺀﺎﻨﺑ ﺬﺋﺪﻌﺑ ﻥﻮﻴﻧﺪﻤﻟﺍ ﺃﺪﺒﻴﺳﻭ .ﻝﺯﺎﻨﻤﻟﺍ ﺀﺎﻨﺑ ﺪﻳﺮﺗ ﺚﻴﺣ ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﻊﺿﺍﻮﻣ ﺮﻘﻧﺍ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﺗ ﺎﻤﻨﻴﺑﻭ .ﻦﻴﻤﻴﻟﺍ ﻞﻔﺳﺃ ﺔﺣﻮﻠﻟﺍ ﻲﻓ ﻝﺰﻨﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍ .ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻕﺮﺷ ﺔﻴﻟﺎﺨﻟﺍ ﺔﺣﺎﺴﻤﻟﺍ ﻲﻓ ﻝﺯﺎﻨﻤﻟﺍ ﻩﺬﻫ ﺀﺎﻨﺒﺑ ﻢﻫﺮﻣُﻭ ﺎﺜًﻳﺪﺣ ﻦﻴﺑﺭَّﺪﻤﻟﺍ ﻚﻴﻴﻧﺪﻣ ﻦﻣ ﻦﻴﻨﺛﺍ ﺩﺪّﺣ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:228
+#, javascript-format
+msgid ""
+"Reminder: to select only two Civilians, click on the first one and then hold %(hotkey) "
+"and click on the second one."
+msgstr ".ﻲﻧﺎﺜﻟﺍ ﺮﻘﻧﺍﻭ (hotkey)% ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍ ﻢﺛ ﻝﻭﻷﺍ ﺮﻘﻧﺍ ،ﻂﻘﻓ ﻦﻴﻴَّﻧﺪﻣ ﺪﻳﺪﺤﺘﻟ :ﺮﻴﻛﺬﺗ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:263
+msgid ""
+"You may notice that berries are a finite supply of food. We will need a more lasting "
+"food source. Fields produce an unlimited food resource, but are slower to gather than "
+"forageable fruits.\n"
+msgstr ""
+".ﻑﺎﻄﻘﻠﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻪﻛﺍﻮﻔﻟﺍ ﻦﻣ ﺄﻄﺑﺃ ﺎﻬﻌﻤﺟ ﻦﻜﻟ ،ﺩﻭﺪﺤﻣ ﺮﻴﻏ ﺀﺍﺬﻏ ﺩﺭﻮﻣ ﻝﻮﻘﺤﻟﺍ ﺞﺘﻨﺗ .ﻡﻭﺩﺃ ﺀﺍﺬﻏ ﺭﺪﺼﻣ ﻰﻟﺇ ﺝﺎﺘﺤﻨﺳ .ﺩﻭﺪﺤﻣ ﺀﺍﺬﻏ ﺭﺪﺼﻣ ﺕﻮﺘﻟﺍ ﻥﺃ ﻆﺣﻼﺗ ﺪﻗ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:264
+msgid ""
+"But to minimize the distance between a farm and its corresponding food dropsite, we "
+"will first build a Farmstead."
+msgstr ".ﺔﻋﺭﺰﻣ ﻻًﻭﺃ ﻲﻨﺒﻨﺳ ،ﺎﻬﻟ ﻞﺑﺎﻘﻤﻟﺍ ﺀﺍﺬﻐﻟﺍ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣﻭ ﺔﻋﺭﺰﻣ ﻦﻴﺑ ﺔﻓﺎﺴﻤﻟﺍ ﻞﻴﻠﻘﺘﻟ ﻦﻜﻟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:275
+msgid ""
+"Select the three remaining (idle) Civilians and order them to build a Farmstead in the "
+"center of the large open area to the west of the Civic Center.\n"
+msgstr ""
+".ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺏﺮﻏ ﺓﺮﻴﺒﻜﻟﺍ ﺔﺣﻮﺘﻔﻤﻟﺍ ﺔﺣﺎﺴﻤﻟﺍ ﻂﺳﻭ ﻲﻓ ﺔﻋﺭﺰﻣ ﺀﺎﻨﺒﺑ ﻢﻫﺮﻣُﻭ (ﻦﻴﻠﻣﺎﺨﻟﺍ) ﻦﻴﻗﺎﺒﻟﺍ ﺔﺛﻼﺜﻟﺍ ﻦﻴﻴﻧﺪﻤﻟﺍ ﺩﺪّﺣ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:276
+msgid ""
+"We will need a decent chunk of space around the Farmstead to build Fields. In addition,"
+" we can see goats on the west side to further improve our food gathering efficiency "
+"should we ever decide to hunt them.\n"
+msgstr ""
+".ﺎﻫﺪﻴﺻ ﺎﻣًﻮﻳ ﺎﻧﺭﺮﻗ ﻥﺇ ﺎﻨﻳﺪﻟ ﺀﺍﺬﻐﻟﺍ ﻊﻤﺟ ﺓﺀﺎﻔﻛ ﺓﺩﺎﻳﺰﻟ ﻲﺑﺮﻐﻟﺍ ﺐﻧﺎﺠﻟﺍ ﻲﻓ ﺰﻋﺎﻣ ﺔﻳﺅﺭ ﺎﻨﻨﻜﻤﻳ ،ﻚﻟﺫ ﻦﻋ ﻼًﻀﻓﻭ .ﻝﻮﻘﺤﻟﺍ ﺀﺎﻨﺒﻟ ﺔﻋﺭﺰﻤﻟﺍ ﻝﻮﺣ ﺎﻬﺑ ﺱﺄﺑ ﻻ ﺔﺣﺎﺴﻣ ﻰﻟﺇ ﺝﺎﺘﺤﻨﺳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:278
+#, javascript-format
+msgid ""
+"If you try to select the three idle Civilians by clicking and dragging a selection "
+"rectangle over them, you might accidentally select additional units. To avoid that, "
+"hold %(hotkey)s while selecting so that only idle units are selected. If you "
+"accidentally select a cavalry unit, hold Ctrl and click on the cavalry unit icon of the"
+" selection panel at the bottom of the screen to remove the cavalry unit from the "
+"current selection."
+msgstr ".ﻲﻟﺎﺤﻟﺍ ﺪﻳﺪﺤﺘﻟﺍ ﻦﻣ ﻥﺎﺳﺮﻔﻟﺍ ﺓﺪﺣﻭ ﺔﻟﺍﺯﻹ ﺔﺷﺎﺸﻟﺍ ﻞﻔﺳﺃ ﺪﻳﺪﺤﺘﻟﺍ ﺔﺣﻮﻟ ﻲﻓ ﻥﺎﺳﺮﻔﻟﺍ ﺓﺪﺣﻭ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍﻭ Ctrl ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺎﻓ ،ﺄﻄﺨﻟﺍ ﻖﻳﺮﻃ ﻦﻋ ﻥﺎﺳﺮﻓ ﺓﺪﺣﻭ ﺕﺩﺪّﺣ ﺍﺫﺇﻭ .ﺔﻠﻣﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻻﺇ ﺩﺪَّﺤﺗُ ﻻ ﻰﺘﺣ ﺪﻳﺪﺤﺘﻟﺍ ﺀﺎﻨﺛﺃ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍ ،ﻚﻟﺫ ﺐﻨّﺠﺘﻟﻭ .ﺄﻄﺨﻟﺍ ﻖﻳﺮﻃ ﻦﻋ ﺔﻴﻓﺎﺿﺇ ﺕﺍﺪﺣﻭ ﺩﺪّﺤﺗ ﺪﻘﻓ ،ﻢﻬﻗﻮﻓ ﺪﻳﺪﺤﺗ ﻞﻴﻄﺘﺴﻣ ﺐﺤﺳﻭ ﺮﻘﻨﻟﺎﺑ ﻦﻴﻠﻣﺎﺨﻟﺍ ﺔﺛﻼﺜﻟﺍ ﻦﻴﻴﻧﺪﻤﻟﺍ ﺪﻳﺪﺤﺗ ﺖﻟﻭﺎﺣ ﺍﺫﺇ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:295
+msgid ""
+"When the Farmstead construction is finished, its builders will automatically look for "
+"food, and in this case, they will go after the nearby goats.\n"
+msgstr ""
+".ﺐﻳﺮﻘﻟﺍ ﺰﻋﺎﻤﻟﺍ ﻥﻭﺩﺭﺎﻄﻴﺳ ﺔﻟﺎﺤﻟﺍ ﻩﺬﻫ ﻲﻓﻭ ،ﺀﺍﺬﻐﻟﺍ ﻦﻋ ﺎﻴًﺋﺎﻘﻠﺗ ﺎﻫﻭﺅﺎﻨّﺑ ﺚﺤﺒﻴﺳ ،ﺔﻋﺭﺰﻤﻟﺍ ﺀﺎﻨﺑ ﺀﺎﻬﺘﻧﺍ ﺪﻨﻋ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:296
+msgid ""
+"But your House builders will only look for something else to build and, if nothing "
+"found, become idle. Let's wait for them to build the Houses."
+msgstr ".ﻝﺯﺎﻨﻤﻟﺍ ﺍﻮﻨﺒﻳ ﻰﺘﺣ ﻢﻫﺮﻈﺘﻨﻨﻟ .ﻦﻴﻠﻣﺎﺧ ﺍﻮﺤﺒﺻﺃ ﺎﺌًﻴﺷ ﺍﻭﺪﺠﻳ ﻢﻟ ﻥﺇﻭ ،ﻪﺋﺎﻨﺒﻟ ﺮﺧﺁ ﺀﻲﺷ ﻦﻋ ﻻﺇ ﺍﻮﺜﺤﺒﻳ ﻦﻟ ﻚﻟﺯﺎﻨﻣ ﻲﺋﺎﻨّﺑ ﻦﻜﻟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:312
+msgid ""
+"When both Houses are built, select your two Civilians and order them to build a Field "
+"as close as possible to the Farmstead, which is a dropsite for all types of food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻉﺍﻮﻧﺃ ﻊﻴﻤﺠﻟ ﻢﻴﻠﺴﺗ ﻊﻗﻮﻣ ﻲﻫﻭ ،ﺔﻋﺭﺰﻤﻟﺍ ﻰﻟﺇ ﻦﻜﻤﻳ ﺎﻣ ﺏﺮﻗﺃ ﻞﻘﺣ ﺀﺎﻨﺒﺑ ﺎﻤﻫﺮﻣُﻭ ﻚﻴﻴَّﻧﺪﻣ ﺩﺪّﺣ ،ﻦﻴﻟﺰﻨﻤﻟﺍ ﻼﻛ ﺀﺎﻨﺑ ﺪﻨﻋ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:322
+msgid "When the Field is ready, the builders will automatically start gathering it.\n"
+msgstr ""
+".ﺎﻴًﺋﺎﻘﻠﺗ ﻪﻌﻤﺟ ﻥﻭﺅﺎﻨّﺒﻟﺍ ﺃﺪﺒﻴﺳ ،ﻞﻘﺤﻟﺍ ﺰﻬﺠﻳ ﺎﻣﺪﻨﻋ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:323
+msgid ""
+"The cavalry unit should have slaughtered all chickens by now. Select it and explore the"
+" area to the south of the Civic Center: there is a lake with some camels around. Move "
+"your cavalry by right-clicking on the point you want to go, and when you see a herd of "
+"camels, right-click on one of them to start hunting for food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻞﺟﺃ ﻦﻣ ﺪﻴﺼﻟﺍ ﺀﺪﺒﻟ ﺎﻫﺪﺣﺃ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ ،ﻝﺎﻤﺟ ﻊﻴﻄﻗ ﻯﺮﺗ ﺎﻣﺪﻨﻋﻭ ،ﺎﻬﻴﻟﺇ ﺏﺎﻫﺬﻟﺍ ﺪﻳﺮﺗ ﻲﺘﻟﺍ ﺔﻄﻘﻨﻟﺍ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺎﺑ ﻚﺳﺭﺎﻓ ﻙﺮّﺣ .ﻝﺎﻤﺠﻟﺍ ﺾﻌﺑ ﺎﻬﻟﻮﺣ ﺓﺮﻴﺤﺑ ﻙﺎﻨﻫ :ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺏﻮﻨﺟ ﺔﻘﻄﻨﻤﻟﺍ ﻒﺸﻜﺘﺳﺍﻭ ﺎﻫﺩﺪّﺣ .ﻥﻵﺍ ﺝﺎﺟﺪﻟﺍ ﻞﻛ ﺖﺤﺑﺫ ﺪﻗ ﻥﺎﺳﺮﻔﻟﺍ ﺓﺪﺣﻭ ﻥﻮﻜﺗ ﻥﺃ ﻲﻐﺒﻨﻳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:334
+msgid ""
+"Up to five Workers can gather from a Field. To add additional Workers, select the Civic"
+" Center and set a rally point on a Field by right-clicking on it. If the Field is not "
+"yet finished, new Workers sent by a rally point will help building it, and when built, "
+"they will gather food."
+msgstr ".ﺀﺍﺬﻐﻟﺍ ﻥﻮﻌﻤﺠﻴﺳ ﻪﺋﺎﻨﺑ ﺪﻨﻋﻭ ،ﻪﺋﺎﻨﺑ ﻲﻓ ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻨﺑ ﻥﻮﻠﺳﺮﻤﻟﺍ ﺩﺪﺠﻟﺍ ﻝﺎﻤﻌﻟﺍ ﺪﻋﺎﺴﻴﺴﻓ ،ﺪﻌﺑ ﻞﻤﺘﻛﺍ ﺪﻗ ﻞﻘﺤﻟﺍ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇﻭ .ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻞﻘﺣ ﻰﻠﻋ ﻊﻤّﺠﺗ ﺔﻄﻘﻧ ﻦﻴّﻋﻭ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ ،ﻦﻴﻴﻓﺎﺿﺇ ﻝﺎﻤﻋ ﺔﻓﺎﺿﻹﻭ .ﺪﺣﺍﻭ ﻞﻘﺣ ﻦﻣ ﻊﻤﺠﻟﺍ ﻝﺎﻤﻋ ﺔﺴﻤﺧ ﻰﻟﺇ ﻞﺼﻳ ﺎﻤﻟ ﻦﻜﻤﻳ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:342
+msgid "Select the Civic Center and right-click on the Field."
+msgstr ".ﻞﻘﺤﻟﺍ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:350
+msgid ""
+"Now click three times on the Civilian icon in the bottom right panel to train three "
+"additional farmers."
+msgstr ".ﻦﻴﻴﻓﺎﺿﺇ ﻦﻴﻋﺭﺍﺰﻣ ﺔﺛﻼﺛ ﺐﻳﺭﺪﺘﻟ ﻦﻴﻤﻴﻟﺍ ﻞﻔﺳﺃ ﺔﺣﻮﻠﻟﺍ ﻲﻓ ﻲﻧﺪﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺕﺍﺮﻣ ﺙﻼﺛ ﺮﻘﻧﺍ ﻥﻵﺍ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:364
+msgid "Click without holding a hotkey to train a single unit."
+msgstr ".ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ ﺐﻳﺭﺪﺘﻟ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻟﺍ ﻥﻭﺩ ﺮﻘﻧﺍ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:375
+msgid ""
+"You can increase the gather rates of your workers by researching new technologies "
+"available in some buildings.\n"
+msgstr ""
+".ﻲﻧﺎﺒﻤﻟﺍ ﺾﻌﺑ ﻲﻓ ﺔﺣﺎﺘﻣ ﺓﺪﻳﺪﺟ ﺕﺎﻴﻨﻘﺗ ﺚﺤﺒﺑ ﻚﻟﺎﻤﻋ ﻊﻤﺟ ﺕﻻﺪﻌﻣ ﺓﺩﺎﻳﺯ ﻚﻨﻜﻤﻳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:376
+msgid ""
+"The farming rate, for example, can be improved with a researchable technology in the "
+"Farmstead. Select the Farmstead and look at its production panel on the bottom right. "
+"You will see several researchable technologies. Hover the cursor over them to see their"
+" costs and effects and click on the one you want to research."
+msgstr ".ﺎﻬﺜﺤﺑ ﺪﻳﺮﺗ ﻲﺘﻟﺍ ﺔﻴﻨﻘﺘﻟﺍ ﺮﻘﻧﺍﻭ ﺎﻫﺭﺎﺛﺁﻭ ﺎﻬﻔﻴﻟﺎﻜﺗ ﺔﻳﺅﺮﻟ ﺎﻬﻗﻮﻓ ﺮﺷﺆﻤﻟﺍ ﺭﺮّﻣ .ﺚﺤﺒﻠﻟ ﺔﻠﺑﺎﻗ ﺕﺎﻴﻨﻘﺗ ﺓﺪﻋ ﻯﺮﺘﺳ .ﻦﻴﻤﻴﻟﺍ ﻞﻔﺳﺃ ﺎﻬﺟﺎﺘﻧﺇ ﺔﺣﻮﻟ ﻰﻟﺇ ﺮﻈﻧﺍﻭ ﺔﻋﺭﺰﻤﻟﺍ ﺩﺪّﺣ .ﺔﻋﺭﺰﻤﻟﺍ ﻲﻓ ﺚﺤﺒﻠﻟ ﺔﻠﺑﺎﻗ ﺔﻴﻨﻘﺘﺑ ﻪﻨﻴﺴﺤﺗ ﻦﻜﻤﻳ ،ﻼًﺜﻣ ،ﺔﻋﺍﺭﺰﻟﺍ ﻝﺪﻌﻤﻓ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:391
+msgid ""
+"We should start preparing to phase up into Town Phase, which will unlock many more "
+"units and buildings. Select the Civic Center and hover the cursor over the Town Phase "
+"icon to see what is still needed.\n"
+msgstr ""
+".ﺎﺑًﻮﻠﻄﻣ ﻝﺍﺰﻳ ﻻ ﺎﻣ ﺔﻳﺅﺮﻟ ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﺔﻧﻮﻘﻳﺃ ﻕﻮﻓ ﺮﺷﺆﻤﻟﺍ ﺭﺮّﻣﻭ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ .ﺮﻴﺜﻜﺑ ﺮﺜﻛﺃ ﻲﻧﺎﺒﻣﻭ ﺕﺍﺪﺣﻭ ﺢﺘﻔﺘﺳ ﻲﺘﻟﺍ ،ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻡﺪّﻘﺘﻠﻟ ﺩﺍﺪﻌﺘﺳﻻﺍ ﺃﺪﺒﻧ ﻥﺃ ﻲﻐﺒﻨﻳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:392
+msgid ""
+"We now have enough resources, but one structure is missing. Although this is an "
+"economic tutorial, it is nonetheless useful to be prepared for defense in case of "
+"attack, so let's build Barracks.\n"
+msgstr ""
+".ﺕﺎﻨﻜﺛ ﻦِﺒﻨﻠﻓ ،ﻡﻮﺠﻬﻟ ﺎﺒًﺴﺤﺗ ﻉﺎﻓﺪﻠﻟ ﺩﺍﺪﻌﺘﺳﻻﺍ ﻚﻟﺫ ﻊﻣ ﺪﻴﻔﻤﻟﺍ ﻦﻤﻓ ،ﻱﺩﺎﺼﺘﻗﺍ ﻲﻤﻴﻠﻌﺗ ﺱﺭﺩ ﺍﺬﻫ ﻥﺃ ﻢﻏﺭﻭ .ﺪﺣﺍﻭ ﻰﻨﺒﻣ ﺺﻘﻨﻳ ﻦﻜﻟ ،ﺔﻴﻓﺎﻛ ﺩﺭﺍﻮﻣ ﻥﻵﺍ ﺎﻨﻳﺪﻟ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:393
+msgid ""
+"Select four of your soldiers and ask them to build a Barracks: as before, start "
+"selecting the soldiers, click on the Barracks icon in the production panel and then lay"
+" down a foundation not far from your Civic Center where you want to build."
+msgstr ".ﺀﺎﻨﺒﻟﺍ ﺪﻳﺮﺗ ﺚﻴﺣ ﻲﻧﺪﻤﻟﺍ ﻙﺰﻛﺮﻣ ﻦﻋ ﺪﻴﻌﺑ ﺮﻴﻏ ﺎﺳًﺎﺳﺃ ﻊﺿ ﻢﺛ ﺝﺎﺘﻧﻹﺍ ﺔﺣﻮﻟ ﻲﻓ ﺕﺎﻨﻜﺜﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍﻭ ،ﺩﻮﻨﺠﻟﺍ ﺪﻳﺪﺤﺘﺑ ﺃﺪﺑﺍ ،ﻖﺑﺎﺴﻟﺍ ﻲﻓ ﺎﻤﻛ :ﺕﺎﻨﻜﺛ ﺀﺎﻨﺑ ﻢﻬﻨﻣ ﺐﻠﻃﺍﻭ ﻙﺩﻮﻨﺟ ﻦﻣ ﺔﻌﺑﺭﺃ ﺩﺪّﺣ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:404
+msgid ""
+"Let's wait for the Barracks to be built. As this construction is lengthy, you can add "
+"two soldiers to build it faster. To do so, select your Civic Center and set up a rally "
+"point on the Barracks foundation by right-clicking on it (you should see a hammer "
+"icon). Then produce two more builders by clicking on the Hoplite icon twice."
+msgstr ".ﻦﻴﺗﺮﻣ ﺖﻴﻠﺑﻮﻬﻟﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻦﻳﺮﺧﺁ ﻦﻳﺀﺎﻨّﺑ ﺞﺘﻧﺃ ﻢﺛ .(ﺔﻗﺮﻄﻣ ﺔﻧﻮﻘﻳﺃ ﻯﺮﺗ ﻥﺃ ﻲﻐﺒﻨﻳ) ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ﺕﺎﻨﻜﺜﻟﺍ ﺱﺎﺳﺃ ﻰﻠﻋ ﻊﻤّﺠﺗ ﺔﻄﻘﻧ ﺊﺸﻧﺃﻭ ﻲﻧﺪﻤﻟﺍ ﻙﺰﻛﺮﻣ ﺩﺪّﺣ ،ﻚﻟﺬﺑ ﻡﺎﻴﻘﻠﻟﻭ .ﻉﺮﺳﺃ ﻪﺋﺎﻨﺒﻟ ﻦﻴﻳَّﺪﻨﺟ ﺔﻓﺎﺿﺇ ﻚﻨﻜﻤﻳ ،ﻞﻳﻮﻃ ﺀﺎﻨﺒﻟﺍ ﺍﺬﻫ ﻥﺃ ﺎﻤﺑﻭ .ﺕﺎﻨﻜﺜﻟﺍ ﺀﺎﻨﺑ ﺮﻈﺘﻨﻨﻟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:414
+msgid ""
+"You should now be able to research Town Phase. Select the Civic Center and click on the"
+" technology icon.\n"
+msgstr ""
+".ﺔﻴﻨﻘﺘﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻘﻧﺍﻭ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺩﺪّﺣ .ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﺚﺤﺑ ﻦﻣ ﻥﻵﺍ ﻦﻜّﻤﺘﺗ ﻥﺃ ﻲﻐﺒﻨﻳ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:415
+msgid ""
+"If you still miss some resources (icon with red overlay), wait for them to be gathered "
+"by your workers."
+msgstr ".ﻚﻟﺎﻤﻋ ﺎﻬﻌﻤﺠﻳ ﻰﺘﺣ ﺮﻈﺘﻧﺎﻓ ،(ﺀﺍﺮﻤﺣ ﺔﻘﺒﻄﺑ ﺔﻧﻮﻘﻳﺃ) ﺩﺭﺍﻮﻤﻟﺍ ﺾﻌﺑ ﻚﺼﻘﻨﻳ ﻝﺍﺰﻳ ﻻ ﻥﺎﻛ ﺍﺫﺇ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:429
+msgid ""
+"In later phases, you need usually stone and metal to build bigger structures and train "
+"better soldiers. Hence, while waiting for the research to be done, you will send half "
+"of your idle Citizen Soldiers (who have finished building the Barracks) to gather stone"
+" and the other half to gather metal.\n"
+msgstr ""
+".ﻥﺪﻌﻤﻟﺍ ﻊﻤﺠﻟ ﺮﺧﻵﺍ ﻒﺼﻨﻟﺍﻭ ﺮﺠﺤﻟﺍ ﻊﻤﺠﻟ (ﺕﺎﻨﻜﺜﻟﺍ ﺀﺎﻨﺑ ﺍﻮﻬﻧﺃ ﻦﻳﺬﻟﺍ) ﻦﻴﻠﻣﺎﺨﻟﺍ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﻙﺩﻮﻨﺟ ﻒﺼﻧ ﻞﺳﺮﺘﺳ ،ﺚﺤﺒﻟﺍ ﻡﺎﻤﺗﺇ ﺭﺎﻈﺘﻧﺍ ﺀﺎﻨﺛﺃ ،ﺍﺬﻟ .ﻞﻀﻓﺃ ﺩﻮﻨﺟ ﺐﻳﺭﺪﺗﻭ ﺮﺒﻛﺃ ﻥٍﺎﺒﻣ ﺀﺎﻨﺒﻟ ﻥﺪﻌﻤﻟﺍﻭ ﺮﺠﺤﻟﺍ ﻰﻟﺇ ﺓًﺩﺎﻋ ﺝﺎﺘﺤﺗ ،ﺔﻘﺣﻼﻟﺍ ﻞﺣﺍﺮﻤﻟﺍ ﻲﻓ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:430
+msgid ""
+"To do so, we could select three Citizen Soldiers and right-click on the stone quarry on"
+" the west of the Civic Center (the cursor changes when hovering the stone quarry while "
+"your soldiers are selected). However, these soldiers were gathering wood, so they may "
+"still carry some wood which would be lost when starting to gather another resource."
+msgstr ".ﺮﺧﺁ ﺩﺭﻮﻣ ﻊﻤﺟ ﺀﺪﺑ ﺪﻨﻋ ﺪﻘﻔﻴُﺳ ﻱﺬﻟﺍ ﺐﺸﺨﻟﺍ ﺾﻌﺑ ﻥﻮﻠﻤﺤﻳ ﺪﻘﻓ ،ﺐﺸﺨﻟﺍ ﻥﻮﻌﻤﺠﻳ ﺍﻮﻧﺎﻛ ﺩﻮﻨﺠﻟﺍ ﺀﻻﺆﻫ ﻦﻜﻟ .(ﻥﻭﺩﺪّﺤﻣ ﻙﺩﻮﻨﺟ ﺎﻤﻨﻴﺑ ﺮﺠﺤﻟﺍ ﺮﺠﺤﻣ ﻕﻮﻓ ﻩﺮﻳﺮﻤﺗ ﺪﻨﻋ ﺮﺷﺆﻤﻟﺍ ﺮﻴّﻐﺘﻳ) ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﺏﺮﻏ ﺮﺠﺤﻟﺍ ﺮﺠﺤﻣ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻨﻟﺍﻭ ﻦﻴﻨﻃﺍﻮﻣ ﺩﻮﻨﺟ ﺔﺛﻼﺛ ﺪﻳﺪﺤﺗ ﺎﻨﻨﻜﻤﻳ ،ﻚﻟﺬﺑ ﻡﺎﻴﻘﻠﻟ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:436
+#, javascript-format
+msgid ""
+"Thus, we should order them to deposit their wood in the Civic Center along the way. To "
+"do so, we will hold %(hotkey)s while clicking to queue orders: select your soldiers, "
+"hold %(hotkey)s and right-click on the Civic Center to deposit their wood and then hold"
+" %(hotkey)s and right-click on the stone quarry to gather it.\n"
+msgstr ""
+".ﻪﻌﻤﺠﻟ ﺮﺠﺤﻟﺍ ﺮﺠﺤﻣ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍ ﻢﺛ ،ﻢﻬﺒﺸﺧ ﻉﺍﺪﻳﻹ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﺿﺍﻭ ،ﻙﺩﻮﻨﺟ ﺩﺪّﺣ :ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺮﻣﺍﻭﻷﺍ ﻊﺿﻮﻟ ﺮﻘﻨﻟﺍ ﺀﺎﻨﺛﺃ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﺎﺑ ﻂﻐﻀﻨﺳ ،ﻚﻟﺬﺑ ﻡﺎﻴﻘﻠﻟﻭ .ﻖﻳﺮﻄﻟﺍ ﻲﻓ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ ﻲﻓ ﻢﻬﺒﺸﺧ ﻉﺍﺪﻳﺈﺑ ﻢﻫﺮﻣﺄﻧ ﻥﺃ ﻲﻐﺒﻨﻳ ،ﺍﺬﻟ\n"
+""
+
+#: maps/tutorials/starting_economy_walkthrough.js:439
+msgid ""
+"Perform a similar order queue with the remaining soldiers and the metal mine in the "
+"west."
+msgstr ".ﺏﺮﻐﻟﺍ ﻲﻓ ﻥﺪﻌﻤﻟﺍ ﻢﺠﻨﻣﻭ ﻦﻴﻗﺎﺒﻟﺍ ﺩﻮﻨﺠﻟﺎﺑ ﺔﻠﺛﺎﻤﻣ ﺮﻣﺍﻭﺃ ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ ﺬﻔّﻧ"
+
+#: maps/tutorials/starting_economy_walkthrough.js:473
+msgid ""
+"This is the end of the walkthrough. This should give you a good idea of the basics of "
+"setting up your economy."
+msgstr ".ﻙﺩﺎﺼﺘﻗﺍ ﺔﻣﺎﻗﺇ ﺕﺎﻴﺳﺎﺳﺃ ﻦﻋ ﺓﺪﻴﺟ ﺓﺮﻜﻓ ﺍﺬﻫ ﻚﻴﻄﻌﻳ ﻥﺃ ﻲﻐﺒﻨﻳﻭ .ﺡﺮﺸﻟﺍ ﺔﻳﺎﻬﻧ ﻩﺬﻫ"
+
+#: maps/tutorials/starting_economy_walkthrough.xml:39
+msgid ""
+"This map will give a rough guide for starting the game effectively. Early in the game "
+"the most important thing is to gather resources as fast as possible so you are able to "
+"build enough troops later."
+msgstr ".ﺎﻘًﺣﻻ ﺔﻴﻓﺎﻛ ﺕﺍﻮﻗ ﺀﺎﻨﺑ ﻦﻣ ﻦﻜّﻤﺘﺘﻟ ﻦﻜﻤﻳ ﺎﻣ ﻉﺮﺳﺄﺑ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺟ ﻮﻫ ﻢﻫﻷﺍ ،ﺔﺒﻌﻠﻟﺍ ﻊﻠﻄﻣ ﻲﻓ .ﺔﻴﻠﻋﺎﻔﺑ ﺔﺒﻌﻠﻟﺍ ﺀﺪﺒﻟ ﺎﻴًﺒﻳﺮﻘﺗ ﻼًﻴﻟﺩ ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻫ ﻚﻟ ﻡﺪّﻘﺘﺳ"
+
+#: maps/tutorials/starting_economy_walkthrough.xml:39
+msgid "Starting Economy Walkthrough"
+msgstr "ﺓﻮﻄﺨﺑ ﺓﻮﻄﺧ ﺔﻳﺍﺪﺒﻟﺍ ﺩﺎﺼﺘﻗﺍ ﺡﺮﺷ"

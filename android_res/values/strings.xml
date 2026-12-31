@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about">حول تاج الغبار</string>
+    <string name="about_message">تاج الغبار — Crown of Dust (0 A.D. الإصدار العربي للهاتف)\n0.28.0 · Android.5\n\nاللعبة الأصلية والرسومات والصوتيات من Wildfire Games والمساهمين (GPL-2.0-or-later / CC BY-SA 3.0).\n\nبورت أندرويد المجتمعي غير الرسمي: rfsoftware.it\n\nتعديل تاج الغبار: تعريب كامل + واجهة لمس + حضارة العرب (الأنباط) + هوية بصرية مخصصة.\n\nتتطلب التهيئة الأولى نحو 2.1 GB مساحة حرة إضافية.</string>
+    <string name="app_name">تاج الغبار</string>
+    <string name="checking">جارٍ التحقق من بيانات اللعبة…</string>
+    <string name="controls">دليل التحكم باللمس</string>
+    <string name="controls_message">سحب بإصبع واحد — تحريك الكاميرا.\n\nنقر بإصبع واحد على وحداتك أو مبانيك — تحديد وإظهار قائمة الأوامر. النقر على الأرض أو العدو أو مورد يصدر أمرًا حسب السياق.\n\nنقر سريع بإصبعين معًا — إلغاء التحديد بالكامل (أو إلغاء وضع البناء).\n\nنقر مزدوج بإصبع واحد على وحدة — تحديد كل الوحدات المماثلة الظاهرة على الشاشة.\n\nضغط مطوّل (~0.38 ثانية) ثم سحب — رسم صندوق تحديد لاختيار عدة وحدات.\n\nضغط مطوّل ثم إفلات على وحدة — تحديد إجباري.\n\nتدوير بإصبعين — تدوير الكاميرا.\n\nقرص بإصبعين — تكبير أو تصغير.\n\nوضع البناء — اسحب لتحريك المعاينة، وانقر نقرًا مزدوجًا للتأكيد (وكذلك لبداية ونهاية السور).\n\nزر الرجوع في أندرويد — القائمة أو إلغاء.\n\nاحفظ مباراتك من القائمة قبل الخروج.</string>
+    <string name="controls_title">التحكم باللمس</string>
+    <string name="launcher_eyebrow">استراتيجية الحضارات التاريخية</string>
+    <string name="launcher_subtitle">Crown of Dust · 0 A.D. R28</string>
+    <string name="launcher_tagline">ابنِ حضارتك. قُد جيوشك. اصنع التاريخ.</string>
+    <string name="launcher_title">تاج الغبار</string>
+    <string name="launcher_version">0.28.0 · Boiorix · العربية</string>
+    <string name="play">ابدأ اللعب</string>
+    <string name="preparation_error">فشلت التهيئة: %1$s</string>
+    <string name="preparing">جارٍ تهيئة بيانات اللعبة…</string>
+    <string name="progress">جارٍ تهيئة البيانات… %1$d%%</string>
+    <string name="ready">جاهز للعب</string>
+    <string name="retry">أعد المحاولة</string>
+    <string name="understood">فهمت</string>
+</resources>

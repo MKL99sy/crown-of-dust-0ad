@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object>
+	<object name="productLogo" type="image" ghost="true" size="50%-108 6 50%+108 100"/>
+
+	<object type="image" style="TranslucentPanelThinBorder" size="12 100%-178 100%-12 100%-78">
+		<object name="productDescription" font="sans-12" type="text" textcolor="white" size="10 6 100%-10 100%-44" ghost="true"/>
+
+		<object name="communityButtons">
+			<repeat count="10">
+				<object type="button" style="StoneButton" tooltip_style="pgToolTip" hidden="true"/>
+			</repeat>
+		</object>
+	</object>
+
+	<object size="4 100%-72 100%-4 100%-38" ghost="true">
+		<object name="organizationLogo" type="image" ghost="true" size="50%-14 0 50%+14 26"/>
+		<object name="organizationName" type="text" style="MediumTitleText" ghost="true" size="50%-140 24 50%+140 38"/>
+	</object>
+
+	<object type="text" name="productBuild" style="MediumTitleText" ghost="true" size="50%-140 100%-30 50%+140 100%-4"/>
+</object>

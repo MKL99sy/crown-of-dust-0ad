@@ -1,0 +1,35 @@
+{
+	"genericName": "Incense Trade",
+	"cost": {
+		"food": 200,
+		"metal": 200
+	},
+	"requirements": {
+		"all": [
+			{
+				"tech": "phase_town"
+			},
+			{
+				"civ": "arab"
+			}
+		]
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "pers_hundred_columns.png",
+	"researchTime": 40,
+	"tooltip": "Traders +20% trade gain and +15% movement speed.",
+	"modifications": [
+		{
+			"value": "Trader/GainMultiplier",
+			"multiply": 1.2
+		},
+		{
+			"value": "UnitMotion/WalkSpeed",
+			"multiply": 1.15
+		}
+	],
+	"affects": [
+		"Trader"
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}
