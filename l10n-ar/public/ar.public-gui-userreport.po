@@ -81,7 +81,7 @@ msgid ""
 "    The UserID enables developers to count how many 0 A.D. players use a specific set "
 "of hardware or system software without allowing them to attribute the data to any "
 "person."
-msgstr "    يتيح معرّف UserID للمطوّرين عدّ لاعبي 0 A.D. الذين يستخدمون مجموعة معينة من العتاد أو برمجيات النظام، دون أن يتيح لهم نسبة البيانات إلى أي شخص."
+msgstr " يتيح معرّف UserID للمطوّرين عدّ لاعبي 0 A.D. الذين يستخدمون مجموعة معينة من العتاد أو برمجيات النظام، دون أن يتيح لهم نسبة البيانات إلى أي شخص."
 
 #: gui/userreport/Terms_and_Conditions.txt:18
 msgid ""
@@ -115,7 +115,7 @@ msgstr " 1. نشر بيانات UserReport، باستثناء الاسم الم�
 msgid ""
 "    At the time of the document, Wildfire Games published the most recent UserReport "
 "analysis at http://feedback.wildfiregames.com/ (GDPR 13.1.e, GDPR 15.1.c)."
-msgstr "    في وقت إعداد هذا المستند، نشرت Wildfire Games أحدث تحليل لتقارير UserReport على http://feedback.wildfiregames.com/ (GDPR 13.1.e، GDPR 15.1.c)."
+msgstr " في وقت إعداد هذا المستند، نشرت Wildfire Games أحدث تحليل لتقارير UserReport على http://feedback.wildfiregames.com/ (GDPR 13.1.e، GDPR 15.1.c)."
 
 #: gui/userreport/Terms_and_Conditions.txt:26
 msgid ""
@@ -140,7 +140,7 @@ msgstr " 4. تغيير هذا المستند. ويشير تاريخ المستن
 msgid ""
 "    The UserReport is disabled with each version update and only enabled if the user "
 "agreed to the new document (GDPR 13.3)."
-msgstr "    تُعطَّل أداة UserReport مع كل تحديث للإصدار، ولا تُفعَّل إلا إذا وافق المستخدم على المستند الجديد (GDPR 13.3)."
+msgstr " تُعطَّل أداة UserReport مع كل تحديث للإصدار، ولا تُفعَّل إلا إذا وافق المستخدم على المستند الجديد (GDPR 13.3)."
 
 #: gui/userreport/Terms_and_Conditions.txt:31
 msgid "[font=\"sans-bold-14\"]You agree to:[/font]"
@@ -170,7 +170,7 @@ msgstr " 1. التواصل مع Wildfire Games بإرسال بريد إلكتر�
 
 #: gui/userreport/Terms_and_Conditions.txt:37
 msgid "    To exercise any user right, please refer to this contact."
-msgstr "    لممارسة أي حق من حقوق المستخدم، يرجى الرجوع إلى جهة التواصل هذه."
+msgstr " لممارسة أي حق من حقوق المستخدم، يرجى الرجوع إلى جهة التواصل هذه."
 
 #: gui/userreport/Terms_and_Conditions.txt:38
 msgid " 2. Right of access to UserReport data concerning him or her (GDPR 15)."
@@ -180,36 +180,36 @@ msgstr " 2. حق الوصول إلى بيانات UserReport المتعلقة ب
 msgid ""
 "    The UserID pseudonym can be found in the user.cfg file of the configuration folder "
 "of 0 A.D."
-msgstr "    يمكن العثور على الاسم المستعار UserID في ملف user.cfg داخل مجلد إعدادات 0 A.D."
+msgstr " يمكن العثور على الاسم المستعار UserID في ملف user.cfg داخل مجلد إعدادات 0 A.D."
 
 #: gui/userreport/Terms_and_Conditions.txt:40
 msgid "    The current configuration folder is %(configPath)s."
-msgstr "    مجلد الإعدادات الحالي هو %(configPath)s."
+msgstr " مجلد الإعدادات الحالي هو %(configPath)s."
 
 #: gui/userreport/Terms_and_Conditions.txt:41
 msgid ""
 "    The user obtains a machine-readable and human-readable copy of the UserReport data "
 "in the logs folder of 0 A.D. (GDPR 20)."
-msgstr "    يحصل المستخدم على نسخة من بيانات UserReport قابلة للقراءة آليًا وبشريًا في مجلد سجلات 0 A.D. (GDPR 20)."
+msgstr " يحصل المستخدم على نسخة من بيانات UserReport قابلة للقراءة آليًا وبشريًا في مجلد سجلات 0 A.D. (GDPR 20)."
 
 #: gui/userreport/Terms_and_Conditions.txt:42
 msgid "    The data can be reviewed before the UserReporter is enabled."
-msgstr "    يمكن مراجعة البيانات قبل تفعيل أداة UserReporter."
+msgstr " يمكن مراجعة البيانات قبل تفعيل أداة UserReporter."
 
 #: gui/userreport/Terms_and_Conditions.txt:43
 msgid "    The current logfolder is %(logPath)s."
-msgstr "    مجلد السجلات الحالي هو %(logPath)s."
+msgstr " مجلد السجلات الحالي هو %(logPath)s."
 
 #: gui/userreport/Terms_and_Conditions.txt:44
 msgid ""
 "    If you wish to access further UserReport data, contact Wildfire Games and provide "
 "your UserID pseudonym (GDPR 11). Only with that we may identify your data and process "
 "requests (GDPR 13.2.e)."
-msgstr "    إذا رغبت في الوصول إلى مزيد من بيانات UserReport، فتواصل مع Wildfire Games وقدّم اسمك المستعار UserID (GDPR 11). فبه وحده يمكننا تحديد بياناتك ومعالجة الطلبات (GDPR 13.2.e)."
+msgstr " إذا رغبت في الوصول إلى مزيد من بيانات UserReport، فتواصل مع Wildfire Games وقدّم اسمك المستعار UserID (GDPR 11). فبه وحده يمكننا تحديد بياناتك ومعالجة الطلبات (GDPR 13.2.e)."
 
 #: gui/userreport/Terms_and_Conditions.txt:45
 msgid "    Data may be obtained in a portable, machine-readable format (GDPR 20)."
-msgstr "    يمكن الحصول على البيانات بصيغة قابلة للنقل وقابلة للقراءة آليًا (GDPR 20)."
+msgstr " يمكن الحصول على البيانات بصيغة قابلة للنقل وقابلة للقراءة آليًا (GDPR 20)."
 
 #: gui/userreport/Terms_and_Conditions.txt:46
 msgid " 3. Right to rectification of inaccurate UserReport data (GDPR 16)."

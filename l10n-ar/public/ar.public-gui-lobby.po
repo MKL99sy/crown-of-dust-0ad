@@ -760,7 +760,7 @@ msgstr " 1. إنفاذ شروط الاستخدام حيث ينشئ أشخاص ح
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:19
 msgid "    IP addresses will not be saved for longer than three years for this purpose."
-msgstr "    لن تُحفظ عناوين IP لمدة أطول من ثلاث سنوات لهذا الغرض."
+msgstr " لن تُحفظ عناوين IP لمدة أطول من ثلاث سنوات لهذا الغرض."
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:20
 msgid ""
@@ -918,7 +918,7 @@ msgstr "1. التواصل مع Wildfire Games بإرسال بريد إلكترو
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:55
 msgid "   To exercise any user right, please refer to this contact."
-msgstr "   لممارسة أي حق من حقوق المستخدم، يرجى الرجوع إلى جهة التواصل هذه."
+msgstr " لممارسة أي حق من حقوق المستخدم، يرجى الرجوع إلى جهة التواصل هذه."
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:56
 msgid "2. Right of access to personal data concerning him or her (GDPR 15)."
@@ -1164,7 +1164,7 @@ msgstr " 1. أ. إنشاء حساب واحد فقط لكل شخص في الخد�
 msgid ""
 "    b. Not share your account with anyone and not publish or divulge to anyone the "
 "account password."
-msgstr "    ب. عدم مشاركة حسابك مع أي شخص وعدم نشر كلمة مرور الحساب أو إفشائها لأي شخص."
+msgstr " ب. عدم مشاركة حسابك مع أي شخص وعدم نشر كلمة مرور الحساب أو إفشائها لأي شخص."
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:8
 msgid ""

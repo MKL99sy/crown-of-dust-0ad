@@ -27,7 +27,7 @@ msgstr "%(userDesc)s - %(templateName)s"
 #: gui/common/color.js:181
 #, javascript-format
 msgid "Unassigned hotkey: %(hotkeyName)s"
-msgstr "%(hotkeyName)s :ﻦﻴّﻌﻣ ﺮﻴﻏ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ"
+msgstr "%(hotkeyName)s :ﻦﻴّﻌﻣ ﺮﻴﻏ ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ"
 
 #: gui/common/color.js:198
 #, javascript-format
@@ -231,7 +231,9 @@ msgstr "ﺪﻣﺎﺻ ﺮﺧﺁ"
 msgid ""
 "Only one player can win the game. If the remaining players are allies, the game "
 "continues until only one remains."
-msgstr ".ﺪﺣﺍﻭ ﺐﻋﻻ ﻻﺇ ﻰﻘﺒﻳ ﻻ ﻰﺘﺣ ﺔﺒﻌﻠﻟﺍ ﺮﻤﺘﺴﺗ ،ﺀﺎﻔﻠﺣ ﻥﻮﻘﺒﺘﻤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻥﺎﻛ ﺍﺫﺇ .ﺪﺣﺍﻭ ﺐﻋﻻ ﻻﺇ ﺯﻮﻔﻳ ﻻ"
+msgstr ""
+"ﺮﻤﺘﺴﺗ ،ﺀﺎﻔﻠﺣ ﻥﻮﻘﺒﺘﻤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻥﺎﻛ ﺍﺫﺇ .ﺪﺣﺍﻭ ﺐﻋﻻ ﻻﺇ ﺯﻮﻔﻳ ﻻ\n"
+".ﺪﺣﺍﻭ ﺐﻋﻻ ﻻﺇ ﻰﻘﺒﻳ ﻻ ﻰﺘﺣ ﺔﺒﻌﻠﻟﺍ"
 
 #: gui/common/gamedescription.js:267
 msgid "Allied Victory"
@@ -239,7 +241,9 @@ msgstr "ﺀﺎﻔﻠﺤﻟﺍ ﺮﺼﻧ"
 
 #: gui/common/gamedescription.js:268
 msgid "If one player wins, his or her allies win too. If one group of allies remains, they win."
-msgstr ".ﺔﻋﻮﻤﺠﻤﻟﺍ ﻚﻠﺗ ﺯﻮﻔﺗ ،ﺀﺎﻔﻠﺤﻟﺍ ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻋﻮﻤﺠﻣ ﺖﻴﻘﺑ ﺍﺫﺇﻭ .ﺎﻀًﻳﺃ ﻩﺅﺎﻔﻠﺣ ﺯﻮﻔﻳ ،ﺐﻋﻻ ﺯﺎﻓ ﺍﺫﺇ"
+msgstr ""
+"ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻋﻮﻤﺠﻣ ﺖﻴﻘﺑ ﺍﺫﺇﻭ .ﺎﻀًﻳﺃ ﻩﺅﺎﻔﻠﺣ ﺯﻮﻔﻳ ،ﺐﻋﻻ ﺯﺎﻓ ﺍﺫﺇ\n"
+".ﺔﻋﻮﻤﺠﻤﻟﺍ ﻚﻠﺗ ﺯﻮﻔﺗ ،ﺀﺎﻔﻠﺤﻟﺍ"
 
 #: gui/common/gamedescription.js:273
 msgid "Ceasefire"
@@ -317,7 +321,9 @@ msgstr "ﺔﻴﻧﺪﻤﻟﺍ ﺰﻛﺍﺮﻤﻟﺍ"
 
 #: gui/common/gamedescription.js:352
 msgid "Players start with only few units and have to find a suitable place to build their city."
-msgstr ".ﻢﻬﺘﻨﻳﺪﻣ ﺀﺎﻨﺒﻟ ﺐﺳﺎﻨﻣ ﻥﺎﻜﻣ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﻢﻬﻴﻠﻋﻭ ،ﻂﻘﻓ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻞﻴﻠﻗ ﺩﺪﻌﺑ ﻥﻮﺒﻋﻼﻟﺍ ﺃﺪﺒﻳ"
+msgstr ""
+"ﻥﺎﻜﻣ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﻢﻬﻴﻠﻋﻭ ،ﻂﻘﻓ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻞﻴﻠﻗ ﺩﺪﻌﺑ ﻥﻮﺒﻋﻼﻟﺍ ﺃﺪﺒﻳ\n"
+".ﻢﻬﺘﻨﻳﺪﻣ ﺀﺎﻨﺒﻟ ﺐﺳﺎﻨﻣ"
 
 #: gui/common/gamedescription.js:353
 msgid "Players start with a Civic Center."
@@ -475,7 +481,9 @@ msgstr ".ﺔﺒﻌﻠﻟﺍ ﻦﻣ ﺕﺮﻈﺣُ"
 
 #: gui/common/network.js:73
 msgid "Player name in use. If you were disconnected, retry in few seconds."
-msgstr ".ﻥٍﺍﻮﺛ ﻊﻀﺑ ﺪﻌﺑ ﺔﻟﻭﺎﺤﻤﻟﺍ ﺪﻋﺃ ،ﻚﻟﺎﺼﺗﺍ ﻊﻄﻘﻧﺍ ﺍﺫﺇ .ﻞﻌﻔﻟﺎﺑ ﻡﺪﺨﺘﺴﻣ ﺐﻋﻼﻟﺍ ﻢﺳﺍ"
+msgstr ""
+"ﺪﻌﺑ ﺔﻟﻭﺎﺤﻤﻟﺍ ﺪﻋﺃ ،ﻚﻟﺎﺼﺗﺍ ﻊﻄﻘﻧﺍ ﺍﺫﺇ .ﻞﻌﻔﻟﺎﺑ ﻡﺪﺨﺘﺴﻣ ﺐﻋﻼﻟﺍ ﻢﺳﺍ\n"
+".ﻥٍﺍﻮﺛ ﻊﻀﺑ"
 
 #: gui/common/network.js:74
 msgid "Server full."
@@ -534,21 +542,27 @@ msgid ""
 " and troubleshooting steps."
 msgstr ""
 ".ﻦﻳﺮﺧﺁ ﻦﻴﻔﻴﻀﻤﺑﻭ ﺍﺩًﺪﺠﻣ ﻝﺎﺼﺗﻻﺍ ﻝﻭﺎﺣ ،ﺪﻌﺑ ﺖﻟﻭﺎﺣ ﺪﻗ ﻦﻜﺗ ﻢﻟ ﻥﺇ\n"
-".ﺎﻬﺣﻼﺻﺇﻭ ﺀﺎﻄﺧﻷﺍ ﻑﺎﺸﻜﺘﺳﺍ ﺕﺍﻮﻄﺧﻭ ﺔﻠﺼّﻔﻣ ﺕﺍﺩﺎﺷﺭﺇ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻴﻤﺳﺮﻟﺍ ﺔﻌﺋﺎﺸﻟﺍ ﺔﻠﺌﺳﻷﺍ ﻰﻠﻋ ﻊﻠﻃّﺍ ،ﺕﺭﺮﻜﺗ ﻭﺃ ﺔﻠﻜﺸﻤﻟﺍ ﺕﺮﻤﺘﺳﺍ ﺍﺫﺇ"
+"ﺔﻴﻤﺳﺮﻟﺍ ﺔﻌﺋﺎﺸﻟﺍ ﺔﻠﺌﺳﻷﺍ ﻰﻠﻋ ﻊﻠﻃّﺍ ،ﺕﺭﺮﻜﺗ ﻭﺃ ﺔﻠﻜﺸﻤﻟﺍ ﺕﺮﻤﺘﺳﺍ ﺍﺫﺇ\n"
+".ﺎﻬﺣﻼﺻﺇﻭ ﺀﺎﻄﺧﻷﺍ ﻑﺎﺸﻜﺘﺳﺍ ﺕﺍﻮﻄﺧﻭ ﺔﻠﺼّﻔﻣ ﺕﺍﺩﺎﺷﺭﺇ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ"
 
 #: gui/common/network.js:101
 #, javascript-format
 msgid ""
 "Different engine versions detected client version: %(clientMismatch)s server version: "
 "%(serverMismatch)s"
-msgstr "%(serverMismatch)s :ﻡﺩﺎﺨﻟﺍ ﺭﺍﺪﺻﺇ ،%(clientMismatch)s :ﻞﻴﻤﻌﻟﺍ ﺭﺍﺪﺻﺇ .ﻙﺮﺤﻤﻠﻟ ﺔﻔﻠﺘﺨﻣ ﺕﺍﺭﺍﺪﺻﺇ ﺖﻔﺸﺘُﻛﺍ"
+msgstr ""
+":ﻞﻴﻤﻌﻟﺍ ﺭﺍﺪﺻﺇ .ﻙﺮﺤﻤﻠﻟ ﺔﻔﻠﺘﺨﻣ ﺕﺍﺭﺍﺪﺻﺇ ﺖﻔﺸﺘُﻛﺍ\n"
+"%(serverMismatch)s :ﻡﺩﺎﺨﻟﺍ ﺭﺍﺪﺻﺇ ،%(clientMismatch)s"
 
 #: gui/common/network.js:105
 #, javascript-format
 msgid ""
 "Different mods enabled, or mods enabled in a different order. Client mod: "
 "'%(clientMismatch)s' Server mod: '%(serverMismatch)s'"
-msgstr "«%(serverMismatch)s» :ﻡﺩﺎﺨﻟﺍ ﻞﻳﺪﻌﺗ ،«%(clientMismatch)s» :ﻞﻴﻤﻌﻟﺍ ﻞﻳﺪﻌﺗ .ﻒﻠﺘﺨﻣ ﺐﻴﺗﺮﺘﺑ ﺔﺒﺗّﺮﻣ ﻭﺃ ﺔﻔﻠﺘﺨﻣ ﺔﻠﻌّﻔﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ"
+msgstr ""
+"ﻞﻳﺪﻌﺗ .ﻒﻠﺘﺨﻣ ﺐﻴﺗﺮﺘﺑ ﺔﺒﺗّﺮﻣ ﻭﺃ ﺔﻔﻠﺘﺨﻣ ﺔﻠﻌّﻔﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ\n"
+":ﻡﺩﺎﺨﻟﺍ ﻞﻳﺪﻌﺗ ،«%(clientMismatch)s» :ﻞﻴﻤﻌﻟﺍ\n"
+"«%(serverMismatch)s»"
 
 #: gui/common/network.js:109
 #, javascript-format
@@ -668,7 +682,9 @@ msgstr "ﺔﺷﻭﺎﻨﻣ"
 msgid ""
 "A map with a predefined landscape and number of players. Freely select the other game "
 "settings."
-msgstr ".ﺔﻳﺮﺤﺑ ﻯﺮﺧﻷﺍ ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﺭﺎﻴﺘﺧﺍ ﻚﻨﻜﻤﻳﻭ ،ﻦﻴﺒﻋﻼﻟﺍ ﻦﻣ ﺩﺪﺤﻣ ﺩﺪﻋﻭ ﺎﻘًﺒﺴﻣ ﺓﺩﺪّﺤﻣ ﺲﻳﺭﺎﻀﺗ ﺕﺍﺫ ﺔﻄﻳﺮﺧ"
+msgstr ""
+"ﻚﻨﻜﻤﻳﻭ ،ﻦﻴﺒﻋﻼﻟﺍ ﻦﻣ ﺩﺪﺤﻣ ﺩﺪﻋﻭ ﺎﻘًﺒﺴﻣ ﺓﺩﺪّﺤﻣ ﺲﻳﺭﺎﻀﺗ ﺕﺍﺫ ﺔﻄﻳﺮﺧ\n"
+".ﺔﻳﺮﺤﺑ ﻯﺮﺧﻷﺍ ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﺭﺎﻴﺘﺧﺍ"
 
 #: gui/common/settings.js:183
 msgctxt "map"
@@ -679,7 +695,9 @@ msgstr "ﻲﺋﺍﻮﺸﻋ"
 msgid ""
 "Create a unique map with a different resource distribution each time. Freely select the"
 " number of players and teams."
-msgstr ".ﺔﻳﺮﺤﺑ ﻕﺮﻔﻟﺍﻭ ﻦﻴﺒﻋﻼﻟﺍ ﺩﺪﻋ ﺭﺎﻴﺘﺧﺍ ﻚﻨﻜﻤﻳﻭ ،ﺓﺮﻣ ﻞﻛ ﻲﻓ ﺩﺭﺍﻮﻤﻠﻟ ﻒﻠﺘﺨﻣ ﻊﻳﺯﻮﺘﺑ ﺄﺸﻨﺗُ ﺓﺪﻳﺮﻓ ﺔﻄﻳﺮﺧ"
+msgstr ""
+"ﻚﻨﻜﻤﻳﻭ ،ﺓﺮﻣ ﻞﻛ ﻲﻓ ﺩﺭﺍﻮﻤﻠﻟ ﻒﻠﺘﺨﻣ ﻊﻳﺯﻮﺘﺑ ﺄﺸﻨﺗُ ﺓﺪﻳﺮﻓ ﺔﻄﻳﺮﺧ\n"
+".ﺔﻳﺮﺤﺑ ﻕﺮﻔﻟﺍﻭ ﻦﻴﺒﻋﻼﻟﺍ ﺩﺪﻋ ﺭﺎﻴﺘﺧﺍ"
 
 #: gui/common/settings.js:192
 msgctxt "map"
@@ -908,7 +926,9 @@ msgstr "%(projectileString)s / %(attackRateString)s"
 #: gui/common/tooltips.js:345
 #, javascript-format
 msgid "%(rangeLabel)s %(minRange)s to %(maxRange)s (%(relativeRange)s) %(rangeUnit)s"
-msgstr "%(rangeUnit)s (%(relativeRange)s) %(maxRange)s ﻰﻟﺇ %(minRange)s ﻦﻣ %(rangeLabel)s"
+msgstr ""
+"%(maxRange)s ﻰﻟﺇ %(minRange)s ﻦﻣ %(rangeLabel)s\n"
+"(%(relativeRange)s) %(rangeUnit)s"
 
 #. Translation: For example: Range: 10 (+2) meters
 #: gui/common/tooltips.js:347
@@ -1006,7 +1026,9 @@ msgstr "%(attackType)s"
 #: gui/common/tooltips.js:473
 #, javascript-format
 msgid "%(attackLabel)s: %(effects)s, %(range)s, %(rate)s%(statusEffects)s%(splash)s"
-msgstr "%(splash)s%(statusEffects)s%(rate)s ،%(range)s ،%(effects)s :%(attackLabel)s"
+msgstr ""
+"،%(range)s ،%(effects)s :%(attackLabel)s\n"
+"%(rate)s%(statusEffects)s%(splash)s"
 
 #: gui/common/tooltips.js:484
 msgid "Attack:"
@@ -1239,12 +1261,12 @@ msgstr "%(maximum)s %(resourceIcon)s ﻰﻟﺇ %(minimum)s %(resourceIcon)s"
 #: gui/common/tooltips.js:948
 #, javascript-format
 msgid "Walls:  %(costs)s"
-msgstr "%(costs)s  :ﺭﺍﻮﺳﻷﺍ"
+msgstr "%(costs)s :ﺭﺍﻮﺳﻷﺍ"
 
 #: gui/common/tooltips.js:949
 #, javascript-format
 msgid "Towers:  %(costs)s"
-msgstr "%(costs)s  :ﺝﺍﺮﺑﻷﺍ"
+msgstr "%(costs)s :ﺝﺍﺮﺑﻷﺍ"
 
 #. Translation: Label in tooltip showing cost of a unit, structure or technology.
 #: gui/common/tooltips.js:957
@@ -1375,19 +1397,19 @@ msgstr ":ﻞﺒﻘﺘﺴﻳ"
 #. element will center the view on the selected entity.
 #: gui/common/tooltips.js:1226
 msgid "Left-click to focus."
-msgstr ".ﺎﻬﻴﻠﻋ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺰﻴﻛﺮﺘﻟ ﺮﺴﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr ".ﺎﻬﻴﻠﻋ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺰﻴﻛﺮﺘﻟ ﺮﻘﻧﺍ"
 
 #. Translation: Appears in a tooltip to indicate that left-clicking the corresponding GUI
 #. element will make the camera follow the selected unit.
 #: gui/common/tooltips.js:1232
 msgid "Left-click to follow."
-msgstr ".ﺎﻬﺘﻌﺑﺎﺘﻤﻟ ﺮﺴﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr ".ﺎﻬﺘﻌﺑﺎﺘﻤﻟ ﺮﻘﻧﺍ"
 
 #. Translation: Appears in a tooltip to indicate that right-clicking the corresponding GUI
 #. element will open the Template Details GUI page.
 #: gui/common/tooltips.js:1238
 msgid "Right-click for more information."
-msgstr ".ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﺽﺮﻌﻟ ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr ".ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﺽﺮﻌﻟ ﻻًﻮّﻄﻣ ﺮﻘﻧﺍ"
 
 #. Translation: Appears in a tooltip to indicate that clicking the corresponding GUI element
 #. will open the Template Details GUI page.
@@ -2005,11 +2027,17 @@ msgid ""
 "are advised to start by playing against a lower level AI (Sandbox or Very Easy). Change"
 " the AI level by clicking the gear icon next to the player you want to modify in the "
 "selection panel above."
-msgstr ".ﻰﻠﻋﻷﺍ ﻲﻓ ﺭﺎﻴﺘﺧﻻﺍ ﺔﺣﻮﻟ ﻲﻓ ﻪﻠﻳﺪﻌﺗ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺐﻋﻼﻟﺍ ﺐﻧﺎﺠﺑ ﺕﺍﺩﺍﺪﻋﻹﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﻯﻮﺘﺴﻣ ﺮﻴّﻏ .(ﺍﺪًﺟ ﻞﻬﺳ ﻭﺃ ﻲﺒﻳﺮﺠﺗ) ﻰﻧﺩﺃ ﻯﻮﺘﺴﻤﺑ ﻲﻋﺎﻨﻄﺻﺍ ﺀﺎﻛﺫ ﺪﺿ ﺐﻌﻠﻟﺎﺑ ﺀﺪﺒﻟﺎﺑ ﻥﻮﺋﺪﺘﺒﻤﻟﺍ ﺢﺼﻨﻳُ .ﺔﻴﺳﺎﺳﻷﺍ ﺐﻌﻠﻟﺍ ﺔﻤﻈﻧﺃ ﺪﻌﺑ ﺍﻮﻨﻘﺘﻳ ﻢﻟ ﻦﻳﺬﻟﺍ ﺩﺪﺠﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻰﻠﻋ ﺔﻳﺎﻐﻠﻟ ﺐﻌﺻ ﻪﻧﺈﻓ ،ﺱﺮﻤﺘﻤﻟﺍ ﺐﻋﻼﻟﺍ ﻰﻠﻋ ﺎﻴًﺒﺴﻧ ﻞﻬﺳ ﻲﺿﺍﺮﺘﻓﻻﺍ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﻯﻮﺘﺴﻣ ﻥﺃ ﻢﻏﺭ"
+msgstr ""
+"ﺐﻋﻼﻟﺍ ﻰﻠﻋ ﺎﻴًﺒﺴﻧ ﻞﻬﺳ ﻲﺿﺍﺮﺘﻓﻻﺍ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ ﻯﻮﺘﺴﻣ ﻥﺃ ﻢﻏﺭ\n"
+"ﺍﻮﻨﻘﺘﻳ ﻢﻟ ﻦﻳﺬﻟﺍ ﺩﺪﺠﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻰﻠﻋ ﺔﻳﺎﻐﻠﻟ ﺐﻌﺻ ﻪﻧﺈﻓ ،ﺱﺮﻤﺘﻤﻟﺍ\n"
+"ﺪﺿ ﺐﻌﻠﻟﺎﺑ ﺀﺪﺒﻟﺎﺑ ﻥﻮﺋﺪﺘﺒﻤﻟﺍ ﺢﺼﻨﻳُ .ﺔﻴﺳﺎﺳﻷﺍ ﺐﻌﻠﻟﺍ ﺔﻤﻈﻧﺃ ﺪﻌﺑ\n"
+"ﻯﻮﺘﺴﻣ ﺮﻴّﻏ .(ﺍﺪًﺟ ﻞﻬﺳ ﻭﺃ ﻲﺒﻳﺮﺠﺗ) ﻰﻧﺩﺃ ﻯﻮﺘﺴﻤﺑ ﻲﻋﺎﻨﻄﺻﺍ ﺀﺎﻛﺫ\n"
+"ﻱﺬﻟﺍ ﺐﻋﻼﻟﺍ ﺐﻧﺎﺠﺑ ﺕﺍﺩﺍﺪﻋﻹﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻲﻋﺎﻨﻄﺻﻻﺍ ﺀﺎﻛﺬﻟﺍ\n"
+".ﻰﻠﻋﻷﺍ ﻲﻓ ﺭﺎﻴﺘﺧﻻﺍ ﺔﺣﻮﻟ ﻲﻓ ﻪﻠﻳﺪﻌﺗ ﺪﻳﺮﺗ"
 
 #: gui/hotkeys/HotkeyMetadata.js:69
 msgid "Other Hotkeys"
-msgstr "ﻯﺮﺧﺃ ﺭﺎﺼﺘﺧﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr "ﻯﺮﺧﺃ ﺲﻤﻟ ﺕﺍﺀﺎﻤﻳﺇ"
 
 #: gui/hotkeys/HotkeyPicker.js:56
 #, javascript-format
@@ -2022,7 +2050,7 @@ msgstr "(ﻞﻴﺠﺴﺘﻠﻟ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ) "
 
 #: gui/hotkeys/HotkeyPicker.js:73 gui/hotkeys/HotkeyPicker.js:104
 msgid "Enter new Hotkey, hold to register."
-msgstr ".ﻪﻠﻴﺠﺴﺘﻟ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍﻭ ﺍﺪًﻳﺪﺟ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻞﺧﺩﺃ"
+msgstr ".ﻪﻠﻴﺠﺴﺘﻟ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍﻭ ﺍﺪًﻳﺪﺟ ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﻞﺧﺩﺃ"
 
 #: gui/hotkeys/HotkeyPicker.js:106
 msgctxt "Unassigned hotkey"
@@ -2035,18 +2063,18 @@ msgstr " :ﻊﻣ ﺽﺭﺎﻌﺘﻳ ﺪﻗ"
 
 #: gui/hotkeys/HotkeysPage.js:75
 msgid "All Hotkeys"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ ﻊﻴﻤﺟ"
+msgstr "ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ ﻊﻴﻤﺟ"
 
 #: gui/hotkeys/HotkeysPage.js:109
 msgid "All available hotkeys."
-msgstr ".ﺔﺣﺎﺘﻤﻟﺍ ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ ﻊﻴﻤﺟ"
+msgstr ".ﺔﺣﺎﺘﻤﻟﺍ ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ ﻊﻴﻤﺟ"
 
 #: gui/hotkeys/HotkeysPage.js:147
 msgid ""
 "Reset all hotkeys to default values?\n"
 "WARNING: this cannot be reversed."
 msgstr ""
-"؟ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺎﻬﻤﻴﻗ ﻰﻟﺇ ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ ﻊﻴﻤﺟ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ ﺪﻳﺮﺗ ﻞﻫ\n"
+"؟ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺎﻬﻤﻴﻗ ﻰﻟﺇ ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ ﻊﻴﻤﺟ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ ﺪﻳﺮﺗ ﻞﻫ\n"
 ".ﺀﺍﺮﺟﻹﺍ ﺍﺬﻫ ﻦﻋ ﻊﺟﺍﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ :ﺮﻳﺬﺤﺗ"
 
 #: gui/hotkeys/HotkeysPage.js:148 gui/pregame/MainMenuItems.js:291
@@ -2094,23 +2122,23 @@ msgstr "ﺔﻇﻮﻔﺤﻤﻟﺍ ﺮﻴﻏ ﺕﺍﺮﻴﻴﻐﺘﻟﺍ ﻊﻴﻀ
 
 #: gui/hotkeys/hotkeys.xml:72
 msgid "Hotkey"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ"
+msgstr "ﺭﺰﻟﺍ ﺔﺴﻤﻟ"
 
 #: gui/hotkeys/hotkeys.xml:76
 msgid "Hotkey Description"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻒﺻﻭ"
+msgstr "ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻒﺻﻭ"
 
 #: gui/hotkeys/hotkeys.xml:80
 msgid "Click on any mapping to modify it.\\n You may have up to 4 different hotkeys."
-msgstr ".ﺔﻔﻠﺘﺨﻣ ﺭﺎﺼﺘﺧﺍ ﺢﻴﺗﺎﻔﻣ 4 ﻰﺘﺣ ﻦﻴﻴﻌﺗ ﻚﻨﻜﻤﻳ n\\.ﻪﻠﻳﺪﻌﺘﻟ ﻦﻴﻴﻌﺗ ﻱﺃ ﻰﻠﻋ ﺮﻘﻧﺍ"
+msgstr ".ﺔﻔﻠﺘﺨﻣ ﺲﻤﻟ ﺕﺍﺀﺎﻤﻳﺇ 4 ﻰﺘﺣ ﻦﻴﻴﻌﺗ ﻚﻨﻜﻤﻳ n\\.ﻪﻠﻳﺪﻌﺘﻟ ﻦﻴﻴﻌﺗ ﻱﺃ ﻰﻠﻋ ﺮﻘﻧﺍ"
 
 #: gui/hotkeys/hotkeys.xml:90
 msgid "Click to set the hotkey"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻦﻴﻴﻌﺘﻟ ﺮﻘﻧﺍ"
+msgstr "ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻦﻴﻴﻌﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/hotkeys/hotkeys.xml:94
 msgid "Click to delete the hotkey"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻑﺬﺤﻟ ﺮﻘﻧﺍ"
+msgstr "ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻑﺬﺤﻟ ﺮﻘﻧﺍ"
 
 #: gui/hotkeys/hotkeys.xml:106 gui/locale/locale.xml:45
 #: gui/locale_advanced/locale_advanced.xml:74
@@ -2123,7 +2151,7 @@ msgstr "ﺓﺬﻓﺎﻨﻟﺍ ﻕﻼﻏﺇﻭ ﺕﺍﺮﻴﻴﻐﺘﻟﺍ ﻖﻴ
 
 #: gui/hotkeys/hotkeys.xml:112
 msgid "The hotkeys will not be modified"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ ﻞﻳﺪﻌﺗ ﻥﻭﺩ ﺀﺎﻐﻟﺇ"
+msgstr "ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ ﻞﻳﺪﻌﺗ ﻥﻭﺩ ﺀﺎﻐﻟﺇ"
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2133,7 +2161,7 @@ msgstr "ﺍﺮﻴﻣﺎﻜﻟﺍ"
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
 msgid "Camera-related hotkeys."
-msgstr ".ﺍﺮﻴﻣﺎﻜﻟﺎﺑ ﺔﺻﺎﺨﻟﺍ ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr ".ﺍﺮﻴﻣﺎﻜﻟﺎﺑ ﺔﺻﺎﺨﻟﺍ ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ"
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2258,12 +2286,16 @@ msgstr ".ﺲﻳﺭﺎﻀﺘﻟﺍ ﻝﻮﺣ ﺔﻋﺎﺴﻟﺍ ﺏﺭﺎﻘﻋ �
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
 msgid "Rotate camera clockwise around terrain - the effect depends on FPS."
-msgstr ".ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ ﻰﻠﻋ ﺮﻴﺛﺄﺘﻟﺍ ﺭﺍﺪﻘﻣ ﺪﻤﺘﻌﻳﻭ ،ﺲﻳﺭﺎﻀﺘﻟﺍ ﻝﻮﺣ ﺔﻋﺎﺴﻟﺍ ﺏﺭﺎﻘﻋ ﻩﺎﺠﺗﺎﺑ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺮﻳﻭﺪﺗ"
+msgstr ""
+"ﺭﺍﺪﻘﻣ ﺪﻤﺘﻌﻳﻭ ،ﺲﻳﺭﺎﻀﺘﻟﺍ ﻝﻮﺣ ﺔﻋﺎﺴﻟﺍ ﺏﺭﺎﻘﻋ ﻩﺎﺠﺗﺎﺑ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺮﻳﻭﺪﺗ\n"
+".ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ ﻰﻠﻋ ﺮﻴﺛﺄﺘﻟﺍ"
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
 msgid "Rotate camera counterclockwise around terrain - the effect depends on FPS."
-msgstr ".ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ ﻰﻠﻋ ﺮﻴﺛﺄﺘﻟﺍ ﺭﺍﺪﻘﻣ ﺪﻤﺘﻌﻳﻭ ،ﺲﻳﺭﺎﻀﺘﻟﺍ ﻝﻮﺣ ﺔﻋﺎﺴﻟﺍ ﺏﺭﺎﻘﻋ ﻩﺎﺠﺗﺍ ﺲﻜﻋ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺮﻳﻭﺪﺗ"
+msgstr ""
+"ﺪﻤﺘﻌﻳﻭ ،ﺲﻳﺭﺎﻀﺘﻟﺍ ﻝﻮﺣ ﺔﻋﺎﺴﻟﺍ ﺏﺭﺎﻘﻋ ﻩﺎﺠﺗﺍ ﺲﻜﻋ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺮﻳﻭﺪﺗ\n"
+".ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ ﻰﻠﻋ ﺮﻴﺛﺄﺘﻟﺍ ﺭﺍﺪﻘﻣ"
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2273,7 +2305,7 @@ msgstr "ﺍﺮﻴﻣﺎﻜﻟﺍ ﻚﻳﺮﺤﺗ"
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
 msgid "Enable scrolling by moving the mouse."
-msgstr ".ﺓﺭﺄﻔﻟﺍ ﻚﻳﺮﺤﺘﺑ ﺮﻳﺮﻤﺘﻟﺍ ﻞﻴﻌﻔﺗ"
+msgstr ".ﺲﻤﻠﻟﺍ ﻚﻳﺮﺤﺘﺑ ﺮﻳﺮﻤﺘﻟﺍ ﻞﻴﻌﻔﺗ"
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2468,12 +2500,12 @@ msgstr "ﺔﻋﺎﺴﻟﺍ ﺏﺭﺎﻘﻋ ﻩﺎﺠﺗﺍ ﺲﻜﻋ ﺍﺮﻴ�
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "General"
-msgstr "ﻡﺎﻋ"
+msgstr "ﻢﻜﺤﺘﻟﺍﻭ ﻡﺎﻋ"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "General hotkeys."
-msgstr ".ﺔﻣﺎﻋ ﺭﺎﺼﺘﺧﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr ".ﺔﻣﺎﻋ ﺲﻤﻟ ﺕﺍﺀﺎﻤﻳﺇ"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
@@ -2543,7 +2575,9 @@ msgstr "ﺔﻴﺋﺎﻤﻟﺍ ﺔﻣﻼﻌﻟﺍ ﺀﺎﻔﺧﺇ/ﺭﺎﻬﻇﺇ
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Toggle product/company watermark for official screenshots."
-msgstr ".ﺎﻫﺅﺎﻔﺧﺇ ﻭﺃ ﺔﻴﻤﺳﺮﻟﺍ ﺔﺷﺎﺸﻟﺍ ﺕﺎﻄﻘﻟ ﻲﻓ ﺔﻴﺋﺎﻤﻟﺍ ﺔﻛﺮﺸﻟﺍ ﻭﺃ ﺞﺘﻨﻤﻟﺍ ﺔﻣﻼﻋ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﺔﻴﻤﺳﺮﻟﺍ ﺔﺷﺎﺸﻟﺍ ﺕﺎﻄﻘﻟ ﻲﻓ ﺔﻴﺋﺎﻤﻟﺍ ﺔﻛﺮﺸﻟﺍ ﻭﺃ ﺞﺘﻨﻤﻟﺍ ﺔﻣﻼﻋ ﺭﺎﻬﻇﺇ\n"
+".ﺎﻫﺅﺎﻔﺧﺇ ﻭﺃ"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
@@ -2588,14 +2622,16 @@ msgstr ".ﺔﻈﻓﺎﺤﻟﺍ ﻰﻟﺇ ﻪﺨﺴﻧﻭ ﺩﺪّﺤﻤﻟﺍ �
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Custom exit to desktop"
-msgstr "(ﺺﺼّﺨﻣ ﺡﺎﺘﻔﻣ) ﺐﺘﻜﻤﻟﺍ ﺢﻄﺳ ﻰﻟﺇ ﺝﻭﺮﺨﻟﺍ"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid ""
 "Custom hotkey to trigger exit-to-desktop. The native hotkeys (Alt+F4 / Cmd+Q / etc.) "
 "are always active."
-msgstr ".ﺎﻤًﺋﺍﺩ ﻞﻤﻌﺗ (ﺦﻟﺇ / Cmd+Q / Alt+F4) ﺔﻴﻠﺻﻷﺍ ﻡﺎﻈﻨﻟﺍ ﺢﻴﺗﺎﻔﻣ .ﺐﺘﻜﻤﻟﺍ ﺢﻄﺳ ﻰﻟﺇ ﺝﻭﺮﺨﻠﻟ ﺺﺼّﺨﻣ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ"
+msgstr ""
+"ﺔﻴﻠﺻﻷﺍ ﻡﺎﻈﻨﻟﺍ ﺢﻴﺗﺎﻔﻣ .ﺐﺘﻜﻤﻟﺍ ﺢﻄﺳ ﻰﻟﺇ ﺝﻭﺮﺨﻠﻟ ﺺﺼّﺨﻣ ﻊﻳﺮﺳ ﺀﺍﺮﺟﺇ\n"
+".ﺎﻤًﺋﺍﺩ ﻞﻤﻌﺗ (ﺦﻟﺇ / Cmd+Q / Alt+F4)"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
@@ -2720,12 +2756,12 @@ msgstr ".ﺮﺷﺆﻤﻟﺍ ﻦﻴﻤﻳ ﺔﻌﻗﺍﻮﻟﺍ ﺔﻤﻠﻜﻟ�
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Toggle mouse grab"
-msgstr "ﺓﺬﻓﺎﻨﻟﺍ ﻲﻓ ﺓﺭﺄﻔﻟﺍ ﺮﺼﺣ"
+msgstr "ﺓﺬﻓﺎﻨﻟﺍ ﻲﻓ ﺲﻤﻠﻟﺍ ﺮﺼﺣ"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Constrain to window boundaries or release the mouse."
-msgstr ".ﺎﻫﺮﻳﺮﺤﺗ ﻭﺃ ﺓﺬﻓﺎﻨﻟﺍ ﺩﻭﺪﺣ ﻞﺧﺍﺩ ﺓﺭﺄﻔﻟﺍ ﺮﺼﺣ"
+msgstr ".ﺎﻫﺮﻳﺮﺤﺗ ﻭﺃ ﺓﺬﻓﺎﻨﻟﺍ ﺩﻭﺪﺣ ﻞﺧﺍﺩ ﺲﻤﻠﻟﺍ ﺮﺼﺣ"
 
 #: gui/hotkeys/spec/gamesetup.json
 msgctxt "hotkey metadata"
@@ -2735,7 +2771,7 @@ msgstr "ﺔﺒﻌﻠﻟﺍ ﺩﺍﺪﻋﺇ"
 #: gui/hotkeys/spec/gamesetup.json
 msgctxt "hotkey metadata"
 msgid "Hotkeys active in the game setup screen."
-msgstr ".ﺔﺒﻌﻠﻟﺍ ﺩﺍﺪﻋﺇ ﺔﺷﺎﺷ ﻲﻓ ﺔﻠﻣﺎﻌﻟﺍ ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr ".ﺔﺒﻌﻠﻟﺍ ﺩﺍﺪﻋﺇ ﺔﺷﺎﺷ ﻲﻓ ﺔﻠﻣﺎﻌﻟﺍ ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ"
 
 #: gui/hotkeys/spec/gamesetup.json
 msgctxt "hotkey metadata"
@@ -2755,7 +2791,7 @@ msgstr "ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ"
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "In-game hotkeys."
-msgstr ".ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr ".ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -2955,7 +2991,9 @@ msgstr "ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺮﻣﻷﺍ ﺔﻓﺎ�
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "Modifier to queue unit orders instead of replacing."
-msgstr ".ﺔﻴﻟﺎﺤﻟﺍ ﺮﻣﺍﻭﻷﺍ ﻝﺍﺪﺒﺘﺳﺍ ﻝﺪﺑ ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺍﻭﺃ ﺔﻓﺎﺿﻹ ﻞﻳﺪﻌﺗ ﺡﺎﺘﻔﻣ"
+msgstr ""
+"ﻝﺪﺑ ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺕﺍﺪﺣﻮﻟﺍ ﺮﻣﺍﻭﺃ ﺔﻓﺎﺿﻹ ﻞﻳﺪﻌﺗ ﺡﺎﺘﻔﻣ\n"
+".ﺔﻴﻟﺎﺤﻟﺍ ﺮﻣﺍﻭﻷﺍ ﻝﺍﺪﺒﺘﺳﺍ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3025,7 +3063,9 @@ msgstr "ﺪﺣﺍﻭ ﻉﻮﻧ ﻦﻣ ﺕﺍﺪﺣﻭ ﺪﻳﺪﺤﺗ ﺀﺎﻐ�
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "Modifier to deselect units when clicking group icon, instead of selecting."
-msgstr ".ﺎﻫﺪﻳﺪﺤﺗ ﻦﻣ ﻻًﺪﺑ ،ﺔﻋﻮﻤﺠﻤﻟﺍ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺍ ﺪﻨﻋ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﻹ ﻞﻳﺪﻌﺗ ﺡﺎﺘﻔﻣ"
+msgstr ""
+"ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﺮﻘﻨﻟﺍ ﺪﻨﻋ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﻹ ﻞﻳﺪﻌﺗ ﺡﺎﺘﻔﻣ\n"
+".ﺎﻫﺪﻳﺪﺤﺗ ﻦﻣ ﻻًﺪﺑ ،ﺔﻋﻮﻤﺠﻤﻟﺍ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3067,7 +3107,9 @@ msgctxt "hotkey metadata"
 msgid ""
 "Switch between null default formation and the last default formation used (defaults to "
 "'box')."
-msgstr ".(ﺎﻴًﺿﺍﺮﺘﻓﺍ «ﻊﺑﺮﻤﻟﺍ» ﻮﻫﻭ) ﻡﺪﺨﺘُﺳﺍ ﻲﺿﺍﺮﺘﻓﺍ ﻞﻴﻜﺸﺗ ﺮﺧﺁﻭ ﻲﺿﺍﺮﺘﻓﺍ ﻞﻴﻜﺸﺗ ﻡﺍﺪﺨﺘﺳﺍ ﻡﺪﻋ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ"
+msgstr ""
+"ﻲﺿﺍﺮﺘﻓﺍ ﻞﻴﻜﺸﺗ ﺮﺧﺁﻭ ﻲﺿﺍﺮﺘﻓﺍ ﻞﻴﻜﺸﺗ ﻡﺍﺪﺨﺘﺳﺍ ﻡﺪﻋ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ\n"
+".(ﺎﻴًﺿﺍﺮﺘﻓﺍ «ﻊﺑﺮﻤﻟﺍ» ﻮﻫﻭ) ﻡﺪﺨﺘُﺳﺍ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3177,7 +3219,7 @@ msgstr "(ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ) ﻪﻴﺒﻨﺗ ﺓﺭﺎﺷﺇ"
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "Set the cursor to Flare while this hotkey is pressed."
-msgstr ".ﺎﻃًﻮﻐﻀﻣ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻡﺍﺩ ﺎﻣ ﻪﻴﺒﻨﺗ ﺓﺭﺎﺷﺇ ﻰﻟﺇ ﺮﺷﺆﻤﻟﺍ ﻞﻳﻮﺤﺗ"
+msgstr ".ﺎﻃًﻮﻐﻀﻣ ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻡﺍﺩ ﺎﻣ ﻪﻴﺒﻨﺗ ﺓﺭﺎﺷﺇ ﻰﻟﺇ ﺮﺷﺆﻤﻟﺍ ﻞﻳﻮﺤﺗ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3187,7 +3229,7 @@ msgstr "(ﻞﻳﺪﺒﺘﻟﺍ ﻊﺿﻭ) ﻪﻴﺒﻨﺗ ﺓﺭﺎﺷﺇ"
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "Set the cursor to Flare. The hotkey can be released."
-msgstr ".ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﺕﻼﻓﺇ ﻦﻜﻤﻳﻭ ،ﻪﻴﺒﻨﺗ ﺓﺭﺎﺷﺇ ﻰﻟﺇ ﺮﺷﺆﻤﻟﺍ ﻞﻳﻮﺤﺗ"
+msgstr ".ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﺕﻼﻓﺇ ﻦﻜﻤﻳﻭ ،ﻪﻴﺒﻨﺗ ﺓﺭﺎﺷﺇ ﻰﻟﺇ ﺮﺷﺆﻤﻟﺍ ﻞﻳﻮﺤﺗ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3199,7 +3241,9 @@ msgctxt "hotkey metadata"
 msgid ""
 "Send the selected units on attack move to the specified location after dropping "
 "resources."
-msgstr ".ﺩﺭﺍﻮﻣ ﻦﻣ ﻪﻠﻤﺤﺗ ﺎﻣ ﻢﻴﻠﺴﺗ ﺪﻌﺑ ﺩﺪّﺤﻤﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻰﻟﺇ ﻡﻮﺠﻬﻟﺍﻭ ﻙﺮﺤﺘﻟﺍ ﺮﻣﺄﺑ ﺓﺩﺪّﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﺳﺭﺇ"
+msgstr ""
+"ﺩﺪّﺤﻤﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻰﻟﺇ ﻡﻮﺠﻬﻟﺍﻭ ﻙﺮﺤﺘﻟﺍ ﺮﻣﺄﺑ ﺓﺩﺪّﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﺳﺭﺇ\n"
+".ﺩﺭﺍﻮﻣ ﻦﻣ ﻪﻠﻤﺤﺗ ﺎﻣ ﻢﻴﻠﺴﺗ ﺪﻌﺑ"
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3219,7 +3263,7 @@ msgstr "ﺐﻌﻠﻟﺍ ﺔﻬﺟﺍﻭ"
 #: gui/hotkeys/spec/ingamegui.json
 msgctxt "hotkey metadata"
 msgid "Hotkeys for the in-game user interface."
-msgstr ".ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﻡﺪﺨﺘﺴﻤﻟﺍ ﺔﻬﺟﺍﻭ ﺭﺎﺼﺘﺧﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr ".ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﻡﺪﺨﺘﺴﻤﻟﺍ ﺔﻬﺟﺍﻭ ﺲﻤﻟ ﺕﺍﺀﺎﻤﻳﺇ"
 
 #: gui/hotkeys/spec/ingamegui.json
 msgctxt "hotkey metadata"
@@ -3231,7 +3275,9 @@ msgctxt "hotkey metadata"
 msgid ""
 "Make a temporary save of the game that can be loaded with quickload. Quicksaving always"
 " overwrites the previous save."
-msgstr ".ﻖﺑﺎﺴﻟﺍ ﻆﻔﺤﻟﺍ ﺎﻤًﺋﺍﺩ ﻊﻳﺮﺴﻟﺍ ﻆﻔﺤﻟﺍ ﻝﺪﺒﺘﺴﻳﻭ .ﻊﻳﺮﺴﻟﺍ ﻞﻴﻤﺤﺘﻟﺎﺑ ﺎﻬﺗﺩﺎﻌﺘﺳﺍ ﻦﻜﻤﻳ ﺚﻴﺤﺑ ﺎﺘًﻗﺆﻣ ﺔﺒﻌﻠﻟﺍ ﻆﻔﺣ"
+msgstr ""
+"ﻝﺪﺒﺘﺴﻳﻭ .ﻊﻳﺮﺴﻟﺍ ﻞﻴﻤﺤﺘﻟﺎﺑ ﺎﻬﺗﺩﺎﻌﺘﺳﺍ ﻦﻜﻤﻳ ﺚﻴﺤﺑ ﺎﺘًﻗﺆﻣ ﺔﺒﻌﻠﻟﺍ ﻆﻔﺣ\n"
+".ﻖﺑﺎﺴﻟﺍ ﻆﻔﺤﻟﺍ ﺎﻤًﺋﺍﺩ ﻊﻳﺮﺴﻟﺍ ﻆﻔﺤﻟﺍ"
 
 #: gui/hotkeys/spec/ingamegui.json
 msgctxt "hotkey metadata"
@@ -3443,7 +3489,9 @@ msgctxt "hotkey metadata"
 msgid ""
 "Toggle display of status bars e.g. health indicator for all your buildings/units on the"
 " map (including unselected)."
-msgstr ".ﺎﻫﺅﺎﻔﺧﺇ ﻭﺃ (ﺓﺩﺪّﺤﻤﻟﺍ ﺮﻴﻏ ﺎﻬﻴﻓ ﺎﻤﺑ) ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﻚﺗﺍﺪﺣﻭﻭ ﻚﻴﻧﺎﺒﻣ ﻊﻴﻤﺠﻟ ،ﺔﺤﺼﻟﺍ ﺮﺷﺆﻣ ﻞﺜﻣ ،ﺔﻟﺎﺤﻟﺍ ﺔﻃﺮﺷﺃ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﻰﻠﻋ ﻚﺗﺍﺪﺣﻭﻭ ﻚﻴﻧﺎﺒﻣ ﻊﻴﻤﺠﻟ ،ﺔﺤﺼﻟﺍ ﺮﺷﺆﻣ ﻞﺜﻣ ،ﺔﻟﺎﺤﻟﺍ ﺔﻃﺮﺷﺃ ﺭﺎﻬﻇﺇ\n"
+".ﺎﻫﺅﺎﻔﺧﺇ ﻭﺃ (ﺓﺩﺪّﺤﻤﻟﺍ ﺮﻴﻏ ﺎﻬﻴﻓ ﺎﻤﺑ) ﺔﻄﻳﺮﺨﻟﺍ"
 
 #: gui/hotkeys/spec/ingamegui.json
 msgctxt "hotkey metadata"
@@ -3553,7 +3601,7 @@ msgstr "ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ"
 #: gui/hotkeys/spec/selection.json
 msgctxt "hotkey metadata"
 msgid "Hotkeys relating to modifying unit selection."
-msgstr ".ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ ﻞﻳﺪﻌﺘﺑ ﺔﺻﺎﺨﻟﺍ ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr ".ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ ﻞﻳﺪﻌﺘﺑ ﺔﺻﺎﺨﻟﺍ ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ"
 
 #: gui/hotkeys/spec/selection.json
 msgctxt "hotkey metadata"
@@ -4036,7 +4084,10 @@ msgstr "ﻞﻴﻤﺤﺗ"
 msgid ""
 "This savegame needs 0 A.D. version %(requiredCompatibleVersion)s or compatible. You are"
 " running version %(currentVersion)s, compatible down to %(compatibleVersion)s."
-msgstr ".%(compatibleVersion)s ﻰﺘﺣ ﺎﻋًﻮﺟﺭ ﻖﻓﺍﻮﺘﻣ ﻮﻫﻭ ،%(currentVersion)s ﻲﻟﺎﺤﻟﺍ ﻙﺭﺍﺪﺻﺇﻭ .ﻪﻌﻣ ﺎﻘًﻓﺍﻮﺘﻣ ﺍﺭًﺍﺪﺻﺇ ﻭﺃ %(requiredCompatibleVersion)s A.D. 0 ﺭﺍﺪﺻﺇ ﻆﻔﺤﻟﺍ ﺍﺬﻫ ﺐﻠﻄﺘﻳ"
+msgstr ""
+"ﻭﺃ %(requiredCompatibleVersion)s A.D. 0 ﺭﺍﺪﺻﺇ ﻆﻔﺤﻟﺍ ﺍﺬﻫ ﺐﻠﻄﺘﻳ\n"
+"ﻮﻫﻭ ،%(currentVersion)s ﻲﻟﺎﺤﻟﺍ ﻙﺭﺍﺪﺻﺇﻭ .ﻪﻌﻣ ﺎﻘًﻓﺍﻮﺘﻣ ﺍﺭًﺍﺪﺻﺇ\n"
+".%(compatibleVersion)s ﻰﺘﺣ ﺎﻋًﻮﺟﺭ ﻖﻓﺍﻮﺘﻣ"
 
 #: gui/loadgame/SavegameLoader.js:47
 msgid "This savegame needs an older version of 0 A.D."
@@ -4164,7 +4215,9 @@ msgstr ":ﺔﺑﺎﺘﻜﻟﺍ ﻡﺎﻈﻧ"
 msgid ""
 "Optional four-letter script code part following the language code (as listed in ISO "
 "15924)"
-msgstr "(ISO 15924 ﻲﻓ ﺎﻤﻛ) ﺔﻐﻠﻟﺍ ﺰﻣﺭ ﻲﻠﻳ ﻱﺬﻟﺍﻭ ،ﻑﺮﺣﺃ ﺔﻌﺑﺭﺃ ﻦﻣ ﻥﻮّﻜﻤﻟﺍ ،ﺔﺑﺎﺘﻜﻟﺍ ﻡﺎﻈﻧ ﺰﻣﺮﺑ ﺹﺎﺨﻟﺍ ﻱﺭﺎﻴﺘﺧﻻﺍ ﺀﺰﺠﻟﺍ"
+msgstr ""
+"ﺔﻌﺑﺭﺃ ﻦﻣ ﻥﻮّﻜﻤﻟﺍ ،ﺔﺑﺎﺘﻜﻟﺍ ﻡﺎﻈﻧ ﺰﻣﺮﺑ ﺹﺎﺨﻟﺍ ﻱﺭﺎﻴﺘﺧﻻﺍ ﺀﺰﺠﻟﺍ\n"
+"(ISO 15924 ﻲﻓ ﺎﻤﻛ) ﺔﻐﻠﻟﺍ ﺰﻣﺭ ﻲﻠﻳ ﻱﺬﻟﺍﻭ ،ﻑﺮﺣﺃ"
 
 #: gui/locale_advanced/locale_advanced.xml:41
 msgid "Variant (unused):"
@@ -4368,7 +4421,9 @@ msgstr "(%(max)s :ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ ،%(min)s :ﻰﻧﺩﻷﺍ ﺪﺤ
 
 #: gui/options/options.js:365
 msgid "Resetting the options will erase your saved settings. Do you want to continue?"
-msgstr "؟ﺔﻌﺑﺎﺘﻤﻟﺍ ﺪﻳﺮﺗ ﻞﻫ .ﺔﻇﻮﻔﺤﻤﻟﺍ ﻚﺗﺍﺩﺍﺪﻋﺇ ﻮﺤﻣ ﻰﻟﺇ ﺕﺍﺭﺎﻴﺨﻟﺍ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ ﻱﺩﺆﺘﺳ"
+msgstr ""
+"ﺪﻳﺮﺗ ﻞﻫ .ﺔﻇﻮﻔﺤﻤﻟﺍ ﻚﺗﺍﺩﺍﺪﻋﺇ ﻮﺤﻣ ﻰﻟﺇ ﺕﺍﺭﺎﻴﺨﻟﺍ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ ﻱﺩﺆﺘﺳ\n"
+"؟ﺔﻌﺑﺎﺘﻤﻟﺍ"
 
 #: gui/options/options.js:429
 msgid "Some setting values are invalid! Are you sure you want to save them?"
@@ -4380,7 +4435,7 @@ msgstr "؟ﺓﺬﻓﺎﻨﻟﺍ ﻩﺬﻫ ﻕﻼﻏﺇ ﺪﻳﺮﺗ ﻞﻫ .ﺔ�
 
 #: gui/options/options.json
 msgid "General"
-msgstr "ﻡﺎﻋ"
+msgstr "ﻢﻜﺤﺘﻟﺍﻭ ﻡﺎﻋ"
 
 #: gui/options/options.json
 msgid "Change general options."
@@ -4400,7 +4455,9 @@ msgstr "(ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ) ﺐﻋﻼﻟﺍ ﻢﺳﺍ"
 
 #: gui/options/options.json
 msgid "How you want to be addressed in multiplayer matches (except lobby)."
-msgstr ".(ﺔﻫﺩﺮﻟﺍ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﻪﺑ ﻑﺮﻌﺗُ ﻥﺃ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﻢﺳﻻﺍ"
+msgstr ""
+"ﺀﺎﻨﺜﺘﺳﺎﺑ) ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﻪﺑ ﻑﺮﻌﺗُ ﻥﺃ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﻢﺳﻻﺍ\n"
+".(ﺔﻫﺩﺮﻟﺍ"
 
 #: gui/options/options.json
 msgid "Background pause"
@@ -4418,7 +4475,9 @@ msgstr "ﺐﻴﺣﺮﺘﻟﺍ ﺔﺷﺎﺷ ﻞﻴﻌﻔﺗ"
 msgid ""
 "If you disable it, the welcome screen will still appear, each time a new version is "
 "available. You can always launch it from the main menu."
-msgstr ".ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻦﻣ ﺖﻗﻭ ﻱﺃ ﻲﻓ ﺎﻬﺤﺘﻓ ﻚﻨﻜﻤﻳﻭ .ﺪﻳﺪﺟ ﺭﺍﺪﺻﺇ ﺮﻓﻮﺗ ﺪﻨﻋ ﺐﻴﺣﺮﺘﻟﺍ ﺔﺷﺎﺷ ﺮﻬﻈﺘﺳ ،ﺎﻬﺘﻠﻄّﻋ ﻮﻟ ﻰﺘﺣ"
+msgstr ""
+"ﻚﻨﻜﻤﻳﻭ .ﺪﻳﺪﺟ ﺭﺍﺪﺻﺇ ﺮﻓﻮﺗ ﺪﻨﻋ ﺐﻴﺣﺮﺘﻟﺍ ﺔﺷﺎﺷ ﺮﻬﻈﺘﺳ ،ﺎﻬﺘﻠﻄّﻋ ﻮﻟ ﻰﺘﺣ\n"
+".ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻦﻣ ﺖﻗﻭ ﻱﺃ ﻲﻓ ﺎﻬﺤﺘﻓ"
 
 #: gui/options/options.json
 msgid "Graphics (general)"
@@ -4444,7 +4503,9 @@ msgstr "ﺔﻗﺪﻟﺍ ﺱﺎﻴﻘﻣ"
 msgid ""
 "A smaller scale makes rendering faster but produces a more blurry picture, a large "
 "scale makes rendering slower but produces a better picture."
-msgstr ".ﺢﺿﻭﺃ ﺓﺭﻮﺼﻟﺍﻭ ﺄﻄﺑﺃ ﺽﺮﻌﻟﺍ ﻥﺎﻛ ﺮﺒُﻛ ﺎﻤﻠﻛﻭ ،ﺔﻴﺑﺎﺒﺿ ﺮﺜﻛﺃ ﺓﺭﻮﺼﻟﺍﻭ ﻉﺮﺳﺃ ﺽﺮﻌﻟﺍ ﻥﺎﻛ ﺱﺎﻴﻘﻤﻟﺍ ﺮﻐُﺻ ﺎﻤﻠﻛ"
+msgstr ""
+"ﺎﻤﻠﻛﻭ ،ﺔﻴﺑﺎﺒﺿ ﺮﺜﻛﺃ ﺓﺭﻮﺼﻟﺍﻭ ﻉﺮﺳﺃ ﺽﺮﻌﻟﺍ ﻥﺎﻛ ﺱﺎﻴﻘﻤﻟﺍ ﺮﻐُﺻ ﺎﻤﻠﻛ\n"
+".ﺢﺿﻭﺃ ﺓﺭﻮﺼﻟﺍﻭ ﺄﻄﺑﺃ ﺽﺮﻌﻟﺍ ﻥﺎﻛ ﺮﺒُﻛ"
 
 #: gui/options/options.json
 msgid "50%"
@@ -4471,7 +4532,10 @@ msgid ""
 "Advanced upscale technique. For better results, use FSR with antialiasing enabled. "
 "Using it with the OpenGL backend may have some issues, consider using Vulkan backend "
 "instead."
-msgstr ".ﻪﻨﻣ ﻻًﺪﺑ Vulkan ﺽﺮﻋ ﻙﺮﺤﻣ ﺏﺮّﺟ ؛ﺕﻼﻜﺸﻤﻟﺍ ﺾﻌﺑ OpenGL ﺽﺮﻋ ﻙﺮﺤﻣ ﻊﻣ ﺎﻬﻣﺍﺪﺨﺘﺳﺍ ﺐﺒﺴﻳ ﺪﻗﻭ .FSR ﻊﻣ ﺝﺮّﻌﺘﻟﺍ ﻊﻨﻣ ﻞﻌّﻓ ،ﻞﻀﻓﺃ ﺞﺋﺎﺘﻧ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ .ﺔﻣﺪﻘﺘﻣ ﺔﻗﺩ ﻊﻓﺭ ﺔﻴﻨﻘﺗ"
+msgstr ""
+"ﺝﺮّﻌﺘﻟﺍ ﻊﻨﻣ ﻞﻌّﻓ ،ﻞﻀﻓﺃ ﺞﺋﺎﺘﻧ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ .ﺔﻣﺪﻘﺘﻣ ﺔﻗﺩ ﻊﻓﺭ ﺔﻴﻨﻘﺗ\n"
+"؛ﺕﻼﻜﺸﻤﻟﺍ ﺾﻌﺑ OpenGL ﺽﺮﻋ ﻙﺮﺤﻣ ﻊﻣ ﺎﻬﻣﺍﺪﺨﺘﺳﺍ ﺐﺒﺴﻳ ﺪﻗﻭ .FSR ﻊﻣ\n"
+".ﻪﻨﻣ ﻻًﺪﺑ Vulkan ﺽﺮﻋ ﻙﺮﺤﻣ ﺏﺮّﺟ"
 
 #: gui/options/options.json
 msgid "Bilinear"
@@ -4499,7 +4563,7 @@ msgstr ".ﻲﻧﺎﺒﻤﻟﺍ ﻒﻠﺧ ﺔﻌﻗﺍﻮﻟﺍ ﺕﺍﺪﺣﻮ�
 
 #: gui/options/options.json
 msgid "Particles"
-msgstr "ﺕﺎﻤﻴﺴﺠﻟﺍ"
+msgstr "ﺕﺍﺮﺛﺆﻤﻟﺍﻭ ﺕﺎﻤﻴﺴﺠﻟﺍ"
 
 #: gui/options/options.json
 msgid "Enable particles."
@@ -4521,17 +4585,21 @@ msgstr "ﻢﺋﺍﻮﻘﻟﺍ ﻲﻓ ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ ﺪﻳ�
 msgid ""
 "To save CPU workload, throttle render frequency in all menus. Set to maximum to disable"
 " throttling."
-msgstr ".ﺪﻳﺪﺤﺘﻟﺍ ﻞﻴﻄﻌﺘﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ ﻰﻠﻋ ﻪﻄﺒﺿﺍﻭ .ﻢﺋﺍﻮﻘﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﺽﺮﻌﻟﺍ ﻝﺪﻌﻣ ﺩﺪّﺣ ،ﺞﻟﺎﻌﻤﻟﺍ ﺀﺐﻋ ﻒﻴﻔﺨﺘﻟ"
+msgstr ""
+"ﻪﻄﺒﺿﺍﻭ .ﻢﺋﺍﻮﻘﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﺽﺮﻌﻟﺍ ﻝﺪﻌﻣ ﺩﺪّﺣ ،ﺞﻟﺎﻌﻤﻟﺍ ﺀﺐﻋ ﻒﻴﻔﺨﺘﻟ\n"
+".ﺪﻳﺪﺤﺘﻟﺍ ﻞﻴﻄﻌﺘﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ ﻰﻠﻋ"
 
 #: gui/options/options.json
 msgid "FPS throttling in games"
-msgstr "ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ ﺪﻳﺪﺤﺗ"
+msgstr "(FPS) ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺕﺍﺭﺎﻃﻹﺍ ﻒﻘﺳ"
 
 #: gui/options/options.json
 msgid ""
 "To save CPU workload, throttle render frequency in running games. Set to maximum to "
 "disable throttling."
-msgstr ".ﺪﻳﺪﺤﺘﻟﺍ ﻞﻴﻄﻌﺘﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ ﻰﻠﻋ ﻪﻄﺒﺿﺍﻭ .ﺔﻳﺭﺎﺠﻟﺍ ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻲﻓ ﺽﺮﻌﻟﺍ ﻝﺪﻌﻣ ﺩﺪّﺣ ،ﺞﻟﺎﻌﻤﻟﺍ ﺀﺐﻋ ﻒﻴﻔﺨﺘﻟ"
+msgstr ""
+".ﺔﻳﺭﺎﺠﻟﺍ ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻲﻓ ﺽﺮﻌﻟﺍ ﻝﺪﻌﻣ ﺩﺪّﺣ ،ﺞﻟﺎﻌﻤﻟﺍ ﺀﺐﻋ ﻒﻴﻔﺨﺘﻟ\n"
+".ﺪﻳﺪﺤﺘﻟﺍ ﻞﻴﻄﻌﺘﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ ﻰﻠﻋ ﻪﻄﺒﺿﺍﻭ"
 
 #: gui/options/options.json
 msgid "225%"
@@ -4543,15 +4611,15 @@ msgstr "250%"
 
 #: gui/options/options.json
 msgid "Mouse drag"
-msgstr "ﺓﺭﺄﻔﻟﺍ ﺐﺤﺳ ﺔﻓﺎﺴﻣ"
+msgstr "(ﻞﺴﻜﺑ) ﺲﻤﻠﻟﺎﺑ ﺐﺤﺴﻟﺍ ﺀﺪﺑ ﺔﻓﺎﺴﻣ"
 
 #: gui/options/options.json
 msgid "Number of pixels the mouse can move before the action is considered a drag."
-msgstr ".ﺎﺒًﺤﺳ ﺀﺍﺮﺟﻹﺍ ﺪّﻌﻳُ ﻥﺃ ﻞﺒﻗ ﺓﺭﺄﻔﻟﺍ ﺎﻬﻛﺮﺤﺘﺗ ﻲﺘﻟﺍ ﺕﻼﺴﻜﺒﻟﺍ ﺩﺪﻋ"
+msgstr ".ﺎﺒًﺤﺳ ﺀﺍﺮﺟﻹﺍ ﺪّﻌﻳُ ﻥﺃ ﻞﺒﻗ ﺲﻤﻠﻟﺍ ﺎﻬﻛﺮﺤﺘﺗ ﻲﺘﻟﺍ ﺕﻼﺴﻜﺒﻟﺍ ﺩﺪﻋ"
 
 #: gui/options/options.json
 msgid "Mouse pan inverted"
-msgstr "ﺓﺭﺄﻔﻟﺎﺑ ﺍﺮﻴﻣﺎﻜﻟﺍ ﻚﻳﺮﺤﺗ ﻩﺎﺠﺗﺍ ﺲﻜﻋ"
+msgstr "ﺍﺮﻴﻣﺎﻜﻟﺍ ﺐﺤﺳ ﻩﺎﺠﺗﺍ ﺲﻜﻋ"
 
 #: gui/options/options.json
 msgid "Invert middle-click drag pan direction."
@@ -4559,7 +4627,7 @@ msgstr ".ﻂﺳﻭﻷﺍ ﺭﺰﻟﺎﺑ ﺐﺤﺴﻟﺍ ﺪﻨﻋ ﺍﺮﻴﻣ�
 
 #: gui/options/options.json
 msgid "Mouse pan speed"
-msgstr "ﺓﺭﺄﻔﻟﺎﺑ ﺍﺮﻴﻣﺎﻜﻟﺍ ﻚﻳﺮﺤﺗ ﺔﻋﺮﺳ"
+msgstr "(ﺐﺤﺴﻟﺍ) ﺍﺮﻴﻣﺎﻜﻟﺍ ﻚﻳﺮﺤﺗ ﺔﻴﺳﺎﺴﺣ"
 
 #: gui/options/options.json
 msgid "Speed mouse pans the map when holding middle-click and dragging."
@@ -4567,21 +4635,23 @@ msgstr ".ﺐﺤﺴﻟﺍﻭ ﻂﺳﻭﻷﺍ ﺭﺰﻟﺍ ﻰﻠﻋ ﻂﻐﻀﻟ�
 
 #: gui/options/options.json
 msgid "Mouse grab in fullscreen"
-msgstr "ﺔﺷﺎﺸﻟﺍ ﺀﻞﻣ ﻊﺿﻭ ﻲﻓ ﺓﺭﺄﻔﻟﺍ ﺮﺼﺣ"
+msgstr "ﺔﺷﺎﺸﻟﺍ ﺀﻞﻣ ﻊﺿﻭ ﻲﻓ ﺲﻤﻠﻟﺍ ﺮﺼﺣ"
 
 #: gui/options/options.json
 msgid ""
 "Constrain mouse in the fullscreen mode to the window boundaries. It's used to avoid "
 "mouse going out of a display in case of multiple displays."
-msgstr ".ﺓﺩﺪﻌﺘﻣ ﺕﺎﺷﺎﺷ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﺔﺷﺎﺸﻟﺍ ﻦﻣ ﻪﺟﻭﺮﺧ ﻊﻨﻤﻟ ،ﺔﺷﺎﺸﻟﺍ ﺀﻞﻣ ﻊﺿﻭ ﻲﻓ ﺓﺬﻓﺎﻨﻟﺍ ﺩﻭﺪﺣ ﻞﺧﺍﺩ ﺓﺭﺄﻔﻟﺍ ﺮﺷﺆﻣ ﺮﺼﺣ"
+msgstr ""
+"ﻦﻣ ﻪﺟﻭﺮﺧ ﻊﻨﻤﻟ ،ﺔﺷﺎﺸﻟﺍ ﺀﻞﻣ ﻊﺿﻭ ﻲﻓ ﺓﺬﻓﺎﻨﻟﺍ ﺩﻭﺪﺣ ﻞﺧﺍﺩ ﻚﺘﺴﻤﻟ ﺮﺼﺣ\n"
+".ﺓﺩﺪﻌﺘﻣ ﺕﺎﺷﺎﺷ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﺔﺷﺎﺸﻟﺍ"
 
 #: gui/options/options.json
 msgid "Mouse grab in window mode"
-msgstr "ﺓﺬﻓﺎﻨﻟﺍ ﻊﺿﻭ ﻲﻓ ﺓﺭﺄﻔﻟﺍ ﺮﺼﺣ"
+msgstr "ﺓﺬﻓﺎﻨﻟﺍ ﻊﺿﻭ ﻲﻓ ﺲﻤﻠﻟﺍ ﺮﺼﺣ"
 
 #: gui/options/options.json
 msgid "Constrain mouse in the window mode to the window boundaries."
-msgstr ".ﺓﺬﻓﺎﻨﻟﺍ ﻊﺿﻭ ﻲﻓ ﺓﺬﻓﺎﻨﻟﺍ ﺩﻭﺪﺣ ﻞﺧﺍﺩ ﺓﺭﺄﻔﻟﺍ ﺮﺷﺆﻣ ﺮﺼﺣ"
+msgstr ".ﺓﺬﻓﺎﻨﻟﺍ ﻊﺿﻭ ﻲﻓ ﺓﺬﻓﺎﻨﻟﺍ ﺩﻭﺪﺣ ﻞﺧﺍﺩ ﻚﺘﺴﻤﻟ ﺮﺼﺣ"
 
 #: gui/options/options.json
 msgid "Graphics (advanced)"
@@ -4599,7 +4669,9 @@ msgstr "ﺽﺮﻌﻟﺍ ﻙﺮﺤﻣ"
 msgid ""
 "Choose the renderer's backend. It's recommended to use Vulkan if supported. REQUIRES "
 "GAME RESTART"
-msgstr "ﺔﺒﻌﻠﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﺐﻠﻄﺘﻳ .ﺎﻣًﻮﻋﺪﻣ ﻥﺎﻛ ﻥﺇ Vulkanـﺑ ﺢﺼﻨﻳُ .ﺽﺮﻌﻟﺍ ﻙﺮﺤﻣ ﺭﺎﻴﺘﺧﺍ"
+msgstr ""
+"ﺓﺩﺎﻋﺇ ﺐﻠﻄﺘﻳ .ﺎﻣًﻮﻋﺪﻣ ﻥﺎﻛ ﻥﺇ Vulkanـﺑ ﺢﺼﻨﻳُ .ﺽﺮﻌﻟﺍ ﻙﺮﺤﻣ ﺭﺎﻴﺘﺧﺍ\n"
+"ﺔﺒﻌﻠﻟﺍ ﻞﻴﻐﺸﺗ"
 
 #: gui/options/options.json
 msgid "OpenGL"
@@ -4617,7 +4689,9 @@ msgstr "(ﻡﺩﺎﻘﺘﻣ) OpenGL ARB"
 msgid ""
 "Legacy OpenGL backend with ARB shaders. It's deprecated and it's going to be removed in"
 " future versions of the game. REQUIRES GAME RESTART"
-msgstr "ﺔﺒﻌﻠﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﺐﻠﻄﺘﻳ .ﺔﺒﻌﻠﻟﺍ ﻦﻣ ﺔﻴﻠﺒﻘﺘﺴﻣ ﺕﺍﺭﺍﺪﺻﺇ ﻲﻓ ﻝﺍﺰﻴُﺳﻭ ﻡﺩﺎﻘﺘﻣ ﻮﻫﻭ .ARB ﺕﻼﻠّﻈﻣ ﻊﻣ ﻢﻳﺪﻘﻟﺍ OpenGL ﺽﺮﻋ ﻙﺮﺤﻣ"
+msgstr ""
+"ﻲﻓ ﻝﺍﺰﻴُﺳﻭ ﻡﺩﺎﻘﺘﻣ ﻮﻫﻭ .ARB ﺕﻼﻠّﻈﻣ ﻊﻣ ﻢﻳﺪﻘﻟﺍ OpenGL ﺽﺮﻋ ﻙﺮﺤﻣ\n"
+"ﺔﺒﻌﻠﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﺐﻠﻄﺘﻳ .ﺔﺒﻌﻠﻟﺍ ﻦﻣ ﺔﻴﻠﺒﻘﺘﺴﻣ ﺕﺍﺭﺍﺪﺻﺇ"
 
 #: gui/options/options.json
 msgid "Vulkan"
@@ -4635,7 +4709,9 @@ msgstr "GPU ﻰﻠﻋ ﺝﺫﺎﻤﻨﻟﺍ ﻞﻛﺎﻴﻫ ﺔﺠﻟﺎﻌﻣ"
 msgid ""
 "Use GPU to update geometry for animated models. It reduces a CPU load during rendering "
 "especially on a modern hardware."
-msgstr ".ﺚﻳﺪﺤﻟﺍ ﺩﺎﺘﻌﻟﺍ ﻰﻠﻋ ﺎﻤﻴﺳ ﻻﻭ ،ﺽﺮﻌﻟﺍ ﺀﺎﻨﺛﺃ ﺞﻟﺎﻌﻤﻟﺍ ﺀﺐﻋ ﻒﻔﺨﻳ ﺎﻣ ،ﺔﻛﺮﺤﺘﻤﻟﺍ ﺝﺫﺎﻤﻨﻟﺍ ﺔﺳﺪﻨﻫ ﺚﻳﺪﺤﺘﻟ GPU ﻡﺍﺪﺨﺘﺳﺍ"
+msgstr ""
+"ﺞﻟﺎﻌﻤﻟﺍ ﺀﺐﻋ ﻒﻔﺨﻳ ﺎﻣ ،ﺔﻛﺮﺤﺘﻤﻟﺍ ﺝﺫﺎﻤﻨﻟﺍ ﺔﺳﺪﻨﻫ ﺚﻳﺪﺤﺘﻟ GPU ﻡﺍﺪﺨﺘﺳﺍ\n"
+".ﺚﻳﺪﺤﻟﺍ ﺩﺎﺘﻌﻟﺍ ﻰﻠﻋ ﺎﻤﻴﺳ ﻻﻭ ،ﺽﺮﻌﻟﺍ ﺀﺎﻨﺛﺃ"
 
 #: gui/options/options.json
 msgid "Antialiasing"
@@ -4671,7 +4747,9 @@ msgstr "MSAA (4×)"
 
 #: gui/options/options.json
 msgid "Slow, but high-quality antialiasing, uses four samples per pixel. Supported for GL3.3+."
-msgstr ".+GL3.3 ﺐﻠﻄﺘﻳﻭ .ﻞﺴﻜﺑ ﻞﻜﻟ ﺕﺎﻨﻴّﻋ ﻊﺑﺭﺃ ﻡﺪﺨﺘﺴﻳ ،ﺓﺩﻮﺠﻟﺍ ﻲﻟﺎﻋﻭ ﺀﻲﻄﺑ ﺝﺮّﻌﺗ ﻊﻨﻣ"
+msgstr ""
+".ﻞﺴﻜﺑ ﻞﻜﻟ ﺕﺎﻨﻴّﻋ ﻊﺑﺭﺃ ﻡﺪﺨﺘﺴﻳ ،ﺓﺩﻮﺠﻟﺍ ﻲﻟﺎﻋﻭ ﺀﻲﻄﺑ ﺝﺮّﻌﺗ ﻊﻨﻣ\n"
+".+GL3.3 ﺐﻠﻄﺘﻳﻭ"
 
 #: gui/options/options.json
 msgid "MSAA (8×)"
@@ -4679,7 +4757,9 @@ msgstr "MSAA (8×)"
 
 #: gui/options/options.json
 msgid "Slow, but high-quality antialiasing, uses eight samples per pixel. Supported for GL3.3+."
-msgstr ".+GL3.3 ﺐﻠﻄﺘﻳﻭ .ﻞﺴﻜﺑ ﻞﻜﻟ ﺕﺎﻨﻴّﻋ ﻲﻧﺎﻤﺛ ﻡﺪﺨﺘﺴﻳ ،ﺓﺩﻮﺠﻟﺍ ﻲﻟﺎﻋﻭ ﺀﻲﻄﺑ ﺝﺮّﻌﺗ ﻊﻨﻣ"
+msgstr ""
+".ﻞﺴﻜﺑ ﻞﻜﻟ ﺕﺎﻨﻴّﻋ ﻲﻧﺎﻤﺛ ﻡﺪﺨﺘﺴﻳ ،ﺓﺩﻮﺠﻟﺍ ﻲﻟﺎﻋﻭ ﺀﻲﻄﺑ ﺝﺮّﻌﺗ ﻊﻨﻣ\n"
+".+GL3.3 ﺐﻠﻄﺘﻳﻭ"
 
 #: gui/options/options.json
 msgid "MSAA (16×)"
@@ -4689,7 +4769,9 @@ msgstr "MSAA (16×)"
 msgid ""
 "Slow, but high-quality antialiasing, uses sixteen samples per pixel. Supported for "
 "GL3.3+."
-msgstr ".+GL3.3 ﺐﻠﻄﺘﻳﻭ .ﻞﺴﻜﺑ ﻞﻜﻟ ﺔﻨﻴّﻋ ﺓﺮﺸﻋ ﺖﺳ ﻡﺪﺨﺘﺴﻳ ،ﺓﺩﻮﺠﻟﺍ ﻲﻟﺎﻋﻭ ﺀﻲﻄﺑ ﺝﺮّﻌﺗ ﻊﻨﻣ"
+msgstr ""
+".ﻞﺴﻜﺑ ﻞﻜﻟ ﺔﻨﻴّﻋ ﺓﺮﺸﻋ ﺖﺳ ﻡﺪﺨﺘﺴﻳ ،ﺓﺩﻮﺠﻟﺍ ﻲﻟﺎﻋﻭ ﺀﻲﻄﺑ ﺝﺮّﻌﺗ ﻊﻨﻣ\n"
+".+GL3.3 ﺐﻠﻄﺘﻳﻭ"
 
 #: gui/options/options.json
 msgid "Sharpening"
@@ -4805,7 +4887,9 @@ msgstr "ﺓﺩﻮﺠﻟﺍ"
 msgid ""
 "Shadow map resolution. High values can crash the game when using a graphics card with "
 "low memory!"
-msgstr "!ﺔﻀﻔﺨﻨﻣ ﺕﺎﻴﻣﻮﺳﺮﻟﺍ ﺔﻗﺎﻄﺑ ﺓﺮﻛﺍﺫ ﺖﻧﺎﻛ ﺍﺫﺇ ﺔﺒﻌﻠﻟﺍ ﻞﻄّﻌﺗ ﻰﻟﺇ ﺔﻴﻟﺎﻌﻟﺍ ﻢﻴﻘﻟﺍ ﻱﺩﺆﺗ ﺪﻗ .ﻝﻼﻈﻟﺍ ﺔﻄﻳﺮﺧ ﺔﻗﺩ"
+msgstr ""
+"ﺍﺫﺇ ﺔﺒﻌﻠﻟﺍ ﻞﻄّﻌﺗ ﻰﻟﺇ ﺔﻴﻟﺎﻌﻟﺍ ﻢﻴﻘﻟﺍ ﻱﺩﺆﺗ ﺪﻗ .ﻝﻼﻈﻟﺍ ﺔﻄﻳﺮﺧ ﺔﻗﺩ\n"
+"!ﺔﻀﻔﺨﻨﻣ ﺕﺎﻴﻣﻮﺳﺮﻟﺍ ﺔﻗﺎﻄﺑ ﺓﺮﻛﺍﺫ ﺖﻧﺎﻛ"
 
 #: gui/options/options.json
 msgctxt "Option for the shadow quality."
@@ -4843,7 +4927,9 @@ msgstr "ﺎﻬﻠﻤﻛﺄﺑ ﺔﻄﻳﺮﺨﻟﺍ ﺔﻴﻄﻐﺗ"
 msgid ""
 "When ON shadows cover the whole map and shadows cutoff distance is ignored. Useful for "
 "making screenshots of a whole map."
-msgstr ".ﺔﻠﻣﺎﻛ ﺔﻄﻳﺮﺨﻠﻟ ﺭﻮﺻ ﻁﺎﻘﺘﻟﺍ ﻲﻓ ﻚﻟﺫ ﺪﻴﻔﻳﻭ .ﺎﻬﺋﺎﻔﺧﺇ ﺪﻌﺑُ ﻞﻫﺎﺠﺘﻳُﻭ ﺎﻬﻠﻤﻛﺄﺑ ﺔﻄﻳﺮﺨﻟﺍ ﻝﻼﻈﻟﺍ ﻲﻄﻐﺗ ،ﻞﻴﻌﻔﺘﻟﺍ ﺪﻨﻋ"
+msgstr ""
+"ﺪﻌﺑُ ﻞﻫﺎﺠﺘﻳُﻭ ﺎﻬﻠﻤﻛﺄﺑ ﺔﻄﻳﺮﺨﻟﺍ ﻝﻼﻈﻟﺍ ﻲﻄﻐﺗ ،ﻞﻴﻌﻔﺘﻟﺍ ﺪﻨﻋ\n"
+".ﺔﻠﻣﺎﻛ ﺔﻄﻳﺮﺨﻠﻟ ﺭﻮﺻ ﻁﺎﻘﺘﻟﺍ ﻲﻓ ﻚﻟﺫ ﺪﻴﻔﻳﻭ .ﺎﻬﺋﺎﻔﺧﺇ"
 
 #: gui/options/options.json
 msgid "Cutoff distance"
@@ -4855,13 +4941,15 @@ msgstr ".ﺍﺮﻴﻣﺎﻜﻟﺍ ﻦﻣ ﺔﻨﻴﻌﻣ ﺔﻓﺎﺴﻣ ﺯﻭ�
 
 #: gui/options/options.json
 msgid "Water effects"
-msgstr "ﺀﺎﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ"
+msgstr "ﻩﺎﻴﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ"
 
 #: gui/options/options.json
 msgid ""
 "When OFF, use the lowest settings possible to render water. This makes other settings "
 "irrelevant."
-msgstr ".ﺮﺛﺃ ﻼﺑ ﻯﺮﺧﻷﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﺢﺒﺼﺗﻭ ،ﺀﺎﻤﻟﺍ ﺽﺮﻌﻟ ﺔﻨﻜﻤﻣ ﺕﺍﺩﺍﺪﻋﺇ ﻰﻧﺩﺃ ﻡﺪﺨﺘﺴﺗُ ،ﻞﻴﻄﻌﺘﻟﺍ ﺪﻨﻋ"
+msgstr ""
+"ﺢﺒﺼﺗﻭ ،ﺀﺎﻤﻟﺍ ﺽﺮﻌﻟ ﺔﻨﻜﻤﻣ ﺕﺍﺩﺍﺪﻋﺇ ﻰﻧﺩﺃ ﻡﺪﺨﺘﺴﺗُ ،ﻞﻴﻄﻌﺘﻟﺍ ﺪﻨﻋ\n"
+".ﺮﺛﺃ ﻼﺑ ﻯﺮﺧﻷﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ"
 
 #: gui/options/options.json
 msgid "High-quality water effects"
@@ -4871,7 +4959,9 @@ msgstr "ﺓﺩﻮﺠﻟﺍ ﺔﻴﻟﺎﻋ ﺀﺎﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ
 msgid ""
 "Use higher-quality effects for water, rendering coastal waves, shore foam, and ships "
 "trails."
-msgstr ".ﺀﺎﻤﻟﺍ ﻲﻓ ﻦﻔﺴﻟﺍ ﺭﺎﺛﺁﻭ ﻪﺗﻮﻏﺭﻭ ﺊﻃﺎﺸﻟﺍ ﺝﺍﻮﻣﺃ ﻞﻤﺸﺗ ،ﺓﺩﻮﺟ ﻰﻠﻋﺃ ﺀﺎﻣ ﺕﺍﺮﻴﺛﺄﺗ ﻡﺍﺪﺨﺘﺳﺍ"
+msgstr ""
+"ﺭﺎﺛﺁﻭ ﻪﺗﻮﻏﺭﻭ ﺊﻃﺎﺸﻟﺍ ﺝﺍﻮﻣﺃ ﻞﻤﺸﺗ ،ﺓﺩﻮﺟ ﻰﻠﻋﺃ ﺀﺎﻣ ﺕﺍﺮﻴﺛﺄﺗ ﻡﺍﺪﺨﺘﺳﺍ\n"
+".ﺀﺎﻤﻟﺍ ﻲﻓ ﻦﻔﺴﻟﺍ"
 
 #: gui/options/options.json
 msgid "Water reflections"
@@ -4940,7 +5030,9 @@ msgstr "ﺹﺍﻮﺨﻟﺍ ﻦﻳﺎﺒﺘﻣ ﺕﺎﻣﺎﺨﻟﺍ ﺢﻴﺷﺮ
 msgid ""
 "Makes textures look better, especially terrain. If the anisotropic filter value is "
 "unsupported it will be set to the max supported value."
-msgstr ".ﺔﻣﻮﻋﺪﻣ ﺔﻤﻴﻗ ﻰﺼﻗﺃ ﻰﻠﻋ ﻂﺒﻀﺘُﺴﻓ ،ﺔﻣﻮﻋﺪﻣ ﺮﻴﻏ ﺹﺍﻮﺨﻟﺍ ﻦﻳﺎﺒﺘﻣ ﺢﻴﺷﺮﺘﻟﺍ ﺔﻤﻴﻗ ﺖﻧﺎﻛ ﺍﺫﺇﻭ .ﺲﻳﺭﺎﻀﺘﻟﺍ ﺎﻤﻴﺳ ﻻﻭ ،ﺕﺎﻣﺎﺨﻟﺍ ﺮﻬﻈﻣ ﻦﺴّﺤﻳ"
+msgstr ""
+"ﺢﻴﺷﺮﺘﻟﺍ ﺔﻤﻴﻗ ﺖﻧﺎﻛ ﺍﺫﺇﻭ .ﺲﻳﺭﺎﻀﺘﻟﺍ ﺎﻤﻴﺳ ﻻﻭ ،ﺕﺎﻣﺎﺨﻟﺍ ﺮﻬﻈﻣ ﻦﺴّﺤﻳ\n"
+".ﺔﻣﻮﻋﺪﻣ ﺔﻤﻴﻗ ﻰﺼﻗﺃ ﻰﻠﻋ ﻂﺒﻀﺘُﺴﻓ ،ﺔﻣﻮﻋﺪﻣ ﺮﻴﻏ ﺹﺍﻮﺨﻟﺍ ﻦﻳﺎﺒﺘﻣ"
 
 #: gui/options/options.json
 msgid "1x"
@@ -4952,7 +5044,7 @@ msgstr ".ﺕﻮﺼﻟﺍ ﺕﺍﺭﺎﻴﺧ ﻞﻳﺪﻌﺗ"
 
 #: gui/options/options.json
 msgid "Master volume"
-msgstr "ﻲﺴﻴﺋﺮﻟﺍ ﺕﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ"
+msgstr "ﻡﺎﻌﻟﺍ ﺕﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ"
 
 #: gui/options/options.json
 msgid "Master audio gain."
@@ -4960,7 +5052,7 @@ msgstr ".ﻲﺴﻴﺋﺮﻟﺍ ﺕﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ ﻂﺒﺿ"
 
 #: gui/options/options.json
 msgid "Music volume"
-msgstr "ﻰﻘﻴﺳﻮﻤﻟﺍ ﻯﻮﺘﺴﻣ"
+msgstr "ﻰﻘﻴﺳﻮﻤﻟﺍ ﺕﻮﺻ"
 
 #: gui/options/options.json
 msgid "In game music gain."
@@ -4976,7 +5068,7 @@ msgstr ".ﺔﺒﻌﻠﻟﺍ ﻲﻓ ﺔﻄﻴﺤﻤﻟﺍ ﺕﺍﻮﺻﻷﺍ ﻯ�
 
 #: gui/options/options.json
 msgid "Action volume"
-msgstr "ﻝﺎﻌﻓﻷﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ"
+msgstr "ﺕﺍﺮﺛﺆﻤﻟﺍﻭ ﺔﻛﺮﻌﻤﻟﺍ ﺕﻮﺻ"
 
 #: gui/options/options.json
 msgid "In game unit action sound gain."
@@ -4984,7 +5076,7 @@ msgstr ".ﺔﺒﻌﻠﻟﺍ ﻲﻓ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﻌﻓﺃ ﺕﺍ�
 
 #: gui/options/options.json
 msgid "UI volume"
-msgstr "ﺔﻬﺟﺍﻮﻟﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ"
+msgstr "ﺔﻬﺟﺍﻮﻟﺍ ﺭﺍﺭﺯﺃ ﺕﻮﺻ"
 
 #: gui/options/options.json
 msgid "UI sound gain."
@@ -5036,7 +5128,9 @@ msgstr "ﺓﺍﺭﺎﺒﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﺈﺑ ﻅﺎﻔﺘﺣﻻﺍ"
 
 #: gui/options/options.json
 msgid "Save and restore match settings for quick reuse when hosting another game."
-msgstr ".ﻯﺮﺧﺃ ﺓﺍﺭﺎﺒﻣ ﺔﻓﺎﻀﺘﺳﺍ ﺪﻨﻋ ﺎﻌًﻳﺮﺳ ﺎﻬﻣﺍﺪﺨﺘﺳﻻ ﺎﻬﺗﺩﺎﻌﺘﺳﺍﻭ ﺓﺍﺭﺎﺒﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻆﻔﺣ"
+msgstr ""
+"ﺔﻓﺎﻀﺘﺳﺍ ﺪﻨﻋ ﺎﻌًﻳﺮﺳ ﺎﻬﻣﺍﺪﺨﺘﺳﻻ ﺎﻬﺗﺩﺎﻌﺘﺳﺍﻭ ﺓﺍﺭﺎﺒﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻆﻔﺣ\n"
+".ﻯﺮﺧﺃ ﺓﺍﺭﺎﺒﻣ"
 
 #: gui/options/options.json
 msgid "Default AI difficulty"
@@ -5106,7 +5200,9 @@ msgstr "ﻦﻴﺒﻋﻼﻟﺍ ﻦﻴﻴﻌﺗ"
 
 #: gui/options/options.json
 msgid "Automatically assign joining clients to free player slots during the match setup."
-msgstr ".ﺓﺍﺭﺎﺒﻤﻟﺍ ﺩﺍﺪﻋﺇ ﺀﺎﻨﺛﺃ ﻦﻴﻤﻀﻨﻤﻟﺍ ﻰﻟﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺓﺮﻏﺎﺸﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺕﺎﻧﺎﺧ ﺩﺎﻨﺳﺇ"
+msgstr ""
+"ﺩﺍﺪﻋﺇ ﺀﺎﻨﺛﺃ ﻦﻴﻤﻀﻨﻤﻟﺍ ﻰﻟﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺓﺮﻏﺎﺸﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺕﺎﻧﺎﺧ ﺩﺎﻨﺳﺇ\n"
+".ﺓﺍﺭﺎﺒﻤﻟﺍ"
 
 #: gui/options/options.json
 msgid "Players joining the match will be assigned if there is a free slot."
@@ -5116,7 +5212,9 @@ msgstr ".ﺓﺮﻏﺎﺷ ﺔﻧﺎﺧ ﺕﺮﻓﻮﺗ ﺍﺫﺇ ﺔﻧﺎﺧ ﻰ
 msgid ""
 "Players joining the match will only be assigned if they are a buddy of the host and if "
 "there is a free slot."
-msgstr ".ﺓﺮﻏﺎﺷ ﺔﻧﺎﺧ ﺕﺮﻓﻮﺗﻭ ﻒﻴﻀﻤﻟﺍ ﺀﺎﻗﺪﺻﺃ ﻦﻣ ﺍﻮﻧﺎﻛ ﺍﺫﺇ ﻻﺇ ﺔﻧﺎﺧ ﻰﻠﻋ ﻥﻮﻤﻀﻨﻤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻞﺼﺤﻳ ﻦﻟ"
+msgstr ""
+"ﺀﺎﻗﺪﺻﺃ ﻦﻣ ﺍﻮﻧﺎﻛ ﺍﺫﺇ ﻻﺇ ﺔﻧﺎﺧ ﻰﻠﻋ ﻥﻮﻤﻀﻨﻤﻟﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻞﺼﺤﻳ ﻦﻟ\n"
+".ﺓﺮﻏﺎﺷ ﺔﻧﺎﺧ ﺕﺮﻓﻮﺗﻭ ﻒﻴﻀﻤﻟﺍ"
 
 #: gui/options/options.json
 msgid "Players only receive a slot when the host assigns them explicitly."
@@ -5136,7 +5234,9 @@ msgstr "TLS ﺮﻴﻔﺸﺗ"
 
 #: gui/options/options.json
 msgid "Protect login and data exchanged with the lobby server using TLS encryption."
-msgstr ".TLS ﺮﻴﻔﺸﺗ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺔﻫﺩﺮﻟﺍ ﻡﺩﺎﺧ ﻊﻣ ﺔﻟﺩﺎﺒﺘﻤﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍﻭ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﺔﻳﺎﻤﺣ"
+msgstr ""
+"ﻡﺍﺪﺨﺘﺳﺎﺑ ﺔﻫﺩﺮﻟﺍ ﻡﺩﺎﺧ ﻊﻣ ﺔﻟﺩﺎﺒﺘﻤﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍﻭ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﺔﻳﺎﻤﺣ\n"
+".TLS ﺮﻴﻔﺸﺗ"
 
 #: gui/options/options.json
 msgid "Chat backlog"
@@ -5186,7 +5286,9 @@ msgstr "ﻦﻴﺒﻗﺍﺮﻤﻟﺍ ﺮﺧﺄﺗ ﺪّﺣ"
 msgid ""
 "When hosting, pause the game if observers are lagging more than this many turns. If set"
 " to -1, observers are ignored."
-msgstr ".ﻢﻫﺮﺧﺄﺗ ﻞﻫﺎﺠﺗُ ،-1 ﻰﻠﻋ ﻂﺒﺿُ ﺍﺫﺇﻭ .ﺭﺍﻭﺩﻷﺍ ﻦﻣ ﺩﺪﻌﻟﺍ ﺍﺬﻫ ﻦﻴﺒﻗﺍﺮﻤﻟﺍ ﺮﺧﺄﺗ ﺯﻭﺎﺠﺗ ﺍﺫﺇ ﺎﺘًﻗﺆﻣ ﺔﺒﻌﻠﻟﺍ ﻒﻗﻮﺗُ ،ﺔﻓﺎﻀﺘﺳﻻﺍ ﺪﻨﻋ"
+msgstr ""
+"ﻦﻴﺒﻗﺍﺮﻤﻟﺍ ﺮﺧﺄﺗ ﺯﻭﺎﺠﺗ ﺍﺫﺇ ﺎﺘًﻗﺆﻣ ﺔﺒﻌﻠﻟﺍ ﻒﻗﻮﺗُ ،ﺔﻓﺎﻀﺘﺳﻻﺍ ﺪﻨﻋ\n"
+".ﻢﻫﺮﺧﺄﺗ ﻞﻫﺎﺠﺗُ ،-1 ﻰﻠﻋ ﻂﺒﺿُ ﺍﺫﺇﻭ .ﺭﺍﻭﺩﻷﺍ ﻦﻣ ﺩﺪﻌﻟﺍ ﺍﺬﻫ"
 
 #: gui/options/options.json
 msgid "(Observer) Speed up when lagging."
@@ -5196,7 +5298,9 @@ msgstr ".ﺮﺧﺄﺘﻟﺍ ﺪﻨﻋ ﻊﻳﺮﺴﺘﻟﺍ (ﺐﻗﺍﺮﻤُ�
 msgid ""
 "When observing a game, automatically speed up if you start lagging, to catch up with "
 "the live match."
-msgstr ".ﺔﻳﺭﺎﺠﻟﺍ ﺓﺍﺭﺎﺒﻤﻟﺎﺑ ﻕﺎﺤﻠﻟ ،ﺎﻬﻨﻋ ﺮﺧﺄﺘﺗ ﺕﺃﺪﺑ ﺍﺫﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺔﺒﻌﻠﻟﺍ ﻉﺮَّﺴﺗُ ،ﺓﺍﺭﺎﺒﻣ ﺔﺒﻗﺍﺮﻣ ﺪﻨﻋ"
+msgstr ""
+"ﺮﺧﺄﺘﺗ ﺕﺃﺪﺑ ﺍﺫﺇ ﺎﻴًﺋﺎﻘﻠﺗ ﺔﺒﻌﻠﻟﺍ ﻉﺮَّﺴﺗُ ،ﺓﺍﺭﺎﺒﻣ ﺔﺒﻗﺍﺮﻣ ﺪﻨﻋ\n"
+".ﺔﻳﺭﺎﺠﻟﺍ ﺓﺍﺭﺎﺒﻤﻟﺎﺑ ﻕﺎﺤﻠﻟ ،ﺎﻬﻨﻋ"
 
 #: gui/options/options.json
 msgid "Chat & Notifications"
@@ -5230,7 +5334,10 @@ msgstr "ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﺓﻭﺎﺗﻹﺍ ﺭﺎﻌﺷﺇ"
 msgid ""
 "Show a chat notification if an ally tributes resources to another team member if teams "
 "are locked, and all tributes in observer mode."
-msgstr ".ﺔﺒﻗﺍﺮﻤﻟﺍ ﻊﺿﻭ ﻲﻓ ﺕﺍﻭﺎﺗﻹﺍ ﻊﻴﻤﺟ ﺭﺎﻬﻇﺇﻭ ،ﺔﺘﺑﺎﺛ ﻕﺮﻔﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺮﺧﺁ ﻮﻀﻋ ﻰﻟﺇ ﺩﺭﺍﻮﻤﻟﺍ ﻦﻣ ﺓﻭﺎﺗﺇ ﻒﻴﻠﺣ ﻝﺎﺳﺭﺇ ﺪﻨﻋ ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﺭﺎﻌﺷﺇ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﻮﻀﻋ ﻰﻟﺇ ﺩﺭﺍﻮﻤﻟﺍ ﻦﻣ ﺓﻭﺎﺗﺇ ﻒﻴﻠﺣ ﻝﺎﺳﺭﺇ ﺪﻨﻋ ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﺭﺎﻌﺷﺇ ﺭﺎﻬﻇﺇ\n"
+"ﻲﻓ ﺕﺍﻭﺎﺗﻹﺍ ﻊﻴﻤﺟ ﺭﺎﻬﻇﺇﻭ ،ﺔﺘﺑﺎﺛ ﻕﺮﻔﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺮﺧﺁ\n"
+".ﺔﺒﻗﺍﺮﻤﻟﺍ ﻊﺿﻭ"
 
 #: gui/options/options.json
 msgid "Chat notification barter"
@@ -5270,7 +5377,9 @@ msgstr "ﺎﻤًﺋﺍﺩ"
 
 #: gui/options/options.json
 msgid "Always show flare chat notifications – as player and as observer."
-msgstr ".ﺀﺍﻮﺳ ﺪﺣ ﻰﻠﻋ ﻦﻴﺒﻗﺍﺮﻤﻟﺍﻭ ﻦﻴﺒﻋﻼﻟ ،ﺎﻤًﺋﺍﺩ ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﻪﻴﺒﻨﺘﻟﺍ ﺓﺭﺎﺷﺇ ﺕﺍﺭﺎﻌﺷﺇ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﻦﻴﺒﻋﻼﻟ ،ﺎﻤًﺋﺍﺩ ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﻪﻴﺒﻨﺘﻟﺍ ﺓﺭﺎﺷﺇ ﺕﺍﺭﺎﻌﺷﺇ ﺭﺎﻬﻇﺇ\n"
+".ﺀﺍﻮﺳ ﺪﺣ ﻰﻠﻋ ﻦﻴﺒﻗﺍﺮﻤﻟﺍﻭ"
 
 #: gui/options/options.json
 msgid "Chat notification phase"
@@ -5280,7 +5389,10 @@ msgstr "ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻌﺷﺇ"
 msgid ""
 "Show a chat notification if you or an ally have started, aborted or completed a new "
 "phase, and phases of all players in observer mode."
-msgstr ".ﺔﺒﻗﺍﺮﻤﻟﺍ ﻊﺿﻭ ﻲﻓ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻞﺣﺍﺮﻣ ﺭﺎﻬﻇﺇﻭ ،ﺎﻬﺘَﻠﻤﻛﺃ ﻭﺃ ﺎﻬﺘَﻴﻐﻟﺃ ﻭﺃ ﺓﺪﻳﺪﺟ ﺔﻠﺣﺮﻣ ﻚﺋﺎﻔﻠﺣ ﺪﺣﺃ ﻭﺃ ﺖﻧﺃ ﺕﺃﺪﺑ ﺍﺫﺇ ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﺭﺎﻌﺷﺇ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﺓﺪﻳﺪﺟ ﺔﻠﺣﺮﻣ ﻚﺋﺎﻔﻠﺣ ﺪﺣﺃ ﻭﺃ ﺖﻧﺃ ﺕﺃﺪﺑ ﺍﺫﺇ ﺔﺷﺩﺭﺪﻟﺍ ﻲﻓ ﺭﺎﻌﺷﺇ ﺭﺎﻬﻇﺇ\n"
+"ﻊﺿﻭ ﻲﻓ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻞﺣﺍﺮﻣ ﺭﺎﻬﻇﺇﻭ ،ﺎﻬﺘَﻠﻤﻛﺃ ﻭﺃ ﺎﻬﺘَﻴﻐﻟﺃ ﻭﺃ\n"
+".ﺔﺒﻗﺍﺮﻤﻟﺍ"
 
 #: gui/options/options.json
 msgid "Disable"
@@ -5372,7 +5484,7 @@ msgstr "ﻲﻟﺯﺎﻨﺗ"
 
 #: gui/options/options.json
 msgid "FPS overlay"
-msgstr "ﺕﺍﺭﺎﻃﻹﺍ ﺩﺍﺪّﻋ"
+msgstr "(FPS) ﺕﺍﺭﺎﻃﻹﺍ ﺩﺍﺪّﻋ ﺭﺎﻬﻇﺇ"
 
 #: gui/options/options.json
 msgid "Show frames per second in top right corner."
@@ -5442,7 +5554,9 @@ msgstr "ﻡﻮﺠﻬﻟﺍ ﻯﺪﻣ ﺭﺎﻬﻇﺇ"
 msgid ""
 "Display the attack range of selected defensive structures. (It can also be toggled with"
 " the hotkey during a game)."
-msgstr ".(ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻤﺑ ﻩﺅﺎﻔﺧﺇ ﻭﺃ ﻩﺭﺎﻬﻇﺇ ﻦﻜﻤﻳﻭ) .ﺓﺩﺪّﺤﻤﻟﺍ ﺔﻴﻋﺎﻓﺪﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻡﻮﺠﻫ ﻯﺪﻣ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﻭﺃ ﻩﺭﺎﻬﻇﺇ ﻦﻜﻤﻳﻭ) .ﺓﺩﺪّﺤﻤﻟﺍ ﺔﻴﻋﺎﻓﺪﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻡﻮﺠﻫ ﻯﺪﻣ ﺭﺎﻬﻇﺇ\n"
+".(ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺰﻟﺍ ﺔﺴﻤﻠﺑ ﻩﺅﺎﻔﺧﺇ"
 
 #: gui/options/options.json
 msgid "Aura range visualization"
@@ -5452,7 +5566,9 @@ msgstr "ﺔﻟﺎﻬﻟﺍ ﻯﺪﻣ ﺭﺎﻬﻇﺇ"
 msgid ""
 "Display the range of auras of selected units and structures. (It can also be toggled "
 "with the hotkey during a game)."
-msgstr ".(ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻤﺑ ﻩﺅﺎﻔﺧﺇ ﻭﺃ ﻩﺭﺎﻬﻇﺇ ﻦﻜﻤﻳﻭ) .ﺓﺩﺪّﺤﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﺕﺍﺪﺣﻮﻟﺍ ﺕﻻﺎﻫ ﻯﺪﻣ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﻭﺃ ﻩﺭﺎﻬﻇﺇ ﻦﻜﻤﻳﻭ) .ﺓﺩﺪّﺤﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﺕﺍﺪﺣﻮﻟﺍ ﺕﻻﺎﻫ ﻯﺪﻣ ﺭﺎﻬﻇﺇ\n"
+".(ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺰﻟﺍ ﺔﺴﻤﻠﺑ ﻩﺅﺎﻔﺧﺇ"
 
 #: gui/options/options.json
 msgid "Heal range visualization"
@@ -5462,7 +5578,9 @@ msgstr "ﺝﻼﻌﻟﺍ ﻯﺪﻣ ﺭﺎﻬﻇﺇ"
 msgid ""
 "Display the healing range of selected units. (It can also be toggled with the hotkey "
 "during a game)."
-msgstr ".(ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻤﺑ ﻩﺅﺎﻔﺧﺇ ﻭﺃ ﻩﺭﺎﻬﻇﺇ ﻦﻜﻤﻳﻭ) .ﺓﺩﺪّﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺝﻼﻋ ﻯﺪﻣ ﺭﺎﻬﻇﺇ"
+msgstr ""
+"ﺔﺴﻤﻠﺑ ﻩﺅﺎﻔﺧﺇ ﻭﺃ ﻩﺭﺎﻬﻇﺇ ﻦﻜﻤﻳﻭ) .ﺓﺩﺪّﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺝﻼﻋ ﻯﺪﻣ ﺭﺎﻬﻇﺇ\n"
+".(ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ ﺭﺰﻟﺍ"
 
 #: gui/options/options.json
 msgid "Diplomacy colors: self"
@@ -5512,7 +5630,9 @@ msgstr "ﺔﺤﻳﺮﺠﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺔﺤﺻ ﺪّﺣ"
 msgid ""
 "The wounded unit hotkey considers the selected units as wounded if their health "
 "percentage falls below this number."
-msgstr ".ﺔﻤﻴﻘﻟﺍ ﻩﺬﻫ ﻦﻋ ﺎﻬﺘﺤﺻ ﺔﺒﺴﻧ ﺖﻀﻔﺨﻧﺍ ﺍﺫﺇ ﺔًﺤﻳﺮﺟ ﺓَﺪﺣﻮﻟﺍ ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﺪّﻌﻳ"
+msgstr ""
+"ﺔﺒﺴﻧ ﺖﻀﻔﺨﻧﺍ ﺍﺫﺇ ﺔًﺤﻳﺮﺟ ﺓَﺪﺣﻮﻟﺍ ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﺪّﻌﻳ\n"
+".ﺔﻤﻴﻘﻟﺍ ﻩﺬﻫ ﻦﻋ ﺎﻬﺘﺤﺻ"
 
 #: gui/options/options.json
 msgid "Batch training size"
@@ -5544,7 +5664,7 @@ msgstr "ﺓﺍﺫﺎﺤﻤﻟﺍ ﻞﻴﻌﻔﺗ ﺡﺎﺘﻔﻣ"
 
 #: gui/options/options.json
 msgid "New structures are aligned with nearby structures while pressing the hotkey."
-msgstr ".ﺎﻃًﻮﻐﻀﻣ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻡﺍﺩ ﺎﻣ ﺓﺭﻭﺎﺠﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻊﻣ ﺓﺪﻳﺪﺠﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻯﺫﺎﺤﺗُ"
+msgstr ".ﺎﻃًﻮﻐﻀﻣ ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻡﺍﺩ ﺎﻣ ﺓﺭﻭﺎﺠﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻊﻣ ﺓﺪﻳﺪﺠﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻯﺫﺎﺤﺗُ"
 
 #: gui/options/options.json
 msgid "Hotkey to disable snapping"
@@ -5552,7 +5672,9 @@ msgstr "ﺓﺍﺫﺎﺤﻤﻟﺍ ﻞﻴﻄﻌﺗ ﺡﺎﺘﻔﻣ"
 
 #: gui/options/options.json
 msgid "New structures are aligned with nearby structures unless the hotkey is pressed."
-msgstr ".ﺎﻃًﻮﻐﻀﻣ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻦﻜﻳ ﻢﻟ ﺎﻣ ﺓﺭﻭﺎﺠﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻊﻣ ﺓﺪﻳﺪﺠﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻯﺫﺎﺤﺗُ"
+msgstr ""
+"ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻦﻜﻳ ﻢﻟ ﺎﻣ ﺓﺭﻭﺎﺠﻤﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻊﻣ ﺓﺪﻳﺪﺠﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﻯﺫﺎﺤﺗُ\n"
+".ﺎﻃًﻮﻐﻀﻣ"
 
 #: gui/options/options.json
 msgid "Control group membership"
@@ -5570,7 +5692,10 @@ msgstr "ﺓﺪﺣﺍﻭ ﺔﻋﻮﻤﺠﻣ"
 msgid ""
 "When adding a Unit or Structure to a control group, they are removed from other control"
 " groups. Use this choice if you want control groups to refer to distinct armies."
-msgstr ".ﻼًﻘﺘﺴﻣ ﺎﺸًﻴﺟ ﻢﻜﺤﺗ ﺔﻋﻮﻤﺠﻣ ﻞﻛ ﻞﺜّﻤﺗ ﻥﺃ ﺕﺩﺭﺃ ﺍﺫﺇ ﺍﺬﻫ ﺮﺘﺧﺍ .ﻯﺮﺧﻷﺍ ﻢﻜﺤﺘﻟﺍ ﺕﺎﻋﻮﻤﺠﻣ ﻦﻣ ﻑﺬﺤﻳُ ،ﻢﻜﺤﺗ ﺔﻋﻮﻤﺠﻣ ﻰﻟﺇ ﻰﻨﺒﻣ ﻭﺃ ﺓﺪﺣﻭ ﺔﻓﺎﺿﺇ ﺪﻨﻋ"
+msgstr ""
+"ﺕﺎﻋﻮﻤﺠﻣ ﻦﻣ ﻑﺬﺤﻳُ ،ﻢﻜﺤﺗ ﺔﻋﻮﻤﺠﻣ ﻰﻟﺇ ﻰﻨﺒﻣ ﻭﺃ ﺓﺪﺣﻭ ﺔﻓﺎﺿﺇ ﺪﻨﻋ\n"
+"ﺎﺸًﻴﺟ ﻢﻜﺤﺗ ﺔﻋﻮﻤﺠﻣ ﻞﻛ ﻞﺜّﻤﺗ ﻥﺃ ﺕﺩﺭﺃ ﺍﺫﺇ ﺍﺬﻫ ﺮﺘﺧﺍ .ﻯﺮﺧﻷﺍ ﻢﻜﺤﺘﻟﺍ\n"
+".ﻼًﻘﺘﺴﻣ"
 
 #: gui/options/options.json
 msgid "Multiple"
@@ -5581,7 +5706,10 @@ msgid ""
 "Units and Structures can be part of multiple control groups. This is useful to keep "
 "control groups for distinct armies and a control group for the entire army "
 "simultaneously."
-msgstr ".ﻪﺴﻔﻧ ﺖﻗﻮﻟﺍ ﻲﻓ ﻪﻠﻤﻛﺄﺑ ﺶﻴﺠﻠﻟ ﻯﺮﺧﺃ ﺔﻋﻮﻤﺠﻣﻭ ﺔﻠﻘﺘﺴﻣ ﺵﻮﻴﺠﻟ ﺕﺎﻋﻮﻤﺠﻣ ﺺﻴﺼﺨﺗ ﻲﻓ ﺪﻴﻔﻳ ﺎﻣ ،ﺓﺩﺪﻌﺘﻣ ﻢﻜﺤﺗ ﺕﺎﻋﻮﻤﺠﻣ ﻰﻟﺇ ﺀﺎﻤﺘﻧﻻﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﺕﺍﺪﺣﻮﻠﻟ ﻦﻜﻤﻳ"
+msgstr ""
+"ﺎﻣ ،ﺓﺩﺪﻌﺘﻣ ﻢﻜﺤﺗ ﺕﺎﻋﻮﻤﺠﻣ ﻰﻟﺇ ﺀﺎﻤﺘﻧﻻﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﺕﺍﺪﺣﻮﻠﻟ ﻦﻜﻤﻳ\n"
+"ﻪﻠﻤﻛﺄﺑ ﺶﻴﺠﻠﻟ ﻯﺮﺧﺃ ﺔﻋﻮﻤﺠﻣﻭ ﺔﻠﻘﺘﺴﻣ ﺵﻮﻴﺠﻟ ﺕﺎﻋﻮﻤﺠﻣ ﺺﻴﺼﺨﺗ ﻲﻓ ﺪﻴﻔﻳ\n"
+".ﻪﺴﻔﻧ ﺖﻗﻮﻟﺍ ﻲﻓ"
 
 #: gui/options/options.json
 msgid "Formation control"
@@ -5589,7 +5717,9 @@ msgstr "ﺕﻼﻴﻜﺸﺘﻟﺎﺑ ﻢﻜﺤﺘﻟﺍ"
 
 #: gui/options/options.json
 msgid "Decide whether formations are enabled for all orders or only 'Walk' and 'Patrol'."
-msgstr ".ﻂﻘﻓ «ﺔﻳﺭﻭﺪﻟﺍ»ﻭ «ﻲﺸﻤﻟﺍ» ﻱﺮﻣﺃ ﻰﻠﻋ ﻡﺃ ﺮﻣﺍﻭﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﺮﺴﺗ ﺕﻼﻴﻜﺸﺘﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺪﻳﺪﺤﺗ"
+msgstr ""
+"ﻱﺮﻣﺃ ﻰﻠﻋ ﻡﺃ ﺮﻣﺍﻭﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﺮﺴﺗ ﺕﻼﻴﻜﺸﺘﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺪﻳﺪﺤﺗ\n"
+".ﻂﻘﻓ «ﺔﻳﺭﻭﺪﻟﺍ»ﻭ «ﻲﺸﻤﻟﺍ»"
 
 #: gui/options/options.json
 msgid "Walk/Patrol Only"
@@ -5629,7 +5759,9 @@ msgstr "ﺔﻘﺣﻼﻟﺍ ﺔﺠﻟﺎﻌﻤﻟﺍ"
 
 #: gui/options/options.json
 msgid "Use screen-space post-processing filters (HDR, Bloom, DOF, etc)."
-msgstr ".(ﺎﻫﺮﻴﻏﻭ DOFﻭ Bloomﻭ HDR) ﺔﺷﺎﺸﻟﺍ ﻯﻮﺘﺴﻣ ﻰﻠﻋ ﺔﻘﺣﻼﻟﺍ ﺔﺠﻟﺎﻌﻤﻟﺍ ﺕﺎﺤﺷﺮﻣ ﻡﺍﺪﺨﺘﺳﺍ"
+msgstr ""
+"Bloomﻭ HDR) ﺔﺷﺎﺸﻟﺍ ﻯﻮﺘﺴﻣ ﻰﻠﻋ ﺔﻘﺣﻼﻟﺍ ﺔﺠﻟﺎﻌﻤﻟﺍ ﺕﺎﺤﺷﺮﻣ ﻡﺍﺪﺨﺘﺳﺍ\n"
+".(ﺎﻫﺮﻴﻏﻭ DOFﻭ"
 
 #: gui/options/options.json
 msgid "75%"
@@ -5665,7 +5797,7 @@ msgstr ".ﻝﻼﻈﻟﺍ ﻞﻴﻌﻔﺗ"
 
 #: gui/options/options.json
 msgid "GUI scale"
-msgstr "ﻡﺪﺨﺘﺴﻤﻟﺍ ﺔﻬﺟﺍﻭ ﻢﺠﺣ"
+msgstr "ﺹﻮﺼﻨﻟﺍﻭ ﺔﻬﺟﺍﻮﻟﺍ ﻢﺠﺣ"
 
 #: gui/options/options.json
 msgid "2x"
@@ -5697,7 +5829,7 @@ msgstr "ﻞﻄّﻌﻣ"
 
 #: gui/options/options.xml:15
 msgid "Game Options"
-msgstr "ﺔﺒﻌﻠﻟﺍ ﺕﺍﺭﺎﻴﺧ"
+msgstr "ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ"
 
 #: gui/options/options.xml:50
 msgid "Revert"
@@ -5719,7 +5851,9 @@ msgstr "ﺐﻌﻠﻟﺍ ﻢﻠّﻌﺗ"
 msgid ""
 "Learn how to play, start the tutorial, discover the technology trees, and the history "
 "behind the civilizations."
-msgstr ".ﺕﺍﺭﺎﻀﺤﻟﺍ ﺦﻳﺭﺎﺗﻭ ﺕﺎﻴﻨﻘﺘﻟﺍ ﺭﺎﺠﺷﺃ ﻒﺸﻜﺘﺳﺍﻭ ،ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﺃﺪﺑﺍﻭ ،ﺐﻌﻠﻟﺍ ﺔﻴﻔﻴﻛ ﻢﻠّﻌﺗ"
+msgstr ""
+"ﺭﺎﺠﺷﺃ ﻒﺸﻜﺘﺳﺍﻭ ،ﻲﻤﻴﻠﻌﺘﻟﺍ ﺱﺭﺪﻟﺍ ﺃﺪﺑﺍﻭ ،ﺐﻌﻠﻟﺍ ﺔﻴﻔﻴﻛ ﻢﻠّﻌﺗ\n"
+".ﺕﺍﺭﺎﻀﺤﻟﺍ ﺦﻳﺭﺎﺗﻭ ﺕﺎﻴﻨﻘﺘﻟﺍ"
 
 #: gui/pregame/MainMenuItems.js:7
 msgid "Manual"
@@ -5843,7 +5977,9 @@ msgstr "ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ"
 msgid ""
 "%(hotkey)s: Launch the multiplayer lobby to join and host publicly visible games and "
 "chat with other players."
-msgstr ".ﻦﻳﺮﺧﺁ ﻦﻴﺒﻋﻻ ﻊﻣ ﺔﺷﺩﺭﺪﻟﺍﻭ ﺎﻬﺘﻓﺎﻀﺘﺳﺍ ﻭﺃ ﺔﻣﺎﻋ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻼﻟ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﺢﺘﻓ :%(hotkey)s"
+msgstr ""
+"ﺔﻣﺎﻋ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻼﻟ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﺢﺘﻓ :%(hotkey)s\n"
+".ﻦﻳﺮﺧﺁ ﻦﻴﺒﻋﻻ ﻊﻣ ﺔﺷﺩﺭﺪﻟﺍﻭ ﺎﻬﺘﻓﺎﻀﺘﺳﺍ ﻭﺃ"
 
 #: gui/pregame/MainMenuItems.js:187
 msgid "Launch the multiplayer lobby. \\[DISABLED BY BUILD]"
@@ -5866,7 +6002,9 @@ msgstr "ﺓﺪﻳﺪﺟ ﺓﺍﺭﺎﺒﻣ ﺔﻓﺎﻀﺘﺳﺍ"
 msgid ""
 "Host a new multiplayer game. Other players can connect directly to you via your IP "
 "address."
-msgstr ".ﻚﺑ ﺹﺎﺨﻟﺍ IP ﻥﺍﻮﻨﻋ ﺮﺒﻋ ﺓﺮﺷﺎﺒﻣ ﺎﻬﺑ ﻝﺎﺼﺗﻻﺍ ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻋﻼﻟ ﻦﻜﻤﻳ ﺓﺪﻳﺪﺟ ﺔﻴﻋﺎﻤﺟ ﺓﺍﺭﺎﺒﻣ ﺔﻓﺎﻀﺘﺳﺍ"
+msgstr ""
+"ﺎﻬﺑ ﻝﺎﺼﺗﻻﺍ ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻋﻼﻟ ﻦﻜﻤﻳ ﺓﺪﻳﺪﺟ ﺔﻴﻋﺎﻤﺟ ﺓﺍﺭﺎﺒﻣ ﺔﻓﺎﻀﺘﺳﺍ\n"
+".ﻚﺑ ﺹﺎﺨﻟﺍ IP ﻥﺍﻮﻨﻋ ﺮﺒﻋ ﺓﺮﺷﺎﺒﻣ"
 
 #: gui/pregame/MainMenuItems.js:212
 msgid "Host Saved Game"
@@ -5894,11 +6032,11 @@ msgstr ".ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻂﺒﺿ"
 
 #: gui/hotkeys/hotkeys.xml:14 gui/pregame/MainMenuItems.js:246
 msgid "Hotkeys"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr "ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ"
 
 #: gui/pregame/MainMenuItems.js:247
 msgid "Adjust hotkeys."
-msgstr ".ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ ﻂﺒﺿ"
+msgstr ".ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ ﻂﺒﺿ"
 
 #: gui/locale/locale.xml:14 gui/locale_advanced/locale_advanced.xml:14
 #: gui/pregame/MainMenuItems.js:253
@@ -5933,13 +6071,17 @@ msgstr "ﺕﺎﻫﻮﻳﺭﺎﻨﻴﺴﻟﺍ ﺭﺮﺤﻣ"
 msgid ""
 "Open the Atlas Scenario Editor in a new window. You can run this more reliably by "
 "starting the game with the command-line argument \"-editor\"."
-msgstr ".\"-editor\" ﺮﻣﺍﻭﻷﺍ ﺮﻄﺳ ﻂﻴﺳﻮﺑ ﺔﺒﻌﻠﻟﺍ ﺀﺪﺒﺑ ﺔﻴﻗﻮﺛﻮﻣ ﺮﺜﻛﺃ ﺓﺭﻮﺼﺑ ﻪﻠﻴﻐﺸﺗ ﻦﻜﻤﻳﻭ .ﺓﺪﻳﺪﺟ ﺓﺬﻓﺎﻧ ﻲﻓ Atlas ﺕﺎﻫﻮﻳﺭﺎﻨﻴﺳ ﺭﺮﺤﻣ ﺢﺘﻓ"
+msgstr ""
+"ﺓﺭﻮﺼﺑ ﻪﻠﻴﻐﺸﺗ ﻦﻜﻤﻳﻭ .ﺓﺪﻳﺪﺟ ﺓﺬﻓﺎﻧ ﻲﻓ Atlas ﺕﺎﻫﻮﻳﺭﺎﻨﻴﺳ ﺭﺮﺤﻣ ﺢﺘﻓ\n"
+".\"-editor\" ﺮﻣﺍﻭﻷﺍ ﺮﻄﺳ ﻂﻴﺳﻮﺑ ﺔﺒﻌﻠﻟﺍ ﺀﺪﺒﺑ ﺔﻴﻗﻮﺛﻮﻣ ﺮﺜﻛﺃ"
 
 #: gui/pregame/MainMenuItems.js:283
 msgid ""
 "The scenario editor is not available or failed to load. See the game logs for "
 "additional information."
-msgstr ".ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟ ﺔﺒﻌﻠﻟﺍ ﺕﻼﺠﺳ ﻊﺟﺍﺭ .ﻪﻠﻴﻤﺤﺗ ﺭﺬّﻌﺗ ﻭﺃ ﺡﺎﺘﻣ ﺮﻴﻏ ﺕﺎﻫﻮﻳﺭﺎﻨﻴﺴﻟﺍ ﺭﺮﺤﻣ"
+msgstr ""
+"ﺔﺒﻌﻠﻟﺍ ﺕﻼﺠﺳ ﻊﺟﺍﺭ .ﻪﻠﻴﻤﺤﺗ ﺭﺬّﻌﺗ ﻭﺃ ﺡﺎﺘﻣ ﺮﻴﻏ ﺕﺎﻫﻮﻳﺭﺎﻨﻴﺴﻟﺍ ﺭﺮﺤﻣ\n"
+".ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟ"
 
 #: gui/pregame/MainMenuItems.js:284 gui/replaymenu/replay_actions.js:127
 msgid "Error"
@@ -5998,7 +6140,11 @@ msgid ""
 "Click to open the 0 A.D. IRC chat in your browser (#0ad on webchat.quakenet.org). It is"
 " run by volunteers who do all sorts of tasks, it may take a while to get your question "
 "answered. Alternatively, you can use the forum (see Website)."
-msgstr ".(ﻲﻧﻭﺮﺘﻜﻟﻹﺍ ﻊﻗﻮﻤﻟﺍ ﺮﻈﻧﺍ) ﻯﺪﺘﻨﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻚﻟﺫ ﻦﻣ ﻻًﺪﺑ ﻚﻨﻜﻤﻳﻭ .ﺖﻗﻮﻟﺍ ﺾﻌﺑ ﻚﻟﺍﺆﺳ ﻰﻠﻋ ﺩﺮﻟﺍ ﻕﺮﻐﺘﺴﻳ ﺪﻗﻭ ،ﺔﻋﻮﻨﺘﻣ ﻡﺎﻬﻣ ﻥﻮﻟﻮﺘﻳ ﻥﻮﻋﻮﻄﺘﻣ ﺎﻫﺮﻳﺪﻳ .(webchat.quakenet.org ﻰﻠﻋ 0ad#) ﻚﺤﻔﺼﺘﻣ ﻲﻓ A.D. 0 ﺔﺒﻌﻠﺑ ﺔﺻﺎﺨﻟﺍ IRC ﺔﺷﺩﺭﺩ ﺢﺘﻔﻟ ﺮﻘﻧﺍ"
+msgstr ""
+"ﻰﻠﻋ 0ad#) ﻚﺤﻔﺼﺘﻣ ﻲﻓ A.D. 0 ﺔﺒﻌﻠﺑ ﺔﺻﺎﺨﻟﺍ IRC ﺔﺷﺩﺭﺩ ﺢﺘﻔﻟ ﺮﻘﻧﺍ\n"
+"ﺪﻗﻭ ،ﺔﻋﻮﻨﺘﻣ ﻡﺎﻬﻣ ﻥﻮﻟﻮﺘﻳ ﻥﻮﻋﻮﻄﺘﻣ ﺎﻫﺮﻳﺪﻳ .(webchat.quakenet.org\n"
+"ﻡﺍﺪﺨﺘﺳﺍ ﻚﻟﺫ ﻦﻣ ﻻًﺪﺑ ﻚﻨﻜﻤﻳﻭ .ﺖﻗﻮﻟﺍ ﺾﻌﺑ ﻚﻟﺍﺆﺳ ﻰﻠﻋ ﺩﺮﻟﺍ ﻕﺮﻐﺘﺴﻳ\n"
+".(ﻲﻧﻭﺮﺘﻜﻟﻹﺍ ﻊﻗﻮﻤﻟﺍ ﺮﻈﻧﺍ) ﻯﺪﺘﻨﻤﻟﺍ"
 
 #: gui/pregame/ProjectInformation.js:41
 msgid "Report a Bug"
@@ -6006,7 +6152,9 @@ msgstr "ﺄﻄﺧ ﻦﻋ ﻍﻼﺑﻹﺍ"
 
 #: gui/pregame/ProjectInformation.js:42
 msgid "Click to visit the 0 A.D. issue tracker to report a bug, crash, or error."
-msgstr ".ﻞﻠﺧ ﻭﺃ ﻞﻄّﻌﺗ ﻭﺃ ﻲﺠﻣﺮﺑ ﺄﻄﺧ ﻦﻋ ﻍﻼﺑﻺﻟ A.D. 0 ﺕﻼﻜﺸﻣ ﻊﺒّﺘﺗ ﻡﺎﻈﻧ ﺓﺭﺎﻳﺰﻟ ﺮﻘﻧﺍ"
+msgstr ""
+"ﻭﺃ ﻲﺠﻣﺮﺑ ﺄﻄﺧ ﻦﻋ ﻍﻼﺑﻺﻟ A.D. 0 ﺕﻼﻜﺸﻣ ﻊﺒّﺘﺗ ﻡﺎﻈﻧ ﺓﺭﺎﻳﺰﻟ ﺮﻘﻧﺍ\n"
+".ﻞﻠﺧ ﻭﺃ ﻞﻄّﻌﺗ"
 
 #: gui/pregame/ProjectInformation.js:49
 msgctxt "Frequently Asked Questions"
@@ -6103,7 +6251,9 @@ msgstr "!A.D. 0 ﻦﻴﺴﺤﺗ ﻲﻓ ﺪﻋﺎﺳ"
 msgid ""
 "You can automatically send us feedback that can help us fix bugs, and improve "
 "performance and compatibility."
-msgstr ".ﻖﻓﺍﻮﺘﻟﺍﻭ ﺀﺍﺩﻷﺍ ﻦﻴﺴﺤﺗﻭ ﺀﺎﻄﺧﻷﺍ ﺡﻼﺻﺇ ﻰﻠﻋ ﺎﻧﺪﻋﺎﺴﺗ ﺮﻳﺭﺎﻘﺗ ﺎﻴًﺋﺎﻘﻠﺗ ﺎﻨﻴﻟﺇ ﻞﺳﺮﺗ ﻥﺃ ﻚﻨﻜﻤﻳ"
+msgstr ""
+"ﺀﺎﻄﺧﻷﺍ ﺡﻼﺻﺇ ﻰﻠﻋ ﺎﻧﺪﻋﺎﺴﺗ ﺮﻳﺭﺎﻘﺗ ﺎﻴًﺋﺎﻘﻠﺗ ﺎﻨﻴﻟﺇ ﻞﺳﺮﺗ ﻥﺃ ﻚﻨﻜﻤﻳ\n"
+".ﻖﻓﺍﻮﺘﻟﺍﻭ ﺀﺍﺩﻷﺍ ﻦﻴﺴﺤﺗﻭ"
 
 #: gui/reference/catafalque/CatafalquePage.js:41
 #, javascript-format
@@ -6120,7 +6270,9 @@ msgstr "ﺔﻳﺰﺋﺎﻨﺠﻟﺍ ﻞﻣﺎﺤﻤﻟﺍ ﺕﺂﻓﺎﻜﻣ"
 msgid ""
 "\n"
 "     %(description)s"
-msgstr "\n     %(description)s"
+msgstr ""
+"\n"
+" %(description)s"
 
 #. Translation: An entry in the CivInfo Page. The newline and indentation of the description
 #. is handled elsewhere.
@@ -6301,7 +6453,9 @@ msgstr "ﻲﻧﺎﻣﻭﺮﻟﺍ ﺶﻴﺠﻟﺍ ﺮﻜﺴﻌﻣ"
 msgid ""
 "Buildable in neutral or enemy territory. Good for setting up a secret base behind enemy"
 " lines or to consolidate gains within enemy territory."
-msgstr ".ﻪﻴﺿﺍﺭﺃ ﻞﺧﺍﺩ ﻡﺪﻗ ﺊﻃﻮﻣ ﺦﻴﺳﺮﺘﻟ ﻭﺃ ﻭﺪﻌﻟﺍ ﻁﻮﻄﺧ ﻒﻠﺧ ﺔﻳﺮﺳ ﺓﺪﻋﺎﻗ ﺔﻣﺎﻗﻹ ﺐﺳﺎﻨﻣ ﻮﻫﻭ .ﻭﺪﻌﻟﺍ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ"
+msgstr ""
+"ﺓﺪﻋﺎﻗ ﺔﻣﺎﻗﻹ ﺐﺳﺎﻨﻣ ﻮﻫﻭ .ﻭﺪﻌﻟﺍ ﺽﺭﺃ ﻭﺃ ﺓﺪﻳﺎﺤﻣ ﺽﺭﺃ ﻲﻓ ﻩﺅﺎﻨﺑ ﻦﻜﻤﻳ\n"
+".ﻪﻴﺿﺍﺭﺃ ﻞﺧﺍﺩ ﻡﺪﻗ ﺊﻃﻮﻣ ﺦﻴﺳﺮﺘﻟ ﻭﺃ ﻭﺪﻌﻟﺍ ﻁﻮﻄﺧ ﻒﻠﺧ ﺔﻳﺮﺳ"
 
 #: gui/reference/tips/texts/army_camp.txt:3
 msgid "Constructs Rams and trains high-rank Citizen Soldiers."
@@ -6355,7 +6509,9 @@ msgstr "ﺕﺎﻨﻜﺜﻟﺍ"
 msgid ""
 "Trains all Citizen Infantry. Some civilizations can unlock the training of Champions in"
 " it as well."
-msgstr ".ﺎﻀًﻳﺃ ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ ﺎﻬﻴﻓ ﺏﺭّﺪﺗ ﻥﺃ ﺕﺍﺭﺎﻀﺤﻟﺍ ﺾﻌﺒﻟ ﻦﻜﻤﻳﻭ ،ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻊﻴﻤﺟ ﺏﺭّﺪﺗ"
+msgstr ""
+"ﺎﻬﻴﻓ ﺏﺭّﺪﺗ ﻥﺃ ﺕﺍﺭﺎﻀﺤﻟﺍ ﺾﻌﺒﻟ ﻦﻜﻤﻳﻭ ،ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻊﻴﻤﺟ ﺏﺭّﺪﺗ\n"
+".ﺎﻀًﻳﺃ ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ"
 
 #: gui/reference/tips/texts/barracks.txt:3 gui/reference/tips/texts/elephant_stable.txt:3
 msgid "Units gain experience while garrisoned inside."
@@ -6363,7 +6519,9 @@ msgstr ".ﺔﻴﻣﺎﺤﻟﺍ ﻲﻓ ﺎﻫﺩﻮﺟﻭ ﺀﺎﻨﺛﺃ ﺓﺮ�
 
 #: gui/reference/tips/texts/barracks.txt:4
 msgid "Build one early to train Citizen Soldiers while you phase up your settlement."
-msgstr ".ﻞﺣﺍﺮﻤﻟﺍ ﺮﺒﻋ ﻚﺘﻨﻃﻮﺘﺴﻣ ﺮﻳﻮﻄﺗ ﺀﺎﻨﺛﺃ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﺐﻳﺭﺪﺘﻟ ﺍﺮًﻜﺒﻣ ﺕﺎﻨﻜﺛ ﻦِﺑﺍ"
+msgstr ""
+"ﻚﺘﻨﻃﻮﺘﺴﻣ ﺮﻳﻮﻄﺗ ﺀﺎﻨﺛﺃ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺩﻮﻨﺠﻟﺍ ﺐﻳﺭﺪﺘﻟ ﺍﺮًﻜﺒﻣ ﺕﺎﻨﻜﺛ ﻦِﺑﺍ\n"
+".ﻞﺣﺍﺮﻤﻟﺍ ﺮﺒﻋ"
 
 #: gui/reference/tips/texts/barracks.txt:5
 msgid "Build near the front lines to resupply your assault with fresh troops."
@@ -6383,7 +6541,9 @@ msgstr ".ﻒﻠﺘﺨﻣ ﻉﻮﻧ ﻦﻣ ﺮﺧﺁ ﺩﺭﻮﻤﺑ ﺩﺭﻮﻣ
 msgid ""
 "Rates are affected globally by all players. Turn this into an advantage by checking "
 "prices regularly."
-msgstr ".ﻡﺎﻈﺘﻧﺎﺑ ﺭﺎﻌﺳﻷﺍ ﺔﺒﻗﺍﺮﻤﺑ ﻚﻟﺫ ﻦﻣ ﺪﻔﺘﺳﺍﻭ .ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﺕﺎﻘﻔﺼﺑ ﺭﺎﻌﺳﻷﺍ ﺮﺛﺄﺘﺗ"
+msgstr ""
+"ﺔﺒﻗﺍﺮﻤﺑ ﻚﻟﺫ ﻦﻣ ﺪﻔﺘﺳﺍﻭ .ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﺕﺎﻘﻔﺼﺑ ﺭﺎﻌﺳﻷﺍ ﺮﺛﺄﺘﺗ\n"
+".ﻡﺎﻈﺘﻧﺎﺑ ﺭﺎﻌﺳﻷﺍ"
 
 #: gui/reference/tips/texts/batch_training.txt:1
 msgid "BATCH TRAINING"
@@ -6393,17 +6553,22 @@ msgstr "ﺕﺎﻌﻓﺪﻟﺎﺑ ﺐﻳﺭﺪﺘﻟﺍ"
 msgid ""
 "Hold down the 'Batch Production' hotkey (by default SHIFT) while left-clicking on the "
 "desired unit on the training panel."
-msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺔﺣﻮﻟ ﻲﻓ ﺔﺑﻮﻠﻄﻤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻰﻠﻋ ﺮﺴﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻨﻟﺍ ﺀﺎﻨﺛﺃ (ﺎﻴًﺿﺍﺮﺘﻓﺍ SHIFT) «ﺕﺎﻌﻓﺪﻟﺎﺑ ﺐﻳﺭﺪﺘﻟﺍ» ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ"
+msgstr ""
+"SHIFT) «ﺕﺎﻌﻓﺪﻟﺎﺑ ﺐﻳﺭﺪﺘﻟﺍ» ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ\n"
+".ﺐﻳﺭﺪﺘﻟﺍ ﺔﺣﻮﻟ ﻲﻓ ﺔﺑﻮﻠﻄﻤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻰﻠﻋ ﺮﻘﻨﻟﺍ ﺀﺎﻨﺛﺃ (ﺎﻴًﺿﺍﺮﺘﻓﺍ"
 
 #: gui/reference/tips/texts/batch_training.txt:3
 msgid "Left-click repeatedly to add the same number of units to the batch every time."
-msgstr ".ﺓﺮﻣ ﻞﻛ ﻲﻓ ﺔﻌﻓﺪﻟﺍ ﻰﻟﺇ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻪﺴﻔﻧ ﺩﺪﻌﻟﺍ ﺔﻓﺎﺿﻹ ﺍﺭًﺍﺮﻣ ﺮﺴﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr ".ﺓﺮﻣ ﻞﻛ ﻲﻓ ﺔﻌﻓﺪﻟﺍ ﻰﻟﺇ ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﻪﺴﻔﻧ ﺩﺪﻌﻟﺍ ﺔﻓﺎﺿﻹ ﺍﺭًﺍﺮﻣ ﺮﻘﻧﺍ"
 
 #: gui/reference/tips/texts/batch_training.txt:4
 msgid ""
 "Customize the default batch size in the game options or scroll on the mousewheel while "
 "pressing the said hotkey to temporarily adjust it during a game."
-msgstr ".ﺓﺍﺭﺎﺒﻤﻟﺍ ﺀﺎﻨﺛﺃ ﺎﺘًﻗﺆﻣ ﻪﻠﻳﺪﻌﺘﻟ ﺭﻮﻛﺬﻤﻟﺍ ﺭﺎﺼﺘﺧﻻﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ ﺓﺭﺄﻔﻟﺍ ﺔﻠﺠﻋ ﺮﻳﺮﻤﺗ ﻭﺃ ،ﺔﺒﻌﻠﻟﺍ ﺕﺍﺭﺎﻴﺧ ﻲﻓ ﻲﺿﺍﺮﺘﻓﻻﺍ ﺔﻌﻓﺪﻟﺍ ﻢﺠﺣ ﻂﺒﺿ ﻚﻨﻜﻤﻳ"
+msgstr ""
+"ﺮﻳﺮﻤﺗ ﻭﺃ ،ﺔﺒﻌﻠﻟﺍ ﺕﺍﺭﺎﻴﺧ ﻲﻓ ﻲﺿﺍﺮﺘﻓﻻﺍ ﺔﻌﻓﺪﻟﺍ ﻢﺠﺣ ﻂﺒﺿ ﻚﻨﻜﻤﻳ\n"
+"ﺎﺘًﻗﺆﻣ ﻪﻠﻳﺪﻌﺘﻟ ﺭﻮﻛﺬﻤﻟﺍ ﺭﺰﻟﺍ ﺔﺴﻤﻟ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ ﻦﻴﻌﺒﺻﺈﺑ ﺹﺮﻘﻟﺍ\n"
+".ﺓﺍﺭﺎﺒﻤﻟﺍ ﺀﺎﻨﺛﺃ"
 
 #: gui/reference/tips/texts/batch_training.txt:5
 msgid "Combine with the autoqueue for maximum efficiency."
@@ -6439,7 +6604,9 @@ msgstr "ﺕﺎﺌﻴﺒﻟﺍ"
 msgid ""
 "Biomes can be used on some random maps to determine which region of the world the map "
 "represents."
-msgstr ".ﺔﻄﻳﺮﺨﻟﺍ ﺎﻬﻠﺜﻤﺗ ﻲﺘﻟﺍ ﻢﻟﺎﻌﻟﺍ ﻦﻣ ﺔﻘﻄﻨﻤﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺔﻴﺋﺍﻮﺸﻌﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﺾﻌﺑ ﻲﻓ ﺕﺎﺌﻴﺒﻟﺍ ﻡﺪﺨﺘﺴﺗُ"
+msgstr ""
+"ﻦﻣ ﺔﻘﻄﻨﻤﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺔﻴﺋﺍﻮﺸﻌﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﺾﻌﺑ ﻲﻓ ﺕﺎﺌﻴﺒﻟﺍ ﻡﺪﺨﺘﺴﺗُ\n"
+".ﺔﻄﻳﺮﺨﻟﺍ ﺎﻬﻠﺜﻤﺗ ﻲﺘﻟﺍ ﻢﻟﺎﻌﻟﺍ"
 
 #: gui/reference/tips/texts/biomes.txt:3
 msgid ""
@@ -6499,11 +6666,13 @@ msgstr ":ﻪﻌﻤّﺠﺗ ﺔﻄﻘﻧ ﻦﻋ ﻝﺰﻌﻤﺑ ﻰﻨﺒﻤﻟ�
 msgid ""
 "Right-click with the hotkey \"Focus Fire\" (\"F\" by default) to direct all arrow fire "
 "to a target unit or building. (Left)"
-msgstr "(ﺭﺎﺴﻳ) .ﻪﻨﻴﻌﺑ ﻰﻨﺒﻣ ﻭﺃ ﺓﺪﺣﻭ ﻰﻟﺇ ﻡﺎﻬﺴﻟﺍ ﻊﻴﻤﺟ ﻪﻴﺟﻮﺘﻟ (ﺎﻴًﺿﺍﺮﺘﻓﺍ «F») «ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ ﺰﻴﻛﺮﺗ» ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr ""
+"«F») «ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ ﺰﻴﻛﺮﺗ» ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ ﻻًﻮّﻄﻣ ﺮﻘﻧﺍ\n"
+"(ﺭﺎﺴﻳ) .ﻪﻨﻴﻌﺑ ﻰﻨﺒﻣ ﻭﺃ ﺓﺪﺣﻭ ﻰﻟﺇ ﻡﺎﻬﺴﻟﺍ ﻊﻴﻤﺟ ﻪﻴﺟﻮﺘﻟ (ﺎﻴًﺿﺍﺮﺘﻓﺍ"
 
 #: gui/reference/tips/texts/building_control.txt:4
 msgid "Right-click alone to set the rally point on a unit. (Right)"
-msgstr "(ﻦﻴﻤﻳ) .ﺓﺪﺣﻭ ﻰﻠﻋ ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻧ ﻦﻴﻴﻌﺘﻟ ﻩﺪﺣﻭ ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr "(ﻦﻴﻤﻳ) .ﺓﺪﺣﻭ ﻰﻠﻋ ﻊﻤّﺠﺘﻟﺍ ﺔﻄﻘﻧ ﻦﻴﻴﻌﺘﻟ ﻩﺪﺣﻭ ﻻًﻮّﻄﻣ ﺮﻘﻧﺍ"
 
 #: gui/reference/tips/texts/carth_sacred_band.txt:1
 msgid "CARTHAGINIAN SACRED BAND"
@@ -6521,7 +6690,9 @@ msgstr ".ﻯﺮﺧﻷﺍ ﺔﺒﺨﻨﻟﺍ ﺕﺍﺪﺣﻭ ﻢﻈﻌﻣ ﻑﻼ�
 msgid ""
 "Use the Spearmen to counter enemy Cavalry. Use the Cavalry as heavy shock against Siege"
 " Weapons and Ranged Infantry."
-msgstr ".ﺔﻳﺎﻣﺮﻟﺍ ﺓﺎﺸﻣﻭ ﺭﺎﺼﺤﻟﺍ ﺔﺤﻠﺳﺃ ﺪﺿ ﺔﻠﻴﻘﺛ ﻡﺪﺻ ﺓَﻮﻗ ﻥَﺎﺳﺮﻔﻟﺍﻭ ،ﻭﺪﻌﻟﺍ ﻥﺎﺳﺮﻔﻟ ﻱﺪﺼﺘﻠﻟ ﻦﻴﺣﺎﻣّﺮﻟﺍ ﻡﺪﺨﺘﺳﺍ"
+msgstr ""
+"ﺔﻠﻴﻘﺛ ﻡﺪﺻ ﺓَﻮﻗ ﻥَﺎﺳﺮﻔﻟﺍﻭ ،ﻭﺪﻌﻟﺍ ﻥﺎﺳﺮﻔﻟ ﻱﺪﺼﺘﻠﻟ ﻦﻴﺣﺎﻣّﺮﻟﺍ ﻡﺪﺨﺘﺳﺍ\n"
+".ﺔﻳﺎﻣﺮﻟﺍ ﺓﺎﺸﻣﻭ ﺭﺎﺼﺤﻟﺍ ﺔﺤﻠﺳﺃ ﺪﺿ"
 
 #: gui/reference/tips/texts/carth_shipyard.txt:1
 msgid "CARTHAGINIAN NAVAL SHIPYARD"
@@ -6609,7 +6780,9 @@ msgstr ".ﺓﺪﻳﺪﺠﻟﺍ ﻚﺗﺮﻤﻌﺘﺴﻣ ﺱﺎﺳﺃ"
 
 #: gui/reference/tips/texts/civic_center.txt:3
 msgid "Claim large tracts of land by building them in previously unclaimed territory."
-msgstr ".ﺪﻌﺑ ﺪﺣﺃ ﺎﻬﻜﻠﻤﻳ ﻻ ﺽٍﺍﺭﺃ ﻲﻓ ﺔﻴﻧﺪﻤﻟﺍ ﺰﻛﺍﺮﻤﻟﺍ ﺀﺎﻨﺒﺑ ﺔﻌﺳﺍﻭ ﺕﺎﺣﺎﺴﻣ ﻰﻠﻋ ﻙﺫﻮﻔﻧ ﻊﺳّﻭ"
+msgstr ""
+"ﻻ ﺽٍﺍﺭﺃ ﻲﻓ ﺔﻴﻧﺪﻤﻟﺍ ﺰﻛﺍﺮﻤﻟﺍ ﺀﺎﻨﺒﺑ ﺔﻌﺳﺍﻭ ﺕﺎﺣﺎﺴﻣ ﻰﻠﻋ ﻙﺫﻮﻔﻧ ﻊﺳّﻭ\n"
+".ﺪﻌﺑ ﺪﺣﺃ ﺎﻬﻜﻠﻤﻳ"
 
 #: gui/reference/tips/texts/civic_center.txt:4
 msgid "Trains all Workers: Civilians, Citizen Infantry, and Citizen Cavalry."
@@ -6623,13 +6796,17 @@ msgstr "ﻢﻜﺤﺘﻟﺍ ﺕﺎﻋﻮﻤﺠﻣ"
 msgid ""
 "Save your current selection to a hotkey by pressing CTRL + a number from 0 to 9 (by "
 "default) simultaneously."
-msgstr ".ﺪﺣﺍﻭ ﻥﺁ ﻲﻓ (ﺎﻴًﺿﺍﺮﺘﻓﺍ) 9 ﻰﻟﺇ 0 ﻦﻣ ﻢﻗﺭ ﻊﻣ CTRL ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﻢﻜﺤﺗ ﺔﻋﻮﻤﺠﻣ ﻲﻓ ﻲﻟﺎﺤﻟﺍ ﻙﺪﻳﺪﺤﺗ ﻆﻔﺣﺍ"
+msgstr ""
+"0 ﻦﻣ ﻢﻗﺭ ﻊﻣ CTRL ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﻢﻜﺤﺗ ﺔﻋﻮﻤﺠﻣ ﻲﻓ ﻲﻟﺎﺤﻟﺍ ﻙﺪﻳﺪﺤﺗ ﻆﻔﺣﺍ\n"
+".ﺪﺣﺍﻭ ﻥﺁ ﻲﻓ (ﺎﻴًﺿﺍﺮﺘﻓﺍ) 9 ﻰﻟﺇ"
 
 #: gui/reference/tips/texts/control_groups.txt:3
 msgid ""
 "After the control group has been created, quickly select them again by pressing the "
 "assigned number."
-msgstr ".ﺎﻬﻟ ﺺﺼﺨﻤﻟﺍ ﻢﻗﺮﻟﺍ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺔﻋﺮﺴﺑ ﺍﺩًﺪﺠﻣ ﺎﻫﺪﻳﺪﺤﺗ ﻚﻨﻜﻤﻳ ،ﺔﻋﻮﻤﺠﻤﻟﺍ ﺀﺎﺸﻧﺇ ﺪﻌﺑﻭ"
+msgstr ""
+"ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺔﻋﺮﺴﺑ ﺍﺩًﺪﺠﻣ ﺎﻫﺪﻳﺪﺤﺗ ﻚﻨﻜﻤﻳ ،ﺔﻋﻮﻤﺠﻤﻟﺍ ﺀﺎﺸﻧﺇ ﺪﻌﺑﻭ\n"
+".ﺎﻬﻟ ﺺﺼﺨﻤﻟﺍ ﻢﻗﺮﻟﺍ"
 
 #: gui/reference/tips/texts/control_groups.txt:4
 msgid "A double click additionally centers the camera to the selection."
@@ -6643,7 +6820,9 @@ msgstr "ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ"
 msgid ""
 "Right-click an icon to set the default formation: units that are ordered to walk or "
 "patrol will automatically use it."
-msgstr ".ﺔﻳﺭﻭﺩ ﺮﻴﻴﺴﺘﺑ ﻭﺃ ﻲﺸﻤﻟﺎﺑ ﺓﺭﻮﻣﺄﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻴًﺋﺎﻘﻠﺗ ﻪﻣﺪﺨﺘﺴﺘﺳﻭ ،ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﻦﻴﻴﻌﺘﻟ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻧﺍ"
+msgstr ""
+"ﻪﻣﺪﺨﺘﺴﺘﺳﻭ ،ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﻦﻴﻴﻌﺘﻟ ﺔﻧﻮﻘﻳﺃ ﻰﻠﻋ ﻚﻌﺒﺻﺈﺑ ﺮﻘﻧﺍ\n"
+".ﺔﻳﺭﻭﺩ ﺮﻴﻴﺴﺘﺑ ﻭﺃ ﻲﺸﻤﻟﺎﺑ ﺓﺭﻮﻣﺄﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻴًﺋﺎﻘﻠﺗ"
 
 #: gui/reference/tips/texts/default_formation.txt:3
 msgid "Can be deactivated by choosing “no formation” as the default."
@@ -6653,7 +6832,9 @@ msgstr ".ﺎﻴًﺿﺍﺮﺘﻓﺍ ﺍﺭًﺎﻴﺧ «ﻞﻴﻜﺸﺗ ﻼﺑ»
 msgid ""
 "The “Formation control” option lets you choose whether formations disband for orders "
 "other than walking or patrolling."
-msgstr ".ﺔﻳﺭﻭﺪﻟﺍﻭ ﻲﺸﻤﻟﺍ ﺮﻴﻏ ﻯﺮﺧﺃ ﺮﻣﺍﻭﺃ ﺭﺍﺪﺻﺇ ﺪﻨﻋ ﻚﻜﻔﺘﺗ ﺕﻼﻴﻜﺸﺘﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺪﻳﺪﺤﺗ «ﺕﻼﻴﻜﺸﺘﻟﺎﺑ ﻢﻜﺤﺘﻟﺍ» ﺭﺎﻴﺧ ﻚﻟ ﺢﻴﺘﻳ"
+msgstr ""
+"ﺕﻼﻴﻜﺸﺘﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺪﻳﺪﺤﺗ «ﺕﻼﻴﻜﺸﺘﻟﺎﺑ ﻢﻜﺤﺘﻟﺍ» ﺭﺎﻴﺧ ﻚﻟ ﺢﻴﺘﻳ\n"
+".ﺔﻳﺭﻭﺪﻟﺍﻭ ﻲﺸﻤﻟﺍ ﺮﻴﻏ ﻯﺮﺧﺃ ﺮﻣﺍﻭﺃ ﺭﺍﺪﺻﺇ ﺪﻨﻋ ﻚﻜﻔﺘﺗ"
 
 #: gui/reference/tips/texts/defense_tower.txt:1
 msgid "DEFENSE TOWER"
@@ -6677,7 +6858,9 @@ msgstr "ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ ﻥﺍﻮﻟﺃ"
 
 #: gui/reference/tips/texts/diplomacy_colors.txt:2
 msgid "Enable diplomacy colors by clicking the icon beside the minimap or pressing Alt+X."
-msgstr ".Alt+X ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﻭﺃ ﺓﺮﻐّﺼﻤﻟﺍ ﺔﻄﻳﺮﺨﻟﺍ ﺐﻧﺎﺠﺑ ﺔﻧﻮﻘﻳﻷﺍ ﻰﻠﻋ ﺮﻘﻨﻟﺎﺑ ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ ﻥﺍﻮﻟﺃ ﻞﻌّﻓ"
+msgstr ""
+"ﺔﻄﻳﺮﺨﻟﺍ ﺐﻧﺎﺠﺑ ﺔﻧﻮﻘﻳﻷﺍ ﻰﻠﻋ ﺮﻘﻨﻟﺎﺑ ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ ﻥﺍﻮﻟﺃ ﻞﻌّﻓ\n"
+".Alt+X ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﻭﺃ ﺓﺮﻐّﺼﻤﻟﺍ"
 
 #: gui/reference/tips/texts/diplomacy_colors.txt:3
 msgid "Allies are shown in green, enemies in red, and your own units in blue."
@@ -6711,7 +6894,10 @@ msgstr "ﺶﻐﻠﻟ ﻻ"
 msgid ""
 "Cheating in multiplayer games ruins the experience for others and undermines your own "
 "accomplishments. Focus on improving your skills through practice rather than exploits."
-msgstr ".ﺕﺍﺮﻐﺜﻟﺍ ﻝﻼﻐﺘﺳﺎﺑ ﻻ ﺔﺳﺭﺎﻤﻤﻟﺎﺑ ﻚﺗﺍﺭﺎﻬﻣ ﻦﻴﺴﺤﺗ ﻰﻠﻋ ﺰﻛّﺭ .ﻚﺗﺍﺯﺎﺠﻧﺇ ﺔﻤﻴﻗ ﺽﻮّﻘﻳﻭ ﻦﻳﺮﺧﻵﺍ ﻰﻠﻋ ﺔﺑﺮﺠﺘﻟﺍ ﺪﺴﻔﻳ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﺶﻐﻟﺍ"
+msgstr ""
+"ﺽﻮّﻘﻳﻭ ﻦﻳﺮﺧﻵﺍ ﻰﻠﻋ ﺔﺑﺮﺠﺘﻟﺍ ﺪﺴﻔﻳ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﺶﻐﻟﺍ\n"
+"ﻝﻼﻐﺘﺳﺎﺑ ﻻ ﺔﺳﺭﺎﻤﻤﻟﺎﺑ ﻚﺗﺍﺭﺎﻬﻣ ﻦﻴﺴﺤﺗ ﻰﻠﻋ ﺰﻛّﺭ .ﻚﺗﺍﺯﺎﺠﻧﺇ ﺔﻤﻴﻗ\n"
+".ﺕﺍﺮﻐﺜﻟﺍ"
 
 #: gui/reference/tips/texts/elephant_stable.txt:1
 msgid "ELEPHANT STABLE"
@@ -6733,7 +6919,9 @@ msgstr ".ﻚﺸﻴﺠﻟ ﺔﻗﺰﺗﺮﻣ ﺭﺎﺠﺌﺘﺳﺍ ﻚﻟ ﺢﻴ�
 msgid ""
 "Mercenaries cannot gather resources, but only cost metal, are trained quickly, and "
 "start at Advanced rank."
-msgstr ".«ﻡﺪﻘﺘﻣ» ﺔﺒﺗﺮﺑ ﻥﻭﺃﺪﺒﻳﻭ ،ﺔﻋﺮﺴﺑ ﻥﻮﺑﺭَّﺪﻳُﻭ ،ﻂﻘﻓ ﻥﺪﻌﻤﻟﺎﺑ ﻢﻬﺘﻔﻠﻛ ﻦﻜﻟ ،ﺩﺭﺍﻮﻤﻟﺍ ﺔﻗﺰﺗﺮﻤﻟﺍ ﻊﻤﺠﻳ ﻻ"
+msgstr ""
+"ﻥﻮﺑﺭَّﺪﻳُﻭ ،ﻂﻘﻓ ﻥﺪﻌﻤﻟﺎﺑ ﻢﻬﺘﻔﻠﻛ ﻦﻜﻟ ،ﺩﺭﺍﻮﻤﻟﺍ ﺔﻗﺰﺗﺮﻤﻟﺍ ﻊﻤﺠﻳ ﻻ\n"
+".«ﻡﺪﻘﺘﻣ» ﺔﺒﺗﺮﺑ ﻥﻭﺃﺪﺒﻳﻭ ،ﺔﻋﺮﺴﺑ"
 
 #: gui/reference/tips/texts/experience.txt:1
 msgid "EXPERIENCE AND RANKS"
@@ -6747,11 +6935,15 @@ msgstr ".ﻢﻬﺒﻳﺭﺪﺗ ﺓﺄﺸﻨﻣ ﺔﻴﻣﺎﺣ ﻲﻓ ﻢﻫﺩ�
 msgid ""
 "Experience progresses them through a set of ranks, \"Basic\" => \"Advanced\" => "
 "\"Elite\", displayed by an icon above their healthbar."
-msgstr ".ﺔﺤﺼﻟﺍ ﻂﻳﺮﺷ ﻕﻮﻓ ﺔﺒﺗﺮﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻬﻈﺗﻭ ،«ﺔﺒﺨﻧ» ← «ﻡﺪﻘﺘﻣ» ← «ﻲﺳﺎﺳﺃ» :ﺔﻌﺑﺎﺘﺘﻣ ﺐﺗﺭ ﺮﺒﻋ ﺓﺮﺒﺨﻟﺍ ﻢﻬﻴﻗّﺮﺗ"
+msgstr ""
+"،«ﺔﺒﺨﻧ» ← «ﻡﺪﻘﺘﻣ» ← «ﻲﺳﺎﺳﺃ» :ﺔﻌﺑﺎﺘﺘﻣ ﺐﺗﺭ ﺮﺒﻋ ﺓﺮﺒﺨﻟﺍ ﻢﻬﻴﻗّﺮﺗ\n"
+".ﺔﺤﺼﻟﺍ ﻂﻳﺮﺷ ﻕﻮﻓ ﺔﺒﺗﺮﻟﺍ ﺔﻧﻮﻘﻳﺃ ﺮﻬﻈﺗﻭ"
 
 #: gui/reference/tips/texts/experience.txt:4
 msgid "Higher ranks increase a unit's damage and resistance, but lower its gather rates."
-msgstr ".ﺩﺭﺍﻮﻤﻠﻟ ﺎﻬﻌﻤﺟ ﺕﻻﺪّﻌﻣ ﺾﻔﺨﺗ ﺎﻬﻨﻜﻟ ،ﺎﻬﺘﻣﻭﺎﻘﻣﻭ ﺓﺪﺣﻮﻟﺍ ﺭﺮﺿ ﻰﻠﻋﻷﺍ ﺐﺗﺮﻟﺍ ﺪﻳﺰﺗ"
+msgstr ""
+"ﺕﻻﺪّﻌﻣ ﺾﻔﺨﺗ ﺎﻬﻨﻜﻟ ،ﺎﻬﺘﻣﻭﺎﻘﻣﻭ ﺓﺪﺣﻮﻟﺍ ﺭﺮﺿ ﻰﻠﻋﻷﺍ ﺐﺗﺮﻟﺍ ﺪﻳﺰﺗ\n"
+".ﺩﺭﺍﻮﻤﻠﻟ ﺎﻬﻌﻤﺟ"
 
 #: gui/reference/tips/texts/experience.txt:5
 msgid ""
@@ -6769,7 +6961,9 @@ msgstr ".ﻦﻴﻳﺮﻴﺒﻳﻹﺍﻭ ﻝﺎﻐﻟﺍﻭ ﻦﻴﻴﻧﻮﻄﻳ
 
 #: gui/reference/tips/texts/fire_ship.txt:3
 msgid "Causes fire damage to nearby Ships, but gradually loses health over time as well."
-msgstr ".ﺎﻀًﻳﺃ ﺖﻗﻮﻟﺍ ﻊﻣ ﺎﻴًﺠﻳﺭﺪﺗ ﺎﻬﺘﺤﺻ ﺪﻘﻔﺗ ﺎﻬﻨﻜﻟ ،ﺔﺒﻳﺮﻘﻟﺍ ﻦﻔﺴﻟﺎﺑ ﺎﻳًﺭﺎﻧ ﺍﺭًﺮﺿ ﻖﺤﻠﺗُ"
+msgstr ""
+"ﺎﻴًﺠﻳﺭﺪﺗ ﺎﻬﺘﺤﺻ ﺪﻘﻔﺗ ﺎﻬﻨﻜﻟ ،ﺔﺒﻳﺮﻘﻟﺍ ﻦﻔﺴﻟﺎﺑ ﺎﻳًﺭﺎﻧ ﺍﺭًﺮﺿ ﻖﺤﻠﺗُ\n"
+".ﺎﻀًﻳﺃ ﺖﻗﻮﻟﺍ ﻊﻣ"
 
 #: gui/reference/tips/texts/fire_ship.txt:4
 msgid "Construct a few, move them to the enemy fleet, then ignite them to set them ablaze."
@@ -6795,7 +6989,9 @@ msgstr ".ﻝﻮﻘﺤﻟﺍ ﻲﻓ ﻝﺎﻤﻌﻟﺍ ﻦﻣ ﻉﺮﺳﺃ ﻪﻌ
 msgid ""
 "Careful! Fish are not an infinite resource! Although they do slowly repopulate when "
 "left alone."
-msgstr ".ﺎﻬﻧﺄﺷﻭ ﺖﻛﺮﺗُ ﺍﺫﺇ ﺀﻂﺒﺑ ﺮﺛﺎﻜﺘﺗ ﺖﻧﺎﻛ ﻥﺇﻭ ،ﺐﻀﻨﻳ ﻻ ﺍﺩًﺭﻮﻣ ﺖﺴﻴﻟ ﻙﺎﻤﺳﻷﺎﻓ !ﺭﺬﺣﺍ"
+msgstr ""
+"ﺍﺫﺇ ﺀﻂﺒﺑ ﺮﺛﺎﻜﺘﺗ ﺖﻧﺎﻛ ﻥﺇﻭ ،ﺐﻀﻨﻳ ﻻ ﺍﺩًﺭﻮﻣ ﺖﺴﻴﻟ ﻙﺎﻤﺳﻷﺎﻓ !ﺭﺬﺣﺍ\n"
+".ﺎﻬﻧﺄﺷﻭ ﺖﻛﺮﺗُ"
 
 #: gui/reference/tips/texts/forge.txt:1
 msgid "FORGE"
@@ -6821,7 +7017,9 @@ msgstr ".ﻙﺭﺎﻌﻤﻟﺍ ﺀﺎﻨﺛﺃ ﻦﻴﻤﻈّﻨﻣ ﻢﻬﺋﺎ
 msgid ""
 "Formations are selected as a whole by default, but that can be changed in the game "
 "settings."
-msgstr ".ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻲﻓ ﻚﻟﺫ ﺮﻴﻴﻐﺗ ﻦﻜﻤﻳﻭ ،ﺎﻴًﺿﺍﺮﺘﻓﺍ ﺎﻬﻠﻣﺎﻜﺑ ﺕﻼﻴﻜﺸﺘﻟﺍ ﺩﺪَّﺤﺗُ"
+msgstr ""
+"ﻲﻓ ﻚﻟﺫ ﺮﻴﻴﻐﺗ ﻦﻜﻤﻳﻭ ،ﺎﻴًﺿﺍﺮﺘﻓﺍ ﺎﻬﻠﻣﺎﻜﺑ ﺕﻼﻴﻜﺸﺘﻟﺍ ﺩﺪَّﺤﺗُ\n"
+".ﺔﺒﻌﻠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ"
 
 #: gui/reference/tips/texts/fortress.txt:1
 msgid "FORTRESS"
@@ -6847,7 +7045,9 @@ msgstr "!ﺎﻴًﻜﻴﺘﻜﺗ ﻚﺗﺍﺪﺣﻭ ﻊﺿﻮﻤﺘﺑ ﺔﻛﺮ
 msgid ""
 "To do it, select some units, press and hold the right mouse button, draw any line, then"
 " release the button."
-msgstr ".ﺭﺰﻟﺍ ﺖﻠﻓﺃ ﻢﺛ ﺎﻄًﺧ ﻢﺳﺭﺍﻭ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺯ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍﻭ ﺕﺍﺪﺣﻮﻟﺍ ﺾﻌﺑ ﺩﺪّﺣ ،ﻚﻟﺫ ﻖﻴﻘﺤﺘﻟ"
+msgstr ""
+"ﻝﻮّﻄﻤﻟﺍ ﺮﻘﻨﻟﺍ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍﻭ ﺕﺍﺪﺣﻮﻟﺍ ﺾﻌﺑ ﺩﺪّﺣ ،ﻚﻟﺫ ﻖﻴﻘﺤﺘﻟ\n"
+".ﺭﺰﻟﺍ ﺖﻠﻓﺃ ﻢﺛ ﺎﻄًﺧ ﻢﺳﺭﺍﻭ"
 
 #: gui/reference/tips/texts/freehand_position.txt:4
 msgid "Your units will now spread out on this line."
@@ -6865,13 +7065,17 @@ msgstr "…ﺎﻫﺮﻴﻏﻭ ﺮﻤﺗﻭ ﺐﻨﻋﻭ ﺯﻮﻣﻭ ﺡﺎﻔ�
 msgid ""
 "Grow on specific bushes and trees found on nearly all maps and count towards the "
 "resource 'food'."
-msgstr ".«ﺀﺍﺬﻐﻟﺍ» ﺩﺭﻮﻣ ﻦﻤﺿ ﺐﺴﺤﺗُﻭ ،ﺎﺒًﻳﺮﻘﺗ ﻂﺋﺍﺮﺨﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﺪﺟﻮﺗ ﺔﻨﻴﻌﻣ ﺭﺎﺠﺷﺃﻭ ﺕﺍﺮﻴﺠﺷ ﻰﻠﻋ ﻮﻤﻨﺗ"
+msgstr ""
+"،ﺎﺒًﻳﺮﻘﺗ ﻂﺋﺍﺮﺨﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﺪﺟﻮﺗ ﺔﻨﻴﻌﻣ ﺭﺎﺠﺷﺃﻭ ﺕﺍﺮﻴﺠﺷ ﻰﻠﻋ ﻮﻤﻨﺗ\n"
+".«ﺀﺍﺬﻐﻟﺍ» ﺩﺭﻮﻣ ﻦﻤﺿ ﺐﺴﺤﺗُﻭ"
 
 #: gui/reference/tips/texts/fruits.txt:4
 msgid ""
 "Are collected quickly and even slowly regrow over time as long as not fully depleted. "
 "But are usually only available in very small quantities."
-msgstr ".ﺍﺪًﺟ ﺓﺮﻴﻐﺻ ﺕﺎﻴﻤﻜﺑ ﻻﺇ ﺓﺩﺎﻋ ﺮﻓﻮﺘﺗ ﻻ ﺎﻬﻨﻜﻟ ،ﺎﻴًﻠﻛ ﺪﻔﻨﺘﺴﺗُ ﻢﻟ ﺎﻣ ﺖﻗﻮﻟﺍ ﻊﻣ ﺀﻂﺒﺑ ﻮﻤﻨﻠﻟ ﺩﻮﻌﺗ ﻞﺑ ،ﺔﻋﺮﺴﺑ ﻊﻤﺠﺗُ"
+msgstr ""
+"،ﺎﻴًﻠﻛ ﺪﻔﻨﺘﺴﺗُ ﻢﻟ ﺎﻣ ﺖﻗﻮﻟﺍ ﻊﻣ ﺀﻂﺒﺑ ﻮﻤﻨﻠﻟ ﺩﻮﻌﺗ ﻞﺑ ،ﺔﻋﺮﺴﺑ ﻊﻤﺠﺗُ\n"
+".ﺍﺪًﺟ ﺓﺮﻴﻐﺻ ﺕﺎﻴﻤﻜﺑ ﻻﺇ ﺓﺩﺎﻋ ﺮﻓﻮﺘﺗ ﻻ ﺎﻬﻨﻜﻟ"
 
 #: gui/reference/tips/texts/fruits.txt:5
 msgid "Expert tip: For maximum yield, distribute your Workers evenly when collecting a patch."
@@ -6905,7 +7109,9 @@ msgstr "ﻝﺎﻄﺑﻷﺍ"
 msgid ""
 "Historical characters, such as Xerxes, Leonidas, Pericles, Hannibal, Scipio, and "
 "Boudicca."
-msgstr ".ﺎﻜﻳﺩﻮﺑﻭ ﻮﻴﺒﻴﻜﺳﻭ ﻞﻌﺒﻨﺣﻭ ﺲﻴﻠﻜﻳﺮﺑﻭ ﺱﺍﺪﻴﻧﻮﻴﻟﻭ ﺎﺷﺭﺎﻳﺎﺸﺧ ﻞﺜﻣ ،ﺔﻴﺨﻳﺭﺎﺗ ﺕﺎﻴﺼﺨﺷ"
+msgstr ""
+"ﻮﻴﺒﻴﻜﺳﻭ ﻞﻌﺒﻨﺣﻭ ﺲﻴﻠﻜﻳﺮﺑﻭ ﺱﺍﺪﻴﻧﻮﻴﻟﻭ ﺎﺷﺭﺎﻳﺎﺸﺧ ﻞﺜﻣ ،ﺔﻴﺨﻳﺭﺎﺗ ﺕﺎﻴﺼﺨﺷ\n"
+".ﺎﻜﻳﺩﻮﺑﻭ"
 
 #: gui/reference/tips/texts/heroes.txt:3
 msgid "A lot of health and very strong attacks."
@@ -6925,7 +7131,9 @@ msgstr "ﺔﻠﻣﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ"
 
 #: gui/reference/tips/texts/idle_units.txt:2
 msgid "Hold down the idle units hotkey ('I' by default) and drag to select only idle units."
-msgstr ".ﻂﻘﻓ ﺔﻠﻣﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺐﺤﺳﺍﻭ (ﺎﻴًﺿﺍﺮﺘﻓﺍ «I») ﺔﻠﻣﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ"
+msgstr ""
+"(ﺎﻴًﺿﺍﺮﺘﻓﺍ «I») ﺔﻠﻣﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ\n"
+".ﻂﻘﻓ ﺔﻠﻣﺎﺨﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺐﺤﺳﺍﻭ"
 
 #: gui/reference/tips/texts/lighthouse.txt:1
 msgid "LIGHTHOUSE"
@@ -6947,7 +7155,9 @@ msgstr "ﺔﻤﻴﻨﻐﻟﺍ"
 msgid ""
 "When you kill units or destroy structures, you will gain a certain number of resources,"
 " plus what they are carrying."
-msgstr ".ﻪﻠﻤﺤﺗ ﺖﻧﺎﻛ ﺎﻣ ﻰﻟﺇ ﺔﻓﺎﺿﺇ ،ﺩﺭﺍﻮﻤﻟﺍ ﻦﻣ ﺍﺭًﺍﺪﻘﻣ ﺐﺴﻜﺗ ﻲﻧﺎﺒﻤﻟﺍ ﺮﻴﻣﺪﺗ ﻭﺃ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺘﻗ ﺪﻨﻋ"
+msgstr ""
+"،ﺩﺭﺍﻮﻤﻟﺍ ﻦﻣ ﺍﺭًﺍﺪﻘﻣ ﺐﺴﻜﺗ ﻲﻧﺎﺒﻤﻟﺍ ﺮﻴﻣﺪﺗ ﻭﺃ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺘﻗ ﺪﻨﻋ\n"
+".ﻪﻠﻤﺤﺗ ﺖﻧﺎﻛ ﺎﻣ ﻰﻟﺇ ﺔﻓﺎﺿﺇ"
 
 #: gui/reference/tips/texts/map_flare.txt:1
 msgid "MAP FLARE"
@@ -7011,7 +7221,9 @@ msgstr ".ﻲﻧﺪﻣ ﺰﻛﺮﻣ ﻥﻭﺩ ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﺎ
 msgid ""
 "Requires the \"Medium\" starting resource setting in order for players to be able to "
 "build their first one."
-msgstr ".ﻢﻬﻟ ﻲﻧﺪﻣ ﺰﻛﺮﻣ ﻝﻭﺃ ﺀﺎﻨﺑ ﻦﻣ ﻥﻮﺒﻋﻼﻟﺍ ﻦﻜﻤﺘﻴﻟ «ﻂﺳﻮﺘﻤﻟﺍ» ﺔﻳﺍﺪﺒﻟﺍ ﺩﺭﺍﻮﻣ ﺩﺍﺪﻋﺇ ﺐﻠﻄﺘﻳﻭ"
+msgstr ""
+"ﺀﺎﻨﺑ ﻦﻣ ﻥﻮﺒﻋﻼﻟﺍ ﻦﻜﻤﺘﻴﻟ «ﻂﺳﻮﺘﻤﻟﺍ» ﺔﻳﺍﺪﺒﻟﺍ ﺩﺭﺍﻮﻣ ﺩﺍﺪﻋﺇ ﺐﻠﻄﺘﻳﻭ\n"
+".ﻢﻬﻟ ﻲﻧﺪﻣ ﺰﻛﺮﻣ ﻝﻭﺃ"
 
 #: gui/reference/tips/texts/nomad_mode.txt:5
 msgid ""
@@ -7027,7 +7239,10 @@ msgstr "ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ ﻰﻟﺇ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺗ"
 msgid ""
 "When right-clicking While holding the “Order one unit” hotkey (by default ALT), only "
 "one random unit from the current selection will perform the assigned task."
-msgstr ".ﺔﺑﻮﻠﻄﻤﻟﺍ ﺔﻤﻬﻤﻟﺍ ﻲﻟﺎﺤﻟﺍ ﺪﻳﺪﺤﺘﻟﺍ ﻦﻣ ﺔﻴﺋﺍﻮﺸﻋ ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ ﺬﻔّﻨﺘﺳ ،(ﺎﻴًﺿﺍﺮﺘﻓﺍ ALT) «ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ ﻰﻟﺇ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺗ» ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻨﻟﺍ ﺪﻨﻋ"
+msgstr ""
+"ﻰﻟﺇ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺗ» ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ ﻝﻮّﻄﻤﻟﺍ ﺮﻘﻨﻟﺍ ﺪﻨﻋ\n"
+"ﻦﻣ ﺔﻴﺋﺍﻮﺸﻋ ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ ﺬﻔّﻨﺘﺳ ،(ﺎﻴًﺿﺍﺮﺘﻓﺍ ALT) «ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ\n"
+".ﺔﺑﻮﻠﻄﻤﻟﺍ ﺔﻤﻬﻤﻟﺍ ﻲﻟﺎﺤﻟﺍ ﺪﻳﺪﺤﺘﻟﺍ"
 
 #: gui/reference/tips/texts/outposts.txt:1
 msgid "OUTPOSTS"
@@ -7045,7 +7260,9 @@ msgstr ".ﺎﻬﻴﻠﻋ ﺀﻼﻴﺘﺳﻻﺍ ﻞﻬﺴﻳﻭ ﺔﻔﻴﻌﺿ �
 msgid ""
 "Garrison Infantry to extend the vision range, and to prevent losing control over it due"
 " to territory decay."
-msgstr ".ﺫﻮﻔﻨﻟﺍ ﺭﺎﺴﺤﻧﺍ ﺐﺒﺴﺑ ﺎﻬﻴﻠﻋ ﺓﺮﻄﻴﺴﻟﺍ ﻥﺍﺪﻘﻓ ﻊﻨﻣﻭ ﺔﻳﺅﺮﻟﺍ ﻯﺪﻣ ﺪﻳﺪﻤﺘﻟ ﺎﻬﻴﻓ ﺓﺎﺸﻤﻟﺍ ﻊﺿ"
+msgstr ""
+"ﺐﺒﺴﺑ ﺎﻬﻴﻠﻋ ﺓﺮﻄﻴﺴﻟﺍ ﻥﺍﺪﻘﻓ ﻊﻨﻣﻭ ﺔﻳﺅﺮﻟﺍ ﻯﺪﻣ ﺪﻳﺪﻤﺘﻟ ﺎﻬﻴﻓ ﺓﺎﺸﻤﻟﺍ ﻊﺿ\n"
+".ﺫﻮﻔﻨﻟﺍ ﺭﺎﺴﺤﻧﺍ"
 
 #: gui/reference/tips/texts/palisades.txt:1
 msgid "PALISADE WALLS"
@@ -7067,7 +7284,9 @@ msgstr "ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﺔﻳﺎﻤﺣ"
 msgid ""
 "Never share your password, even with friends or family. Be cautious about entering your"
 " password on public or shared devices."
-msgstr ".ﺔﻛﺮﺘﺸﻣ ﻭﺃ ﺔﻣﺎﻋ ﺓﺰﻬﺟﺃ ﻰﻠﻋ ﺎﻬﻟﺎﺧﺩﺇ ﺪﻨﻋ ﺭﺬﺤﻟﺍ ﺥَّﻮﺗﻭ ،ﺔﻠﺋﺎﻌﻟﺍ ﺩﺍﺮﻓﺃ ﻭﺃ ﺀﺎﻗﺪﺻﻷﺍ ﻊﻣ ﻰﺘﺣ ،ﺍﺪًﺑﺃ ﻙﺭﻭﺮﻣ ﺔﻤﻠﻛ ﻙﺭﺎﺸﺗ ﻻ"
+msgstr ""
+"،ﺔﻠﺋﺎﻌﻟﺍ ﺩﺍﺮﻓﺃ ﻭﺃ ﺀﺎﻗﺪﺻﻷﺍ ﻊﻣ ﻰﺘﺣ ،ﺍﺪًﺑﺃ ﻙﺭﻭﺮﻣ ﺔﻤﻠﻛ ﻙﺭﺎﺸﺗ ﻻ\n"
+".ﺔﻛﺮﺘﺸﻣ ﻭﺃ ﺔﻣﺎﻋ ﺓﺰﻬﺟﺃ ﻰﻠﻋ ﺎﻬﻟﺎﺧﺩﺇ ﺪﻨﻋ ﺭﺬﺤﻟﺍ ﺥَّﻮﺗﻭ"
 
 #: gui/reference/tips/texts/password_safety.txt:3
 msgid "Wildfire Games staff or moderators will never ask you for your password."
@@ -7083,7 +7302,9 @@ msgstr ".ﻢﻫﺪﺣﻭ ﺱﺮﻔﻟﺎﺑ ﺔﺻﺎﺧ ﺔﻴﻨﻘﺗ"
 
 #: gui/reference/tips/texts/persian_architecture.txt:3
 msgid "Structures gain +25% health, but their build time lengthened by +20% as a consequence."
-msgstr ".ﻞﺑﺎﻘﻤﻟﺍ ﻲﻓ +20% ﺔﺒﺴﻨﺑ ﻝﻮﻄﻳ ﺎﻬﺋﺎﻨﺑ ﺖﻗﻭ ﻦﻜﻟ ،+25% ﺔﺒﺴﻨﺑ ﻲﻧﺎﺒﻤﻟﺍ ﺔﺤﺻ ﺩﺍﺩﺰﺗ"
+msgstr ""
+"+20% ﺔﺒﺴﻨﺑ ﻝﻮﻄﻳ ﺎﻬﺋﺎﻨﺑ ﺖﻗﻭ ﻦﻜﻟ ،+25% ﺔﺒﺴﻨﺑ ﻲﻧﺎﺒﻤﻟﺍ ﺔﺤﺻ ﺩﺍﺩﺰﺗ\n"
+".ﻞﺑﺎﻘﻤﻟﺍ ﻲﻓ"
 
 #: gui/reference/tips/texts/persian_architecture.txt:4
 msgid ""
@@ -7105,7 +7326,9 @@ msgstr ".ﺾﻔﺨﻨﻣ ﻢﻬﻣﻮﺠﻫ ﺭﺮﺿ ﻦﻜﻟ ،ﻞﻴﻘﺛ �
 
 #: gui/reference/tips/texts/pikemen.txt:4
 msgid "Use against Cavalry or against other Melee Infantry to pin them in place."
-msgstr ".ﻢﻬﻨﻛﺎﻣﺃ ﻲﻓ ﻢﻬﺘﻴﺒﺜﺘﻟ ﻦﻳﺮﺧﻵﺍ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﺓﺎﺸﻣ ﺪﺿ ﻭﺃ ﻥﺎﺳﺮﻔﻟﺍ ﺪﺿ ﻢﻬﻣﺪﺨﺘﺳﺍ"
+msgstr ""
+"ﻢﻬﺘﻴﺒﺜﺘﻟ ﻦﻳﺮﺧﻵﺍ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﺓﺎﺸﻣ ﺪﺿ ﻭﺃ ﻥﺎﺳﺮﻔﻟﺍ ﺪﺿ ﻢﻬﻣﺪﺨﺘﺳﺍ\n"
+".ﻢﻬﻨﻛﺎﻣﺃ ﻲﻓ"
 
 #: gui/reference/tips/texts/prevent_phishing.txt:1
 msgid "SUSPICIOUS LINKS AND PHISHING"
@@ -7115,7 +7338,9 @@ msgstr "ﺪﻴّﺼﺘﻟﺍﻭ ﺔﻫﻮﺒﺸﻤﻟﺍ ﻂﺑﺍﻭﺮﻟﺍ"
 msgid ""
 "Do not open unexpected or suspicious links, especially those asking for login "
 "credentials. Always verify the authenticity of a link."
-msgstr ".ﻂﺑﺍﺮﻟﺍ ﺔﻴﻗﻮﺛﻮﻣ ﻦﻣ ﺎﻤًﺋﺍﺩ ﻖﻘّﺤﺗﻭ ،ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﺕﺎﻧﺎﻴﺑ ﺐﻠﻄﺗ ﻲﺘﻟﺍ ﺎﻤﻴﺳ ﻻﻭ ،ﺔﻫﻮﺒﺸﻣ ﻭﺃ ﺔﻌﻗﻮﺘﻣ ﺮﻴﻏ ﻂﺑﺍﻭﺭ ﺢﺘﻔﺗ ﻻ"
+msgstr ""
+"ﺕﺎﻧﺎﻴﺑ ﺐﻠﻄﺗ ﻲﺘﻟﺍ ﺎﻤﻴﺳ ﻻﻭ ،ﺔﻫﻮﺒﺸﻣ ﻭﺃ ﺔﻌﻗﻮﺘﻣ ﺮﻴﻏ ﻂﺑﺍﻭﺭ ﺢﺘﻔﺗ ﻻ\n"
+".ﻂﺑﺍﺮﻟﺍ ﺔﻴﻗﻮﺛﻮﻣ ﻦﻣ ﺎﻤًﺋﺍﺩ ﻖﻘّﺤﺗﻭ ،ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ"
 
 #: gui/reference/tips/texts/queue_orders.txt:1
 msgid "QUEUE ORDERS"
@@ -7125,7 +7350,9 @@ msgstr "ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺮﻣﺍﻭﻷﺍ ﺔ�
 msgid ""
 "While holding the “Queue order” hotkey (by default SHIFT), queue multiple tasks for "
 "units by right-clicking."
-msgstr ".ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻨﻟﺎﺑ ﺕﺍﺪﺣﻮﻠﻟ ﺓﺩﺪﻌﺘﻣ ﻡﺎﻬﻣ ﻒﺿﺃ ،(ﺎﻴًﺿﺍﺮﺘﻓﺍ SHIFT) «ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺮﻣﻷﺍ ﺔﻓﺎﺿﺇ» ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ"
+msgstr ""
+"«ﺭﺎﻈﺘﻧﻻﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺮﻣﻷﺍ ﺔﻓﺎﺿﺇ» ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻊﻣ\n"
+".ﻝﻮّﻄﻤﻟﺍ ﺮﻘﻨﻟﺎﺑ ﺕﺍﺪﺣﻮﻠﻟ ﺓﺩﺪﻌﺘﻣ ﻡﺎﻬﻣ ﻒﺿﺃ ،(ﺎﻴًﺿﺍﺮﺘﻓﺍ SHIFT)"
 
 #: gui/reference/tips/texts/queue_orders.txt:3
 msgid "Once a task is done they will automatically execute their next task."
@@ -7223,7 +7450,9 @@ msgstr "ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ"
 msgid ""
 "Hold down the “Select only wounded units” hotkey ('O' by default) and drag to select "
 "only wounded units."
-msgstr ".ﻂﻘﻓ ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺐﺤﺳﺍﻭ (ﺎﻴًﺿﺍﺮﺘﻓﺍ «O») «ﻂﻘﻓ ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ» ﺭﺎﺼﺘﺧﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ"
+msgstr ""
+"«O») «ﻂﻘﻓ ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺗ» ﺔﻌﻳﺮﺳ ﺔﺴﻤﻟ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺮﻤﺘﺳﺍ\n"
+".ﻂﻘﻓ ﺔﺤﻳﺮﺠﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺐﺤﺳﺍﻭ (ﺎﻴًﺿﺍﺮﺘﻓﺍ"
 
 #: gui/reference/tips/texts/select_wounded_units.txt:3
 msgid "Customize the threshold in Settings > Game Session."
@@ -7249,17 +7478,23 @@ msgstr "ﺭﺎﺼﺤﻟﺍ ﺔﻨﻴﻔﺳ"
 msgid ""
 "The heaviest standard warship. Available to the Carthaginians, Ptolemies, Romans, "
 "Seleucids, and Han Chinese."
-msgstr ".ﻥﺎﻫ ﻲﻴﻨﻴﺻﻭ ﻦﻴﻴﻗﻮﻠﺴﻟﺍﻭ ﻥﺎﻣﻭﺮﻟﺍﻭ ﺔﻤﻟﺎﻄﺒﻟﺍﻭ ﻦﻴﻴﺟﺎﻃﺮﻘﻠﻟ ﺔﺣﺎﺘﻣﻭ ،ﺔﻴﺳﺎﻴﻘﻟﺍ ﺔﻴﺑﺮﺤﻟﺍ ﻦﻔﺴﻟﺍ ﻞﻘﺛﺃ"
+msgstr ""
+"ﺔﻤﻟﺎﻄﺒﻟﺍﻭ ﻦﻴﻴﺟﺎﻃﺮﻘﻠﻟ ﺔﺣﺎﺘﻣﻭ ،ﺔﻴﺳﺎﻴﻘﻟﺍ ﺔﻴﺑﺮﺤﻟﺍ ﻦﻔﺴﻟﺍ ﻞﻘﺛﺃ\n"
+".ﻥﺎﻫ ﻲﻴﻨﻴﺻﻭ ﻦﻴﻴﻗﻮﻠﺴﻟﺍﻭ ﻥﺎﻣﻭﺮﻟﺍﻭ"
 
 #: gui/reference/tips/texts/siege_ship.txt:3
 msgid ""
 "Strong crush damage and long range make it good against Arrow Ships and structures near"
 " the shore."
-msgstr ".ﺊﻃﺎﺸﻟﺍ ﻦﻣ ﺔﺒﻳﺮﻘﻟﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﻡﺎﻬﺴﻟﺍ ﺔﻳﺎﻣﺭ ﻦﻔﺳ ﺪﺿ ﺔﻟﺎﻌّﻓ ﻞﻳﻮﻄﻟﺍ ﺎﻫﺍﺪﻣﻭ ﻱﻮﻘﻟﺍ ﺎﻬﻘﺤﺳ ﺭﺮﺿ ﺎﻬﻠﻌﺠﻳ"
+msgstr ""
+"ﺔﻳﺎﻣﺭ ﻦﻔﺳ ﺪﺿ ﺔﻟﺎﻌّﻓ ﻞﻳﻮﻄﻟﺍ ﺎﻫﺍﺪﻣﻭ ﻱﻮﻘﻟﺍ ﺎﻬﻘﺤﺳ ﺭﺮﺿ ﺎﻬﻠﻌﺠﻳ\n"
+".ﺊﻃﺎﺸﻟﺍ ﻦﻣ ﺔﺒﻳﺮﻘﻟﺍ ﻲﻧﺎﺒﻤﻟﺍﻭ ﻡﺎﻬﺴﻟﺍ"
 
 #: gui/reference/tips/texts/siege_ship.txt:4
 msgid "Countered by melee ships, such as Ramming Ships and Fire Ships, and other Siege Ships."
-msgstr ".ﻯﺮﺧﻷﺍ ﺭﺎﺼﺤﻟﺍ ﻦﻔﺳﻭ ،ﺭﺎﻨﻟﺍ ﻦﻔﺳﻭ ﻡﺪﺼﻟﺍ ﻦﻔﺴﻛ ،ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻦﻔﺳ ﺎﻬﻟ ﻯﺪﺼﺘﺗ"
+msgstr ""
+"ﻦﻔﺳﻭ ،ﺭﺎﻨﻟﺍ ﻦﻔﺳﻭ ﻡﺪﺼﻟﺍ ﻦﻔﺴﻛ ،ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻟﺍ ﻦﻔﺳ ﺎﻬﻟ ﻯﺪﺼﺘﺗ\n"
+".ﻯﺮﺧﻷﺍ ﺭﺎﺼﺤﻟﺍ"
 
 #: gui/reference/tips/texts/siege_tower.txt:1
 msgid "SIEGE TOWER"
@@ -7273,13 +7508,17 @@ msgstr ".ﻩﺮﺼﺑ ﻰﻣﺮﻣ ﻲﻓ ﻭﺪﻋ ﻞﻛ ﻰﻠﻋ ﻪﺗﺎ�
 msgid ""
 "An empty siege tower fires no projectiles. Garrison up to 10 units to maximize "
 "firepower."
-msgstr ".ﺔﻳﺭﺎﻧ ﺓﻮﻗ ﻰﺼﻗﺃ ﻍﻮﻠﺒﻟ ﺕﺍﺪﺣﻭ 10 ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻪﻴﻓ ﻊﺿ .ﺕﺎﻓﻭﺬﻘﻣ ﻱﺃ ﻍﺭﺎﻔﻟﺍ ﺭﺎﺼﺤﻟﺍ ﺝﺮﺑ ﻖﻠﻄﻳ ﻻ"
+msgstr ""
+"10 ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻪﻴﻓ ﻊﺿ .ﺕﺎﻓﻭﺬﻘﻣ ﻱﺃ ﻍﺭﺎﻔﻟﺍ ﺭﺎﺼﺤﻟﺍ ﺝﺮﺑ ﻖﻠﻄﻳ ﻻ\n"
+".ﺔﻳﺭﺎﻧ ﺓﻮﻗ ﻰﺼﻗﺃ ﻍﻮﻠﺒﻟ ﺕﺍﺪﺣﻭ"
 
 #: gui/reference/tips/texts/siege_tower.txt:4
 msgid ""
 "Up to 10 additional units can be garrisoned for protection, but they do not increase "
 "firepower."
-msgstr ".ﺔﻳﺭﺎﻨﻟﺍ ﻪﺗﻮﻗ ﺪﻳﺰﺗ ﻥﺃ ﻥﻭﺩ ،ﺔﻳﺎﻤﺤﻠﻟ ﻪﻴﻓ ﺔﻴﻓﺎﺿﺇ ﺕﺍﺪﺣﻭ 10 ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻊﺿﻭ ﻦﻜﻤﻳﻭ"
+msgstr ""
+"ﺪﻳﺰﺗ ﻥﺃ ﻥﻭﺩ ،ﺔﻳﺎﻤﺤﻠﻟ ﻪﻴﻓ ﺔﻴﻓﺎﺿﺇ ﺕﺍﺪﺣﻭ 10 ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻊﺿﻭ ﻦﻜﻤﻳﻭ\n"
+".ﺔﻳﺭﺎﻨﻟﺍ ﻪﺗﻮﻗ"
 
 #: gui/reference/tips/texts/siege_tower.txt:5
 msgid "Countered by Rams and Cavalry Swordsmen."
@@ -7295,7 +7534,9 @@ msgstr "ﺓﺍﺫﺎﺤﻤﻟﺍ"
 
 #: gui/reference/tips/texts/snapping.txt:2
 msgid "Align structures by keeping the snap hotkey pressed during placement."
-msgstr ".ﺎﻬﻌﺿﻮﻣ ﺪﻳﺪﺤﺗ ﺀﺎﻨﺛﺃ ﺓﺍﺫﺎﺤﻤﻟﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻲﻓ ﺭﺍﺮﻤﺘﺳﻻﺎﺑ ﻲﻧﺎﺒﻤﻟﺍ ﺫِﺎﺣ"
+msgstr ""
+"ﺀﺎﻨﺛﺃ ﺓﺍﺫﺎﺤﻤﻟﺍ ﺡﺎﺘﻔﻣ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻲﻓ ﺭﺍﺮﻤﺘﺳﻻﺎﺑ ﻲﻧﺎﺒﻤﻟﺍ ﺫِﺎﺣ\n"
+".ﺎﻬﻌﺿﻮﻣ ﺪﻳﺪﺤﺗ"
 
 #: gui/reference/tips/texts/snapping.txt:3
 msgid ""
@@ -7341,7 +7582,9 @@ msgstr ".ﻲﻣﺎﻣﻷﺍ ﻂﺨﻠﻟ ﺔﺤﻟﺎﺻ ﺕٍﺍﻮﻗ ﺐﻳ�
 msgid ""
 "Countered by ranged units and Swordsmen, so support your Spearmen with those or Cavalry"
 " yourself."
-msgstr ".ﻚﻧﺎﺳﺮﻔﺑ ﻭﺃ ﺔﻠﺛﺎﻤﻣ ﺕﺍﺪﺣﻮﺑ ﻚﻴﺣﺎﻣّﺭ ﻢﻋﺩﺍ ﺍﺬﻟ ،ﻥﻮﻓﺎﻴّﺴﻟﺍﻭ ﺔﻳﺎﻣﺮﻟﺍ ﺕﺍﺪﺣﻭ ﻢﻬﻟ ﻯﺪﺼﺘﺗ"
+msgstr ""
+"ﺕﺍﺪﺣﻮﺑ ﻚﻴﺣﺎﻣّﺭ ﻢﻋﺩﺍ ﺍﺬﻟ ،ﻥﻮﻓﺎﻴّﺴﻟﺍﻭ ﺔﻳﺎﻣﺮﻟﺍ ﺕﺍﺪﺣﻭ ﻢﻬﻟ ﻯﺪﺼﺘﺗ\n"
+".ﻚﻧﺎﺳﺮﻔﺑ ﻭﺃ ﺔﻠﺛﺎﻤﻣ"
 
 #: gui/reference/tips/texts/stay_friendly.txt:1
 msgid "STAY FRIENDLY"
@@ -7351,7 +7594,9 @@ msgstr "ﺍﺩًﻭﺩﻭ ﻦﻛ"
 msgid ""
 "Treat others online as you would in real life. Empathy can prevent toxic behavior and "
 "foster a welcoming community."
-msgstr ".ﻊﻴﻤﺠﻟﺎﺑ ﺎﺒًﺣّﺮﻣ ﺎﻌًﻤﺘﺠﻣ ﻲﻨﺒﻳﻭ ﻡﺎﺴﻟﺍ ﻙﻮﻠﺴﻟﺍ ﻊﻨﻤﻳ ﻒﻃﺎﻌﺘﻟﺎﻓ ؛ﺔﻴﻌﻗﺍﻮﻟﺍ ﺓﺎﻴﺤﻟﺍ ﻲﻓ ﻢﻬﻠﻣﺎﻌﺗ ﺎﻤﻛ ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻦﻳﺮﺧﻵﺍ ﻞﻣﺎﻋ"
+msgstr ""
+"؛ﺔﻴﻌﻗﺍﻮﻟﺍ ﺓﺎﻴﺤﻟﺍ ﻲﻓ ﻢﻬﻠﻣﺎﻌﺗ ﺎﻤﻛ ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻦﻳﺮﺧﻵﺍ ﻞﻣﺎﻋ\n"
+".ﻊﻴﻤﺠﻟﺎﺑ ﺎﺒًﺣّﺮﻣ ﺎﻌًﻤﺘﺠﻣ ﻲﻨﺒﻳﻭ ﻡﺎﺴﻟﺍ ﻙﻮﻠﺴﻟﺍ ﻊﻨﻤﻳ ﻒﻃﺎﻌﺘﻟﺎﻓ"
 
 #: gui/reference/tips/texts/storehouse.txt:1
 msgid "STOREHOUSE"
@@ -7377,7 +7622,10 @@ msgstr ".ﻦﻴﻴﻧﻭﺪﻘﻤﻟﺍ ﺔﻠﻳﻮﻄﻟﺍ ﺡﺎﻣﺮﻟﺍ
 msgid ""
 "Forms the men into tight ranks and deep files, allowing a wall of forward-thrusting "
 "pikes to pierce any enemy soldier foolish enough launch a frontal assault."
-msgstr ".ﻲﻣﺎﻣﺃ ﻡﻮﺠﻫ ﻦﺷ ﻰﻠﻋ ﺅﺮﺠﻳ ﻭﺪﻋ ﻱﺪﻨﺟ ﻱﺃ ﻕﺮﺘﺨﻳ ﻡﺎﻣﻷﺍ ﻰﻟﺇ ﺔﻋﺮﺸﻤﻟﺍ ﺔﻠﻳﻮﻄﻟﺍ ﺡﺎﻣﺮﻟﺍ ﻦﻣ ﺍﺭًﺍﺪﺟ ﻞﻜّﺸﻴﻓ ،ﺔﻘﻴﻤﻋ ﺓﺪﻤﻋﺃﻭ ﺔﺻﺍﺮﺘﻣ ﻑﻮﻔﺻ ﻲﻓ ﺩﻮﻨﺠﻟﺍ ﺐﺗّﺮﻳ"
+msgstr ""
+"ﻦﻣ ﺍﺭًﺍﺪﺟ ﻞﻜّﺸﻴﻓ ،ﺔﻘﻴﻤﻋ ﺓﺪﻤﻋﺃﻭ ﺔﺻﺍﺮﺘﻣ ﻑﻮﻔﺻ ﻲﻓ ﺩﻮﻨﺠﻟﺍ ﺐﺗّﺮﻳ\n"
+"ﻰﻠﻋ ﺅﺮﺠﻳ ﻭﺪﻋ ﻱﺪﻨﺟ ﻱﺃ ﻕﺮﺘﺨﻳ ﻡﺎﻣﻷﺍ ﻰﻟﺇ ﺔﻋﺮﺸﻤﻟﺍ ﺔﻠﻳﻮﻄﻟﺍ ﺡﺎﻣﺮﻟﺍ\n"
+".ﻲﻣﺎﻣﺃ ﻡﻮﺠﻫ ﻦﺷ"
 
 #: gui/reference/tips/texts/syntagma.txt:4
 msgid "Support them with more flexible units to prevent encirclement."
@@ -7415,7 +7663,9 @@ msgstr "ﺫﻮﻔﻨﻟﺍ ﺭﺎﺴﺤﻧﺍ"
 msgid ""
 "Structures too far off an allied territory root (usually a Civic Center) gradually lose"
 " capture points."
-msgstr ".ﺎﻴًﺠﻳﺭﺪﺗ ﺎﻬﻴﻠﻋ ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ (ﺓًﺩﺎﻋ ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ) ﺀﺎﻔﻠﺤﻟﺍ ﺫﻮﻔﻧ ﺭﺪﺼﻣ ﻦﻋ ﺍﺪًﺟ ﺓﺪﻴﻌﺒﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﺪﻘﻔﺗ"
+msgstr ""
+"ﻲﻧﺪﻤﻟﺍ ﺰﻛﺮﻤﻟﺍ) ﺀﺎﻔﻠﺤﻟﺍ ﺫﻮﻔﻧ ﺭﺪﺼﻣ ﻦﻋ ﺍﺪًﺟ ﺓﺪﻴﻌﺒﻟﺍ ﻲﻧﺎﺒﻤﻟﺍ ﺪﻘﻔﺗ\n"
+".ﺎﻴًﺠﻳﺭﺪﺗ ﺎﻬﻴﻠﻋ ﺀﻼﻴﺘﺳﻻﺍ ﻁﺎﻘﻧ (ﺓًﺩﺎﻋ"
 
 #: gui/reference/tips/texts/territory_decay.txt:3
 msgid "Slow down or reverse the decay process by garrisoning some units in the structure."
@@ -7425,7 +7675,9 @@ msgstr ".ﻰﻨﺒﻤﻟﺍ ﻲﻓ ﺔًﻴﻣﺎﺣ ﺕﺍﺪﺣﻮﻟﺍ ﺾ�
 msgid ""
 "When the decay is completed, the structure will be given to the player owning the "
 "closest territory root or Gaia."
-msgstr ".ﺎﻳﺎﻏ ﻰﻟﺇ ﻭﺃ ،ﺫﻮﻔﻧ ﺭﺪﺼﻣ ﺏﺮﻗﺃ ﺐﺣﺎﺻ ﺐﻋﻼﻟﺍ ﻰﻟﺇ ﻰﻨﺒﻤﻟﺍ ﻞﻘﺘﻨﻳ ،ﺭﺎﺴﺤﻧﻻﺍ ﻝﺎﻤﺘﻛﺍ ﺪﻨﻋﻭ"
+msgstr ""
+"ﺭﺪﺼﻣ ﺏﺮﻗﺃ ﺐﺣﺎﺻ ﺐﻋﻼﻟﺍ ﻰﻟﺇ ﻰﻨﺒﻤﻟﺍ ﻞﻘﺘﻨﻳ ،ﺭﺎﺴﺤﻧﻻﺍ ﻝﺎﻤﺘﻛﺍ ﺪﻨﻋﻭ\n"
+".ﺎﻳﺎﻏ ﻰﻟﺇ ﻭﺃ ،ﺫﻮﻔﻧ"
 
 #: gui/reference/tips/texts/territory_extend.txt:1
 msgid "EXTEND TERRITORY"
@@ -7457,7 +7709,9 @@ msgstr "ﺓﺪﻠﺒﻟﺍ ﺱﺮﺟ"
 
 #: gui/reference/tips/texts/town_bell.txt:2
 msgid "When under attack use the gold bell to notify Civilians to garrison in structures."
-msgstr ".ﻲﻧﺎﺒﻤﻟﺎﺑ ﺀﺎﻤﺘﺣﻻﺍ ﻰﻟﺇ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻪﻴﺒﻨﺘﻟ ﻲﺒﻫﺬﻟﺍ ﺱﺮﺠﻟﺍ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﻟ ﺽﺮّﻌﺘﻟﺍ ﺪﻨﻋ"
+msgstr ""
+"ﻰﻟﺇ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻪﻴﺒﻨﺘﻟ ﻲﺒﻫﺬﻟﺍ ﺱﺮﺠﻟﺍ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﻟ ﺽﺮّﻌﺘﻟﺍ ﺪﻨﻋ\n"
+".ﻲﻧﺎﺒﻤﻟﺎﺑ ﺀﺎﻤﺘﺣﻻﺍ"
 
 #: gui/reference/tips/texts/town_bell.txt:3
 msgid "Use the silver bell to notify units to return to work."
@@ -7475,19 +7729,26 @@ msgstr "ﺓﺭﺎﺠﺘﻟﺍ"
 msgid ""
 "Train Traders for trading on land at the Market and Merchantmen for seaborne trade at "
 "the Dock."
-msgstr ".ﺀﺎﻨﻴﻤﻟﺍ ﻲﻓ ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻠﻟ ﺔﻳﺭﺎﺠﺗ ﺎﻨًﻔﺳﻭ ﻕﻮﺴﻟﺍ ﻲﻓ ﺔﻳﺮﺒﻟﺍ ﺓﺭﺎﺠﺘﻠﻟ ﺍﺭًﺎﺠﺗ ﺏﺭّﺩ"
+msgstr ""
+"ﺓﺭﺎﺠﺘﻠﻟ ﺔﻳﺭﺎﺠﺗ ﺎﻨًﻔﺳﻭ ﻕﻮﺴﻟﺍ ﻲﻓ ﺔﻳﺮﺒﻟﺍ ﺓﺭﺎﺠﺘﻠﻟ ﺍﺭًﺎﺠﺗ ﺏﺭّﺩ\n"
+".ﺀﺎﻨﻴﻤﻟﺍ ﻲﻓ ﺔﻳﺮﺤﺒﻟﺍ"
 
 #: gui/reference/tips/texts/trading.txt:3
 msgid ""
 "Create a trade route by selecting a Trader or Merchantman and right-clicking on two "
 "trade points (Dock or Market). Longer distances yield more profits!"
-msgstr "!ﺡﺎﺑﺭﻷﺍ ﺕﺩﺍﺯ ﺔﻓﺎﺴﻤﻟﺍ ﺖﻟﺎﻃ ﺎﻤﻠﻛﻭ .(ﻕﻮﺳ ﻭﺃ ﺀﺎﻨﻴﻣ) ﻦﻴﺘﻳﺭﺎﺠﺗ ﻦﻴﺘﻄﻘﻧ ﻰﻠﻋ ﻦﻤﻳﻷﺍ ﺭﺰﻟﺎﺑ ﺮﻘﻨﻟﺍﻭ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻭﺃ ﺮﺟﺎﺗ ﺪﻳﺪﺤﺘﺑ ﺎﻳًﺭﺎﺠﺗ ﺎﻘًﻳﺮﻃ ﺊﺸﻧﺃ"
+msgstr ""
+"ﻝﻮّﻄﻤﻟﺍ ﺮﻘﻨﻟﺍﻭ ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻭﺃ ﺮﺟﺎﺗ ﺪﻳﺪﺤﺘﺑ ﺎﻳًﺭﺎﺠﺗ ﺎﻘًﻳﺮﻃ ﺊﺸﻧﺃ\n"
+"ﺕﺩﺍﺯ ﺔﻓﺎﺴﻤﻟﺍ ﺖﻟﺎﻃ ﺎﻤﻠﻛﻭ .(ﻕﻮﺳ ﻭﺃ ﺀﺎﻨﻴﻣ) ﻦﻴﺘﻳﺭﺎﺠﺗ ﻦﻴﺘﻄﻘﻧ ﻰﻠﻋ\n"
+"!ﺡﺎﺑﺭﻷﺍ"
 
 #: gui/reference/tips/texts/trading.txt:4
 msgid ""
 "Open the \"Barter & Trade\" dialog next to the menu in the top right corner to set how "
 "much of each resource type you want to trade for."
-msgstr ".ﺩﺭﻮﻣ ﻞﻛ ﻦﻣ ﻩﺪﻳﺮﺗ ﺎﻣ ﺭﺍﺪﻘﻣ ﺪﻳﺪﺤﺘﻟ ﻰﻨﻤﻴﻟﺍ ﺔﻳﻮﻠﻌﻟﺍ ﺔﻳﻭﺍﺰﻟﺍ ﻲﻓ ﺔﻤﺋﺎﻘﻟﺍ ﺐﻧﺎﺠﺑ «ﺓﺭﺎﺠﺘﻟﺍﻭ ﺔﻀﻳﺎﻘﻤﻟﺍ» ﺓﺬﻓﺎﻧ ﺢﺘﻓﺍ"
+msgstr ""
+"ﺔﻳﻭﺍﺰﻟﺍ ﻲﻓ ﺔﻤﺋﺎﻘﻟﺍ ﺐﻧﺎﺠﺑ «ﺓﺭﺎﺠﺘﻟﺍﻭ ﺔﻀﻳﺎﻘﻤﻟﺍ» ﺓﺬﻓﺎﻧ ﺢﺘﻓﺍ\n"
+".ﺩﺭﻮﻣ ﻞﻛ ﻦﻣ ﻩﺪﻳﺮﺗ ﺎﻣ ﺭﺍﺪﻘﻣ ﺪﻳﺪﺤﺘﻟ ﻰﻨﻤﻴﻟﺍ ﺔﻳﻮﻠﻌﻟﺍ"
 
 #: gui/reference/tips/texts/treasure.txt:1
 msgid "TREASURES"
@@ -7507,13 +7768,17 @@ msgstr "ﺕﺍﻭﺎﺗﻹﺍ"
 
 #: gui/reference/tips/texts/tributes.txt:2
 msgid "In multiplayer games use the diplomacy panel (Ctrl-H) to tribute resources to allies."
-msgstr ".ﺀﺎﻔﻠﺤﻟﺍ ﻰﻟﺇ ﺩﺭﺍﻮﻤﻟﺍ ﻦﻣ ﺕﺍﻭﺎﺗﺇ ﻝﺎﺳﺭﻹ (Ctrl-H) ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ ﺔﺣﻮﻟ ﻡﺪﺨﺘﺳﺍ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ"
+msgstr ""
+"(Ctrl-H) ﺔﻴﺳﺎﻣﻮﻠﺑﺪﻟﺍ ﺔﺣﻮﻟ ﻡﺪﺨﺘﺳﺍ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ\n"
+".ﺀﺎﻔﻠﺤﻟﺍ ﻰﻟﺇ ﺩﺭﺍﻮﻤﻟﺍ ﻦﻣ ﺕﺍﻭﺎﺗﺇ ﻝﺎﺳﺭﻹ"
 
 #: gui/reference/tips/texts/tributes.txt:3
 msgid ""
 "By default, multiples of 100 units are sent. Holding Shift increases this to multiples "
 "of 500 units."
-msgstr ".ﺓﺪﺣﻭ 500 ﺕﺎﻔﻋﺎﻀﻣ ﻰﻟﺇ ﺎﻬﻌﻓﺮﻳ Shift ﻰﻠﻋ ﻂﻐﻀﻟﺍﻭ ،ﺓﺪﺣﻭ 100 ﺕﺎﻔﻋﺎﻀﻤﺑ ﺎﻴًﺿﺍﺮﺘﻓﺍ ﺓﻭﺎﺗﻹﺍ ﻞﺳﺮﺗُ"
+msgstr ""
+"Shift ﻰﻠﻋ ﻂﻐﻀﻟﺍﻭ ،ﺓﺪﺣﻭ 100 ﺕﺎﻔﻋﺎﻀﻤﺑ ﺎﻴًﺿﺍﺮﺘﻓﺍ ﺓﻭﺎﺗﻹﺍ ﻞﺳﺮﺗُ\n"
+".ﺓﺪﺣﻭ 500 ﺕﺎﻔﻋﺎﻀﻣ ﻰﻟﺇ ﺎﻬﻌﻓﺮﻳ"
 
 #: gui/reference/tips/texts/unauthorized_software.txt:1
 msgid "UNAUTHORIZED SOFTWARE"
@@ -7523,7 +7788,9 @@ msgstr "ﺎﻬﺑ ﺡﺮﺼﻣ ﺮﻴﻏ ﺕﺎﻴﺠﻣﺮﺑ"
 msgid ""
 "Do not use bots, hacks, or unauthorized software when playing multiplayer games. Such "
 "tools can result in bans or other penalties."
-msgstr ".ﻯﺮﺧﺃ ﺕﺎﺑﻮﻘﻋ ﻭﺃ ﺮﻈﺤﻟﺍ ﻰﻟﺇ ﻚﻟﺫ ﻱﺩﺆﻳ ﺪﻘﻓ ؛ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﺎﻬﺑ ﺡﺮﺼﻣ ﺮﻴﻏ ﺕﺎﻴﺠﻣﺮﺑ ﻭﺃ ﺶﻏ ﺕﺍﻭﺩﺃ ﻭﺃ ﺔﻴﻟﺁ ﺞﻣﺍﺮﺑ ﻡﺪﺨﺘﺴﺗ ﻻ"
+msgstr ""
+"ﻲﻓ ﺎﻬﺑ ﺡﺮﺼﻣ ﺮﻴﻏ ﺕﺎﻴﺠﻣﺮﺑ ﻭﺃ ﺶﻏ ﺕﺍﻭﺩﺃ ﻭﺃ ﺔﻴﻟﺁ ﺞﻣﺍﺮﺑ ﻡﺪﺨﺘﺴﺗ ﻻ\n"
+".ﻯﺮﺧﺃ ﺕﺎﺑﻮﻘﻋ ﻭﺃ ﺮﻈﺤﻟﺍ ﻰﻟﺇ ﻚﻟﺫ ﻱﺩﺆﻳ ﺪﻘﻓ ؛ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ"
 
 #: gui/reference/tips/texts/war_elephants.txt:1
 msgid "WAR ELEPHANTS"
@@ -7545,7 +7812,9 @@ msgstr ".ﺍﺪًﺟ ﺔﻳﻮﻗ ﺎﻬﻨﻜﻟ ،ﻥﺪﻌﻤﻟﺍﻭ ﺀﺍ
 msgid ""
 "Attack individual units, but also deal splash damage to others nearby. Use them to "
 "break apart tight formations."
-msgstr ".ﺔﺻﺍﺮﺘﻤﻟﺍ ﺕﻼﻴﻜﺸﺘﻟﺍ ﻚﻴﻜﻔﺘﻟ ﺎﻬﻣﺪﺨﺘﺳﺍ .ﺎﻬﻟﻮﺣ ﻦﻤﺑ ﺍﺮًﺛﺎﻨﺘﻣ ﺍﺭًﺮﺿ ﺎﻀًﻳﺃ ﻖﺤﻠﺗُ ﺎﻬﻨﻜﻟ ،ﺎﻬﻨﻴﻌﺑ ﺓﺪﺣﻭ ﻢﺟﺎﻬﺗ"
+msgstr ""
+".ﺎﻬﻟﻮﺣ ﻦﻤﺑ ﺍﺮًﺛﺎﻨﺘﻣ ﺍﺭًﺮﺿ ﺎﻀًﻳﺃ ﻖﺤﻠﺗُ ﺎﻬﻨﻜﻟ ،ﺎﻬﻨﻴﻌﺑ ﺓﺪﺣﻭ ﻢﺟﺎﻬﺗ\n"
+".ﺔﺻﺍﺮﺘﻤﻟﺍ ﺕﻼﻴﻜﺸﺘﻟﺍ ﻚﻴﻜﻔﺘﻟ ﺎﻬﻣﺪﺨﺘﺳﺍ"
 
 #: gui/reference/tips/texts/whales.txt:1
 msgid "WHALES"
@@ -7585,7 +7854,9 @@ msgstr ".20% ﺔﺒﺴﻨﺑ ﻰﺼﻗﻷﺍ ﻚﻧﺎﻜﺳ ﺪّﺣ ﺪﻳﺰ�
 msgid ""
 "Enable the victory condition “Wonder” in the game setup and race to see who can build "
 "one first (and control it for a certain amount of time)!"
-msgstr "!ﺓﺩﺪﺤﻣ ﺓﺪﻣ ﺎﻬﻴﻠﻋ ﺓﺮﻄﻴﺴﻟﺍﻭ ﻻًﻭﺃ ﺎﻬﺋﺎﻨﺑ ﻰﻠﻋ ﻖﺑﺎﺴﺗﻭ ﺓﺍﺭﺎﺒﻤﻟﺍ ﺩﺍﺪﻋﺇ ﻲﻓ «ﺔﺑﻮﺠﻋﻷُﺍ» ﺮﺼﻨﻟﺍ ﻁﺮﺷ ﻞﻌّﻓ"
+msgstr ""
+"ﺎﻬﺋﺎﻨﺑ ﻰﻠﻋ ﻖﺑﺎﺴﺗﻭ ﺓﺍﺭﺎﺒﻤﻟﺍ ﺩﺍﺪﻋﺇ ﻲﻓ «ﺔﺑﻮﺠﻋﻷُﺍ» ﺮﺼﻨﻟﺍ ﻁﺮﺷ ﻞﻌّﻓ\n"
+"!ﺓﺩﺪﺤﻣ ﺓﺪﻣ ﺎﻬﻴﻠﻋ ﺓﺮﻄﻴﺴﻟﺍﻭ ﻻًﻭﺃ"
 
 #: gui/reference/viewer/ViewerPage.js:176
 #, javascript-format
@@ -7818,19 +8089,26 @@ msgstr "!A.D. Empires Ascendant 0 ﺔﺒﻌﻟ ﻚﺘﻴﺒﺜﺘﻟ ﺍﺮً�
 msgid ""
 "This game is still in development. You may encounter bugs, and some features are not as"
 " fleshed out as we would like."
-msgstr ".ﻰﻨﻤﺘﻧ ﺎﻤﻛ ﺔﻠﻤﺘﻜﻣ ﺖﺴﻴﻟ ﺕﺍﺰﻴﻤﻟﺍ ﺾﻌﺑﻭ ،ﺀﺎﻄﺧﺃ ﻪﺟﺍﻮﺗ ﺪﻘﻓ ؛ﺮﻳﻮﻄﺘﻟﺍ ﺪﻴﻗ ﺔﺒﻌﻠﻟﺍ ﻩﺬﻫ ﻝﺍﺰﺗ ﺎﻣ"
+msgstr ""
+"ﺕﺍﺰﻴﻤﻟﺍ ﺾﻌﺑﻭ ،ﺀﺎﻄﺧﺃ ﻪﺟﺍﻮﺗ ﺪﻘﻓ ؛ﺮﻳﻮﻄﺘﻟﺍ ﺪﻴﻗ ﺔﺒﻌﻠﻟﺍ ﻩﺬﻫ ﻝﺍﺰﺗ ﺎﻣ\n"
+".ﻰﻨﻤﺘﻧ ﺎﻤﻛ ﺔﻠﻤﺘﻜﻣ ﺖﺴﻴﻟ"
 
 #: gui/splashscreen/splashscreen.xml:32
 msgid ""
 "The game can have performance problems, especially with large maps and a great number "
 "of units."
-msgstr ".ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﺓﺮﻴﺒﻜﻟﺍ ﺩﺍﺪﻋﻷﺍﻭ ﺓﺮﻴﺒﻜﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻊﻣ ﺎﻤﻴﺳ ﻻﻭ ،ﺀﺍﺩﻷﺍ ﻲﻓ ﺕﻼﻜﺸﻣ ﺔﺒﻌﻠﻟﺍ ﻲﻧﺎﻌﺗ ﺪﻗ"
+msgstr ""
+"ﺓﺮﻴﺒﻜﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻊﻣ ﺎﻤﻴﺳ ﻻﻭ ،ﺀﺍﺩﻷﺍ ﻲﻓ ﺕﻼﻜﺸﻣ ﺔﺒﻌﻠﻟﺍ ﻲﻧﺎﻌﺗ ﺪﻗ\n"
+".ﺕﺍﺪﺣﻮﻟﺍ ﻦﻣ ﺓﺮﻴﺒﻜﻟﺍ ﺩﺍﺪﻋﻷﺍﻭ"
 
 #: gui/splashscreen/splashscreen.xml:38
 msgid ""
 "0 A.D. is Free Software: you can participate in its development. If you want to help "
 "with art, sound, gameplay or programming, make sure to join our official forum."
-msgstr ".ﻲﻤﺳﺮﻟﺍ ﺎﻧﺍﺪﺘﻨﻣ ﻰﻟﺇ ﻢﻀﻧﺎﻓ ،ﺔﺠﻣﺮﺒﻟﺍ ﻭﺃ ﺐﻌﻠﻟﺍ ﺔﻘﻳﺮﻃ ﻭﺃ ﺕﻮﺼﻟﺍ ﻭﺃ ﻦﻔﻟﺍ ﻲﻓ ﺔﻤﻫﺎﺴﻤﻟﺍ ﺕﺩﺭﺃ ﻥﺇﻭ .ﺎﻫﺮﻳﻮﻄﺗ ﻲﻓ ﺔﻛﺭﺎﺸﻤﻟﺍ ﻚﻨﻜﻤﻳﻭ ،ﺓﺮﺣ ﺔﻴﺠﻣﺮﺑ A.D. 0 ﺔﺒﻌﻟ"
+msgstr ""
+"ﺕﺩﺭﺃ ﻥﺇﻭ .ﺎﻫﺮﻳﻮﻄﺗ ﻲﻓ ﺔﻛﺭﺎﺸﻤﻟﺍ ﻚﻨﻜﻤﻳﻭ ،ﺓﺮﺣ ﺔﻴﺠﻣﺮﺑ A.D. 0 ﺔﺒﻌﻟ\n"
+"ﻰﻟﺇ ﻢﻀﻧﺎﻓ ،ﺔﺠﻣﺮﺒﻟﺍ ﻭﺃ ﺐﻌﻠﻟﺍ ﺔﻘﻳﺮﻃ ﻭﺃ ﺕﻮﺼﻟﺍ ﻭﺃ ﻦﻔﻟﺍ ﻲﻓ ﺔﻤﻫﺎﺴﻤﻟﺍ\n"
+".ﻲﻤﺳﺮﻟﺍ ﺎﻧﺍﺪﺘﻨﻣ"
 
 #: gui/splashscreen/splashscreen.xml:44
 msgid "Show this message in the future"
@@ -7909,7 +8187,9 @@ msgstr "ﺐﻴﺟﺎﻋﻷﺍ"
 #: gui/summary/layout.js:45
 #, javascript-format
 msgid "Structure Statistics (%(constructed)s / %(destroyed)s / %(captured)s / %(lost)s)"
-msgstr "(%(lost)s / %(captured)s / %(destroyed)s / %(constructed)s) ﻲﻧﺎﺒﻤﻟﺍ ﺕﺍﺀﺎﺼﺣﺇ"
+msgstr ""
+"/ %(destroyed)s / %(constructed)s) ﻲﻧﺎﺒﻤﻟﺍ ﺕﺍﺀﺎﺼﺣﺇ\n"
+"%(captured)s / %(lost)s)"
 
 #: gui/summary/layout.js:69
 msgid "Units"
@@ -8411,47 +8691,69 @@ msgstr "ﺓﺮﺠﺸﻟﺍ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Pinch with two fingers to zoom smoothly, and drag with one finger to pan the battlefield."
-msgstr ".ﺔﻛﺮﻌﻤﻟﺍ ﺔﺣﺎﺳ ﻚﻳﺮﺤﺘﻟ ﺪﺣﺍﻭ ﻊﺒﺻﺈﺑ ﺐﺤﺳﺍﻭ ،ﺔﺳﻼﺴﺑ ﺮﻴﻐﺼﺘﻟﺍﻭ ﺮﻴﺒﻜﺘﻠﻟ ﻦﻴﻌﺒﺻﺈﺑ ﺹﺮﻗﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﺐﺤﺳﺍﻭ ،ﺔﺳﻼﺴﺑ ﺮﻴﻐﺼﺘﻟﺍﻭ ﺮﻴﺒﻜﺘﻠﻟ ﻦﻴﻌﺒﺻﺈﺑ ﺹﺮﻗﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﺔﻛﺮﻌﻤﻟﺍ ﺔﺣﺎﺳ ﻚﻳﺮﺤﺘﻟ ﺪﺣﺍﻭ ﻊﺒﺻﺈﺑ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Double-tap a unit to select all visible units of the same type."
-msgstr ".ﺔﺷﺎﺸﻟﺍ ﻰﻠﻋ ﺓﺮﻫﺎﻈﻟﺍ ﺔﻠﺛﺎﻤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﻛ ﺪﻳﺪﺤﺘﻟ ﺓﺪﺣﻭ ﻰﻠﻋ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﻞﻛ ﺪﻳﺪﺤﺘﻟ ﺓﺪﺣﻭ ﻰﻠﻋ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﺔﺷﺎﺸﻟﺍ ﻰﻠﻋ ﺓﺮﻫﺎﻈﻟﺍ ﺔﻠﺛﺎﻤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Press and hold for 0.38s then drag to draw a selection box around your army."
-msgstr ".ﻚﺸﻴﺟ ﻝﻮﺣ ﺪﻳﺪﺤﺗ ﻕﻭﺪﻨﺻ ﻢﺳﺮﻟ ﺐﺤﺳﺍ ﻢﺛ ﺔﻴﻧﺎﺛ 0.38 ـﻟ ﻻًﻮّﻄﻣ ﻂﻐﺿﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﻢﺳﺮﻟ ﺐﺤﺳﺍ ﻢﺛ ﺔﻴﻧﺎﺛ 0.38 ـﻟ ﻻًﻮّﻄﻣ ﻂﻐﺿﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﻚﺸﻴﺟ ﻝﻮﺣ ﺪﻳﺪﺤﺗ ﻕﻭﺪﻨﺻ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Tap quickly with two fingers to deselect everything or cancel building placement."
-msgstr ".ﺀﺎﻨﺒﻟﺍ ﻊﺿﻭ ﺀﺎﻐﻟﺇ ﻭﺃ ﻞﻣﺎﻜﻟﺎﺑ ﺪﻳﺪﺤﺘﻟﺍ ﺀﺎﻐﻟﻹ ﻦﻴﻌﺒﺻﺈﺑ ﺎﻌًﻳﺮﺳ ﺮﻘﻧﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﻞﻣﺎﻜﻟﺎﺑ ﺪﻳﺪﺤﺘﻟﺍ ﺀﺎﻐﻟﻹ ﻦﻴﻌﺒﺻﺈﺑ ﺎﻌًﻳﺮﺳ ﺮﻘﻧﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﺀﺎﻨﺒﻟﺍ ﻊﺿﻭ ﺀﺎﻐﻟﺇ ﻭﺃ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: When placing a building or wall, drag the preview and double-tap to confirm."
-msgstr ".ﺪﻴﻛﺄﺘﻠﻟ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍ ﻢﺛ ﺔﻨﻳﺎﻌﻤﻟﺍ ﺐﺤﺳﺍ ،ﺭﻮﺳ ﻭﺃ ﻰﻨﺒﻣ ﻊﺿﻭ ﺪﻨﻋ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﺮﻘﻧﺍ ﻢﺛ ﺔﻨﻳﺎﻌﻤﻟﺍ ﺐﺤﺳﺍ ،ﺭﻮﺳ ﻭﺃ ﻰﻨﺒﻣ ﻊﺿﻭ ﺪﻨﻋ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﺪﻴﻛﺄﺘﻠﻟ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Start with Small maps for smooth 60 FPS battles and lower battery usage on phones."
-msgstr ".ﻞﻗﺃ ﺔﻳﺭﺎﻄﺑ ﻙﻼﻬﺘﺳﺍﻭ ﺍﺭًﺎﻃﺇ 60 ﺔﻋﺮﺴﺑ ﺔﺴﻠﺳ ﻙﺭﺎﻌﻤﻟ ﺓﺮﻴﻐﺼﻟﺍ ﻂﺋﺍﺮﺨﻟﺎﺑ ﺃﺪﺑﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"60 ﺔﻋﺮﺴﺑ ﺔﺴﻠﺳ ﻙﺭﺎﻌﻤﻟ ﺓﺮﻴﻐﺼﻟﺍ ﻂﺋﺍﺮﺨﻟﺎﺑ ﺃﺪﺑﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﻞﻗﺃ ﺔﻳﺭﺎﻄﺑ ﻙﻼﻬﺘﺳﺍﻭ ﺍﺭًﺎﻃﺇ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Arabs (Nabataeans) excel at desert trade routes and fast camel cavalry."
-msgstr ".ﻦﻴﻌﻳﺮﺴﻟﺍ ﻞﺑﻹﺍ ﻥﺎﺳﺮﻓﻭ ﺔﻳﻭﺍﺮﺤﺼﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻕﺮﻃ ﻲﻓ (ﻁﺎﺒﻧﻷﺍ) ﺏﺮﻌﻟﺍ ﻉﺮﺒﻳ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﺓﺭﺎﺠﺘﻟﺍ ﻕﺮﻃ ﻲﻓ (ﻁﺎﺒﻧﻷﺍ) ﺏﺮﻌﻟﺍ ﻉﺮﺒﻳ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﻦﻴﻌﻳﺮﺴﻟﺍ ﻞﺑﻹﺍ ﻥﺎﺳﺮﻓﻭ ﺔﻳﻭﺍﺮﺤﺼﻟﺍ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Build Markets far apart to maximize Nabataean caravan trade profits."
-msgstr ".ﺔﻴﻄﺒﻨﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻞﻓﺍﻮﻗ ﺡﺎﺑﺭﺃ ﻢﻴﻈﻌﺘﻟ ﺓﺪﻋﺎﺒﺘﻣ ﻕﺍﻮﺳﻷﺍ ﻦِﺑﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﻞﻓﺍﻮﻗ ﺡﺎﺑﺭﺃ ﻢﻴﻈﻌﺘﻟ ﺓﺪﻋﺎﺒﺘﻣ ﻕﺍﻮﺳﻷﺍ ﻦِﺑﺍ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﺔﻴﻄﺒﻨﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Keep your Civilians gathering food and wood early to reach Town Phase quickly."
-msgstr ".ﺎﻌًﻳﺮﺳ ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻝﻮﺻﻮﻠﻟ ﺍﺮًﻜﺒﻣ ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ ﻊﻤﺠﻟ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻪﺟّﻭ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﺍﺮًﻜﺒﻣ ﺐﺸﺨﻟﺍﻭ ﺀﺍﺬﻐﻟﺍ ﻊﻤﺠﻟ ﻦﻴﻴﻧﺪﻤﻟﺍ ﻪﺟّﻭ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﺎﻌًﻳﺮﺳ ﺓﺪﻠﺒﻟﺍ ﺔﻠﺣﺮﻣ ﻰﻟﺇ ﻝﻮﺻﻮﻠﻟ"
 
 #: crown-of-dust/ui
 msgid "Crown of Dust Tip: Adjust UI Scale and shadow quality in Settings to match your screen and temperature."
-msgstr ".ﻒﺗﺎﻬﻟﺍ ﺓﺭﺍﺮﺣﻭ ﻚﺘﺷﺎﺷ ﺐﺳﺎﻨﻳ ﺎﻤﺑ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻦﻣ ﻝﻼﻈﻟﺍ ﺓﺩﻮﺟﻭ ﺔﻬﺟﺍﻮﻟﺍ ﺱﺎﻴﻘﻣ ﻝﺪّﻋ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ"
+msgstr ""
+"ﺕﺍﺩﺍﺪﻋﻹﺍ ﻦﻣ ﻝﻼﻈﻟﺍ ﺓﺩﻮﺟﻭ ﺔﻬﺟﺍﻮﻟﺍ ﺱﺎﻴﻘﻣ ﻝﺪّﻋ :ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ ﺔﺤﻴﺼﻧ\n"
+".ﻒﺗﺎﻬﻟﺍ ﺓﺭﺍﺮﺣﻭ ﻚﺘﺷﺎﺷ ﺐﺳﺎﻨﻳ ﺎﻤﺑ"
 
 #: crown-of-dust/ui
 msgid "\"From the red sandstone canyons of Petra, caravans carried frankincense across three empires.\" — Crown of Dust"
-msgstr "ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ — «.ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺙﻼﺛ ﺮﺒﻋ ﺭﻮﺨﺒﻟﺍ ﻞﻓﺍﻮﻘﻟﺍ ﺖﻠﻤﺣ ،ﺀﺍﺮﻤﺤﻟﺍ ﺔﻳﺮﺨﺼﻟﺍ ﺀﺍﺮﺘﺒﻟﺍ ﻖﻧﺍﻮﺧ ﻦﻣ»"
+msgstr ""
+"ﺮﺒﻋ ﺭﻮﺨﺒﻟﺍ ﻞﻓﺍﻮﻘﻟﺍ ﺖﻠﻤﺣ ،ﺀﺍﺮﻤﺤﻟﺍ ﺔﻳﺮﺨﺼﻟﺍ ﺀﺍﺮﺘﺒﻟﺍ ﻖﻧﺍﻮﺧ ﻦﻣ»\n"
+"ﺭﺎﺒﻐﻟﺍ ﺝﺎﺗ — «.ﺕﺎﻳﺭﻮﻃﺍﺮﺒﻣﺇ ﺙﻼﺛ"
 
 #: crown-of-dust/ui
 msgid "\"Save your match from the in-game Menu before switching apps.\" — Crown of Dust"
@@ -8464,3 +8766,99 @@ msgstr "ﻒﺗﺎﻬﻠﻟ ﻲﺑﺮﻌﻟﺍ ﺭﺍﺪﺻﻹﺍ — ﺭﺎﺒ�
 #: crown-of-dust/ui
 msgid "0 A.D. R28 Boiorix · Android port: rfsoftware.it"
 msgstr "rfsoftware.it :ﺪﻳﻭﺭﺪﻧﺃ ﺕﺭﻮﺑ · 0 A.D. R28 Boiorix"
+
+#: crown-of-dust/v3-options
+msgid "Player, touch camera, and UI controls."
+msgstr ".ﺔﻬﺟﺍﻮﻟﺍ ﺕﺍﺩﺍﺪﻋﺇﻭ ،ﺲﻤﻠﻟﺎﺑ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺔﻴﺳﺎﺴﺣ ،ﺐﻋﻼﻟﺍ"
+
+#: crown-of-dust/v3-options
+msgid "Name shown in matches."
+msgstr ".ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻞﺧﺍﺩ ﺮﻫﺎﻈﻟﺍ ﻢﺳﻻﺍ"
+
+#: crown-of-dust/v3-options
+msgid "Pause automatically when switching apps."
+msgstr ".ﺮﺧﺁ ﻖﻴﺒﻄﺘﻟ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ ﺎﻴًﺋﺎﻘﻠﺗ ﺔﺒﻌﻠﻟﺍ ﻑﺎﻘﻳﺇ"
+
+#: crown-of-dust/v3-options
+msgid "Adjust interface and text size for your screen."
+msgstr ".ﻚﻔﺗﺎﻫ ﺔﺷﺎﺷ ﺐﺳﺎﻨﻴﻟ ﺹﻮﺼﻨﻟﺍﻭ ﺭﺍﺭﺯﻷﺍ ﻢﺠﺣ ﻂﺒﺿ"
+
+#: crown-of-dust/v3-options
+msgid "Balanced camera drag sensitivity (default 0.28)."
+msgstr ".(0.28 ﻲﺿﺍﺮﺘﻓﻻﺍ) ﺔﻧﺯﺍﻮﺘﻤﻟﺍ ﺍﺮﻴﻣﺎﻜﻟﺍ ﻚﻳﺮﺤﺗ ﺔﻴﺳﺎﺴﺣ"
+
+#: crown-of-dust/v3-options
+msgid "Reverse camera drag direction."
+msgstr ".ﺍﺮﻴﻣﺎﻜﻟﺍ ﺐﺤﺳ ﻩﺎﺠﺗﺍ ﺲﻜﻋ"
+
+#: crown-of-dust/v3-options
+msgid "Pixels moved before a tap becomes a camera drag."
+msgstr ".ﺍﺮﻴﻣﺎﻜﻠﻟ ﺐﺤﺳ ﻰﻟﺇ ﺮﻘﻨﻟﺍ ﻝﻮّﺤﺗ ﻞﺒﻗ ﻞﺴﻜﺒﻟﺎﺑ ﺔﻓﺎﺴﻤﻟﺍ"
+
+#: crown-of-dust/v3-options
+msgid "Number of units queued when the ×5 button is active."
+msgstr ".(5×) ﺕﺎﻌﻓﺪﻟﺍ ﺭﺯ ﻞﻴﻌﻔﺗ ﺪﻨﻋ ﺏﺭّﺪﺗُ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺩﺪﻋ"
+
+#: crown-of-dust/v3-options
+msgid "Show frame rate counter during play."
+msgstr ".ﺐﻌﻠﻟﺍ ﺀﺎﻨﺛﺃ (FPS) ﺕﺍﺭﺎﻃﻹﺍ ﺩﺍﺪّﻋ ﺭﺎﻬﻇﺇ"
+
+#: crown-of-dust/v3-options
+msgid "Use quick presets above or fine-tune key visuals."
+msgstr ".ﺔﻴﺳﺎﺳﻷﺍ ﺕﺍﺭﺎﻴﺨﻟﺍ ﻝﺪّﻋ ﻭﺃ ﻩﻼﻋﺃ ﺔﻌﻳﺮﺴﻟﺍ ﺭﺍﺭﺯﻷﺍ ﻡﺪﺨﺘﺳﺍ"
+
+#: crown-of-dust/v3-options
+msgid "Turn off to save battery and boost FPS."
+msgstr ".ﺕﺍﺭﺎﻃﻹﺍ ﻊﻓﺭﻭ ﺔﻳﺭﺎﻄﺒﻟﺍ ﺮﻴﻓﻮﺘﻟ ﺎﻬﻔﻗﻭﺃ"
+
+#: crown-of-dust/v3-options
+msgid "Smoke, dust, and fire effects."
+msgstr ".ﺭﺎﻨﻟﺍﻭ ﺭﺎﺒﻐﻟﺍﻭ ﻥﺎﺧﺪﻟﺍ ﺕﺍﺮﺛﺆﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Animated water shaders."
+msgstr ".ﺔﻛﺮﺤﺘﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺕﺍﺮﺛﺆﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Lower uses less RAM on busy maps."
+msgstr ".ﺓﺮﻴﺒﻜﻟﺍ ﻙﺭﺎﻌﻤﻟﺍ ﻲﻓ ﻞﻗﺃ ﺓﺮﻛﺍﺫ ﻚﻠﻬﺘﺴﻳ ﻞﻗﻷﺍ"
+
+#: crown-of-dust/v3-options
+msgid "Cap frame rate to balance smoothness and heat."
+msgstr ".ﺓﺭﺍﺮﺤﻟﺍﻭ ﺔﺳﻼﺴﻟﺍ ﻦﻴﺑ ﺔﻧﺯﺍﻮﻤﻠﻟ ﺕﺍﺭﺎﻃﻹﺍ ﻒﻘﺳ ﺪﻳﺪﺤﺗ"
+
+#: crown-of-dust/v3-options
+msgid "Synchronize frames with display refresh."
+msgstr ".ﺔﺷﺎﺸﻟﺍ ﺚﻳﺪﺤﺗ ﻊﻣ ﺕﺍﺭﺎﻃﻹﺍ ﺔﻨﻣﺍﺰﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Audio volume controls."
+msgstr ".ﺕﻮﺼﻟﺍ ﺕﺎﻳﻮﺘﺴﻣ ﻲﻓ ﻢﻜﺤﺘﻟﺍ"
+
+#: crown-of-dust/v3-options
+msgid "Overall game volume."
+msgstr ".ﺔﺒﻌﻠﻟ ﻡﺎﻌﻟﺍ ﺕﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Background soundtrack volume."
+msgstr ".ﺔﻴﻔﻠﺨﻟﺍ ﻰﻘﻴﺳﻮﻤﻟﺍ ﺕﻮﺻ ﻯﻮﺘﺴﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Battle and unit sound effects."
+msgstr ".ﺕﺍﺪﺣﻮﻟﺍﻭ ﻙﺭﺎﻌﻤﻟﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Button and notification sounds."
+msgstr ".ﺕﺎﻬﻴﺒﻨﺘﻟﺍﻭ ﺭﺍﺭﺯﻷﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ"
+
+#: crown-of-dust/v3-options
+msgid "Auto"
+msgstr "ﻲﺋﺎﻘﻠﺗ"
+
+#: crown-of-dust/v3-options
+msgid "×1"
+msgstr "×1"
+
+#: crown-of-dust/v3-options
+msgid "×5"
+msgstr "×5"

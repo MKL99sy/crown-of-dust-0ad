@@ -1,0 +1,186 @@
+[
+	{
+		"label": "General",
+		"tooltip": "Player, touch camera, and UI controls.",
+		"options": [
+			{
+				"type": "string",
+				"label": "Player name (single-player)",
+				"tooltip": "Name shown in matches.",
+				"config": "playername.singleplayer"
+			},
+			{
+				"type": "boolean",
+				"label": "Background pause",
+				"tooltip": "Pause automatically when switching apps.",
+				"config": "pauseonfocusloss"
+			},
+			{
+				"type": "dropdownNumber",
+				"label": "GUI scale",
+				"tooltip": "Adjust interface and text size for your screen.",
+				"config": "gui.scale",
+				"list": [
+					{
+						"value": 1.0,
+						"label": "100%"
+					},
+					{
+						"value": 1.15,
+						"label": "115%"
+					},
+					{
+						"value": 1.25,
+						"label": "125%"
+					},
+					{
+						"value": 1.4,
+						"label": "140%"
+					},
+					{
+						"value": 1.5,
+						"label": "150%"
+					}
+				]
+			},
+			{
+				"type": "slider",
+				"label": "Mouse pan speed",
+				"tooltip": "Balanced camera drag sensitivity (default 0.28).",
+				"config": "view.drag.speed",
+				"min": 0.1,
+				"max": 1.2,
+				"step": 0.02
+			},
+			{
+				"type": "boolean",
+				"label": "Mouse pan inverted",
+				"tooltip": "Reverse camera drag direction.",
+				"config": "view.drag.inverted"
+			},
+			{
+				"type": "number",
+				"label": "Mouse drag",
+				"tooltip": "Pixels moved before a tap becomes a camera drag.",
+				"config": "gui.session.dragdelta",
+				"min": 4,
+				"max": 30
+			},
+			{
+				"type": "number",
+				"label": "Default batch training size",
+				"tooltip": "Number of units queued when the ×5 button is active.",
+				"config": "gui.session.batchtrainingsize",
+				"min": 2,
+				"max": 15
+			},
+			{
+				"type": "boolean",
+				"label": "FPS overlay",
+				"tooltip": "Show frame rate counter during play.",
+				"config": "overlay.fps"
+			}
+		]
+	},
+	{
+		"label": "Graphics",
+		"tooltip": "Use quick presets above or fine-tune key visuals.",
+		"options": [
+			{
+				"type": "boolean",
+				"label": "Shadows",
+				"tooltip": "Turn off to save battery and boost FPS.",
+				"config": "shadows"
+			},
+			{
+				"type": "boolean",
+				"label": "Particles",
+				"tooltip": "Smoke, dust, and fire effects.",
+				"config": "particles"
+			},
+			{
+				"type": "boolean",
+				"label": "Water effects",
+				"tooltip": "Animated water shaders.",
+				"config": "watereffects"
+			},
+			{
+				"type": "dropdown",
+				"label": "Texture quality",
+				"tooltip": "Lower uses less RAM on busy maps.",
+				"config": "textures.quality",
+				"list": [
+					{
+						"value": "0",
+						"label": "Low"
+					},
+					{
+						"value": "1",
+						"label": "Medium"
+					},
+					{
+						"value": "2",
+						"label": "High"
+					}
+				]
+			},
+			{
+				"type": "slider",
+				"label": "FPS throttling in games",
+				"tooltip": "Cap frame rate to balance smoothness and heat.",
+				"config": "adaptivefps.session",
+				"min": 30,
+				"max": 120,
+				"step": 10
+			},
+			{
+				"type": "boolean",
+				"label": "VSync",
+				"tooltip": "Synchronize frames with display refresh.",
+				"config": "vsync"
+			}
+		]
+	},
+	{
+		"label": "Sound",
+		"tooltip": "Audio volume controls.",
+		"options": [
+			{
+				"type": "slider",
+				"label": "Master volume",
+				"tooltip": "Overall game volume.",
+				"config": "sound.mastergain",
+				"min": 0.0,
+				"max": 1.0,
+				"step": 0.05
+			},
+			{
+				"type": "slider",
+				"label": "Music volume",
+				"tooltip": "Background soundtrack volume.",
+				"config": "sound.musicgain",
+				"min": 0.0,
+				"max": 1.0,
+				"step": 0.05
+			},
+			{
+				"type": "slider",
+				"label": "Action volume",
+				"tooltip": "Battle and unit sound effects.",
+				"config": "sound.actiongain",
+				"min": 0.0,
+				"max": 1.0,
+				"step": 0.05
+			},
+			{
+				"type": "slider",
+				"label": "UI volume",
+				"tooltip": "Button and notification sounds.",
+				"config": "sound.uigain",
+				"min": 0.0,
+				"max": 1.0,
+				"step": 0.05
+			}
+		]
+	}
+]

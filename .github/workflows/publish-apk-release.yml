@@ -1,7 +1,19 @@
-name: Publish APK to Release v2.0
+name: Publish APK to GitHub Release
 
 on:
   workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag (e.g. v3.0)
+        required: true
+        default: v3.0
+      asset_name:
+        description: Output APK filename
+        required: true
+        default: crown-of-dust-v3-arm64.apk
+      expected_sha256:
+        description: Expected SHA-256 of reassembled APK
+        required: true
 
 permissions:
   contents: write
@@ -17,19 +29,23 @@ jobs:
           fetch-depth: 1
 
       - name: Reassemble APK and verify SHA-256
+        env:
+          ASSET_NAME: ${{ inputs.asset_name }}
+          EXPECTED: ${{ inputs.expected_sha256 }}
         run: |
-          ls -lh crown-of-dust-v2.apk.part-*
-          cat crown-of-dust-v2.apk.part-* > crown-of-dust-v2-arm64.apk
-          ls -lh crown-of-dust-v2-arm64.apk
-          ACTUAL=$(sha256sum crown-of-dust-v2-arm64.apk | awk '{print $1}')
-          EXPECTED="0a998b3b976fadee9a7f9a2c57e3a6b0a1cacb77d3242f31bdb51bcb8d46b4be"
+          ls -lh crown-of-dust-v3.apk.part-*
+          cat crown-of-dust-v3.apk.part-* > "$ASSET_NAME"
+          ls -lh "$ASSET_NAME"
+          ACTUAL=$(sha256sum "$ASSET_NAME" | awk '{print $1}')
           echo "Expected: $EXPECTED"
           echo "Actual:   $ACTUAL"
           test "$ACTUAL" = "$EXPECTED"
 
-      - name: Upload single APK directly to GitHub Release v2.0
+      - name: Upload single APK directly to GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          ASSET_NAME: ${{ inputs.asset_name }}
         run: |
-          gh release upload v2.0 crown-of-dust-v2-arm64.apk --clobber
-          gh release view v2.0 --json url,assets --jq '{url, assets: [.assets[] | {name, size, url}]}'
+          gh release upload "$TAG" "$ASSET_NAME" --clobber
+          gh release view "$TAG" --json url,assets --jq '{url, assets: [.assets[] | {name, size, url}]}'

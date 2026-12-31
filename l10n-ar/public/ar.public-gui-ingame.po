@@ -58,7 +58,7 @@ msgstr "الخيارات"
 
 #: gui/session/MenuButtons.js:180
 msgid "Hotkeys"
-msgstr "مفاتيح الاختصار"
+msgstr "أزرار اللمس"
 
 #: gui/session/MenuButtons.js:213
 msgid "Resume"
@@ -687,7 +687,7 @@ msgstr "x"
 msgid ""
 "Tribute %(resourceAmount)s %(resourceType)s to %(playerName)s. Shift-click to tribute "
 "%(greaterAmount)s."
-msgstr "أرسل إتاوة قدرها %(resourceAmount)s من %(resourceType)s إلى %(playerName)s. انقر مع Shift لإرسال %(greaterAmount)s."
+msgstr "أرسل إتاوة قدرها %(resourceAmount)s من %(resourceType)s إلى %(playerName)s. اضغط مطوّلًا لإرسال %(greaterAmount)s."
 
 #: gui/session/input.js:195
 #, javascript-format
@@ -1082,7 +1082,7 @@ msgstr "التشكيل الافتراضي معطّل."
 
 #: gui/session/selection_panels.js:298
 msgid "Right-click to disable the default formation feature."
-msgstr "انقر بزر الفأرة الأيمن لتعطيل ميزة التشكيل الافتراضي."
+msgstr "انقر لتوجيه الأمر لتعطيل ميزة التشكيل الافتراضي."
 
 #: gui/session/selection_panels.js:301
 msgid "This is the default formation, used for movement orders."
@@ -1090,7 +1090,7 @@ msgstr "هذا هو التشكيل الافتراضي، ويُستخدم لأو�
 
 #: gui/session/selection_panels.js:302
 msgid "Right-click to set this as the default formation."
-msgstr "انقر بزر الفأرة الأيمن لجعله التشكيل الافتراضي."
+msgstr "انقر لتوجيه الأمر لجعله التشكيل الافتراضي."
 
 #: gui/session/selection_panels.js:358
 #, javascript-format
@@ -1099,7 +1099,7 @@ msgstr "إنزال %(name)s"
 
 #: gui/session/selection_panels.js:359
 msgid "Single-click to unload 1. Shift-click to unload all of this type."
-msgstr "انقر مرة واحدة لإنزال 1. انقر مع Shift لإنزال كل وحدات هذا النوع."
+msgstr "انقر لإنزال وحدة واحدة. اضغط مطوّلًا لإنزال كل وحدات هذا النوع."
 
 #: gui/session/selection_panels.js:361 gui/session/selection_panels.js:935
 #, javascript-format
@@ -1369,7 +1369,7 @@ msgstr "%(action)s لتدريب %(number)s."
 
 #: gui/session/selection_panels_helpers.js:226
 msgid "Shift-click"
-msgstr "النقر مع Shift"
+msgstr "تفعيل زر (×5)"
 
 #: gui/session/selection_panels_left/garrison_panel.xml:16
 #: gui/session/selection_panels_middle/single_details_area.xml:66
@@ -1400,7 +1400,7 @@ msgstr "قائمة انتظار الإنتاج"
 msgid ""
 "Click to select grouped units, double-click to focus the grouped units and right-click "
 "to disband the group."
-msgstr "انقر لتحديد الوحدات المجمّعة، وانقر نقرًا مزدوجًا لتوسيط العرض عليها، وانقر بزر الفأرة الأيمن لحلّ المجموعة."
+msgstr "انقر لتحديد المجموعة، وانقر نقرًا مزدوجًا للتركيز عليها، واضغط مطوّلًا لتفكيكها."
 
 #: gui/session/top_panel/BuildLabel.xml:6
 msgid "Release XXVIII: Boiorix"
@@ -1698,7 +1698,9 @@ msgstr "جاهز"
 msgid ""
 "This is the origin trade market.\n"
 "Right-click to cancel trade route."
-msgstr "هذا هو سوق الانطلاق للتجارة.\nانقر بزر الفأرة الأيمن لإلغاء مسار التجارة."
+msgstr ""
+"هذا هو سوق الانطلاق للتجارة.\n"
+"انقر لتوجيه الأمر لإلغاء مسار التجارة."
 
 #: gui/session/unit_actions.js:683
 msgid "Origin trade market."
@@ -1710,7 +1712,7 @@ msgstr "سوق الوصول للتجارة."
 
 #: gui/session/unit_actions.js:700
 msgid "Right-click to set as origin trade market"
-msgstr "انقر بزر الفأرة الأيمن لتعيينه سوق انطلاق للتجارة"
+msgstr "انقر لتوجيه الأمر لتعيينه سوق انطلاق للتجارة"
 
 #: gui/session/unit_actions.js:707 gui/session/unit_actions.js:1272
 msgid "This market is too close to the origin market."
@@ -1718,7 +1720,7 @@ msgstr "هذا السوق قريب جدًا من سوق الانطلاق."
 
 #: gui/session/unit_actions.js:711
 msgid "Right-click to set as destination trade market."
-msgstr "انقر بزر الفأرة الأيمن لتعيينه سوق وصول للتجارة."
+msgstr "انقر لتوجيه الأمر لتعيينه سوق وصول للتجارة."
 
 #: gui/session/unit_actions.js:778 gui/session/unit_actions.js:1204
 #, javascript-format
@@ -1732,7 +1734,7 @@ msgstr "الحامية الحالية: %(garrisoned)s/%(capacity)s"
 
 #: gui/session/unit_actions.js:1263
 msgid "Right-click to establish a default route for new traders."
-msgstr "انقر بزر الفأرة الأيمن لإنشاء مسار افتراضي للتجار الجدد."
+msgstr "انقر لتوجيه الأمر لإنشاء مسار افتراضي للتجار الجدد."
 
 #: gui/session/unit_actions.js:1267
 #, javascript-format

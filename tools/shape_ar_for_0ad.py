@@ -291,12 +291,40 @@ def _bidi_visual_line(line: str) -> str:
     return ''.join(out_parts)
 
 
+def _prewrap_arabic_line(line: str, max_len: int = 62) -> list[str]:
+    """Wrap long plain Arabic prose before BiDi reversal so lines read top-to-bottom."""
+    if len(line) <= 70 or not any(_is_arabic_char(c) for c in line):
+        return [line]
+    # Skip pre-wrap if line contains complex markup tags that could be split mid-span
+    if '[' in line and ']' in line:
+        return [line]
+    words = line.split(' ')
+    if len(words) < 4:
+        return [line]
+    wrapped: list[str] = []
+    cur = ''
+    for w in words:
+        if not cur:
+            cur = w
+        elif len(cur) + 1 + len(w) <= max_len:
+            cur += ' ' + w
+        else:
+            wrapped.append(cur)
+            cur = w
+    if cur:
+        wrapped.append(cur)
+    return wrapped
+
+
 def shape_text_for_0ad(text: str) -> str:
     """Shape logical Arabic text into visual-order Presentation Forms B per line."""
     if not text or not any(_is_arabic_char(c) for c in text):
         return text
-    lines = text.split('\n')
-    return '\n'.join(_bidi_visual_line(ln) for ln in lines)
+    out_lines: list[str] = []
+    for ln in text.split('\n'):
+        for wln in _prewrap_arabic_line(ln):
+            out_lines.append(_bidi_visual_line(wln))
+    return '\n'.join(out_lines)
 
 
 def _unesc(s: str) -> str:

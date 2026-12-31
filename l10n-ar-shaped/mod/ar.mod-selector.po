@@ -131,13 +131,18 @@ msgstr "[font=\"sans-16\"]"
 msgid ""
 "Solve the compatibility issue by disabling invalid mods or enabling required "
 "dependencies. You can then save & start the game."
-msgstr ".ﺔﺒﻌﻠﻟﺍ ﺀﺪﺑﻭ ﻆﻔﺤﻟﺍ ﻚﻨﻜﻤﻳ ﺎﻫﺪﻌﺑ .ﺔﺑﻮﻠﻄﻤﻟﺍ ﺕﺎﻴﻌﺒﺘﻟﺍ ﻞﻴﻌﻔﺗ ﻭﺃ ﺔﺤﻟﺎﺼﻟﺍ ﺮﻴﻏ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻴﻄﻌﺘﺑ ﻖﻓﺍﻮﺘﻟﺍ ﺔﻠﻜﺸﻣ ﻞّﺣ"
+msgstr ""
+"ﻞﻴﻌﻔﺗ ﻭﺃ ﺔﺤﻟﺎﺼﻟﺍ ﺮﻴﻏ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻴﻄﻌﺘﺑ ﻖﻓﺍﻮﺘﻟﺍ ﺔﻠﻜﺸﻣ ﻞّﺣ\n"
+".ﺔﺒﻌﻠﻟﺍ ﺀﺪﺑﻭ ﻆﻔﺤﻟﺍ ﻚﻨﻜﻤﻳ ﺎﻫﺪﻌﺑ .ﺔﺑﻮﻠﻄﻤﻟﺍ ﺕﺎﻴﻌﺒﺘﻟﺍ"
 
 #: gui/incompatible_mods/incompatible_mods.txt:5
 msgid ""
 "Incompatible mods will appear in red in the list of enabled mods (bottom panel). "
 "Dependencies can be added by enabling them in the upper panel."
-msgstr ".ﺔﻳﻮﻠﻌﻟﺍ ﺔﺣﻮﻠﻟﺍ ﻲﻓ ﺎﻬﻠﻴﻌﻔﺘﺑ ﺕﺎﻴﻌﺒﺘﻟﺍ ﺔﻓﺎﺿﺇ ﻦﻜﻤﻳ .(ﺔﻴﻠﻔﺴﻟﺍ ﺔﺣﻮﻠﻟﺍ) ﺔﻠﻌّﻔﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺮﻤﺣﻷﺎﺑ ﺔﻘﻓﺍﻮﺘﻤﻟﺍ ﺮﻴﻏ ﺕﻼﻳﺪﻌﺘﻟﺍ ﺮﻬﻈﺘﺳ"
+msgstr ""
+"ﺕﻼﻳﺪﻌﺘﻟﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺮﻤﺣﻷﺎﺑ ﺔﻘﻓﺍﻮﺘﻤﻟﺍ ﺮﻴﻏ ﺕﻼﻳﺪﻌﺘﻟﺍ ﺮﻬﻈﺘﺳ\n"
+"ﻲﻓ ﺎﻬﻠﻴﻌﻔﺘﺑ ﺕﺎﻴﻌﺒﺘﻟﺍ ﺔﻓﺎﺿﺇ ﻦﻜﻤﻳ .(ﺔﻴﻠﻔﺴﻟﺍ ﺔﺣﻮﻠﻟﺍ) ﺔﻠﻌّﻔﻤﻟﺍ\n"
+".ﺔﻳﻮﻠﻌﻟﺍ ﺔﺣﻮﻠﻟﺍ"
 
 #: gui/incompatible_mods/incompatible_mods.txt:6
 msgid "[/font]"
@@ -167,7 +172,10 @@ msgstr ".ﺖﻧﺮﺘﻧﻹﺍ ﺮﺒﻋ mod.io ﺔﻣﺪﺨﺑ ﻝﺎﺼﺗﻻ�
 msgid ""
 "This service provides an easy way to download and install community-made mods and is "
 "provided by DBolical Pty Ltd, the company behind IndieDB and ModDB."
-msgstr ".ModDBﻭ IndieDB ﺀﺍﺭﻭ ﻒﻘﺗ ﻲﺘﻟﺍ ﺔﻛﺮﺸﻟﺍ ،DBolical Pty Ltd ﺔﻛﺮﺷ ﺎﻬﻣﺪّﻘﺗﻭ ،ﺎﻬﺘﻴﺒﺜﺗﻭ ﻊﻤﺘﺠﻤﻟﺍ ﺎﻬﻌﻨﺻ ﻲﺘﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻳﺰﻨﺘﻟ ﺔﻠﻬﺳ ﺔﻘﻳﺮﻃ ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﺮﻓّﻮﺗ"
+msgstr ""
+"ﺎﻬﻌﻨﺻ ﻲﺘﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻳﺰﻨﺘﻟ ﺔﻠﻬﺳ ﺔﻘﻳﺮﻃ ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﺮﻓّﻮﺗ\n"
+"ﻲﺘﻟﺍ ﺔﻛﺮﺸﻟﺍ ،DBolical Pty Ltd ﺔﻛﺮﺷ ﺎﻬﻣﺪّﻘﺗﻭ ،ﺎﻬﺘﻴﺒﺜﺗﻭ ﻊﻤﺘﺠﻤﻟﺍ\n"
+".ModDBﻭ IndieDB ﺀﺍﺭﻭ ﻒﻘﺗ"
 
 #: gui/modio/Disclaimer.txt:7
 msgid "The service is for users age 13 and over."
@@ -177,14 +185,20 @@ msgstr ".ﺮﺜﻛﺄﻓ ﺎﻣًﺎﻋ 13 ﺍﻮﻐﻠﺑ ﻦﻤﻟ ﺔﻣﺪ�
 msgid ""
 "Wildfire Games has taken care to make this connection secure and reviewed the mods for "
 "security flaws, but cannot guarantee that this does not pose any risks."
-msgstr ".ﺮﻃﺎﺨﻤﻟﺍ ﻦﻣ ﻩﻮّﻠﺧ ﻥﺎﻤﺿ ﻊﻴﻄﺘﺴﺗ ﻻ ﺎﻬﻨﻜﻟ ،ﺔﻴﻨﻣﺃ ﺕﺍﺮﻐﺛ ﻦﻋ ﺎﺜًﺤﺑ ﺕﻼﻳﺪﻌﺘﻟﺍ ﺖﻌﺟﺍﺭﻭ ﺎﻨًﻣﺁ ﻝﺎﺼﺗﻻﺍ ﺍﺬﻫ ﻞﻌﺠﻟ ﺎﻫﺪﻬﺟ Wildfire Games ﺖﻟﺬﺑ"
+msgstr ""
+"ﺖﻌﺟﺍﺭﻭ ﺎﻨًﻣﺁ ﻝﺎﺼﺗﻻﺍ ﺍﺬﻫ ﻞﻌﺠﻟ ﺎﻫﺪﻬﺟ Wildfire Games ﺖﻟﺬﺑ\n"
+"ﻦﻣ ﻩﻮّﻠﺧ ﻥﺎﻤﺿ ﻊﻴﻄﺘﺴﺗ ﻻ ﺎﻬﻨﻜﻟ ،ﺔﻴﻨﻣﺃ ﺕﺍﺮﻐﺛ ﻦﻋ ﺎﺜًﺤﺑ ﺕﻼﻳﺪﻌﺘﻟﺍ\n"
+".ﺮﻃﺎﺨﻤﻟﺍ"
 
 #: gui/modio/Disclaimer.txt:11
 msgid ""
 "By using the service, you understand that mod.io's Terms of Use and Privacy Policy "
 "apply and that Wildfire Games is not liable for any damages resulting from this "
 "service."
-msgstr ".ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﻦﻋ ﺔﺠﺗﺎﻧ ﺭﺍﺮﺿﺃ ﻱﺃ ﻦﻋ ﺔﻟﻭﺆﺴﻣ ﺮﻴﻏ Wildfire Games ﻥﺃﻭ ،ﻚﻴﻠﻋ ﻱﺮﺴﺗ ﺔﻴﺻﻮﺼﺨﻟﺍ ﺔﺳﺎﻴﺳﻭ mod.io ﻡﺍﺪﺨﺘﺳﺍ ﻁﻭﺮﺷ ﻥﺃ ﻰﻠﻋ ﻖﻓﺍﻮﺗ ﺖﻧﺄﻓ ،ﺔﻣﺪﺨﻟﺍ ﻚﻣﺍﺪﺨﺘﺳﺎﺑ"
+msgstr ""
+"ﺔﺳﺎﻴﺳﻭ mod.io ﻡﺍﺪﺨﺘﺳﺍ ﻁﻭﺮﺷ ﻥﺃ ﻰﻠﻋ ﻖﻓﺍﻮﺗ ﺖﻧﺄﻓ ،ﺔﻣﺪﺨﻟﺍ ﻚﻣﺍﺪﺨﺘﺳﺎﺑ\n"
+"ﺭﺍﺮﺿﺃ ﻱﺃ ﻦﻋ ﺔﻟﻭﺆﺴﻣ ﺮﻴﻏ Wildfire Games ﻥﺃﻭ ،ﻚﻴﻠﻋ ﻱﺮﺴﺗ ﺔﻴﺻﻮﺼﺨﻟﺍ\n"
+".ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﻦﻋ ﺔﺠﺗﺎﻧ"
 
 #: gui/modio/modio.js:71
 #, javascript-format
@@ -383,7 +397,9 @@ msgstr "ﻞﻳﺰﻨﺗ"
 msgid ""
 "0 A.D. is designed to be easily modded. Mods are distributed in the form of .pyromod "
 "files, which can be opened like .zip files."
-msgstr ".zip. ﺕﺎﻔﻠﻤﻛ ﺎﻬﺤﺘﻓ ﻦﻜﻤﻳﻭ ،pyromod. ﺔﻐﻴﺼﺑ ﺕﺎﻔﻠﻣ ﻲﻓ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻉﺯَّﻮﺗُ .ﺎﻬﻠﻳﺪﻌﺗ ﻞﻬﺴﻳ ﺚﻴﺤﺑ A.D. 0 ﺖﻤﻤّﺻُ"
+msgstr ""
+"ﺕﺎﻔﻠﻣ ﻲﻓ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻉﺯَّﻮﺗُ .ﺎﻬﻠﻳﺪﻌﺗ ﻞﻬﺴﻳ ﺚﻴﺤﺑ A.D. 0 ﺖﻤﻤّﺻُ\n"
+".zip. ﺕﺎﻔﻠﻤﻛ ﺎﻬﺤﺘﻓ ﻦﻜﻤﻳﻭ ،pyromod. ﺔﻐﻴﺼﺑ"
 
 #: gui/modmod/help/help.txt:3
 msgid ""
@@ -392,13 +408,21 @@ msgid ""
 "terminal). The mod will then be available in the mod selector. You can enable it and "
 "disable it at will. You can delete the mod manually using your file browser if needed "
 "(see https://gitea.wildfiregames.com/0ad/0ad/wiki/GameDataPaths)."
-msgstr ".(gitea.wildfiregames.com/0ad/0ad/wiki/GameDataPaths//:https ﺮﻈﻧﺍ) ﺔﺟﺎﺤﻟﺍ ﺪﻨﻋ ﺕﺎﻔﻠﻤﻟﺍ ﺢﻔﺼﺘﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺎﻳًﻭﺪﻳ ﻪﻓﺬﺣﻭ ،ﺀﺎﺸﺗ ﺎﻤﻛ ﻪﻠﻴﻄﻌﺗﻭ ﻪﻠﻴﻌﻔﺗ ﻚﻨﻜﻤﻳﻭ ،ﺕﻼﻳﺪﻌﺘﻟﺍ ﺩﺪّﺤﻣ ﻲﻓ ﺎﺣًﺎﺘﻣ ﺎﻫﺪﻨﻋ ﻞﻳﺪﻌﺘﻟﺍ ﺢﺒﺼﻴﺳ .(ﺔﻴﻓﺮﻄﻟﺍ ﻲﻓ \"pyrogenesis file.pyromod\" ﻞﻐّﺷ ﻭﺃ ،ﺔﺒﻌﻠﻟﺎﺑ ﻪﺤﺘﻓ ﺮﺘﺧﺍﻭ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍ) A.D. 0ـﺑ ﻒﻠﻤﻟﺍ ﺢﺘﻓﺍ ،ﻞﻳﺪﻌﺗ ﺖﻴﺒﺜﺘﻟ"
+msgstr ""
+"ﺮﺘﺧﺍﻭ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍ) A.D. 0ـﺑ ﻒﻠﻤﻟﺍ ﺢﺘﻓﺍ ،ﻞﻳﺪﻌﺗ ﺖﻴﺒﺜﺘﻟ\n"
+".(ﺔﻴﻓﺮﻄﻟﺍ ﻲﻓ \"pyrogenesis file.pyromod\" ﻞﻐّﺷ ﻭﺃ ،ﺔﺒﻌﻠﻟﺎﺑ ﻪﺤﺘﻓ\n"
+"ﻪﻠﻴﻌﻔﺗ ﻚﻨﻜﻤﻳﻭ ،ﺕﻼﻳﺪﻌﺘﻟﺍ ﺩﺪّﺤﻣ ﻲﻓ ﺎﺣًﺎﺘﻣ ﺎﻫﺪﻨﻋ ﻞﻳﺪﻌﺘﻟﺍ ﺢﺒﺼﻴﺳ\n"
+"ﺪﻨﻋ ﺕﺎﻔﻠﻤﻟﺍ ﺢﻔﺼﺘﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺎﻳًﻭﺪﻳ ﻪﻓﺬﺣﻭ ،ﺀﺎﺸﺗ ﺎﻤﻛ ﻪﻠﻴﻄﻌﺗﻭ\n"
+"ﺮﻈﻧﺍ) ﺔﺟﺎﺤﻟﺍ\n"
+"https://gitea.wildfiregames.com/0ad/0ad/wiki/GameDataPaths)."
 
 #: gui/modmod/help/help.txt:5
 msgid ""
 "For more information about modding the game, see the Modding Guide online (click the "
 "Modding Guide button below)."
-msgstr ".(ﻩﺎﻧﺩﺃ ﻞﻳﺪﻌﺘﻟﺍ ﻞﻴﻟﺩ ﺭﺯ ﺮﻘﻧﺍ) ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻞﻳﺪﻌﺘﻟﺍ ﻞﻴﻟﺩ ﻰﻠﻋ ﻊﻠﻃّﺍ ،ﺔﺒﻌﻠﻟﺍ ﻞﻳﺪﻌﺗ ﻦﻋ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟ"
+msgstr ""
+"ﻰﻠﻋ ﻞﻳﺪﻌﺘﻟﺍ ﻞﻴﻟﺩ ﻰﻠﻋ ﻊﻠﻃّﺍ ،ﺔﺒﻌﻠﻟﺍ ﻞﻳﺪﻌﺗ ﻦﻋ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟ\n"
+".(ﻩﺎﻧﺩﺃ ﻞﻳﺪﻌﺘﻟﺍ ﻞﻴﻟﺩ ﺭﺯ ﺮﻘﻧﺍ) ﺖﻧﺮﺘﻧﻹﺍ"
 
 #: gui/modmod/help/help.txt:7
 msgid ""
@@ -406,7 +430,12 @@ msgid ""
 "Those websites have spread the word about 0 A.D. and other indie projects for a long "
 "time! Today, mod.io allows us to list and download all the mods that were verified by "
 "the team. Click \"Download Mods\" to try it out and install some!"
-msgstr "!ﺎﻬﻀﻌﺑ ﺖﻴﺒﺜﺗﻭ ﺎﻬﺘﺑﺮﺠﺘﻟ «ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻳﺰﻨﺗ» ﺮﻘﻧﺍ .ﻖﻳﺮﻔﻟﺍ ﺎﻬﻨﻣ ﻖﻘّﺤﺗ ﻲﺘﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻊﻴﻤﺟ ﻞﻳﺰﻨﺗﻭ ﺽﺮﻋ mod.io ﺢﻴﺘﺗ ﻡﻮﻴﻟﺍ !ﻞﻳﻮﻃ ﻦﻣﺯ ﺬﻨﻣ ﻯﺮﺧﺃ ﺔﻠﻘﺘﺴﻣ ﻊﻳﺭﺎﺸﻤﻟﻭ A.D. 0 ﺔﺒﻌﻠﻟ ﻊﻗﺍﻮﻤﻟﺍ ﻚﻠﺗ ﺖﺟﻭّﺭ .ModDBﻭ IndieDB ﺀﺍﺭﻭ ﻒﻘﺗ ﻲﺘﻟﺍ ﺔﻛﺮﺸﻟﺍ ﻲﻫﻭ ،mod.io ﺔﻣﺪﺧ DBolical ﺕﺭﻮّﻃ"
+msgstr ""
+"IndieDB ﺀﺍﺭﻭ ﻒﻘﺗ ﻲﺘﻟﺍ ﺔﻛﺮﺸﻟﺍ ﻲﻫﻭ ،mod.io ﺔﻣﺪﺧ DBolical ﺕﺭﻮّﻃ\n"
+"ﻯﺮﺧﺃ ﺔﻠﻘﺘﺴﻣ ﻊﻳﺭﺎﺸﻤﻟﻭ A.D. 0 ﺔﺒﻌﻠﻟ ﻊﻗﺍﻮﻤﻟﺍ ﻚﻠﺗ ﺖﺟﻭّﺭ .ModDBﻭ\n"
+"ﻲﺘﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻊﻴﻤﺟ ﻞﻳﺰﻨﺗﻭ ﺽﺮﻋ mod.io ﺢﻴﺘﺗ ﻡﻮﻴﻟﺍ !ﻞﻳﻮﻃ ﻦﻣﺯ ﺬﻨﻣ\n"
+"ﺖﻴﺒﺜﺗﻭ ﺎﻬﺘﺑﺮﺠﺘﻟ «ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻳﺰﻨﺗ» ﺮﻘﻧﺍ .ﻖﻳﺮﻔﻟﺍ ﺎﻬﻨﻣ ﻖﻘّﺤﺗ\n"
+"!ﺎﻬﻀﻌﺑ"
 
 #: gui/modmod/help/help.xml:13
 msgid "Pyrogenesis Mod Selector"
@@ -487,7 +516,11 @@ msgid ""
 "Enabled mods are loaded from top to bottom. Mods loaded later might overwrite settings "
 "of mods loaded earlier. It is advisable to have more complex mods loaded last. Use the "
 "arrows on the right to change the loading order."
-msgstr ".ﻞﻴﻤﺤﺘﻟﺍ ﺐﻴﺗﺮﺗ ﺮﻴﻴﻐﺘﻟ ﻦﻴﻤﻴﻟﺍ ﻰﻠﻋ ﻢﻬﺳﻷﺍ ﻡﺪﺨﺘﺳﺍ .ﺍﺮًﻴﺧﺃ ﺍﺪًﻴﻘﻌﺗ ﺮﺜﻛﻷﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻴﻤﺤﺘﺑ ﺢﺼﻨﻳُ .ﺎﻬﻠﺒﻗ ﺔﻠﻤّﺤﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﺎﻘًﺣﻻ ﺔﻠﻤّﺤﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻝﺪﺒﺘﺴﺗ ﺪﻗ .ﻞﻔﺳﻷﺍ ﻰﻟﺇ ﻰﻠﻋﻷﺍ ﻦﻣ ﺔﻠﻌّﻔﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻤَّﺤﺗُ"
+msgstr ""
+"ﻝﺪﺒﺘﺴﺗ ﺪﻗ .ﻞﻔﺳﻷﺍ ﻰﻟﺇ ﻰﻠﻋﻷﺍ ﻦﻣ ﺔﻠﻌّﻔﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ ﻞﻤَّﺤﺗُ\n"
+"ﻞﻴﻤﺤﺘﺑ ﺢﺼﻨﻳُ .ﺎﻬﻠﺒﻗ ﺔﻠﻤّﺤﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﺎﻘًﺣﻻ ﺔﻠﻤّﺤﻤﻟﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ\n"
+"ﻦﻴﻤﻴﻟﺍ ﻰﻠﻋ ﻢﻬﺳﻷﺍ ﻡﺪﺨﺘﺳﺍ .ﺍﺮًﻴﺧﺃ ﺍﺪًﻴﻘﻌﺗ ﺮﺜﻛﻷﺍ ﺕﻼﻳﺪﻌﺘﻟﺍ\n"
+".ﻞﻴﻤﺤﺘﻟﺍ ﺐﻴﺗﺮﺗ ﺮﻴﻴﻐﺘﻟ"
 
 #: gui/modmod/modmod.xml:161 gui/modmod/modmod.xml:175
 msgid "Change the order in which mods are launched. This should match the mods dependencies."

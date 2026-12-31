@@ -40,7 +40,7 @@ FONT_OVERLAY = ROOT / 'mod_zip_overlay' / 'fonts'
 L10N_LOGICAL = ROOT / 'l10n-ar'
 L10N_SHAPED = ROOT / 'l10n-ar-shaped'
 WORK = ROOT / 'repack_work'
-OUT_APK = ROOT / 'crown-of-dust-v2-arm64.apk'
+OUT_APK = ROOT / 'crown-of-dust-v3-arm64.apk'
 BT = pathlib.Path('/opt/android-sdk/build-tools/35.0.0')
 RES_APK = ROOT / 'build_res' / 'res.apk'
 
@@ -165,6 +165,15 @@ def step_2_patch_default_cfg(raw_cfg: bytes) -> bytes:
     txt = re.sub(r'^waterrefraction\s*=.*$', 'waterrefraction = false', txt, flags=re.M)
     txt = re.sub(r'^waterreflection\s*=.*$', 'waterreflection = false', txt, flags=re.M)
     txt = re.sub(r'^vsync\s*=.*$', 'vsync = true', txt, flags=re.M)
+    # Balanced mobile camera pan sensitivity & tap/drag threshold (Crown of Dust v3.0)
+    txt = re.sub(r'^drag\.speed\s*=.*$', 'drag.speed = 0.28                 ; Balanced mobile pan speed (was 0.5)', txt, flags=re.M)
+    txt = re.sub(r'^scroll\.speed\s*=.*$', 'scroll.speed = 65.0               ; Balanced scroll speed (was 120.0)', txt, flags=re.M)
+    txt = re.sub(r'^rotate\.x\.speed\s*=.*$', 'rotate.x.speed = 0.80', txt, flags=re.M)
+    txt = re.sub(r'^rotate\.y\.speed\s*=.*$', 'rotate.y.speed = 1.15', txt, flags=re.M)
+    txt = re.sub(r'^rotate\.y\.speed\.wheel\s*=.*$', 'rotate.y.speed.wheel = 0.28', txt, flags=re.M)
+    txt = re.sub(r'^zoom\.speed\s*=.*$', 'zoom.speed = 150.0', txt, flags=re.M)
+    txt = re.sub(r'^zoom\.speed\.wheel\s*=.*$', 'zoom.speed.wheel = 22.0', txt, flags=re.M)
+    txt = re.sub(r'^dragdelta\s*=.*$', 'dragdelta = 10                    ; Mobile touch threshold (was 4)', txt, flags=re.M)
     return txt.encode('utf-8')
 
 

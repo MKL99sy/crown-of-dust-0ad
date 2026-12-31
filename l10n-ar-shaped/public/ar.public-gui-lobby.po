@@ -136,7 +136,9 @@ msgstr "ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ"
 msgid ""
 "The command '%(cmd)s' is not supported. Try %(help)s to get more information about the "
 "supported commands."
-msgstr ".ﺔﻣﻮﻋﺪﻤﻟﺍ ﺮﻣﺍﻭﻷﺍ ﻦﻋ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %(help)s ﺏﺮّﺟ .ﻡﻮﻋﺪﻣ ﺮﻴﻏ «%(cmd)s» ﺮﻣﻷﺍ"
+msgstr ""
+"ﻦﻣ ﺪﻳﺰﻣ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %(help)s ﺏﺮّﺟ .ﻡﻮﻋﺪﻣ ﺮﻴﻏ «%(cmd)s» ﺮﻣﻷﺍ\n"
+".ﺔﻣﻮﻋﺪﻤﻟﺍ ﺮﻣﺍﻭﻷﺍ ﻦﻋ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ"
 
 #: gui/lobby/LobbyPage/Chat/ChatCommandHandler.js:45
 #, javascript-format
@@ -191,7 +193,9 @@ msgstr "/me"
 msgid ""
 "Send text as a chat message (even if it starts with slash). Example: /say /help is a "
 "great command."
-msgstr ".help is a great command/ say/ :ﻝﺎﺜﻣ .(ﺔﻠﺋﺎﻣ ﺔﻃﺮﺸﺑ ﺃﺪﺑ ﻮﻟ ﻰﺘﺣ) ﺔﺷﺩﺭﺩ ﺔﻟﺎﺳﺮﻛ ﺺﻨﻟﺍ ﻝﺎﺳﺭﺇ"
+msgstr ""
+"say/ :ﻝﺎﺜﻣ .(ﺔﻠﺋﺎﻣ ﺔﻃﺮﺸﺑ ﺃﺪﺑ ﻮﻟ ﻰﺘﺣ) ﺔﺷﺩﺭﺩ ﺔﻟﺎﺳﺮﻛ ﺺﻨﻟﺍ ﻝﺎﺳﺭﺇ\n"
+"/help is a great command."
 
 #. Translation: Chat command
 #: gui/lobby/LobbyPage/Chat/ChatCommandHandler.js:157
@@ -677,7 +681,9 @@ msgstr "ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﺮﻛّﺬﺗ"
 msgid ""
 "Unknown error. This usually occurs because the same IP address is not allowed to "
 "register more than one account within one hour."
-msgstr ".ﺓﺪﺣﺍﻭ ﺔﻋﺎﺳ ﻝﻼﺧ ﺪﺣﺍﻭ ﺏﺎﺴﺣ ﻦﻣ ﺮﺜﻛﺃ ﻞﻴﺠﺴﺘﺑ ﻪﻟ ﺡﻮﻤﺴﻣ ﺮﻴﻏ ﻪﺴﻔﻧ IP ﻥﺍﻮﻨﻋ ﻥﻷ ﺓًﺩﺎﻋ ﺍﺬﻫ ﺙﺪﺤﻳ .ﻑﻭﺮﻌﻣ ﺮﻴﻏ ﺄﻄﺧ"
+msgstr ""
+"ﻪﻟ ﺡﻮﻤﺴﻣ ﺮﻴﻏ ﻪﺴﻔﻧ IP ﻥﺍﻮﻨﻋ ﻥﻷ ﺓًﺩﺎﻋ ﺍﺬﻫ ﺙﺪﺤﻳ .ﻑﻭﺮﻌﻣ ﺮﻴﻏ ﺄﻄﺧ\n"
+".ﺓﺪﺣﺍﻭ ﺔﻋﺎﺳ ﻝﻼﺧ ﺪﺣﺍﻭ ﺏﺎﺴﺣ ﻦﻣ ﺮﺜﻛﺃ ﻞﻴﺠﺴﺘﺑ"
 
 #: gui/prelobby/common/feedback/feedback.xml:10 gui/prelobby/entrance/entrance.xml:30
 msgid "Cancel"
@@ -710,7 +716,11 @@ msgid ""
 "Having a unique player name is a requirement to gain a rating, to allow players, "
 "moderators and developers to identify players they met before, communicate about the "
 "game, coordinate matches and enables moderators to enforce the Terms of Use."
-msgstr ".ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ ﻦﻣ ﻦﻴﻓﺮﺸﻤﻟﺍ ﻦﻴﻜﻤﺗﻭ ،ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻖﻴﺴﻨﺗﻭ ،ﺔﺒﻌﻠﻟﺍ ﻥﺄﺸﺑ ﻞﺻﺍﻮﺘﻟﺍﻭ ،ﻞﺒﻗ ﻦﻣ ﻢﻫﻮﻠﺑﺎﻗ ﻦﻳﺬﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻰﻠﻋ ﻑﺮّﻌﺘﻟﺎﺑ ﻦﻳﺭﻮّﻄﻤﻟﺍﻭ ﻦﻴﻓﺮﺸﻤﻟﺍﻭ ﻦﻴﺒﻋﻼﻟ ﺡﺎﻤﺴﻠﻟﻭ ،ﻒﻴﻨﺼﺗ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﻁﺮﺷ ﺪﻳﺮﻓ ﺐﻋﻻ ﻢﺳﺍ ﻙﻼﺘﻣﺍ"
+msgstr ""
+"ﻦﻴﺒﻋﻼﻟ ﺡﺎﻤﺴﻠﻟﻭ ،ﻒﻴﻨﺼﺗ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﻁﺮﺷ ﺪﻳﺮﻓ ﺐﻋﻻ ﻢﺳﺍ ﻙﻼﺘﻣﺍ\n"
+"ﻦﻣ ﻢﻫﻮﻠﺑﺎﻗ ﻦﻳﺬﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻰﻠﻋ ﻑﺮّﻌﺘﻟﺎﺑ ﻦﻳﺭﻮّﻄﻤﻟﺍﻭ ﻦﻴﻓﺮﺸﻤﻟﺍﻭ\n"
+"ﻦﻴﻓﺮﺸﻤﻟﺍ ﻦﻴﻜﻤﺗﻭ ،ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻖﻴﺴﻨﺗﻭ ،ﺔﺒﻌﻠﻟﺍ ﻥﺄﺸﺑ ﻞﺻﺍﻮﺘﻟﺍﻭ ،ﻞﺒﻗ\n"
+".ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ ﻦﻣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:9
 msgid ""
@@ -718,7 +728,12 @@ msgid ""
 "known to Wildfire Games, except where personally identifiable information (such as the "
 "real name) was disclosed on the Lobby Chat, other services of Wildfire Games or "
 "elsewhere in the public, or when the IP address is used to bring criminal proceedings."
-msgstr ".ﺔﻴﺋﺎﻨﺟ ﺕﺍﺀﺍﺮﺟﺇ ﻊﻓﺮﻟ IP ﻥﺍﻮﻨﻋ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﻭﺃ ،ﻲﻨﻠﻋ ﻥﺎﻜﻣ ﻱﺃ ﻲﻓ ﻭﺃ ﻯﺮﺧﻷﺍ Wildfire Games ﺕﺎﻣﺪﺧ ﻭﺃ ﺔﻫﺩﺮﻟﺍ ﺔﺷﺩﺭﺩ ﻲﻓ (ﻲﻘﻴﻘﺤﻟﺍ ﻢﺳﻻﺍ ﻞﺜﻣ) ﺔﻴﺼﺨﺷ ﻒﻳﺮﻌﺗ ﺕﺎﻣﻮﻠﻌﻣ ﺖﻔﺸﻛُ ﺚﻴﺣ ﻻﺇ ،Wildfire Games ﻯﺪﻟ ﺔﻓﻭﺮﻌﻣ ﺮﻴﻏ (ﻲﻌﻴﺒﻄﻟﺍ ﺺﺨﺸﻟﺍ) ﻦﻴﺒﻋﻼﻟﺍ ﺔﻳﻮﻫﻭ .ﺭﺎﻌﺘﺴﻣ ﻢﺳﺎﻛ ﺐﻋﻼﻟﺍ ﻢﺳﺍ ﻞﻤﻌﻳ"
+msgstr ""
+"(ﻲﻌﻴﺒﻄﻟﺍ ﺺﺨﺸﻟﺍ) ﻦﻴﺒﻋﻼﻟﺍ ﺔﻳﻮﻫﻭ .ﺭﺎﻌﺘﺴﻣ ﻢﺳﺎﻛ ﺐﻋﻼﻟﺍ ﻢﺳﺍ ﻞﻤﻌﻳ\n"
+"ﻒﻳﺮﻌﺗ ﺕﺎﻣﻮﻠﻌﻣ ﺖﻔﺸﻛُ ﺚﻴﺣ ﻻﺇ ،Wildfire Games ﻯﺪﻟ ﺔﻓﻭﺮﻌﻣ ﺮﻴﻏ\n"
+"Wildfire ﺕﺎﻣﺪﺧ ﻭﺃ ﺔﻫﺩﺮﻟﺍ ﺔﺷﺩﺭﺩ ﻲﻓ (ﻲﻘﻴﻘﺤﻟﺍ ﻢﺳﻻﺍ ﻞﺜﻣ) ﺔﻴﺼﺨﺷ\n"
+"ﻊﻓﺮﻟ IP ﻥﺍﻮﻨﻋ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﻭﺃ ،ﻲﻨﻠﻋ ﻥﺎﻜﻣ ﻱﺃ ﻲﻓ ﻭﺃ ﻯﺮﺧﻷﺍ Games\n"
+".ﺔﻴﺋﺎﻨﺟ ﺕﺍﺀﺍﺮﺟﺇ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:11
 msgid "[font=\"sans-bold-14\"]2. Password[/font]"
@@ -734,7 +749,10 @@ msgstr ".ﻞﻴﺠﺴﺘﻟﺍ ﺖﻗﻭ ﺐﻋﻼﻟﺍ ﺎﻫﺭﺎﺘﺨﻳ �
 msgid ""
 "Wildfire Games only receives an encrypted version of the password, so that the password"
 " chosen by the user is not revealed to Wildfire Games or others in case of a breach."
-msgstr ".ﻕﺍﺮﺘﺧﺍ ﺙﻭﺪﺣ ﻝﺎﺣ ﻲﻓ ﺎﻫﺮﻴﻐﻟ ﻭﺃ Wildfire Games ـﻟ ﻡﺪﺨﺘﺴﻤﻟﺍ ﺎﻫﺭﺎﺘﺧﺍ ﻲﺘﻟﺍ ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﻒﺸﻜﺗُ ﻻ ﺚﻴﺤﺑ ،ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﻦﻣ ﺓﺮﻔّﺸﻣ ﺔﺨﺴﻧ ﻻﺇ Wildfire Games ﻰﻘﻠﺘﺗ ﻻ"
+msgstr ""
+"ﺚﻴﺤﺑ ،ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﻦﻣ ﺓﺮﻔّﺸﻣ ﺔﺨﺴﻧ ﻻﺇ Wildfire Games ﻰﻘﻠﺘﺗ ﻻ\n"
+"Wildfire Games ـﻟ ﻡﺪﺨﺘﺴﻤﻟﺍ ﺎﻫﺭﺎﺘﺧﺍ ﻲﺘﻟﺍ ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﻒﺸﻜﺗُ ﻻ\n"
+".ﻕﺍﺮﺘﺧﺍ ﺙﻭﺪﺣ ﻝﺎﺣ ﻲﻓ ﺎﻫﺮﻴﻐﻟ ﻭﺃ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:15
 msgid "[font=\"sans-bold-14\"]3. IP address[/font]"
@@ -744,38 +762,52 @@ msgstr "[font=\"sans-bold-14\"]IP ﻥﺍﻮﻨﻋ .3[/font]"
 msgid ""
 "When a player hosts a match in the Multiplayer Lobby, the IP address of that player is "
 "sent to every player who is online, so that other players can join that game."
-msgstr ".ﺓﺍﺭﺎﺒﻤﻟﺍ ﻚﻠﺗ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﻦﻣ ﻥﻭﺮﺧﻵﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻦﻜّﻤﺘﻴﻟ ،ﻞﺼﺘﻣ ﺐﻋﻻ ﻞﻛ ﻰﻟﺇ ﺐﻋﻼﻟﺍ ﻚﻟﺬﺑ ﺹﺎﺨﻟﺍ IP ﻥﺍﻮﻨﻋ ﻞﺳﺮﻳُ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻲﻓ ﺓﺍﺭﺎﺒﻣ ﺐﻋﻻ ﻒﻴﻀﺘﺴﻳ ﺎﻣﺪﻨﻋ"
+msgstr ""
+"IP ﻥﺍﻮﻨﻋ ﻞﺳﺮﻳُ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻲﻓ ﺓﺍﺭﺎﺒﻣ ﺐﻋﻻ ﻒﻴﻀﺘﺴﻳ ﺎﻣﺪﻨﻋ\n"
+"ﻥﻭﺮﺧﻵﺍ ﻥﻮﺒﻋﻼﻟﺍ ﻦﻜّﻤﺘﻴﻟ ،ﻞﺼﺘﻣ ﺐﻋﻻ ﻞﻛ ﻰﻟﺇ ﺐﻋﻼﻟﺍ ﻚﻟﺬﺑ ﺹﺎﺨﻟﺍ\n"
+".ﺓﺍﺭﺎﺒﻤﻟﺍ ﻚﻠﺗ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﻦﻣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:17
 msgid ""
 "Wildfire Games stores players IP addresses and may infer publicly available geolocation"
 " and internet service provider data (for example \"geolite2\") from the IP address in "
 "order to:"
-msgstr ":ﻞﺟﺃ ﻦﻣ («geolite2» ﻞﺜﻣ) ﺖﻧﺮﺘﻧﻹﺍ ﺔﻣﺪﺧ ﺩﻭّﺰﻣﻭ ﻲﻓﺍﺮﻐﺠﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻦﻋ ﺎﻨًﻠﻋ ﺔﺣﺎﺘﻣ ﺕﺎﻧﺎﻴﺑ IP ﻥﺍﻮﻨﻋ ﻦﻣ ﺞﺘﻨﺘﺴﺗ ﺪﻗﻭ ﻦﻴﺒﻋﻼﻟﺎﺑ ﺔﺻﺎﺨﻟﺍ IP ﻦﻳﻭﺎﻨﻋ Wildfire Games ﻥﺰّﺨﺗ"
+msgstr ""
+"ﻦﻣ ﺞﺘﻨﺘﺴﺗ ﺪﻗﻭ ﻦﻴﺒﻋﻼﻟﺎﺑ ﺔﺻﺎﺨﻟﺍ IP ﻦﻳﻭﺎﻨﻋ Wildfire Games ﻥﺰّﺨﺗ\n"
+"ﺔﻣﺪﺧ ﺩﻭّﺰﻣﻭ ﻲﻓﺍﺮﻐﺠﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻦﻋ ﺎﻨًﻠﻋ ﺔﺣﺎﺘﻣ ﺕﺎﻧﺎﻴﺑ IP ﻥﺍﻮﻨﻋ\n"
+":ﻞﺟﺃ ﻦﻣ («geolite2» ﻞﺜﻣ) ﺖﻧﺮﺘﻧﻹﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:18
 msgid ""
 " 1. Enforce the Terms of Use where persons create multiple accounts without Wildfire "
 "Games permission, in particular after having been banned from the service for violating"
 " the Terms of Use."
-msgstr ".ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﻙﺎﻬﺘﻧﻻ ﺔﻣﺪﺨﻟﺍ ﻦﻣ ﻢﻫﺮﻈﺣ ﺪﻌﺑ ﺎﻤﻴﺳ ﻻﻭ ،Wildfire Games ﻥﺫﺇ ﻥﻭﺩ ﺓﺩﺪﻌﺘﻣ ﺕﺎﺑﺎﺴﺣ ﺹﺎﺨﺷﺃ ﺊﺸﻨﻳ ﺚﻴﺣ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ .1 "
+msgstr ""
+"ﻥﺫﺇ ﻥﻭﺩ ﺓﺩﺪﻌﺘﻣ ﺕﺎﺑﺎﺴﺣ ﺹﺎﺨﺷﺃ ﺊﺸﻨﻳ ﺚﻴﺣ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ .1\n"
+"ﻁﻭﺮﺷ ﻙﺎﻬﺘﻧﻻ ﺔﻣﺪﺨﻟﺍ ﻦﻣ ﻢﻫﺮﻈﺣ ﺪﻌﺑ ﺎﻤﻴﺳ ﻻﻭ ،Wildfire Games\n"
+".ﻡﺍﺪﺨﺘﺳﻻﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:19
 msgid "    IP addresses will not be saved for longer than three years for this purpose."
-msgstr ".ﺽﺮﻐﻟﺍ ﺍﺬﻬﻟ ﺕﺍﻮﻨﺳ ﺙﻼﺛ ﻦﻣ ﻝﻮﻃﺃ ﺓﺪﻤﻟ IP ﻦﻳﻭﺎﻨﻋ ﻆﻔﺤﺗُ ﻦﻟ    "
+msgstr ".ﺽﺮﻐﻟﺍ ﺍﺬﻬﻟ ﺕﺍﻮﻨﺳ ﺙﻼﺛ ﻦﻣ ﻝﻮﻃﺃ ﺓﺪﻤﻟ IP ﻦﻳﻭﺎﻨﻋ ﻆﻔﺤﺗُ ﻦﻟ "
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:20
 msgid ""
 " 2. Make it possible to bring criminal proceedings in case of a cyberattack (EU Court "
 "of Justice Press Release No 112/16)."
-msgstr ".(112/16 ﻢﻗﺭ ﻲﻔﺤﺼﻟﺍ ﻲﺑﻭﺭﻭﻷﺍ ﺩﺎﺤﺗﻼﻟ ﺔﻌﺑﺎﺘﻟﺍ ﻝﺪﻌﻟﺍ ﺔﻤﻜﺤﻣ ﻥﺎﻴﺑ) ﻲﻧﺍﺮﺒﻴﺳ ﻡﻮﺠﻫ ﻉﻮﻗﻭ ﻝﺎﺣ ﻲﻓ ﺔﻴﺋﺎﻨﺟ ﺕﺍﺀﺍﺮﺟﺇ ﻊﻓﺭ ﺔﺣﺎﺗﺇ .2 "
+msgstr ""
+"ﻥﺎﻴﺑ) ﻲﻧﺍﺮﺒﻴﺳ ﻡﻮﺠﻫ ﻉﻮﻗﻭ ﻝﺎﺣ ﻲﻓ ﺔﻴﺋﺎﻨﺟ ﺕﺍﺀﺍﺮﺟﺇ ﻊﻓﺭ ﺔﺣﺎﺗﺇ .2\n"
+".(112/16 ﻢﻗﺭ ﻲﻔﺤﺼﻟﺍ ﻲﺑﻭﺭﻭﻷﺍ ﺩﺎﺤﺗﻼﻟ ﺔﻌﺑﺎﺘﻟﺍ ﻝﺪﻌﻟﺍ ﺔﻤﻜﺤﻣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:21
 msgid ""
 "Wildfire Games will not use the IP address logs for any other purpose, in particular "
 "not for marketing, not otherwise disclose IP addresses to the public or third parties "
 "and erase IP addresses if they are not relevant for the stated purposes anymore."
-msgstr ".ﺓﺭﻮﻛﺬﻤﻟﺍ ﺽﺍﺮﻏﻷﺎﺑ ﺔﻠﺻ ﺕﺍﺫ ﺪﻌﺗ ﻢﻟ ﺍﺫﺇ IP ﻦﻳﻭﺎﻨﻋ ﻮﺤﻤﺘﺳﻭ ،ﺮﺧﺁ ﻮﺤﻧ ﻰﻠﻋ ﺔﻴﺟﺭﺎﺧ ﺕﺎﻬﺠﻟ ﻭﺃ ﻡﻮﻤﻌﻠﻟ IP ﻦﻳﻭﺎﻨﻋ ﻒﺸﻜﺗ ﻦﻟﻭ ،ﻖﻳﻮﺴﺘﻠﻟ ﺲﻴﻟ ﺎﻤﻴﺳ ﻻﻭ ،ﺮﺧﺁ ﺽﺮﻏ ﻱﻷ IP ﻦﻳﻭﺎﻨﻋ ﺕﻼﺠﺳ Wildfire Games ﻡﺪﺨﺘﺴﺗ ﻦﻟ"
+msgstr ""
+"ﺎﻤﻴﺳ ﻻﻭ ،ﺮﺧﺁ ﺽﺮﻏ ﻱﻷ IP ﻦﻳﻭﺎﻨﻋ ﺕﻼﺠﺳ Wildfire Games ﻡﺪﺨﺘﺴﺗ ﻦﻟ\n"
+"ﻮﺤﻧ ﻰﻠﻋ ﺔﻴﺟﺭﺎﺧ ﺕﺎﻬﺠﻟ ﻭﺃ ﻡﻮﻤﻌﻠﻟ IP ﻦﻳﻭﺎﻨﻋ ﻒﺸﻜﺗ ﻦﻟﻭ ،ﻖﻳﻮﺴﺘﻠﻟ ﺲﻴﻟ\n"
+".ﺓﺭﻮﻛﺬﻤﻟﺍ ﺽﺍﺮﻏﻷﺎﺑ ﺔﻠﺻ ﺕﺍﺫ ﺪﻌﺗ ﻢﻟ ﺍﺫﺇ IP ﻦﻳﻭﺎﻨﻋ ﻮﺤﻤﺘﺳﻭ ،ﺮﺧﺁ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:23
 msgid "[font=\"sans-bold-14\"]4. Online presence[/font]"
@@ -785,7 +817,9 @@ msgstr "[font=\"sans-bold-14\"]ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﺭﻮﻀﺤﻟ�
 msgid ""
 "Which players are currently connected to the Multiplayer Lobby and which match they "
 "joined is shown to all online players."
-msgstr ".ﺎﻬﻴﻟﺇ ﺍﻮﻤﻀﻧﺍ ﺓﺍﺭﺎﺒﻣ ﻱﺃﻭ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺮﺑ ﺎﻴًﻟﺎﺣ ﻥﻮﻠﺼﺘﻣ ﻦﻴﺒﻋﻼﻟﺍ ﻱﺃ ﻦﻴﻠﺼﺘﻤﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺠﻟ ﺽﺮﻌﻳُ"
+msgstr ""
+"ﺔﻫﺩﺮﺑ ﺎﻴًﻟﺎﺣ ﻥﻮﻠﺼﺘﻣ ﻦﻴﺒﻋﻼﻟﺍ ﻱﺃ ﻦﻴﻠﺼﺘﻤﻟﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺠﻟ ﺽﺮﻌﻳُ\n"
+".ﺎﻬﻴﻟﺇ ﺍﻮﻤﻀﻧﺍ ﺓﺍﺭﺎﺒﻣ ﻱﺃﻭ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:26
 msgid "[font=\"sans-bold-14\"]5. Chat messages[/font]"
@@ -795,13 +829,17 @@ msgstr "[font=\"sans-bold-14\"]ﺔﺷﺩﺭﺪﻟﺍ ﻞﺋﺎﺳﺭ .5[/font]"
 msgid ""
 "The Multiplayer Lobby features a public chat room that enables players to discuss the "
 "game and organize multiplayer matches."
-msgstr ".ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻢﻴﻈﻨﺗﻭ ﺔﺒﻌﻠﻟﺍ ﺔﺸﻗﺎﻨﻣ ﻦﻣ ﻦﻴﺒﻋﻼﻟﺍ ﻦﻜّﻤﺗ ﺔﻣﺎﻋ ﺔﺷﺩﺭﺩ ﺔﻓﺮﻏ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻢﻀﺗ"
+msgstr ""
+"ﻦﻣ ﻦﻴﺒﻋﻼﻟﺍ ﻦﻜّﻤﺗ ﺔﻣﺎﻋ ﺔﺷﺩﺭﺩ ﺔﻓﺮﻏ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻢﻀﺗ\n"
+".ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻢﻴﻈﻨﺗﻭ ﺔﺒﻌﻠﻟﺍ ﺔﺸﻗﺎﻨﻣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:28
 msgid ""
 "Wildfire Games stores a log of the public chat messages and online presence to meet the"
 " following purposes:"
-msgstr ":ﺔﻴﻟﺎﺘﻟﺍ ﺽﺍﺮﻏﻷﺍ ﻖﻴﻘﺤﺘﻟ ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﺭﻮﻀﺤﻟﺍﻭ ﺔﻣﺎﻌﻟﺍ ﺔﺷﺩﺭﺪﻟﺍ ﻞﺋﺎﺳﺮﻟ ﻼًﺠﺳ Wildfire Games ﻥﺰّﺨﺗ"
+msgstr ""
+"ﻰﻠﻋ ﺭﻮﻀﺤﻟﺍﻭ ﺔﻣﺎﻌﻟﺍ ﺔﺷﺩﺭﺪﻟﺍ ﻞﺋﺎﺳﺮﻟ ﻼًﺠﺳ Wildfire Games ﻥﺰّﺨﺗ\n"
+":ﺔﻴﻟﺎﺘﻟﺍ ﺽﺍﺮﻏﻷﺍ ﻖﻴﻘﺤﺘﻟ ﺖﻧﺮﺘﻧﻹﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:29
 msgid " 1. Moderators may screen chat messages to enforce the Terms of Use."
@@ -811,14 +849,20 @@ msgstr ".ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﻹ ﺔﺷﺩﺭﺪ�
 msgid ""
 " 2. Wildfire Games may address or resolve bug reports, balancing issues or feature "
 "proposals indicated by players in the chat room."
-msgstr ".ﺔﺷﺩﺭﺪﻟﺍ ﺔﻓﺮﻏ ﻲﻓ ﻥﻮﺒﻋﻼﻟﺍ ﺎﻬﻴﻟﺇ ﺮﻴﺸﻳ ﻲﺘﻟﺍ ﺕﺍﺰﻴﻤﻟﺍ ﺕﺎﺣﺮﺘﻘﻣ ﻭﺃ ﻥﺯﺍﻮﺘﻟﺍ ﺕﻼﻜﺸﻣ ﻭﺃ ﺀﺎﻄﺧﻷﺍ ﺮﻳﺭﺎﻘﺗ ﻞّﺤﺗ ﻭﺃ Wildfire Games ﺞﻟﺎﻌﺗ ﺪﻗ .2 "
+msgstr ""
+"ﺕﻼﻜﺸﻣ ﻭﺃ ﺀﺎﻄﺧﻷﺍ ﺮﻳﺭﺎﻘﺗ ﻞّﺤﺗ ﻭﺃ Wildfire Games ﺞﻟﺎﻌﺗ ﺪﻗ .2\n"
+"ﺔﻓﺮﻏ ﻲﻓ ﻥﻮﺒﻋﻼﻟﺍ ﺎﻬﻴﻟﺇ ﺮﻴﺸﻳ ﻲﺘﻟﺍ ﺕﺍﺰﻴﻤﻟﺍ ﺕﺎﺣﺮﺘﻘﻣ ﻭﺃ ﻥﺯﺍﻮﺘﻟﺍ\n"
+".ﺔﺷﺩﺭﺪﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:31
 msgid ""
 " 3. Wildfire Games may assess trends amongst discussed topics, the growth of the active"
 " community and use these indicators as feedback to assess, improve and direct "
 "development of the game and the service."
-msgstr ".ﻪﻬﻴﺟﻮﺗﻭ ﻪﻨﻴﺴﺤﺗﻭ ﺔﻣﺪﺨﻟﺍﻭ ﺔﺒﻌﻠﻟﺍ ﺮﻳﻮﻄﺗ ﻢﻴﻴﻘﺘﻟ ﺔﻌﺟﺍﺭ ﺔﻳﺬﻐﺘﻛ ﺕﺍﺮﺷﺆﻤﻟﺍ ﻩﺬﻫ ﻡﺪﺨﺘﺴﺗﻭ ،ﻂﺸﻨﻟﺍ ﻊﻤﺘﺠﻤﻟﺍ ﻮﻤﻧﻭ ﺔﺸﻗﺎﻨﻤﻟﺍ ﺕﺎﻋﻮﺿﻮﻤﻟﺍ ﻦﻴﺑ ﺕﺎﻫﺎﺠﺗﻻﺍ Wildfire Games ﻢﻴّﻘﺗ ﺪﻗ .3 "
+msgstr ""
+"ﺔﺸﻗﺎﻨﻤﻟﺍ ﺕﺎﻋﻮﺿﻮﻤﻟﺍ ﻦﻴﺑ ﺕﺎﻫﺎﺠﺗﻻﺍ Wildfire Games ﻢﻴّﻘﺗ ﺪﻗ .3\n"
+"ﻢﻴﻴﻘﺘﻟ ﺔﻌﺟﺍﺭ ﺔﻳﺬﻐﺘﻛ ﺕﺍﺮﺷﺆﻤﻟﺍ ﻩﺬﻫ ﻡﺪﺨﺘﺴﺗﻭ ،ﻂﺸﻨﻟﺍ ﻊﻤﺘﺠﻤﻟﺍ ﻮﻤﻧﻭ\n"
+".ﻪﻬﻴﺟﻮﺗﻭ ﻪﻨﻴﺴﺤﺗﻭ ﺔﻣﺪﺨﻟﺍﻭ ﺔﺒﻌﻠﻟﺍ ﺮﻳﻮﻄﺗ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:33
 msgid "[font=\"sans-bold-14\"]6. Match statistics[/font]"
@@ -828,20 +872,28 @@ msgstr "[font=\"sans-bold-14\"]ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣ
 msgid ""
 "Players can gain a rating on the Multiplayer Lobby that reflects their skill at the "
 "game."
-msgstr ".ﺔﺒﻌﻠﻟﺍ ﻲﻓ ﻢﻬﺗﺭﺎﻬﻣ ﺲﻜﻌﻳ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻲﻓ ﻒﻴﻨﺼﺗ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻴﺒﻋﻼﻟ ﻦﻜﻤﻳ"
+msgstr ""
+"ﺲﻜﻌﻳ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻲﻓ ﻒﻴﻨﺼﺗ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻴﺒﻋﻼﻟ ﻦﻜﻤﻳ\n"
+".ﺔﺒﻌﻠﻟﺍ ﻲﻓ ﻢﻬﺗﺭﺎﻬﻣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:35
 msgid ""
 "The rating of all players is published by Wildfire Games and allows players to focus on"
 " competitive or balanced matchmaking if they wish to."
-msgstr ".ﺍﻮﺒﻏﺭ ﻥﺇ ﺔﻧﺯﺍﻮﺘﻣ ﻭﺃ ﺔﻴﺴﻓﺎﻨﺗ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍ ﻦﻴﺒﻋﻼﻟ ﺢﻴﺘﻳ ﺎﻣ ،ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻒﻴﻨﺼﺗ Wildfire Games ﺮﺸﻨﺗ"
+msgstr ""
+"ﻦﻴﺒﻋﻼﻟ ﺢﻴﺘﻳ ﺎﻣ ،ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻒﻴﻨﺼﺗ Wildfire Games ﺮﺸﻨﺗ\n"
+".ﺍﻮﺒﻏﺭ ﻥﺇ ﺔﻧﺯﺍﻮﺘﻣ ﻭﺃ ﺔﻴﺴﻓﺎﻨﺗ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:36
 msgid ""
 "During a rated match, players send data relating to the game (such as the number of "
 "units trained, resources gathered and the winner of the match) to Wildfire Games, so "
 "that Wildfire Games can adapt the players ratings based on these statistics."
-msgstr ".ﺕﺎﻴﺋﺎﺼﺣﻹﺍ ﻩﺬﻫ ﻰﻟﺇ ﺍﺩًﺎﻨﺘﺳﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺕﺎﻔﻴﻨﺼﺗ ﻒﻴﻴﻜﺗ ﻦﻣ Wildfire Games ﻦﻜّﻤﺘﺘﻟ ،Wildfire Games ﻰﻟﺇ (ﺓﺍﺭﺎﺒﻤﻟﺎﺑ ﺰﺋﺎﻔﻟﺍﻭ ﺔﻋﻮﻤﺠﻤﻟﺍ ﺩﺭﺍﻮﻤﻟﺍﻭ ﺔﺑﺭَّﺪﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺩﺪﻋ ﻞﺜﻣ) ﺓﺍﺭﺎﺒﻤﻟﺎﺑ ﺔﻘﻠﻌﺘﻣ ﺕﺎﻧﺎﻴﺑ ﻥﻮﺒﻋﻼﻟﺍ ﻞﺳﺮﻳ ،ﺔﻔﻨّﺼﻣ ﺓﺍﺭﺎﺒﻣ ﺀﺎﻨﺛﺃ"
+msgstr ""
+"ﺓﺍﺭﺎﺒﻤﻟﺎﺑ ﺔﻘﻠﻌﺘﻣ ﺕﺎﻧﺎﻴﺑ ﻥﻮﺒﻋﻼﻟﺍ ﻞﺳﺮﻳ ،ﺔﻔﻨّﺼﻣ ﺓﺍﺭﺎﺒﻣ ﺀﺎﻨﺛﺃ\n"
+"ﺰﺋﺎﻔﻟﺍﻭ ﺔﻋﻮﻤﺠﻤﻟﺍ ﺩﺭﺍﻮﻤﻟﺍﻭ ﺔﺑﺭَّﺪﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺩﺪﻋ ﻞﺜﻣ)\n"
+"ﻒﻴﻴﻜﺗ ﻦﻣ Wildfire Games ﻦﻜّﻤﺘﺘﻟ ،Wildfire Games ﻰﻟﺇ (ﺓﺍﺭﺎﺒﻤﻟﺎﺑ\n"
+".ﺕﺎﻴﺋﺎﺼﺣﻹﺍ ﻩﺬﻫ ﻰﻟﺇ ﺍﺩًﺎﻨﺘﺳﺍ ﻦﻴﺒﻋﻼﻟﺍ ﺕﺎﻔﻴﻨﺼﺗ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:37
 msgid "Wildfire Games stores match statistics to:"
@@ -851,14 +903,18 @@ msgstr ":ﻞﺟﺃ ﻦﻣ ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣﺇ W
 msgid ""
 " 1. Verify the accuracy of the rating score and identify and enforce Terms of Use "
 "violations relating to that."
-msgstr ".ﺎﻫﺫﺎﻔﻧﺇﻭ ﻚﻟﺬﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺕﺎﻛﺎﻬﺘﻧﺍ ﺪﻳﺪﺤﺗﻭ ﻒﻴﻨﺼﺘﻟﺍ ﺔﺟﺭﺩ ﺔﻗﺩ ﻦﻣ ﻖﻘﺤﺘﻟﺍ .1 "
+msgstr ""
+"ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺕﺎﻛﺎﻬﺘﻧﺍ ﺪﻳﺪﺤﺗﻭ ﻒﻴﻨﺼﺘﻟﺍ ﺔﺟﺭﺩ ﺔﻗﺩ ﻦﻣ ﻖﻘﺤﺘﻟﺍ .1\n"
+".ﺎﻫﺫﺎﻔﻧﺇﻭ ﻚﻟﺬﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:39
 msgid ""
 " 2. Compute and publish community statistics to improve the game and the service, for "
 "example to improve the balancing of the game or to make certain aspects of the game "
 "more appealing."
-msgstr ".ﺔﻴﺑﺫﺎﺟ ﺮﺜﻛﺃ ﺔﺒﻌﻠﻟﺍ ﻦﻣ ﺔﻨﻴﻌﻣ ﺐﻧﺍﻮﺟ ﻞﻌﺟ ﻭﺃ ﺔﺒﻌﻠﻟﺍ ﻥﺯﺍﻮﺗ ﻦﻴﺴﺤﺗ ﻞﺜﻣ ،ﺔﻣﺪﺨﻟﺍﻭ ﺔﺒﻌﻠﻟﺍ ﻦﻴﺴﺤﺘﻟ ﺎﻫﺮﺸﻧﻭ ﻊﻤﺘﺠﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣﺇ ﺏﺎﺴﺣ .2 "
+msgstr ""
+"ﻞﺜﻣ ،ﺔﻣﺪﺨﻟﺍﻭ ﺔﺒﻌﻠﻟﺍ ﻦﻴﺴﺤﺘﻟ ﺎﻫﺮﺸﻧﻭ ﻊﻤﺘﺠﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣﺇ ﺏﺎﺴﺣ .2\n"
+".ﺔﻴﺑﺫﺎﺟ ﺮﺜﻛﺃ ﺔﺒﻌﻠﻟﺍ ﻦﻣ ﺔﻨﻴﻌﻣ ﺐﻧﺍﻮﺟ ﻞﻌﺟ ﻭﺃ ﺔﺒﻌﻠﻟﺍ ﻥﺯﺍﻮﺗ ﻦﻴﺴﺤﺗ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:41
 msgid "[font=\"sans-bold-14\"]Security of processing:[/font]"
@@ -872,18 +928,25 @@ msgstr ".(GDPR 32) TLS ﺮﻴﻔﺸﺗ ﻡﺍﺪﺨﺘﺳﺎﺑ ﻦﻣَّﺆﻣ
 msgid ""
 "Personal data is protected against unintentional loss in encrypted backups for "
 "additional time (GDPR 30.1.g, GDPR 32)."
-msgstr ".(GDPR 32 ،GDPR 30.1.g) ﺔﻴﻓﺎﺿﺇ ﺓﺪﻤﻟ ﺓﺮﻔّﺸﻣ ﺔﻴﻃﺎﻴﺘﺣﺍ ﺦﺴﻧ ﻲﻓ ﺩﻮﺼﻘﻤﻟﺍ ﺮﻴﻏ ﻥﺍﺪﻘﻔﻟﺍ ﻦﻣ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻰﻤﺤﺗُ"
+msgstr ""
+"ﺔﻴﻃﺎﻴﺘﺣﺍ ﺦﺴﻧ ﻲﻓ ﺩﻮﺼﻘﻤﻟﺍ ﺮﻴﻏ ﻥﺍﺪﻘﻔﻟﺍ ﻦﻣ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻰﻤﺤﺗُ\n"
+".(GDPR 32 ،GDPR 30.1.g) ﺔﻴﻓﺎﺿﺇ ﺓﺪﻤﻟ ﺓﺮﻔّﺸﻣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:45
 msgid "All personal data that Wildfire Games processes is obtained from the user (GDPR 14)."
-msgstr ".(GDPR 14) ﻡﺪﺨﺘﺴﻤﻟﺍ ﻦﻣ ﻞﺼﺤﺗُ Wildfire Games ﺎﻬﺠﻟﺎﻌﺗ ﻲﺘﻟﺍ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻊﻴﻤﺟ"
+msgstr ""
+"ﻦﻣ ﻞﺼﺤﺗُ Wildfire Games ﺎﻬﺠﻟﺎﻌﺗ ﻲﺘﻟﺍ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻊﻴﻤﺟ\n"
+".(GDPR 14) ﻡﺪﺨﺘﺴﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:46
 msgid ""
 "Wildfire Games reserves the right to delete any service data (including personal data) "
 "at any time, except where a user has objected to the erasure of his or her personal "
 "data for performance of a legal claim."
-msgstr ".ﺔﻴﻧﻮﻧﺎﻗ ﺔﺒﻟﺎﻄﻣ ﺔﻣﺎﻗﺇ ﻞﺟﺃ ﻦﻣ ﺔﻴﺼﺨﺸﻟﺍ ﻪﺗﺎﻧﺎﻴﺑ ﻮﺤﻣ ﻰﻠﻋ ﻡﺪﺨﺘﺴﻣ ﺽﺮﺘﻋﺍ ﺚﻴﺣ ﻻﺇ ،ﺖﻗﻭ ﻱﺃ ﻲﻓ (ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺎﻬﻴﻓ ﺎﻤﺑ) ﺔﻣﺪﺧ ﺕﺎﻧﺎﻴﺑ ﻱﺃ ﻑﺬﺣ ﻲﻓ ﻖﺤﻟﺎﺑ Wildfire Games ﻆﻔﺘﺤﺗ"
+msgstr ""
+"ﺎﻬﻴﻓ ﺎﻤﺑ) ﺔﻣﺪﺧ ﺕﺎﻧﺎﻴﺑ ﻱﺃ ﻑﺬﺣ ﻲﻓ ﻖﺤﻟﺎﺑ Wildfire Games ﻆﻔﺘﺤﺗ\n"
+"ﻮﺤﻣ ﻰﻠﻋ ﻡﺪﺨﺘﺴﻣ ﺽﺮﺘﻋﺍ ﺚﻴﺣ ﻻﺇ ،ﺖﻗﻭ ﻱﺃ ﻲﻓ (ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ\n"
+".ﺔﻴﻧﻮﻧﺎﻗ ﺔﺒﻟﺎﻄﻣ ﺔﻣﺎﻗﺇ ﻞﺟﺃ ﻦﻣ ﺔﻴﺼﺨﺸﻟﺍ ﻪﺗﺎﻧﺎﻴﺑ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:48
 msgid "[font=\"sans-bold-16\"]Legal basis for the processing:[/font]"
@@ -900,13 +963,20 @@ msgid ""
 "2. Wildfire Games has legitimate interests in providing the Multiplayer Lobby, in the "
 "development and improvement of 0 A.D. and the Multiplayer Lobby, in enforcing the Terms"
 " of Use and in the protection against cyberattacks (GDPR 6.1.f)."
-msgstr ".(GDPR 6.1.f) ﺔﻴﻧﺍﺮﺒﻴﺴﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﻦﻣ ﺔﻳﺎﻤﺤﻟﺍﻭ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ ﻲﻓﻭ ،ﺎﻤﻬﻨﻴﺴﺤﺗﻭ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭﻭ A.D. 0 ﺮﻳﻮﻄﺗ ﻲﻓﻭ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﺮﻴﻓﻮﺗ ﻲﻓ ﺔﻋﻭﺮﺸﻣ ﺢﻟﺎﺼﻣ Wildfire Games ﻯﺪﻟ .2"
+msgstr ""
+"ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﺮﻴﻓﻮﺗ ﻲﻓ ﺔﻋﻭﺮﺸﻣ ﺢﻟﺎﺼﻣ Wildfire Games ﻯﺪﻟ .2\n"
+"ﻲﻓﻭ ،ﺎﻤﻬﻨﻴﺴﺤﺗﻭ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭﻭ A.D. 0 ﺮﻳﻮﻄﺗ ﻲﻓﻭ ،ﻲﻋﺎﻤﺠﻟﺍ\n"
+"GDPR) ﺔﻴﻧﺍﺮﺒﻴﺴﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﻦﻣ ﺔﻳﺎﻤﺤﻟﺍﻭ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ\n"
+"6.1.f)."
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:51
 msgid ""
 "3. Wildfire Games does not process any further data for the Multiplayer Lobby and does "
 "not ask for consent to process data (GDPR 6.1.a, GDPR 7, GDPR 8, GDPR 13.2.c)."
-msgstr ".(GDPR 13.2.c ،GDPR 8 ،GDPR 7 ،GDPR 6.1.a) ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﻰﻠﻋ ﺔﻘﻓﺍﻮﻤﻟﺍ ﺐﻠﻄﺗ ﻻﻭ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺮﻟ ﺔﻴﻓﺎﺿﺇ ﺕﺎﻧﺎﻴﺑ ﻱﺃ Wildfire Games ﺞﻟﺎﻌﺗ ﻻ .3"
+msgstr ""
+"ﺐﻌﻠﻟﺍ ﺔﻫﺩﺮﻟ ﺔﻴﻓﺎﺿﺇ ﺕﺎﻧﺎﻴﺑ ﻱﺃ Wildfire Games ﺞﻟﺎﻌﺗ ﻻ .3\n"
+"،GDPR 6.1.a) ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﻰﻠﻋ ﺔﻘﻓﺍﻮﻤﻟﺍ ﺐﻠﻄﺗ ﻻﻭ ،ﻲﻋﺎﻤﺠﻟﺍ\n"
+".(GDPR 13.2.c ،GDPR 8 ،GDPR 7"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:53
 msgid "[font=\"sans-bold-16\"]User rights:[/font]"
@@ -916,11 +986,13 @@ msgstr "[font=\"sans-bold-16\"]:ﻡﺪﺨﺘﺴﻤﻟﺍ ﻕﻮﻘﺣ[/font]"
 msgid ""
 "1. Contact Wildfire Games, by sending an email to webmaster at wildfiregames dot com "
 "(GDPR 13.1.a, GDPR 13.1.b)."
-msgstr ".(GDPR 13.1.b ،GDPR 13.1.a) webmaster at wildfiregames dot com ﻰﻟﺇ ﻲﻧﻭﺮﺘﻜﻟﺇ ﺪﻳﺮﺑ ﻝﺎﺳﺭﺈﺑ Wildfire Games ﻊﻣ ﻞﺻﺍﻮﺘﻟﺍ .1"
+msgstr ""
+"ﻰﻟﺇ ﻲﻧﻭﺮﺘﻜﻟﺇ ﺪﻳﺮﺑ ﻝﺎﺳﺭﺈﺑ Wildfire Games ﻊﻣ ﻞﺻﺍﻮﺘﻟﺍ .1\n"
+".(GDPR 13.1.b ،GDPR 13.1.a) webmaster at wildfiregames dot com"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:55
 msgid "   To exercise any user right, please refer to this contact."
-msgstr ".ﻩﺬﻫ ﻞﺻﺍﻮﺘﻟﺍ ﺔﻬﺟ ﻰﻟﺇ ﻉﻮﺟﺮﻟﺍ ﻰﺟﺮﻳ ،ﻡﺪﺨﺘﺴﻤﻟﺍ ﻕﻮﻘﺣ ﻦﻣ ﻖﺣ ﻱﺃ ﺔﺳﺭﺎﻤﻤﻟ   "
+msgstr ".ﻩﺬﻫ ﻞﺻﺍﻮﺘﻟﺍ ﺔﻬﺟ ﻰﻟﺇ ﻉﻮﺟﺮﻟﺍ ﻰﺟﺮﻳ ،ﻡﺪﺨﺘﺴﻤﻟﺍ ﻕﻮﻘﺣ ﻦﻣ ﻖﺣ ﻱﺃ ﺔﺳﺭﺎﻤﻤﻟ "
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:56
 msgid "2. Right of access to personal data concerning him or her (GDPR 15)."
@@ -939,20 +1011,28 @@ msgid ""
 "5. Right to erasure of personal data where it is not relevant to the stated purposes, "
 "if the data was processed unlawfully or if the user objects to the processing and has "
 "overriding legitimate grounds (GDPR 17)."
-msgstr ".(GDPR 17) ﺔﺤﺟﺍﺭ ﺔﻋﻭﺮﺸﻣ ﺏﺎﺒﺳﺃ ﻪﻳﺪﻟ ﺖﻧﺎﻛﻭ ﺔﺠﻟﺎﻌﻤﻟﺍ ﻰﻠﻋ ﻡﺪﺨﺘﺴﻤﻟﺍ ﺽﺮﺘﻋﺍ ﺍﺫﺇ ﻭﺃ ،ﺔﻋﻭﺮﺸﻣ ﺮﻴﻏ ﺓﺭﻮﺼﺑ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺖﺠﻟﻮﻋ ﺍﺫﺇ ﻭﺃ ،ﺓﺭﻮﻛﺬﻤﻟﺍ ﺽﺍﺮﻏﻷﺎﺑ ﺔﻠﺻ ﺕﺍﺫ ﻥﻮﻜﺗ ﻻ ﺚﻴﺣ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻮﺤﻣ ﻖﺣ .5"
+msgstr ""
+"ﺽﺍﺮﻏﻷﺎﺑ ﺔﻠﺻ ﺕﺍﺫ ﻥﻮﻜﺗ ﻻ ﺚﻴﺣ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻮﺤﻣ ﻖﺣ .5\n"
+"ﺽﺮﺘﻋﺍ ﺍﺫﺇ ﻭﺃ ،ﺔﻋﻭﺮﺸﻣ ﺮﻴﻏ ﺓﺭﻮﺼﺑ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺖﺠﻟﻮﻋ ﺍﺫﺇ ﻭﺃ ،ﺓﺭﻮﻛﺬﻤﻟﺍ\n"
+".(GDPR 17) ﺔﺤﺟﺍﺭ ﺔﻋﻭﺮﺸﻣ ﺏﺎﺒﺳﺃ ﻪﻳﺪﻟ ﺖﻧﺎﻛﻭ ﺔﺠﻟﺎﻌﻤﻟﺍ ﻰﻠﻋ ﻡﺪﺨﺘﺴﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:60
 msgid ""
 "6. Right to restriction of personal data processing where the accuracy of the data is "
 "contested by the user, if the data was processed unlawfully or if the user requires the"
 " data for a legal claim (GDPR 18)."
-msgstr ".(GDPR 18) ﺔﻴﻧﻮﻧﺎﻗ ﺔﺒﻟﺎﻄﻤﻟ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻰﻟﺇ ﻡﺪﺨﺘﺴﻤﻟﺍ ﺝﺎﺘﺣﺍ ﺍﺫﺇ ﻭﺃ ،ﺔﻋﻭﺮﺸﻣ ﺮﻴﻏ ﺓﺭﻮﺼﺑ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺖﺠﻟﻮﻋ ﺍﺫﺇ ﻭﺃ ،ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﻗﺩ ﻲﻓ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻦﻌﻄﻳ ﺚﻴﺣ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﺪﻴﻴﻘﺗ ﻖﺣ .6"
+msgstr ""
+"ﺔﻗﺩ ﻲﻓ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻦﻌﻄﻳ ﺚﻴﺣ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﺪﻴﻴﻘﺗ ﻖﺣ .6\n"
+"ﺝﺎﺘﺣﺍ ﺍﺫﺇ ﻭﺃ ،ﺔﻋﻭﺮﺸﻣ ﺮﻴﻏ ﺓﺭﻮﺼﺑ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺖﺠﻟﻮﻋ ﺍﺫﺇ ﻭﺃ ،ﺕﺎﻧﺎﻴﺒﻟﺍ\n"
+".(GDPR 18) ﺔﻴﻧﻮﻧﺎﻗ ﺔﺒﻟﺎﻄﻤﻟ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻰﻟﺇ ﻡﺪﺨﺘﺴﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:61
 msgid ""
 "7. Right to object to the processing of personal data concerning him or her on grounds "
 "relating to their particular situation (GDPR 21)."
-msgstr ".(GDPR 21) ﺹﺎﺨﻟﺍ ﺎﻬﻌﺿﻭ ﻭﺃ ﻪﻌﺿﻮﺑ ﻞﺼﺘﺗ ﺏﺎﺒﺳﻷ ﺎﻬﺑ ﻭﺃ ﻪﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﻰﻠﻋ ﺽﺍﺮﺘﻋﻻﺍ ﻖﺣ .7"
+msgstr ""
+"ﺎﻬﺑ ﻭﺃ ﻪﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﻰﻠﻋ ﺽﺍﺮﺘﻋﻻﺍ ﻖﺣ .7\n"
+".(GDPR 21) ﺹﺎﺨﻟﺍ ﺎﻬﻌﺿﻭ ﻭﺃ ﻪﻌﺿﻮﺑ ﻞﺼﺘﺗ ﺏﺎﺒﺳﻷ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:62
 msgid "8. Right to lodge a complaint with a supervisory authority (GDPR 13.2.d, GDPR 77)."
@@ -962,7 +1042,9 @@ msgstr ".(GDPR 77 ،GDPR 13.2.d) ﺔﻴﻓﺍﺮﺷﺇ ﺔﻄﻠﺳ ﻰﻟﺇ �
 msgid ""
 "Requests that are manifestly unfounded or excessive are not responded to or may be "
 "charged (GDPR 12.4, GDPR 12.5)."
-msgstr ".(GDPR 12.5 ،GDPR 12.4) ﻡﻮﺳﺭ ﺎﻬﻴﻠﻋ ﺽﺮﻔﺗُ ﺪﻗ ﻭﺃ ،ﺔﻃﺮﻔﻤﻟﺍ ﻭﺃ ﺓﺮﻫﺎﻇ ﺓﺭﻮﺼﺑ ﺎﻬﻟ ﺱﺎﺳﺃ ﻻ ﻲﺘﻟﺍ ﺕﺎﺒﻠﻄﻟﺍ ﻰﻠﻋ ﺩّﺮﻳُ ﻻ"
+msgstr ""
+"،ﺔﻃﺮﻔﻤﻟﺍ ﻭﺃ ﺓﺮﻫﺎﻇ ﺓﺭﻮﺼﺑ ﺎﻬﻟ ﺱﺎﺳﺃ ﻻ ﻲﺘﻟﺍ ﺕﺎﺒﻠﻄﻟﺍ ﻰﻠﻋ ﺩّﺮﻳُ ﻻ\n"
+".(GDPR 12.5 ،GDPR 12.4) ﻡﻮﺳﺭ ﺎﻬﻴﻠﻋ ﺽﺮﻔﺗُ ﺪﻗ ﻭﺃ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:65
 msgid "[font=\"sans-bold-16\"]Wildfire Games obligations:[/font]"
@@ -977,13 +1059,18 @@ msgid ""
 " 2. Wildfire Games documents their processing activities appropriately, in particular "
 "the categories of processed personal data and security measures to protect it (GDPR "
 "30)."
-msgstr ".(GDPR 30) ﺎﻬﺘﻳﺎﻤﺣ ﺮﻴﺑﺍﺪﺗﻭ ﺔﺠﻟﺎﻌﻤﻟﺍ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺕﺎﺌﻓ ﺎﻤﻴﺳ ﻻﻭ ،ﺐﺳﺎﻨﻤﻟﺍ ﻮﺤﻨﻟﺍ ﻰﻠﻋ ﺎﻬﺑ ﻡﻮﻘﺗ ﻲﺘﻟﺍ ﺔﺠﻟﺎﻌﻤﻟﺍ ﺔﻄﺸﻧﺃ Wildfire Games ﻖﺛّﻮﺗ .2 "
+msgstr ""
+"ﻮﺤﻨﻟﺍ ﻰﻠﻋ ﺎﻬﺑ ﻡﻮﻘﺗ ﻲﺘﻟﺍ ﺔﺠﻟﺎﻌﻤﻟﺍ ﺔﻄﺸﻧﺃ Wildfire Games ﻖﺛّﻮﺗ .2\n"
+"ﺮﻴﺑﺍﺪﺗﻭ ﺔﺠﻟﺎﻌﻤﻟﺍ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺕﺎﺌﻓ ﺎﻤﻴﺳ ﻻﻭ ،ﺐﺳﺎﻨﻤﻟﺍ\n"
+".(GDPR 30) ﺎﻬﺘﻳﺎﻤﺣ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:68
 msgid ""
 " 3. Wildfire Games processes personal data lawfully, fairly and transparently (GDPR "
 "5.1.a, GDPR 12.1)."
-msgstr ".(GDPR 12.1 ،GDPR 5.1.a) ﺔﻓﺎﻔﺷﻭ ﺔﻔﺼﻨﻣﻭ ﺔﻋﻭﺮﺸﻣ ﺓﺭﻮﺼﺑ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ Wildfire Games ﺞﻟﺎﻌﺗ .3 "
+msgstr ""
+"ﺔﻔﺼﻨﻣﻭ ﺔﻋﻭﺮﺸﻣ ﺓﺭﻮﺼﺑ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ Wildfire Games ﺞﻟﺎﻌﺗ .3\n"
+".(GDPR 12.1 ،GDPR 5.1.a) ﺔﻓﺎﻔﺷﻭ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:69
 msgid ""
@@ -992,31 +1079,46 @@ msgid ""
 "recipients of personal data and where applicable, transfer of personal data to third "
 "countries and automated decision-making (GDPR 13.1.c-f, GDPR 13.2.a, GDPR 13.2.e-f, "
 "GDPR 15.1, GDPR 15.4)."
-msgstr ".(GDPR 15.4 ،GDPR 15.1 ،GDPR 13.2.e-f ،GDPR 13.2.a ،GDPR 13.1.c-f) ﻲﻟﻵﺍ ﺭﺍﺮﻘﻟﺍ ﻊﻨﺼﺑﻭ ﺔﺜﻟﺎﺛ ﻥﺍﺪﻠﺑ ﻰﻟﺇ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻞﻘﻨﺑ ﺀﺎﻀﺘﻗﻻﺍ ﺪﻨﻋﻭ ،ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻠﻟ ﻦﻴﻤﻠِﺘﺴﻤﻟﺎﺑﻭ ،ﺎﻬﺘﺠﻟﺎﻌﻣ ﺖﻗﻭ ﺎﻬﺑ ﻅﺎﻔﺘﺣﻻﺍ ﺕﺍﺮﺘﻓﻭ ﺔﻋﻭﺮﺸﻤﻟﺍ ﺢﻟﺎﺼﻤﻟﺍﻭ ﺔﻴﻧﻮﻧﺎﻘﻟﺍ ﺎﻬﺴﺳﺃﻭ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﺽﺍﺮﻏﺄﺑ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ Wildfire Games ﻢﻠﻌﺗُ .4 "
+msgstr ""
+"ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ ﺽﺍﺮﻏﺄﺑ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ Wildfire Games ﻢﻠﻌﺗُ .4\n"
+"ﺎﻬﺑ ﻅﺎﻔﺘﺣﻻﺍ ﺕﺍﺮﺘﻓﻭ ﺔﻋﻭﺮﺸﻤﻟﺍ ﺢﻟﺎﺼﻤﻟﺍﻭ ﺔﻴﻧﻮﻧﺎﻘﻟﺍ ﺎﻬﺴﺳﺃﻭ ﺔﻴﺼﺨﺸﻟﺍ\n"
+"ﺀﺎﻀﺘﻗﻻﺍ ﺪﻨﻋﻭ ،ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻠﻟ ﻦﻴﻤﻠِﺘﺴﻤﻟﺎﺑﻭ ،ﺎﻬﺘﺠﻟﺎﻌﻣ ﺖﻗﻭ\n"
+"GDPR) ﻲﻟﻵﺍ ﺭﺍﺮﻘﻟﺍ ﻊﻨﺼﺑﻭ ﺔﺜﻟﺎﺛ ﻥﺍﺪﻠﺑ ﻰﻟﺇ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻞﻘﻨﺑ\n"
+".(GDPR 15.4 ،GDPR 15.1 ،GDPR 13.2.e-f ،GDPR 13.2.a ،13.1.c-f"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:70
 msgid ""
 " 5. Wildfire Games does not process personal data for purposes other than the specified"
 " ones (GDPR 5.1.b, 'purpose limitation', GDPR 13.3)."
-msgstr ".(GDPR 13.3 ،«ﺽﺮﻐﻟﺍ ﺪﻳﺪﺤﺗ» ،GDPR 5.1.b) ﺓﺩﺪﺤﻤﻟﺍ ﺽﺍﺮﻏﻷﺍ ﺮﻴﻏ ﺽﺍﺮﻏﻷ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ Wildfire Games ﺞﻟﺎﻌﺗ ﻻ .5 "
+msgstr ""
+"ﺽﺍﺮﻏﻷﺍ ﺮﻴﻏ ﺽﺍﺮﻏﻷ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ Wildfire Games ﺞﻟﺎﻌﺗ ﻻ .5\n"
+".(GDPR 13.3 ،«ﺽﺮﻐﻟﺍ ﺪﻳﺪﺤﺗ» ،GDPR 5.1.b) ﺓﺩﺪﺤﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:71
 msgid ""
 " 6. Wildfire Games does not process personal data that is not needed for the specified "
 "purposes (GDPR 5.1.c, 'data minimization')."
-msgstr ".(«ﻰﻧﺩﻷﺍ ﺪﺤﻟﺍ ﻰﻟﺇ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻞﻴﻠﻘﺗ» ،GDPR 5.1.c) ﺓﺩﺪﺤﻤﻟﺍ ﺽﺍﺮﻏﻸﻟ ﺔﻣﺯﻻ ﺮﻴﻏ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ Wildfire Games ﺞﻟﺎﻌﺗ ﻻ .6 "
+msgstr ""
+"ﺽﺍﺮﻏﻸﻟ ﺔﻣﺯﻻ ﺮﻴﻏ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ Wildfire Games ﺞﻟﺎﻌﺗ ﻻ .6\n"
+".(«ﻰﻧﺩﻷﺍ ﺪﺤﻟﺍ ﻰﻟﺇ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻞﻴﻠﻘﺗ» ،GDPR 5.1.c) ﺓﺩﺪﺤﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:72
 msgid ""
 " 7. Wildfire Games uses a storage form that does not allow identification of natural "
 "persons for longer than necessary (GDPR 5.1.e 'storage limitation')."
-msgstr ".(«ﻦﻳﺰﺨﺘﻟﺍ ﺓﺪﻣ ﺪﻳﺪﺤﺗ» GDPR 5.1.e) ﻡﺯﻼﻟﺍ ﻦﻣ ﻝﻮﻃﺃ ﺓﺪﻤﻟ ﻦﻴﻴﻌﻴﺒﻄﻟﺍ ﺹﺎﺨﺷﻷﺍ ﺔﻳﻮﻫ ﺪﻳﺪﺤﺗ ﺢﻴﺘﺗ ﻻ ﻦﻳﺰﺨﺗ ﺔﻐﻴﺻ Wildfire Games ﻡﺪﺨﺘﺴﺗ .7 "
+msgstr ""
+"ﺹﺎﺨﺷﻷﺍ ﺔﻳﻮﻫ ﺪﻳﺪﺤﺗ ﺢﻴﺘﺗ ﻻ ﻦﻳﺰﺨﺗ ﺔﻐﻴﺻ Wildfire Games ﻡﺪﺨﺘﺴﺗ .7\n"
+"ﺓﺪﻣ ﺪﻳﺪﺤﺗ» GDPR 5.1.e) ﻡﺯﻼﻟﺍ ﻦﻣ ﻝﻮﻃﺃ ﺓﺪﻤﻟ ﻦﻴﻴﻌﻴﺒﻄﻟﺍ\n"
+".(«ﻦﻳﺰﺨﺘﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:73
 msgid ""
 " 8. Wildfire Games secures personal data processing to prevent unauthorized or unlawful"
 " processing and accidental loss (GDPR 5.1.f. 'integrity and confidentiality')."
-msgstr ".(«ﺔﻳﺮﺴﻟﺍﻭ ﺔﻣﻼﺴﻟﺍ» GDPR 5.1.f.) ﻲﺿﺮﻌﻟﺍ ﻥﺍﺪﻘﻔﻟﺍﻭ ﺔﻋﻭﺮﺸﻤﻟﺍ ﺮﻴﻏ ﻭﺃ ﺎﻬﺑ ﺡﺮّﺼﻤﻟﺍ ﺮﻴﻏ ﺔﺠﻟﺎﻌﻤﻟﺍ ﻊﻨﻤﻟ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ Wildfire Games ﻦﻣّﺆﺗ .8 "
+msgstr ""
+"ﺔﺠﻟﺎﻌﻤﻟﺍ ﻊﻨﻤﻟ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ Wildfire Games ﻦﻣّﺆﺗ .8\n"
+"GDPR 5.1.f.) ﻲﺿﺮﻌﻟﺍ ﻥﺍﺪﻘﻔﻟﺍﻭ ﺔﻋﻭﺮﺸﻤﻟﺍ ﺮﻴﻏ ﻭﺃ ﺎﻬﺑ ﺡﺮّﺼﻤﻟﺍ ﺮﻴﻏ\n"
+".(«ﺔﻳﺮﺴﻟﺍﻭ ﺔﻣﻼﺴﻟﺍ»"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:74
 msgid ""
@@ -1024,20 +1126,29 @@ msgid ""
 "personal data and the right to restrict, to withdraw consent to, to object to personal "
 "data processing and to complain at a supervisory authority (GDPR 13.2.b, GDPR 13.2.c, "
 "GDPR 13.2.d)."
-msgstr ".(GDPR 13.2.d ،GDPR 13.2.c ،GDPR 13.2.b) ﺔﻴﻓﺍﺮﺷﺇ ﺔﻄﻠﺳ ﻰﻟﺇ ﻯﻮﻜﺷ ﻢﻳﺪﻘﺗﻭ ﺎﻬﻴﻠﻋ ﺽﺍﺮﺘﻋﻻﺍﻭ ﺎﻬﻴﻠﻋ ﺔﻘﻓﺍﻮﻤﻟﺍ ﺐﺤﺳﻭ ﺎﻬﺘﺠﻟﺎﻌﻣ ﺪﻴﻴﻘﺗ ﻲﻓ ﻢﻬﻘﺣﻭ ،ﺎﻫﻮﺤﻣﻭ ﺎﻬﺤﻴﺤﺼﺗﻭ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻲﻓ ﻢﻬﻘﺤﺑ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ Wildfire Games ﻢﻠﻌﺗُ .9 "
+msgstr ""
+"ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻲﻓ ﻢﻬﻘﺤﺑ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ Wildfire Games ﻢﻠﻌﺗُ .9\n"
+"ﺐﺤﺳﻭ ﺎﻬﺘﺠﻟﺎﻌﻣ ﺪﻴﻴﻘﺗ ﻲﻓ ﻢﻬﻘﺣﻭ ،ﺎﻫﻮﺤﻣﻭ ﺎﻬﺤﻴﺤﺼﺗﻭ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ\n"
+"ﺔﻴﻓﺍﺮﺷﺇ ﺔﻄﻠﺳ ﻰﻟﺇ ﻯﻮﻜﺷ ﻢﻳﺪﻘﺗﻭ ﺎﻬﻴﻠﻋ ﺽﺍﺮﺘﻋﻻﺍﻭ ﺎﻬﻴﻠﻋ ﺔﻘﻓﺍﻮﻤﻟﺍ\n"
+".(GDPR 13.2.d ،GDPR 13.2.c ،GDPR 13.2.b)"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:75
 msgid ""
 "10. Wildfire Games facilitates the exercise of user rights where possible (GDPR 12.2), "
 "without undue delay (GDPR 12.3)."
-msgstr ".(GDPR 12.3) ﻪﻟ ﺭﺮﺒﻣ ﻻ ﺮﻴﺧﺄﺗ ﻥﻭﺩ ،(GDPR 12.2) ﻦﻜﻣﺃ ﺎﻤﺜﻴﺣ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻕﻮﻘﺣ ﺔﺳﺭﺎﻤﻣ Wildfire Games ﺮﺴّﻴﺗ .10"
+msgstr ""
+"GDPR) ﻦﻜﻣﺃ ﺎﻤﺜﻴﺣ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻕﻮﻘﺣ ﺔﺳﺭﺎﻤﻣ Wildfire Games ﺮﺴّﻴﺗ .10\n"
+".(GDPR 12.3) ﻪﻟ ﺭﺮﺒﻣ ﻻ ﺮﻴﺧﺄﺗ ﻥﻭﺩ ،(12.2"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:76
 msgid ""
 "11. Wildfire Games informs the users that to exercise their rights, users might need to"
 " provide additional information to identify the natural person or the data (GDPR 12.6, "
 "GDPR 13.2.e)."
-msgstr ".(GDPR 13.2.e ،GDPR 12.6) ﺕﺎﻧﺎﻴﺒﻟﺍ ﻭﺃ ﻲﻌﻴﺒﻄﻟﺍ ﺺﺨﺸﻟﺍ ﺔﻳﻮﻫ ﺪﻳﺪﺤﺘﻟ ﺔﻴﻓﺎﺿﺇ ﺕﺎﻣﻮﻠﻌﻣ ﻢﻳﺪﻘﺗ ﻰﻟﺇ ،ﻢﻬﻗﻮﻘﺣ ﺔﺳﺭﺎﻤﻤﻟ ،ﻥﻮﺟﺎﺘﺤﻳ ﺪﻗ ﻢﻬﻧﺄﺑ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ Wildfire Games ﻢﻠﻌﺗُ .11"
+msgstr ""
+"ﺔﺳﺭﺎﻤﻤﻟ ،ﻥﻮﺟﺎﺘﺤﻳ ﺪﻗ ﻢﻬﻧﺄﺑ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ Wildfire Games ﻢﻠﻌﺗُ .11\n"
+"ﻭﺃ ﻲﻌﻴﺒﻄﻟﺍ ﺺﺨﺸﻟﺍ ﺔﻳﻮﻫ ﺪﻳﺪﺤﺘﻟ ﺔﻴﻓﺎﺿﺇ ﺕﺎﻣﻮﻠﻌﻣ ﻢﻳﺪﻘﺗ ﻰﻟﺇ ،ﻢﻬﻗﻮﻘﺣ\n"
+".(GDPR 13.2.e ،GDPR 12.6) ﺕﺎﻧﺎﻴﺒﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:77
 msgid ""
@@ -1045,7 +1156,11 @@ msgid ""
 " of 13 (Children's Online Privacy Protection Act). If you believe Wildfire Games "
 "received any personal data from or about a child under 13, please contact Wildfire "
 "Games."
-msgstr ".Wildfire Games ﻊﻣ ﻞﺻﺍﻮﺘﻟﺍ ﻰﺟﺮﻴﻓ ،ﻪﻨﻋ ﻭﺃ ﺎﻣًﺎﻋ 13 ﻥﻭﺩ ﻞﻔﻃ ﻦﻣ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ ﻱﺃ ﺖﻘّﻠﺗ Wildfire Games ﻥﺃ ﺕﺪﻘﺘﻋﺍ ﺍﺫﺇﻭ .(ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻝﺎﻔﻃﻷﺍ ﺔﻴﺻﻮﺼﺧ ﺔﻳﺎﻤﺣ ﻥﻮﻧﺎﻗ) ﺎﻣًﺎﻋ 13 ﻦﺳ ﻥﻭﺩ ﻝﺎﻔﻃﺃ ﻦﻣ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ ﻢﻠﻋ ﻦﻋ Wildfire Games ﻊﻤﺠﺗ ﻦﻟ .12"
+msgstr ""
+"ﻦﺳ ﻥﻭﺩ ﻝﺎﻔﻃﺃ ﻦﻣ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ ﻢﻠﻋ ﻦﻋ Wildfire Games ﻊﻤﺠﺗ ﻦﻟ .12\n"
+"ﺍﺫﺇﻭ .(ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻝﺎﻔﻃﻷﺍ ﺔﻴﺻﻮﺼﺧ ﺔﻳﺎﻤﺣ ﻥﻮﻧﺎﻗ) ﺎﻣًﺎﻋ 13\n"
+"13 ﻥﻭﺩ ﻞﻔﻃ ﻦﻣ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ ﻱﺃ ﺖﻘّﻠﺗ Wildfire Games ﻥﺃ ﺕﺪﻘﺘﻋﺍ\n"
+".Wildfire Games ﻊﻣ ﻞﺻﺍﻮﺘﻟﺍ ﻰﺟﺮﻴﻓ ،ﻪﻨﻋ ﻭﺃ ﺎﻣًﺎﻋ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:78
 msgid ""
@@ -1055,13 +1170,22 @@ msgid ""
 "become confident that the individual's interests do not override Wildfire Games "
 "legitimate interests, and that Wildfire Games is not using personal data in intrusive "
 "ways unless there is a very good reason to."
-msgstr ".ﺍﺪًﺟ ﻪﻴﺟﻭ ﺐﺒﺴﻟ ﻻﺇ ﺔﻴﻠﺧّﺪﺗ ﻕﺮﻄﺑ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻡﺪﺨﺘﺴﺗ ﻻ Wildfire Games ﻥﺃﻭ ،ﺔﻋﻭﺮﺸﻤﻟﺍ Wildfire Games ﺢﻟﺎﺼﻣ ﻰﻠﻋ ﺢﺟﺮﺗ ﻻ ﺩﺮﻔﻟﺍ ﺢﻟﺎﺼﻣ ﻥﺄﺑ ﻖﺜﺘﻟ (GDPR 35) ﺎﻳًﺭﻭﺩ ﺎﻬﺘﻌﺟﺍﺮﻣﻭ ﺎﻬﻠﻴﺠﺴﺗﻭ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﻳﺎﻤﺣ ﺮﺛﻷ ﺕﺎﻤﻴﻴﻘﺗﻭ ﺔﻋﻭﺮﺸﻤﻟﺍ ﺢﻟﺎﺼﻤﻠﻟ ﺕﺎﻤﻴﻴﻘﺗ ﺀﺍﺮﺟﺇ ﻲﻓ Wildfire Games ﺮﻈﻨﺗ ،ﺔﻋﻭﺮﺸﻣ ﺢﻟﺎﺼﻣ ﻰﻟﺇ ﺍﺩًﺎﻨﺘﺳﺍ ﺔﺳﺎﺴﺣ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ Wildfire Games ﺞﻟﺎﻌﺗ ﺚﻴﺣ .13"
+msgstr ""
+"ﻰﻟﺇ ﺍﺩًﺎﻨﺘﺳﺍ ﺔﺳﺎﺴﺣ ﺔﻴﺼﺨﺷ ﺕﺎﻧﺎﻴﺑ Wildfire Games ﺞﻟﺎﻌﺗ ﺚﻴﺣ .13\n"
+"ﺢﻟﺎﺼﻤﻠﻟ ﺕﺎﻤﻴﻴﻘﺗ ﺀﺍﺮﺟﺇ ﻲﻓ Wildfire Games ﺮﻈﻨﺗ ،ﺔﻋﻭﺮﺸﻣ ﺢﻟﺎﺼﻣ\n"
+"ﺎﻬﺘﻌﺟﺍﺮﻣﻭ ﺎﻬﻠﻴﺠﺴﺗﻭ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﻳﺎﻤﺣ ﺮﺛﻷ ﺕﺎﻤﻴﻴﻘﺗﻭ ﺔﻋﻭﺮﺸﻤﻟﺍ\n"
+"ﺢﻟﺎﺼﻣ ﻰﻠﻋ ﺢﺟﺮﺗ ﻻ ﺩﺮﻔﻟﺍ ﺢﻟﺎﺼﻣ ﻥﺄﺑ ﻖﺜﺘﻟ (GDPR 35) ﺎﻳًﺭﻭﺩ\n"
+"ﺕﺎﻧﺎﻴﺒﻟﺍ ﻡﺪﺨﺘﺴﺗ ﻻ Wildfire Games ﻥﺃﻭ ،ﺔﻋﻭﺮﺸﻤﻟﺍ Wildfire Games\n"
+".ﺍﺪًﺟ ﻪﻴﺟﻭ ﺐﺒﺴﻟ ﻻﺇ ﺔﻴﻠﺧّﺪﺗ ﻕﺮﻄﺑ ﺔﻴﺼﺨﺸﻟﺍ"
 
 #: gui/prelobby/common/terms/Privacy_Policy.txt:80
 msgid ""
 "For further information on Wildfire Games Privacy Policies, visit "
 "https://gitea.wildfiregames.com/0ad/0ad/wiki/UserDataProtection"
-msgstr "gitea.wildfiregames.com/0ad/0ad/wiki/UserDataProtection//:https ﺓﺭﺎﻳﺰﺑ ﻞﻀّﻔﺗ ،Wildfire Games ﺔﻴﺻﻮﺼﺧ ﺕﺎﺳﺎﻴﺳ ﻦﻋ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟ"
+msgstr ""
+"ﻞﻀّﻔﺗ ،Wildfire Games ﺔﻴﺻﻮﺼﺧ ﺕﺎﺳﺎﻴﺳ ﻦﻋ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟ\n"
+"ﺓﺭﺎﻳﺰﺑ\n"
+"https://gitea.wildfiregames.com/0ad/0ad/wiki/UserDataProtection"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:1
 msgid ""
@@ -1079,14 +1203,21 @@ msgid ""
 "The 0 A.D. Empires Ascendant Multiplayer Lobby is an online service provided by "
 "Wildfire Games that allows players to set up online multiplayer matches, discuss the "
 "game in a public chat room and gain a rating that reflects their skill."
-msgstr ".ﻢﻬﺗﺭﺎﻬﻣ ﺲﻜﻌﻳ ﻒﻴﻨﺼﺗ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍﻭ ،ﺔﻣﺎﻋ ﺔﺷﺩﺭﺩ ﺔﻓﺮﻏ ﻲﻓ ﺔﺒﻌﻠﻟﺍ ﺔﺸﻗﺎﻨﻣﻭ ،ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻲﻋﺎﻤﺟ ﺐﻌﻟ ﺕﺎﻳﺭﺎﺒﻣ ﺩﺍﺪﻋﺇ ﻦﻴﺒﻋﻼﻟ ﺢﻴﺘﺗ Wildfire Games ﺎﻬﻣﺪّﻘﺗ ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﺔﻣﺪﺧ A.D. Empires Ascendant 0 ﻲﻓ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ"
+msgstr ""
+"ﻰﻠﻋ ﺔﻣﺪﺧ A.D. Empires Ascendant 0 ﻲﻓ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ\n"
+"ﺐﻌﻟ ﺕﺎﻳﺭﺎﺒﻣ ﺩﺍﺪﻋﺇ ﻦﻴﺒﻋﻼﻟ ﺢﻴﺘﺗ Wildfire Games ﺎﻬﻣﺪّﻘﺗ ﺖﻧﺮﺘﻧﻹﺍ\n"
+"ﻝﻮﺼﺤﻟﺍﻭ ،ﺔﻣﺎﻋ ﺔﺷﺩﺭﺩ ﺔﻓﺮﻏ ﻲﻓ ﺔﺒﻌﻠﻟﺍ ﺔﺸﻗﺎﻨﻣﻭ ،ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻲﻋﺎﻤﺟ\n"
+".ﻢﻬﺗﺭﺎﻬﻣ ﺲﻜﻌﻳ ﻒﻴﻨﺼﺗ ﻰﻠﻋ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:7
 msgid ""
 "Due to the subject matter of historic warfare, description and depiction of violence "
 "and the language on the Multiplayer Lobby, 0 A.D. and the Multiplayer Lobby are not "
 "directed to young children (COPPA §312.2)."
-msgstr ".(312.2§ COPPA) ﺭﺎﻐﺼﻟﺍ ﻝﺎﻔﻃﻷﺍ ﻰﻟﺇ ﻦﻴﺘﻬﺟّﻮﻣ ﺮﻴﻏ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭﻭ A.D. 0 ﻥﺈﻓ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭ ﻲﻓ ﺔﻐﻠﻟﺍﻭ ﻩﺮﻳﻮﺼﺗﻭ ﻒﻨﻌﻟﺍ ﻒﺻﻭﻭ ﺔﻴﺨﻳﺭﺎﺘﻟﺍ ﺏﺮﺤﻟﺍ ﻉﻮﺿﻮﻤﻟ ﺍﺮًﻈﻧ"
+msgstr ""
+"ﺔﻫﺩﺭ ﻲﻓ ﺔﻐﻠﻟﺍﻭ ﻩﺮﻳﻮﺼﺗﻭ ﻒﻨﻌﻟﺍ ﻒﺻﻭﻭ ﺔﻴﺨﻳﺭﺎﺘﻟﺍ ﺏﺮﺤﻟﺍ ﻉﻮﺿﻮﻤﻟ ﺍﺮًﻈﻧ\n"
+"ﻰﻟﺇ ﻦﻴﺘﻬﺟّﻮﻣ ﺮﻴﻏ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺔﻫﺩﺭﻭ A.D. 0 ﻥﺈﻓ ،ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ\n"
+".(312.2§ COPPA) ﺭﺎﻐﺼﻟﺍ ﻝﺎﻔﻃﻷﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:8
 msgid "The minimum age to use the Multiplayer Lobby is 13."
@@ -1106,13 +1237,19 @@ msgid ""
 " 2. Not use the service with third-party software or mods that prevents the user from "
 "being informed of updated Terms and Conditions, unless authorized by a Wildfire Games "
 "team member."
-msgstr ".Wildfire Games ﻖﻳﺮﻓ ﻲﻓ ﻮﻀﻋ ﻚﻟﺬﺑ ﻥﺫﺄﻳ ﻢﻟ ﺎﻣ ،ﺔﺛﺪّﺤﻤﻟﺍ ﻡﺎﻜﺣﻷﺍﻭ ﻁﻭﺮﺸﻟﺎﺑ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻡﻼﻋﺇ ﻊﻨﻤﺗ ﺔﻴﺟﺭﺎﺧ ﺕﺎﻬﺟ ﻦﻣ ﺕﻼﻳﺪﻌﺗ ﻭﺃ ﺕﺎﻴﺠﻣﺮﺑ ﻊﻣ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻡﺪﻋ .2 "
+msgstr ""
+"ﺔﻴﺟﺭﺎﺧ ﺕﺎﻬﺟ ﻦﻣ ﺕﻼﻳﺪﻌﺗ ﻭﺃ ﺕﺎﻴﺠﻣﺮﺑ ﻊﻣ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻡﺪﻋ .2\n"
+"ﻚﻟﺬﺑ ﻥﺫﺄﻳ ﻢﻟ ﺎﻣ ،ﺔﺛﺪّﺤﻤﻟﺍ ﻡﺎﻜﺣﻷﺍﻭ ﻁﻭﺮﺸﻟﺎﺑ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻡﻼﻋﺇ ﻊﻨﻤﺗ\n"
+".Wildfire Games ﻖﻳﺮﻓ ﻲﻓ ﻮﻀﻋ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:13
 msgid ""
 " 3. Use the service at your own risk. Wildfire Games does not take responsibility for "
 "the content posted by users or damages resulting from this service."
-msgstr ".ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ ﺭﺍﺮﺿﻷﺍ ﻭﺃ ﻥﻮﻣﺪﺨﺘﺴﻤﻟﺍ ﻩﺮﺸﻨﻳ ﻱﺬﻟﺍ ﻯﻮﺘﺤﻤﻟﺍ ﻦﻋ ﺔﻴﻟﻭﺆﺴﻤﻟﺍ Wildfire Games ﻞﻤّﺤﺘﺗ ﻻﻭ .ﺔﺻﺎﺨﻟﺍ ﻚﺘﻴﻟﻭﺆﺴﻣ ﻰﻠﻋ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ .3 "
+msgstr ""
+"Wildfire ﻞﻤّﺤﺘﺗ ﻻﻭ .ﺔﺻﺎﺨﻟﺍ ﻚﺘﻴﻟﻭﺆﺴﻣ ﻰﻠﻋ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ .3\n"
+"ﺭﺍﺮﺿﻷﺍ ﻭﺃ ﻥﻮﻣﺪﺨﺘﺴﻤﻟﺍ ﻩﺮﺸﻨﻳ ﻱﺬﻟﺍ ﻯﻮﺘﺤﻤﻟﺍ ﻦﻋ ﺔﻴﻟﻭﺆﺴﻤﻟﺍ Games\n"
+".ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:15
 msgid "[font=\"sans-bold-14\"]Wildfire Games reserves the right to:[/font]"
@@ -1122,7 +1259,9 @@ msgstr "[font=\"sans-bold-14\"]:ﻲﻓ ﻖﺤﻟﺎﺑ Wildfire Games ﻆﻔﺘ�
 msgid ""
 " 1. Moderate the service, i.e. to enforce the Terms of Use by restricting, suspending "
 "or terminating user accounts."
-msgstr ".ﺎﻬﺋﺎﻬﻧﺇ ﻭﺃ ﺎﻬﻘﻴﻠﻌﺗ ﻭﺃ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ ﺕﺎﺑﺎﺴﺣ ﺪﻴﻴﻘﺘﺑ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ ﻱﺃ ،ﺔﻣﺪﺨﻟﺍ ﻰﻠﻋ ﻑﺍﺮﺷﻹﺍ .1 "
+msgstr ""
+"ﺕﺎﺑﺎﺴﺣ ﺪﻴﻴﻘﺘﺑ ﻡﺍﺪﺨﺘﺳﻻﺍ ﻁﻭﺮﺷ ﺫﺎﻔﻧﺇ ﻱﺃ ،ﺔﻣﺪﺨﻟﺍ ﻰﻠﻋ ﻑﺍﺮﺷﻹﺍ .1\n"
+".ﺎﻬﺋﺎﻬﻧﺇ ﻭﺃ ﺎﻬﻘﻴﻠﻌﺗ ﻭﺃ ﻦﻴﻣﺪﺨﺘﺴﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:17
 msgid " 2. Appoint others to moderate the service."
@@ -1137,20 +1276,28 @@ msgid ""
 " 4. Change the service or the terms. The document date of the terms indicate its "
 "version, and the user is informed of the new terms before being able to use the service"
 " again."
-msgstr ".ﺍﺩًﺪﺠﻣ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻣ ﻦﻜّﻤﺘﻳ ﻥﺃ ﻞﺒﻗ ﺓﺪﻳﺪﺠﻟﺍ ﻁﻭﺮﺸﻟﺎﺑ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻢﻠﻌﻳُﻭ ،ﺎﻫﺭﺍﺪﺻﺇ ﻰﻟﺇ ﻁﻭﺮﺸﻟﺍ ﺪﻨﺘﺴﻣ ﺦﻳﺭﺎﺗ ﺮﻴﺸﻳﻭ .ﻁﻭﺮﺸﻟﺍ ﻭﺃ ﺔﻣﺪﺨﻟﺍ ﺮﻴﻴﻐﺗ .4 "
+msgstr ""
+"ﻰﻟﺇ ﻁﻭﺮﺸﻟﺍ ﺪﻨﺘﺴﻣ ﺦﻳﺭﺎﺗ ﺮﻴﺸﻳﻭ .ﻁﻭﺮﺸﻟﺍ ﻭﺃ ﺔﻣﺪﺨﻟﺍ ﺮﻴﻴﻐﺗ .4\n"
+"ﻦﻣ ﻦﻜّﻤﺘﻳ ﻥﺃ ﻞﺒﻗ ﺓﺪﻳﺪﺠﻟﺍ ﻁﻭﺮﺸﻟﺎﺑ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻢﻠﻌﻳُﻭ ،ﺎﻫﺭﺍﺪﺻﺇ\n"
+".ﺍﺩًﺪﺠﻣ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:20
 msgid ""
 " 5. Process personal data in accordance with the Lobby Privacy Policy, the General Data"
 " Protection Regulation (GDPR) and the Children's Online Privacy Protection Act (COPPA) "
 "where applicable."
-msgstr ".ﻚﻟﺫ ﻖﺒﻄﻨﻳ ﺎﻤﺜﻴﺣ (COPPA) ﺖﻧﺮﺘﻧﻹﺍ ﻰﻠﻋ ﻝﺎﻔﻃﻷﺍ ﺔﻴﺻﻮﺼﺧ ﺔﻳﺎﻤﺣ ﻥﻮﻧﺎﻗﻭ (GDPR) ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﻳﺎﻤﺤﻟ ﺔﻣﺎﻌﻟﺍ ﺔﺤﺋﻼﻟﺍﻭ ﺔﻫﺩﺮﻟﺍ ﺔﻴﺻﻮﺼﺧ ﺔﺳﺎﻴﺳ ﻖﻓﻭ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ .5 "
+msgstr ""
+"ﺔﺤﺋﻼﻟﺍﻭ ﺔﻫﺩﺮﻟﺍ ﺔﻴﺻﻮﺼﺧ ﺔﺳﺎﻴﺳ ﻖﻓﻭ ﺔﻴﺼﺨﺸﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﺠﻟﺎﻌﻣ .5\n"
+"ﻰﻠﻋ ﻝﺎﻔﻃﻷﺍ ﺔﻴﺻﻮﺼﺧ ﺔﻳﺎﻤﺣ ﻥﻮﻧﺎﻗﻭ (GDPR) ﺕﺎﻧﺎﻴﺒﻟﺍ ﺔﻳﺎﻤﺤﻟ ﺔﻣﺎﻌﻟﺍ\n"
+".ﻚﻟﺫ ﻖﺒﻄﻨﻳ ﺎﻤﺜﻴﺣ (COPPA) ﺖﻧﺮﺘﻧﻹﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Service.txt:22
 msgid ""
 "If parts of the terms are held to be illegal or otherwise unenforceable, the remainder "
 "of the terms shall still apply ('severability')."
-msgstr ".(«ﻞﺼﻔﻟﺍ ﺔﻴﻠﺑﺎﻗ») ﺔﻳﺭﺎﺳ ﻁﻭﺮﺸﻟﺍ ﺔﻴﻘﺑ ﻞﻈﺗ ،ﺮﺧﺁ ﻮﺤﻧ ﻰﻠﻋ ﺫﺎﻔﻧﻺﻟ ﺔﻠﺑﺎﻗ ﺮﻴﻏ ﻭﺃ ﺔﻴﻧﻮﻧﺎﻗ ﺮﻴﻏ ﻁﻭﺮﺸﻟﺍ ﻦﻣ ﺀﺍﺰﺟﺃ ﻥﺄﺑ ﻢﻜﺣُ ﺍﺫﺇ"
+msgstr ""
+"ﺫﺎﻔﻧﻺﻟ ﺔﻠﺑﺎﻗ ﺮﻴﻏ ﻭﺃ ﺔﻴﻧﻮﻧﺎﻗ ﺮﻴﻏ ﻁﻭﺮﺸﻟﺍ ﻦﻣ ﺀﺍﺰﺟﺃ ﻥﺄﺑ ﻢﻜﺣُ ﺍﺫﺇ\n"
+".(«ﻞﺼﻔﻟﺍ ﺔﻴﻠﺑﺎﻗ») ﺔﻳﺭﺎﺳ ﻁﻭﺮﺸﻟﺍ ﺔﻴﻘﺑ ﻞﻈﺗ ،ﺮﺧﺁ ﻮﺤﻧ ﻰﻠﻋ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:1
 msgid "[font=\"sans-bold-18\"]0 A.D. Empires Ascendant Multiplayer Lobby Terms of Use[/font]"
@@ -1160,19 +1307,25 @@ msgstr "[font=\"sans-bold-18\"]A.D. Empires Ascendant 0 ﻲﻓ ﻲﻋﺎﻤﺠ�
 msgid ""
 " 1. a. Only create one account per person on the service unless authorized by Wildfire "
 "Games."
-msgstr ".ﻚﻟﺫ ﺮﻴﻐﺑ Wildfire Games ﻥﺫﺄﺗ ﻢﻟ ﺎﻣ ﺔﻣﺪﺨﻟﺍ ﻲﻓ ﺺﺨﺷ ﻞﻜﻟ ﻂﻘﻓ ﺪﺣﺍﻭ ﺏﺎﺴﺣ ﺀﺎﺸﻧﺇ .ﺃ .1 "
+msgstr ""
+"ﻥﺫﺄﺗ ﻢﻟ ﺎﻣ ﺔﻣﺪﺨﻟﺍ ﻲﻓ ﺺﺨﺷ ﻞﻜﻟ ﻂﻘﻓ ﺪﺣﺍﻭ ﺏﺎﺴﺣ ﺀﺎﺸﻧﺇ .ﺃ .1\n"
+".ﻚﻟﺫ ﺮﻴﻐﺑ Wildfire Games"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:7
 msgid ""
 "    b. Not share your account with anyone and not publish or divulge to anyone the "
 "account password."
-msgstr ".ﺺﺨﺷ ﻱﻷ ﺎﻬﺋﺎﺸﻓﺇ ﻭﺃ ﺏﺎﺴﺤﻟﺍ ﺭﻭﺮﻣ ﺔﻤﻠﻛ ﺮﺸﻧ ﻡﺪﻋﻭ ﺺﺨﺷ ﻱﺃ ﻊﻣ ﻚﺑﺎﺴﺣ ﺔﻛﺭﺎﺸﻣ ﻡﺪﻋ .ﺏ    "
+msgstr ""
+"ﻭﺃ ﺏﺎﺴﺤﻟﺍ ﺭﻭﺮﻣ ﺔﻤﻠﻛ ﺮﺸﻧ ﻡﺪﻋﻭ ﺺﺨﺷ ﻱﺃ ﻊﻣ ﻚﺑﺎﺴﺣ ﺔﻛﺭﺎﺸﻣ ﻡﺪﻋ .ﺏ\n"
+".ﺺﺨﺷ ﻱﻷ ﺎﻬﺋﺎﺸﻓﺇ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:8
 msgid ""
 " 2. Not impersonate other users of the service and only use your registered username in"
 " multiplayer matches."
-msgstr ".ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﻂﻘﻓ ﻚﺑ ﺹﺎﺨﻟﺍ ﻞﺠّﺴﻤﻟﺍ ﻡﺪﺨﺘﺴﻤﻟﺍ ﻢﺳﺍ ﻡﺍﺪﺨﺘﺳﺍﻭ ﺔﻣﺪﺨﻠﻟ ﻦﻳﺮﺧﺁ ﻦﻴﻣﺪﺨﺘﺴﻣ ﺔﻴﺼﺨﺷ ﻝﺎﺤﺘﻧﺍ ﻡﺪﻋ .2 "
+msgstr ""
+"ﻢﺳﺍ ﻡﺍﺪﺨﺘﺳﺍﻭ ﺔﻣﺪﺨﻠﻟ ﻦﻳﺮﺧﺁ ﻦﻴﻣﺪﺨﺘﺴﻣ ﺔﻴﺼﺨﺷ ﻝﺎﺤﺘﻧﺍ ﻡﺪﻋ .2\n"
+".ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﻂﻘﻓ ﻚﺑ ﺹﺎﺨﻟﺍ ﻞﺠّﺴﻤﻟﺍ ﻡﺪﺨﺘﺴﻤﻟﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:9
 msgid " 3. Not post profanity, pejorative terms or pornographic content."
@@ -1182,14 +1335,21 @@ msgstr ".ﻲﺣﺎﺑﺇ ﻯﻮﺘﺤﻣ ﻭﺃ ﺔﻳﺮﻴﻘﺤﺗ ﺕﺍﺭ�
 msgid ""
 " 4. Not harass, harm, intimidate, discriminate, threaten, defame, cause damage to "
 "others or purposefully demean the worth of others using this service."
-msgstr ".ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﺪًﻤﻋ ﻢﻬﺘﻤﻴﻗ ﻦﻣ ﻂّﺤﻟﺍ ﻭﺃ ﻢﻬﻟ ﺭﺮﻀﺑ ﺐﺒﺴﺘﻟﺍ ﻭﺃ ﻢﻬﺑ ﺮﻴﻬﺸﺘﻟﺍ ﻭﺃ ﻢﻫﺪﻳﺪﻬﺗ ﻭﺃ ﻢﻫﺪﺿ ﺰﻴﻴﻤﺘﻟﺍ ﻭﺃ ﻢﻬﻔﻳﻮﺨﺗ ﻭﺃ ﻢﻬﺋﺍﺬﻳﺇ ﻭﺃ ﻦﻳﺮﺧﻵﺍ ﺔﻘﻳﺎﻀﻣ ﻡﺪﻋ .4 "
+msgstr ""
+"ﻭﺃ ﻢﻫﺪﺿ ﺰﻴﻴﻤﺘﻟﺍ ﻭﺃ ﻢﻬﻔﻳﻮﺨﺗ ﻭﺃ ﻢﻬﺋﺍﺬﻳﺇ ﻭﺃ ﻦﻳﺮﺧﻵﺍ ﺔﻘﻳﺎﻀﻣ ﻡﺪﻋ .4\n"
+"ﻢﻬﺘﻤﻴﻗ ﻦﻣ ﻂّﺤﻟﺍ ﻭﺃ ﻢﻬﻟ ﺭﺮﻀﺑ ﺐﺒﺴﺘﻟﺍ ﻭﺃ ﻢﻬﺑ ﺮﻴﻬﺸﺘﻟﺍ ﻭﺃ ﻢﻫﺪﻳﺪﻬﺗ\n"
+".ﺔﻣﺪﺨﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﺪًﻤﻋ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:11
 msgid ""
 " 5. Not violate the privacy of others by disclosing personally identifiable information"
 " (for example real name, location, ID) or private details (for example social media or "
 "messenger account names) of others without their consent."
-msgstr ".ﻢﻬﺘﻘﻓﺍﻮﻣ ﻥﻭﺩ ﻦﻳﺮﺧﻶﻟ (ﺔﻠﺳﺍﺮﻤﻟﺍ ﻭﺃ ﻲﻋﺎﻤﺘﺟﻻﺍ ﻞﺻﺍﻮﺘﻟﺍ ﻞﺋﺎﺳﻭ ﺕﺎﺑﺎﺴﺣ ﺀﺎﻤﺳﺃ ﻞﺜﻣ) ﺔﺻﺎﺧ ﻞﻴﺻﺎﻔﺗ ﻭﺃ (ﺔﻳﻮﻬﻟﺍ ﻭﺃ ﻊﻗﻮﻤﻟﺍ ﻭﺃ ﻲﻘﻴﻘﺤﻟﺍ ﻢﺳﻻﺍ ﻞﺜﻣ) ﺔﻴﺼﺨﺷ ﻒﻳﺮﻌﺗ ﺕﺎﻣﻮﻠﻌﻣ ﻒﺸﻜﺑ ﻦﻳﺮﺧﻵﺍ ﺔﻴﺻﻮﺼﺧ ﻙﺎﻬﺘﻧﺍ ﻡﺪﻋ .5 "
+msgstr ""
+"ﻞﺜﻣ) ﺔﻴﺼﺨﺷ ﻒﻳﺮﻌﺗ ﺕﺎﻣﻮﻠﻌﻣ ﻒﺸﻜﺑ ﻦﻳﺮﺧﻵﺍ ﺔﻴﺻﻮﺼﺧ ﻙﺎﻬﺘﻧﺍ ﻡﺪﻋ .5\n"
+"ﺀﺎﻤﺳﺃ ﻞﺜﻣ) ﺔﺻﺎﺧ ﻞﻴﺻﺎﻔﺗ ﻭﺃ (ﺔﻳﻮﻬﻟﺍ ﻭﺃ ﻊﻗﻮﻤﻟﺍ ﻭﺃ ﻲﻘﻴﻘﺤﻟﺍ ﻢﺳﻻﺍ\n"
+"ﻥﻭﺩ ﻦﻳﺮﺧﻶﻟ (ﺔﻠﺳﺍﺮﻤﻟﺍ ﻭﺃ ﻲﻋﺎﻤﺘﺟﻻﺍ ﻞﺻﺍﻮﺘﻟﺍ ﻞﺋﺎﺳﻭ ﺕﺎﺑﺎﺴﺣ\n"
+".ﻢﻬﺘﻘﻓﺍﻮﻣ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:12
 msgid " 6. Not incite violence or promote illegal acts."
@@ -1201,29 +1361,42 @@ msgid ""
 "statistics which impact it. (Examples of this are, but are not limited to: cheating in "
 "ranked games, reverse engineering the service, and taking advantage of other users of "
 "the service.)"
-msgstr "(.ﺔﻣﺪﺨﻠﻟ ﻦﻳﺮﺧﺁ ﻦﻴﻣﺪﺨﺘﺴﻣ ﻝﻼﻐﺘﺳﺍﻭ ،ﺔﻣﺪﺨﻠﻟ ﺔﻴﺴﻜﻌﻟﺍ ﺔﺳﺪﻨﻬﻟﺍﻭ ،ﺔﻔﻨّﺼﻤﻟﺍ ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻲﻓ ﺶﻐﻟﺍ :ﺮﺼﺤﻟﺍ ﻻ ﻝﺎﺜﻤﻟﺍ ﻞﻴﺒﺳ ﻰﻠﻋ ،ﻚﻟﺫ ﺔﻠﺜﻣﺃ ﻦﻣ) .ﺔﻌﻨﻄﺼﻣ ﺓﺭﻮﺼﺑ ﻪﻴﻓ ﺓﺮﺛﺆﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣﻹﺍ ﻦﻣ ﻱﺃ ﻭﺃ ﺔﻣﺪﺨﻠﻟ ﻡﺪﺨﺘﺴﻣ ﻱﺃ ﻒﻴﻨﺼﺗ ﻞﻳﺪﻌﺗ ﺔﻟﻭﺎﺤﻣ ﻡﺪﻋ .7 "
+msgstr ""
+"ﺕﺎﻴﺋﺎﺼﺣﻹﺍ ﻦﻣ ﻱﺃ ﻭﺃ ﺔﻣﺪﺨﻠﻟ ﻡﺪﺨﺘﺴﻣ ﻱﺃ ﻒﻴﻨﺼﺗ ﻞﻳﺪﻌﺗ ﺔﻟﻭﺎﺤﻣ ﻡﺪﻋ .7\n"
+"ﻻ ﻝﺎﺜﻤﻟﺍ ﻞﻴﺒﺳ ﻰﻠﻋ ،ﻚﻟﺫ ﺔﻠﺜﻣﺃ ﻦﻣ) .ﺔﻌﻨﻄﺼﻣ ﺓﺭﻮﺼﺑ ﻪﻴﻓ ﺓﺮﺛﺆﻤﻟﺍ\n"
+"،ﺔﻣﺪﺨﻠﻟ ﺔﻴﺴﻜﻌﻟﺍ ﺔﺳﺪﻨﻬﻟﺍﻭ ،ﺔﻔﻨّﺼﻤﻟﺍ ﺕﺎﻳﺭﺎﺒﻤﻟﺍ ﻲﻓ ﺶﻐﻟﺍ :ﺮﺼﺤﻟﺍ\n"
+"(.ﺔﻣﺪﺨﻠﻟ ﻦﻳﺮﺧﺁ ﻦﻴﻣﺪﺨﺘﺴﻣ ﻝﻼﻐﺘﺳﺍﻭ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:14
 msgid ""
 " 8. Not undermine the intended gameplay or purposefully gain unfair advantages in "
 "multiplayer matches (for example cheating, using exploits or bugs)."
-msgstr ".(ﺀﺎﻄﺧﻷﺍ ﻭﺃ ﺕﺍﺮﻐﺜﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻭﺃ ﺶﻐﻟﺍ ﻞﺜﻣ) ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﺍﺪًﻤﻋ ﺔﻟﺩﺎﻋ ﺮﻴﻏ ﺎﻳﺍﺰﻣ ﺏﺎﺴﺘﻛﺍ ﻭﺃ ﺩﻮﺼﻘﻤﻟﺍ ﺐﻌﻠﻟﺍ ﺏﻮﻠﺳﺃ ﺾﻳﻮﻘﺗ ﻡﺪﻋ .8 "
+msgstr ""
+"ﺔﻟﺩﺎﻋ ﺮﻴﻏ ﺎﻳﺍﺰﻣ ﺏﺎﺴﺘﻛﺍ ﻭﺃ ﺩﻮﺼﻘﻤﻟﺍ ﺐﻌﻠﻟﺍ ﺏﻮﻠﺳﺃ ﺾﻳﻮﻘﺗ ﻡﺪﻋ .8\n"
+"ﻭﺃ ﺕﺍﺮﻐﺜﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻭﺃ ﺶﻐﻟﺍ ﻞﺜﻣ) ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻲﻓ ﺍﺪًﻤﻋ\n"
+".(ﺀﺎﻄﺧﻷﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:15
 msgid " 9. Not spam the service and not post large amounts of repetitive or unwanted messages."
-msgstr ".ﺔﺑﻮﻏﺮﻤﻟﺍ ﺮﻴﻏ ﻭﺃ ﺓﺭﺮﻜﺘﻤﻟﺍ ﻞﺋﺎﺳﺮﻟﺍ ﻦﻣ ﺓﺮﻴﺒﻛ ﺕﺎﻴﻤﻛ ﺮﺸﻧ ﻡﺪﻋﻭ ﺔﺠﻋﺰﻤﻟﺍ ﻞﺋﺎﺳﺮﻟﺎﺑ ﺔﻣﺪﺨﻟﺍ ﻕﺍﺮﻏﺇ ﻡﺪﻋ .9 "
+msgstr ""
+"ﻦﻣ ﺓﺮﻴﺒﻛ ﺕﺎﻴﻤﻛ ﺮﺸﻧ ﻡﺪﻋﻭ ﺔﺠﻋﺰﻤﻟﺍ ﻞﺋﺎﺳﺮﻟﺎﺑ ﺔﻣﺪﺨﻟﺍ ﻕﺍﺮﻏﺇ ﻡﺪﻋ .9\n"
+".ﺔﺑﻮﻏﺮﻤﻟﺍ ﺮﻴﻏ ﻭﺃ ﺓﺭﺮﻜﺘﻤﻟﺍ ﻞﺋﺎﺳﺮﻟﺍ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:16
 msgid ""
 "10. Not use the service to promote specific goods, services, or products unless "
 "authorized by Wildfire Games."
-msgstr ".ﻚﻟﺬﺑ Wildfire Games ﻥﺫﺄﺗ ﻢﻟ ﺎﻣ ﺓﺩﺪﺤﻣ ﺕﺎﺠﺘﻨﻣ ﻭﺃ ﺕﺎﻣﺪﺧ ﻭﺃ ﻊﻠﺴﻟ ﺞﻳﻭﺮﺘﻠﻟ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻡﺪﻋ .10"
+msgstr ""
+"ﺓﺩﺪﺤﻣ ﺕﺎﺠﺘﻨﻣ ﻭﺃ ﺕﺎﻣﺪﺧ ﻭﺃ ﻊﻠﺴﻟ ﺞﻳﻭﺮﺘﻠﻟ ﺔﻣﺪﺨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻡﺪﻋ .10\n"
+".ﻚﻟﺬﺑ Wildfire Games ﻥﺫﺄﺗ ﻢﻟ ﺎﻣ"
 
 #: gui/prelobby/common/terms/Terms_of_Use.txt:18
 msgid ""
 "If a moderator deems your behavior to be inconsistent with these terms, your account "
 "may be restricted, suspended or terminated."
-msgstr ".ﻰﻬﻨﻳُ ﻭﺃ ﻖﻠَّﻌﻳُ ﻭﺃ ﻚﺑﺎﺴﺣ ﺪﻴَّﻘﻳُ ﺪﻘﻓ ،ﻁﻭﺮﺸﻟﺍ ﻩﺬﻫ ﻊﻣ ﻖﺴﺘﻳ ﻻ ﻚﻛﻮﻠﺳ ﻥﺃ ﻑﺮﺸﻣ ﻯﺃﺭ ﺍﺫﺇ"
+msgstr ""
+"ﻚﺑﺎﺴﺣ ﺪﻴَّﻘﻳُ ﺪﻘﻓ ،ﻁﻭﺮﺸﻟﺍ ﻩﺬﻫ ﻊﻣ ﻖﺴﺘﻳ ﻻ ﻚﻛﻮﻠﺳ ﻥﺃ ﻑﺮﺸﻣ ﻯﺃﺭ ﺍﺫﺇ\n"
+".ﻰﻬﻨﻳُ ﻭﺃ ﻖﻠَّﻌﻳُ ﻭﺃ"
 
 #: gui/prelobby/common/terms/termslobby.js:9
 msgid "Terms of Service"

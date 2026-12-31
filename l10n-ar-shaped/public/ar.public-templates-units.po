@@ -636,7 +636,9 @@ msgstr "ﺔﻳﺭﺎﻧ ﺔﻨﻴﻔﺳ"
 msgid ""
 "Counters: 3× vs Ships and Buildings. Cannot be garrisoned, and, after ignition, cannot "
 "be repaired. Strong against Ram Ships."
-msgstr ".ﻡﺪﺼﻟﺍ ﻦﻔﺳ ﺪﺿ ﺔﻳﻮﻗ .ﺎﻬﻟﺎﻌﺷﺇ ﺪﻌﺑ ﺎﻬﺣﻼﺻﺇ ﻻﻭ ،ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺣ ﻊﺿﻭ ﻦﻜﻤﻳ ﻻ .ﻲﻧﺎﺒﻤﻟﺍﻭ ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ"
+msgstr ""
+"ﻻﻭ ،ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺣ ﻊﺿﻭ ﻦﻜﻤﻳ ﻻ .ﻲﻧﺎﺒﻤﻟﺍﻭ ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ\n"
+".ﻡﺪﺼﻟﺍ ﻦﻔﺳ ﺪﺿ ﺔﻳﻮﻗ .ﺎﻬﻟﺎﻌﺷﺇ ﺪﻌﺑ ﺎﻬﺣﻼﺻﺇ"
 
 #: simulation/templates/template_unit_ship_fire.xml:53
 msgid "Fireship"
@@ -650,7 +652,9 @@ msgstr "ﺔﻴﺑﺮﺣ ﺔﻨﻴﻔﺳ"
 
 #: simulation/templates/template_unit_ship_fire.xml:84
 msgid "Add fuel to send the Fire Ship into a massive blaze, causing area damage."
-msgstr ".ﺔﻌﺳﺍﻭ ﺔﻘﻄﻨﻤﺑ ﺍﺭًﺮﺿ ﻖﺤﻠﻳُ ﻞﺋﺎﻫ ﺐﻴﻬﻟ ﻲﻓ ﺔﻳﺭﺎﻨﻟﺍ ﺔﻨﻴﻔﺴﻟﺍ ﻝﺎﻌﺷﻹ ﺩﻮﻗﻮﻟﺍ ﻒﺿﺃ"
+msgstr ""
+"ﺍﺭًﺮﺿ ﻖﺤﻠﻳُ ﻞﺋﺎﻫ ﺐﻴﻬﻟ ﻲﻓ ﺔﻳﺭﺎﻨﻟﺍ ﺔﻨﻴﻔﺴﻟﺍ ﻝﺎﻌﺷﻹ ﺩﻮﻗﻮﻟﺍ ﻒﺿﺃ\n"
+".ﺔﻌﺳﺍﻭ ﺔﻘﻄﻨﻤﺑ"
 
 #: simulation/templates/template_unit_ship_fishing.xml:5
 msgctxt "Name of an attack, usually the weapon."
@@ -678,7 +682,10 @@ msgstr "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
 msgid ""
 "Trade between docks. Garrison a Trader aboard for additional profit (+20% for each "
 "garrisoned). Gather profitable aquatic treasures. Improve sea trading at the Market."
-msgstr ".ﻕﻮﺴﻟﺍ ﻲﻓ ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻦﺴّﺣ .ﺔﺤﺑﺮﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺯﻮﻨﻛ ﻊﻤﺟﺍ .(ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺮﺟﺎﺗ ﻞﻛ ﻦﻋ +20%) ﻲﻓﺎﺿﺇ ﺢﺑﺮﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺍﺮًﺟﺎﺗ ﻊﺿ .ﺊﻧﺍﻮﻤﻟﺍ ﻦﻴﺑ ﺮﺟﺎﺗ"
+msgstr ""
+"+20%) ﻲﻓﺎﺿﺇ ﺢﺑﺮﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺍﺮًﺟﺎﺗ ﻊﺿ .ﺊﻧﺍﻮﻤﻟﺍ ﻦﻴﺑ ﺮﺟﺎﺗ\n"
+"ﺓﺭﺎﺠﺘﻟﺍ ﻦﺴّﺣ .ﺔﺤﺑﺮﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺯﻮﻨﻛ ﻊﻤﺟﺍ .(ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺮﺟﺎﺗ ﻞﻛ ﻦﻋ\n"
+".ﻕﻮﺴﻟﺍ ﻲﻓ ﺔﻳﺮﺤﺒﻟﺍ"
 
 #: simulation/templates/template_unit_ship_merchant.xml:21
 #: simulation/templates/template_unit_support_trader.xml:15
@@ -735,7 +742,9 @@ msgstr "ﻉﻼﻄﺘﺳﺍ ﺔﻨﻴﻔﺳ"
 
 #: simulation/templates/template_unit_ship_warship_scout.xml:34
 msgid "Counters: 3× vs Ships. Scout for coastlines. Garrison units for transport across water."
-msgstr ".ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿﻭ ،ﻞﺣﺍﻮﺴﻟﺍ ﻊﻠﻄﺘﺳﺍ .ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ"
+msgstr ""
+"ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿﻭ ،ﻞﺣﺍﻮﺴﻟﺍ ﻊﻠﻄﺘﺳﺍ .ﻦﻔﺴﻟﺍ ﺪﺿ ×3 :ﻕﻮّﻔﺘﻳ\n"
+".ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ"
 
 #: simulation/templates/template_unit_ship_warship_siege.xml:5
 #: simulation/templates/template_unit_siege_stonethrower.xml:5
@@ -749,7 +758,9 @@ msgstr "ﺭﺎﺼﺣ ﺔﻨﻴﻔﺳ"
 
 #: simulation/templates/template_unit_ship_warship_siege.xml:60
 msgid "Garrison units for transport across water. Good against Ships and Structures."
-msgstr ".ﻲﻧﺎﺒﻤﻟﺍﻭ ﻦﻔﺴﻟﺍ ﺪﺿ ﺔﻟﺎﻌّﻓ .ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ"
+msgstr ""
+"ﻦﻔﺴﻟﺍ ﺪﺿ ﺔﻟﺎﻌّﻓ .ﻩﺎﻴﻤﻟﺍ ﺮﺒﻋ ﺎﻬﻠﻘﻨﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﺿ\n"
+".ﻲﻧﺎﺒﻤﻟﺍﻭ"
 
 #: simulation/templates/template_unit_ship_warship_siege.xml:61
 msgid "NavalSiege"
@@ -1679,7 +1690,10 @@ msgid ""
 "Trade between docks. Garrison a Trader aboard for additional profit (+20% for each "
 "garrisoned). Gather profitable aquatic treasures. Carthaginians have +25% sea trading "
 "bonus."
-msgstr ".ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻲﻓ +25% ﺓﺄﻓﺎﻜﻣ ﻦﻴﻴﺟﺎﻃﺮﻘﻠﻟ .ﺔﺤﺑﺮﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺯﻮﻨﻛ ﻊﻤﺟﺍ .(ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺮﺟﺎﺗ ﻞﻛ ﻦﻋ +20%) ﻲﻓﺎﺿﺇ ﺢﺑﺮﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺍﺮًﺟﺎﺗ ﻊﺿ .ﺊﻧﺍﻮﻤﻟﺍ ﻦﻴﺑ ﺮﺟﺎﺗ"
+msgstr ""
+"+20%) ﻲﻓﺎﺿﺇ ﺢﺑﺮﻟ ﺔًﻴﻣﺎﺣ ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺍﺮًﺟﺎﺗ ﻊﺿ .ﺊﻧﺍﻮﻤﻟﺍ ﻦﻴﺑ ﺮﺟﺎﺗ\n"
+"ﻦﻴﻴﺟﺎﻃﺮﻘﻠﻟ .ﺔﺤﺑﺮﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺯﻮﻨﻛ ﻊﻤﺟﺍ .(ﺎﻬﻨﺘﻣ ﻰﻠﻋ ﺮﺟﺎﺗ ﻞﻛ ﻦﻋ\n"
+".ﺔﻳﺮﺤﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻲﻓ +25% ﺓﺄﻓﺎﻜﻣ"
 
 #: simulation/templates/units/cart/ship_scout.xml:9
 msgid "Du-Mašōt"
@@ -2702,7 +2716,9 @@ msgstr "ﺎﻳﺮﺒﻣﺎﻧﺎﻔﻳﺩ ﺎﻛﻮﺷﺃ"
 msgid ""
 "Hero Special: \"Edicts of Ashoka\" - Edict Pillars of Ashoka can be built during "
 "Ashoka's lifetime."
-msgstr ".ﺎﻛﻮﺷﺃ ﺓﺎﻴﺣ ﻲﻓ ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ ﺓﺪﻤﻋﺃ ﺀﺎﻨﺑ ﻦﻜﻤﻳ — «ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ» :ﻞﻄﺒﻟﺍ ﺔﻴﺻﺎﺧ"
+msgstr ""
+"ﻲﻓ ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ ﺓﺪﻤﻋﺃ ﺀﺎﻨﺑ ﻦﻜﻤﻳ — «ﺎﻛﻮﺷﺃ ﻢﻴﺳﺍﺮﻣ» :ﻞﻄﺒﻟﺍ ﺔﻴﺻﺎﺧ\n"
+".ﺎﻛﻮﺷﺃ ﺓﺎﻴﺣ"
 
 #: simulation/templates/units/maur/hero_chanakya.xml:9
 msgid "Acharya Chanakya"
@@ -3065,7 +3081,9 @@ msgstr "ﻲﻣﺍﺭﺁ ﻡﻭﺭﺎﻜﻣﺎﺗ"
 msgid ""
 "Trade resources between your own markets and those of your allies. Persians have a +25%"
 " land trading bonus."
-msgstr ".ﺔﻳﺮﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ ﻲﻓ +25% ﺓﺄﻓﺎﻜﻣ ﺱﺮﻔﻠﻟ .ﻚﺋﺎﻔﻠﺣ ﻕﺍﻮﺳﺃﻭ ﻚﻗﺍﻮﺳﺃ ﻦﻴﺑ ﺩﺭﺍﻮﻤﻟﺎﺑ ﺮﺟﺎﺗ"
+msgstr ""
+"ﻲﻓ +25% ﺓﺄﻓﺎﻜﻣ ﺱﺮﻔﻠﻟ .ﻚﺋﺎﻔﻠﺣ ﻕﺍﻮﺳﺃﻭ ﻚﻗﺍﻮﺳﺃ ﻦﻴﺑ ﺩﺭﺍﻮﻤﻟﺎﺑ ﺮﺟﺎﺗ\n"
+".ﺔﻳﺮﺒﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ"
 
 #: simulation/templates/units/pirates/ship_arrow.xml:8
 msgid "Rhodian Marauder"
@@ -3374,7 +3392,9 @@ msgstr "ﺱﻮﻧﺎﻳﺭﻮﺘﻳﺮﺑ"
 msgid ""
 "Centurions may be promoted from elite melee citizen infantry, and train from the "
 "Fortress after Marian Reforms."
-msgstr ".ﺱﻮﻳﺭﺎﻣ ﺕﺎﺣﻼﺻﺇ ﺪﻌﺑ ﻦﺼﺤﻟﺍ ﻦﻣ ﻢﻬﺒﻳﺭﺪﺗﻭ ،ﺔﺒﺨﻨﻟﺍ ﺔﺒﺗﺭ ﻦﻣ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻠﻟ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ"
+msgstr ""
+"ﺔﺒﺗﺭ ﻦﻣ ﺐﻳﺮﻘﻟﺍ ﻝﺎﺘﻘﻠﻟ ﻦﻴﻨﻃﺍﻮﻤﻟﺍ ﺓﺎﺸﻣ ﻦﻣ ﺔﺋﺎﻤﻟﺍ ﺓﺩﺎﻗ ﺔﻴﻗﺮﺗ ﻦﻜﻤﻳ\n"
+".ﺱﻮﻳﺭﺎﻣ ﺕﺎﺣﻼﺻﺇ ﺪﻌﺑ ﻦﺼﺤﻟﺍ ﻦﻣ ﻢﻬﺒﻳﺭﺪﺗﻭ ،ﺔﺒﺨﻨﻟﺍ"
 
 #: simulation/templates/units/rome/champion_infantry_swordsman_centurion.xml:25
 msgid "Centurion"

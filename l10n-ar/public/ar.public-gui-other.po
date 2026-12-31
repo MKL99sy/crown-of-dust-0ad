@@ -27,7 +27,7 @@ msgstr "%(userDesc)s - %(templateName)s"
 #: gui/common/color.js:181
 #, javascript-format
 msgid "Unassigned hotkey: %(hotkeyName)s"
-msgstr "مفتاح اختصار غير معيّن: %(hotkeyName)s"
+msgstr "لمسة سريعة غير معيّن: %(hotkeyName)s"
 
 #: gui/common/color.js:198
 #, javascript-format
@@ -1234,12 +1234,12 @@ msgstr "%(resourceIcon)s %(minimum)s إلى %(resourceIcon)s %(maximum)s"
 #: gui/common/tooltips.js:948
 #, javascript-format
 msgid "Walls:  %(costs)s"
-msgstr "الأسوار:  %(costs)s"
+msgstr "الأسوار: %(costs)s"
 
 #: gui/common/tooltips.js:949
 #, javascript-format
 msgid "Towers:  %(costs)s"
-msgstr "الأبراج:  %(costs)s"
+msgstr "الأبراج: %(costs)s"
 
 #. Translation: Label in tooltip showing cost of a unit, structure or technology.
 #: gui/common/tooltips.js:957
@@ -1370,19 +1370,19 @@ msgstr "يستقبل:"
 #. element will center the view on the selected entity.
 #: gui/common/tooltips.js:1226
 msgid "Left-click to focus."
-msgstr "انقر بالزر الأيسر لتركيز الكاميرا عليها."
+msgstr "انقر لتركيز الكاميرا عليها."
 
 #. Translation: Appears in a tooltip to indicate that left-clicking the corresponding GUI
 #. element will make the camera follow the selected unit.
 #: gui/common/tooltips.js:1232
 msgid "Left-click to follow."
-msgstr "انقر بالزر الأيسر لمتابعتها."
+msgstr "انقر لمتابعتها."
 
 #. Translation: Appears in a tooltip to indicate that right-clicking the corresponding GUI
 #. element will open the Template Details GUI page.
 #: gui/common/tooltips.js:1238
 msgid "Right-click for more information."
-msgstr "انقر بالزر الأيمن لعرض مزيد من المعلومات."
+msgstr "انقر مطوّلًا لعرض مزيد من المعلومات."
 
 #. Translation: Appears in a tooltip to indicate that clicking the corresponding GUI element
 #. will open the Template Details GUI page.
@@ -2002,7 +2002,7 @@ msgstr "رغم أن مستوى الذكاء الاصطناعي الافتراض�
 
 #: gui/hotkeys/HotkeyMetadata.js:69
 msgid "Other Hotkeys"
-msgstr "مفاتيح اختصار أخرى"
+msgstr "إيماءات لمس أخرى"
 
 #: gui/hotkeys/HotkeyPicker.js:56
 #, javascript-format
@@ -2015,7 +2015,7 @@ msgstr " (استمر بالضغط للتسجيل)"
 
 #: gui/hotkeys/HotkeyPicker.js:73 gui/hotkeys/HotkeyPicker.js:104
 msgid "Enter new Hotkey, hold to register."
-msgstr "أدخل مفتاح اختصار جديدًا واستمر بالضغط لتسجيله."
+msgstr "أدخل لمسة سريعة جديدًا واستمر بالضغط لتسجيله."
 
 #: gui/hotkeys/HotkeyPicker.js:106
 msgctxt "Unassigned hotkey"
@@ -2028,17 +2028,19 @@ msgstr "قد يتعارض مع: "
 
 #: gui/hotkeys/HotkeysPage.js:75
 msgid "All Hotkeys"
-msgstr "جميع مفاتيح الاختصار"
+msgstr "جميع أزرار اللمس"
 
 #: gui/hotkeys/HotkeysPage.js:109
 msgid "All available hotkeys."
-msgstr "جميع مفاتيح الاختصار المتاحة."
+msgstr "جميع أزرار اللمس المتاحة."
 
 #: gui/hotkeys/HotkeysPage.js:147
 msgid ""
 "Reset all hotkeys to default values?\n"
 "WARNING: this cannot be reversed."
-msgstr "هل تريد إعادة تعيين جميع مفاتيح الاختصار إلى قيمها الافتراضية؟\nتحذير: لا يمكن التراجع عن هذا الإجراء."
+msgstr ""
+"هل تريد إعادة تعيين جميع أزرار اللمس إلى قيمها الافتراضية؟\n"
+"تحذير: لا يمكن التراجع عن هذا الإجراء."
 
 #: gui/hotkeys/HotkeysPage.js:148 gui/pregame/MainMenuItems.js:291
 #: gui/pregame/MainMenuItems.js:312
@@ -2085,23 +2087,23 @@ msgstr "ستضيع التغييرات غير المحفوظة"
 
 #: gui/hotkeys/hotkeys.xml:72
 msgid "Hotkey"
-msgstr "مفتاح الاختصار"
+msgstr "لمسة الزر"
 
 #: gui/hotkeys/hotkeys.xml:76
 msgid "Hotkey Description"
-msgstr "وصف مفتاح الاختصار"
+msgstr "وصف لمسة الزر"
 
 #: gui/hotkeys/hotkeys.xml:80
 msgid "Click on any mapping to modify it.\\n You may have up to 4 different hotkeys."
-msgstr "انقر على أي تعيين لتعديله.\\n يمكنك تعيين حتى 4 مفاتيح اختصار مختلفة."
+msgstr "انقر على أي تعيين لتعديله.\\n يمكنك تعيين حتى 4 إيماءات لمس مختلفة."
 
 #: gui/hotkeys/hotkeys.xml:90
 msgid "Click to set the hotkey"
-msgstr "انقر لتعيين مفتاح الاختصار"
+msgstr "انقر لتعيين لمسة الزر"
 
 #: gui/hotkeys/hotkeys.xml:94
 msgid "Click to delete the hotkey"
-msgstr "انقر لحذف مفتاح الاختصار"
+msgstr "انقر لحذف لمسة الزر"
 
 #: gui/hotkeys/hotkeys.xml:106 gui/locale/locale.xml:45
 #: gui/locale_advanced/locale_advanced.xml:74
@@ -2114,7 +2116,7 @@ msgstr "تطبيق التغييرات وإغلاق النافذة"
 
 #: gui/hotkeys/hotkeys.xml:112
 msgid "The hotkeys will not be modified"
-msgstr "إلغاء دون تعديل مفاتيح الاختصار"
+msgstr "إلغاء دون تعديل أزرار اللمس"
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2124,7 +2126,7 @@ msgstr "الكاميرا"
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
 msgid "Camera-related hotkeys."
-msgstr "مفاتيح الاختصار الخاصة بالكاميرا."
+msgstr "أزرار اللمس الخاصة بالكاميرا."
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2264,7 +2266,7 @@ msgstr "تحريك الكاميرا"
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
 msgid "Enable scrolling by moving the mouse."
-msgstr "تفعيل التمرير بتحريك الفأرة."
+msgstr "تفعيل التمرير بتحريك اللمس."
 
 #: gui/hotkeys/spec/camera.json
 msgctxt "hotkey metadata"
@@ -2459,12 +2461,12 @@ msgstr "تدوير الكاميرا عكس اتجاه عقارب الساعة"
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "General"
-msgstr "عام"
+msgstr "عام والتحكم"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "General hotkeys."
-msgstr "مفاتيح اختصار عامة."
+msgstr "إيماءات لمس عامة."
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
@@ -2579,14 +2581,14 @@ msgstr "قص النص المحدّد ونسخه إلى الحافظة."
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Custom exit to desktop"
-msgstr "الخروج إلى سطح المكتب (مفتاح مخصّص)"
+msgstr "الخروج من اللعبة"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid ""
 "Custom hotkey to trigger exit-to-desktop. The native hotkeys (Alt+F4 / Cmd+Q / etc.) "
 "are always active."
-msgstr "مفتاح اختصار مخصّص للخروج إلى سطح المكتب. مفاتيح النظام الأصلية (Alt+F4 / Cmd+Q / إلخ) تعمل دائمًا."
+msgstr "إجراء سريع مخصّص للخروج إلى سطح المكتب. مفاتيح النظام الأصلية (Alt+F4 / Cmd+Q / إلخ) تعمل دائمًا."
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
@@ -2711,12 +2713,12 @@ msgstr "نقل المؤشر إلى بداية الكلمة الواقعة يمي
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Toggle mouse grab"
-msgstr "حصر الفأرة في النافذة"
+msgstr "حصر اللمس في النافذة"
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Constrain to window boundaries or release the mouse."
-msgstr "حصر الفأرة داخل حدود النافذة أو تحريرها."
+msgstr "حصر اللمس داخل حدود النافذة أو تحريرها."
 
 #: gui/hotkeys/spec/gamesetup.json
 msgctxt "hotkey metadata"
@@ -2726,7 +2728,7 @@ msgstr "إعداد اللعبة"
 #: gui/hotkeys/spec/gamesetup.json
 msgctxt "hotkey metadata"
 msgid "Hotkeys active in the game setup screen."
-msgstr "مفاتيح الاختصار العاملة في شاشة إعداد اللعبة."
+msgstr "أزرار اللمس العاملة في شاشة إعداد اللعبة."
 
 #: gui/hotkeys/spec/gamesetup.json
 msgctxt "hotkey metadata"
@@ -2746,7 +2748,7 @@ msgstr "أثناء اللعب"
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "In-game hotkeys."
-msgstr "مفاتيح الاختصار أثناء اللعب."
+msgstr "أزرار اللمس أثناء اللعب."
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3168,7 +3170,7 @@ msgstr "إشارة تنبيه (استمر بالضغط)"
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "Set the cursor to Flare while this hotkey is pressed."
-msgstr "تحويل المؤشر إلى إشارة تنبيه ما دام مفتاح الاختصار مضغوطًا."
+msgstr "تحويل المؤشر إلى إشارة تنبيه ما دام لمسة الزر مضغوطًا."
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3178,7 +3180,7 @@ msgstr "إشارة تنبيه (وضع التبديل)"
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
 msgid "Set the cursor to Flare. The hotkey can be released."
-msgstr "تحويل المؤشر إلى إشارة تنبيه، ويمكن إفلات مفتاح الاختصار."
+msgstr "تحويل المؤشر إلى إشارة تنبيه، ويمكن إفلات لمسة الزر."
 
 #: gui/hotkeys/spec/ingame.json
 msgctxt "hotkey metadata"
@@ -3210,7 +3212,7 @@ msgstr "واجهة اللعب"
 #: gui/hotkeys/spec/ingamegui.json
 msgctxt "hotkey metadata"
 msgid "Hotkeys for the in-game user interface."
-msgstr "مفاتيح اختصار واجهة المستخدم أثناء اللعب."
+msgstr "إيماءات لمس واجهة المستخدم أثناء اللعب."
 
 #: gui/hotkeys/spec/ingamegui.json
 msgctxt "hotkey metadata"
@@ -3544,7 +3546,7 @@ msgstr "تحديد الوحدات"
 #: gui/hotkeys/spec/selection.json
 msgctxt "hotkey metadata"
 msgid "Hotkeys relating to modifying unit selection."
-msgstr "مفاتيح الاختصار الخاصة بتعديل تحديد الوحدات."
+msgstr "أزرار اللمس الخاصة بتعديل تحديد الوحدات."
 
 #: gui/hotkeys/spec/selection.json
 msgctxt "hotkey metadata"
@@ -4371,7 +4373,7 @@ msgstr "لديك تغييرات غير محفوظة. هل تريد إغلاق ه
 
 #: gui/options/options.json
 msgid "General"
-msgstr "عام"
+msgstr "عام والتحكم"
 
 #: gui/options/options.json
 msgid "Change general options."
@@ -4490,7 +4492,7 @@ msgstr "إظهار ملامح الوحدات الواقعة خلف المبان�
 
 #: gui/options/options.json
 msgid "Particles"
-msgstr "الجسيمات"
+msgstr "الجسيمات والمؤثرات"
 
 #: gui/options/options.json
 msgid "Enable particles."
@@ -4516,7 +4518,7 @@ msgstr "لتخفيف عبء المعالج، حدّد معدل العرض في �
 
 #: gui/options/options.json
 msgid "FPS throttling in games"
-msgstr "تحديد معدل الإطارات أثناء اللعب"
+msgstr "سقف الإطارات أثناء اللعب (FPS)"
 
 #: gui/options/options.json
 msgid ""
@@ -4534,15 +4536,15 @@ msgstr "250%"
 
 #: gui/options/options.json
 msgid "Mouse drag"
-msgstr "مسافة سحب الفأرة"
+msgstr "مسافة بدء السحب باللمس (بكسل)"
 
 #: gui/options/options.json
 msgid "Number of pixels the mouse can move before the action is considered a drag."
-msgstr "عدد البكسلات التي تتحركها الفأرة قبل أن يُعدّ الإجراء سحبًا."
+msgstr "عدد البكسلات التي تتحركها اللمس قبل أن يُعدّ الإجراء سحبًا."
 
 #: gui/options/options.json
 msgid "Mouse pan inverted"
-msgstr "عكس اتجاه تحريك الكاميرا بالفأرة"
+msgstr "عكس اتجاه سحب الكاميرا"
 
 #: gui/options/options.json
 msgid "Invert middle-click drag pan direction."
@@ -4550,7 +4552,7 @@ msgstr "عكس اتجاه تحريك الكاميرا عند السحب بالز
 
 #: gui/options/options.json
 msgid "Mouse pan speed"
-msgstr "سرعة تحريك الكاميرا بالفأرة"
+msgstr "حساسية تحريك الكاميرا (السحب)"
 
 #: gui/options/options.json
 msgid "Speed mouse pans the map when holding middle-click and dragging."
@@ -4558,21 +4560,21 @@ msgstr "سرعة تحريك الكاميرا على الخريطة عند الض
 
 #: gui/options/options.json
 msgid "Mouse grab in fullscreen"
-msgstr "حصر الفأرة في وضع ملء الشاشة"
+msgstr "حصر اللمس في وضع ملء الشاشة"
 
 #: gui/options/options.json
 msgid ""
 "Constrain mouse in the fullscreen mode to the window boundaries. It's used to avoid "
 "mouse going out of a display in case of multiple displays."
-msgstr "حصر مؤشر الفأرة داخل حدود النافذة في وضع ملء الشاشة، لمنع خروجه من الشاشة عند استخدام شاشات متعددة."
+msgstr "حصر لمستك داخل حدود النافذة في وضع ملء الشاشة، لمنع خروجه من الشاشة عند استخدام شاشات متعددة."
 
 #: gui/options/options.json
 msgid "Mouse grab in window mode"
-msgstr "حصر الفأرة في وضع النافذة"
+msgstr "حصر اللمس في وضع النافذة"
 
 #: gui/options/options.json
 msgid "Constrain mouse in the window mode to the window boundaries."
-msgstr "حصر مؤشر الفأرة داخل حدود النافذة في وضع النافذة."
+msgstr "حصر لمستك داخل حدود النافذة في وضع النافذة."
 
 #: gui/options/options.json
 msgid "Graphics (advanced)"
@@ -4846,7 +4848,7 @@ msgstr "إخفاء الظلال التي تتجاوز مسافة معينة من
 
 #: gui/options/options.json
 msgid "Water effects"
-msgstr "تأثيرات الماء"
+msgstr "تأثيرات المياه"
 
 #: gui/options/options.json
 msgid ""
@@ -4943,7 +4945,7 @@ msgstr "تعديل خيارات الصوت."
 
 #: gui/options/options.json
 msgid "Master volume"
-msgstr "مستوى الصوت الرئيسي"
+msgstr "مستوى الصوت العام"
 
 #: gui/options/options.json
 msgid "Master audio gain."
@@ -4951,7 +4953,7 @@ msgstr "ضبط مستوى الصوت الرئيسي."
 
 #: gui/options/options.json
 msgid "Music volume"
-msgstr "مستوى الموسيقى"
+msgstr "صوت الموسيقى"
 
 #: gui/options/options.json
 msgid "In game music gain."
@@ -4967,7 +4969,7 @@ msgstr "ضبط مستوى الأصوات المحيطة في اللعبة."
 
 #: gui/options/options.json
 msgid "Action volume"
-msgstr "مستوى أصوات الأفعال"
+msgstr "صوت المعركة والمؤثرات"
 
 #: gui/options/options.json
 msgid "In game unit action sound gain."
@@ -4975,7 +4977,7 @@ msgstr "ضبط مستوى أصوات أفعال الوحدات في اللعبة
 
 #: gui/options/options.json
 msgid "UI volume"
-msgstr "مستوى أصوات الواجهة"
+msgstr "صوت أزرار الواجهة"
 
 #: gui/options/options.json
 msgid "UI sound gain."
@@ -5363,7 +5365,7 @@ msgstr "تنازلي"
 
 #: gui/options/options.json
 msgid "FPS overlay"
-msgstr "عدّاد الإطارات"
+msgstr "إظهار عدّاد الإطارات (FPS)"
 
 #: gui/options/options.json
 msgid "Show frames per second in top right corner."
@@ -5433,7 +5435,7 @@ msgstr "إظهار مدى الهجوم"
 msgid ""
 "Display the attack range of selected defensive structures. (It can also be toggled with"
 " the hotkey during a game)."
-msgstr "إظهار مدى هجوم المباني الدفاعية المحدّدة. (ويمكن إظهاره أو إخفاؤه بمفتاح الاختصار أثناء اللعب)."
+msgstr "إظهار مدى هجوم المباني الدفاعية المحدّدة. (ويمكن إظهاره أو إخفاؤه بلمسة الزر أثناء اللعب)."
 
 #: gui/options/options.json
 msgid "Aura range visualization"
@@ -5443,7 +5445,7 @@ msgstr "إظهار مدى الهالة"
 msgid ""
 "Display the range of auras of selected units and structures. (It can also be toggled "
 "with the hotkey during a game)."
-msgstr "إظهار مدى هالات الوحدات والمباني المحدّدة. (ويمكن إظهاره أو إخفاؤه بمفتاح الاختصار أثناء اللعب)."
+msgstr "إظهار مدى هالات الوحدات والمباني المحدّدة. (ويمكن إظهاره أو إخفاؤه بلمسة الزر أثناء اللعب)."
 
 #: gui/options/options.json
 msgid "Heal range visualization"
@@ -5453,7 +5455,7 @@ msgstr "إظهار مدى العلاج"
 msgid ""
 "Display the healing range of selected units. (It can also be toggled with the hotkey "
 "during a game)."
-msgstr "إظهار مدى علاج الوحدات المحدّدة. (ويمكن إظهاره أو إخفاؤه بمفتاح الاختصار أثناء اللعب)."
+msgstr "إظهار مدى علاج الوحدات المحدّدة. (ويمكن إظهاره أو إخفاؤه بلمسة الزر أثناء اللعب)."
 
 #: gui/options/options.json
 msgid "Diplomacy colors: self"
@@ -5503,7 +5505,7 @@ msgstr "حدّ صحة الوحدة الجريحة"
 msgid ""
 "The wounded unit hotkey considers the selected units as wounded if their health "
 "percentage falls below this number."
-msgstr "يعدّ مفتاح اختصار الوحدات الجريحة الوحدةَ جريحةً إذا انخفضت نسبة صحتها عن هذه القيمة."
+msgstr "يعدّ لمسة سريعة الوحدات الجريحة الوحدةَ جريحةً إذا انخفضت نسبة صحتها عن هذه القيمة."
 
 #: gui/options/options.json
 msgid "Batch training size"
@@ -5535,7 +5537,7 @@ msgstr "مفتاح تفعيل المحاذاة"
 
 #: gui/options/options.json
 msgid "New structures are aligned with nearby structures while pressing the hotkey."
-msgstr "تُحاذى المباني الجديدة مع المباني المجاورة ما دام مفتاح الاختصار مضغوطًا."
+msgstr "تُحاذى المباني الجديدة مع المباني المجاورة ما دام لمسة الزر مضغوطًا."
 
 #: gui/options/options.json
 msgid "Hotkey to disable snapping"
@@ -5543,7 +5545,7 @@ msgstr "مفتاح تعطيل المحاذاة"
 
 #: gui/options/options.json
 msgid "New structures are aligned with nearby structures unless the hotkey is pressed."
-msgstr "تُحاذى المباني الجديدة مع المباني المجاورة ما لم يكن مفتاح الاختصار مضغوطًا."
+msgstr "تُحاذى المباني الجديدة مع المباني المجاورة ما لم يكن لمسة الزر مضغوطًا."
 
 #: gui/options/options.json
 msgid "Control group membership"
@@ -5656,7 +5658,7 @@ msgstr "تفعيل الظلال."
 
 #: gui/options/options.json
 msgid "GUI scale"
-msgstr "حجم واجهة المستخدم"
+msgstr "حجم الواجهة والنصوص"
 
 #: gui/options/options.json
 msgid "2x"
@@ -5688,7 +5690,7 @@ msgstr "معطّل"
 
 #: gui/options/options.xml:15
 msgid "Game Options"
-msgstr "خيارات اللعبة"
+msgstr "إعدادات اللعبة"
 
 #: gui/options/options.xml:50
 msgid "Revert"
@@ -5885,11 +5887,11 @@ msgstr "ضبط إعدادات اللعبة."
 
 #: gui/hotkeys/hotkeys.xml:14 gui/pregame/MainMenuItems.js:246
 msgid "Hotkeys"
-msgstr "مفاتيح الاختصار"
+msgstr "أزرار اللمس"
 
 #: gui/pregame/MainMenuItems.js:247
 msgid "Adjust hotkeys."
-msgstr "ضبط مفاتيح الاختصار."
+msgstr "ضبط أزرار اللمس."
 
 #: gui/locale/locale.xml:14 gui/locale_advanced/locale_advanced.xml:14
 #: gui/pregame/MainMenuItems.js:253
@@ -6111,7 +6113,9 @@ msgstr "مكافآت المحامل الجنائزية"
 msgid ""
 "\n"
 "     %(description)s"
-msgstr "\n     %(description)s"
+msgstr ""
+"\n"
+" %(description)s"
 
 #. Translation: An entry in the CivInfo Page. The newline and indentation of the description
 #. is handled elsewhere.
@@ -6384,17 +6388,17 @@ msgstr "التدريب بالدفعات"
 msgid ""
 "Hold down the 'Batch Production' hotkey (by default SHIFT) while left-clicking on the "
 "desired unit on the training panel."
-msgstr "استمر بالضغط على مفتاح اختصار «التدريب بالدفعات» (SHIFT افتراضيًا) أثناء النقر بالزر الأيسر على الوحدة المطلوبة في لوحة التدريب."
+msgstr "استمر بالضغط على لمسة سريعة «التدريب بالدفعات» (SHIFT افتراضيًا) أثناء النقر على الوحدة المطلوبة في لوحة التدريب."
 
 #: gui/reference/tips/texts/batch_training.txt:3
 msgid "Left-click repeatedly to add the same number of units to the batch every time."
-msgstr "انقر بالزر الأيسر مرارًا لإضافة العدد نفسه من الوحدات إلى الدفعة في كل مرة."
+msgstr "انقر مرارًا لإضافة العدد نفسه من الوحدات إلى الدفعة في كل مرة."
 
 #: gui/reference/tips/texts/batch_training.txt:4
 msgid ""
 "Customize the default batch size in the game options or scroll on the mousewheel while "
 "pressing the said hotkey to temporarily adjust it during a game."
-msgstr "يمكنك ضبط حجم الدفعة الافتراضي في خيارات اللعبة، أو تمرير عجلة الفأرة مع الضغط على مفتاح الاختصار المذكور لتعديله مؤقتًا أثناء المباراة."
+msgstr "يمكنك ضبط حجم الدفعة الافتراضي في خيارات اللعبة، أو تمرير القرص بإصبعين مع الضغط على لمسة الزر المذكور لتعديله مؤقتًا أثناء المباراة."
 
 #: gui/reference/tips/texts/batch_training.txt:5
 msgid "Combine with the autoqueue for maximum efficiency."
@@ -6490,11 +6494,11 @@ msgstr "يمكنك التحكم في سهام المبنى بمعزل عن نق�
 msgid ""
 "Right-click with the hotkey \"Focus Fire\" (\"F\" by default) to direct all arrow fire "
 "to a target unit or building. (Left)"
-msgstr "انقر بالزر الأيمن مع الضغط على مفتاح «تركيز إطلاق النار» («F» افتراضيًا) لتوجيه جميع السهام إلى وحدة أو مبنى بعينه. (يسار)"
+msgstr "انقر مطوّلًا مع الضغط على مفتاح «تركيز إطلاق النار» («F» افتراضيًا) لتوجيه جميع السهام إلى وحدة أو مبنى بعينه. (يسار)"
 
 #: gui/reference/tips/texts/building_control.txt:4
 msgid "Right-click alone to set the rally point on a unit. (Right)"
-msgstr "انقر بالزر الأيمن وحده لتعيين نقطة التجمّع على وحدة. (يمين)"
+msgstr "انقر مطوّلًا وحده لتعيين نقطة التجمّع على وحدة. (يمين)"
 
 #: gui/reference/tips/texts/carth_sacred_band.txt:1
 msgid "CARTHAGINIAN SACRED BAND"
@@ -6634,7 +6638,7 @@ msgstr "التشكيل الافتراضي"
 msgid ""
 "Right-click an icon to set the default formation: units that are ordered to walk or "
 "patrol will automatically use it."
-msgstr "انقر بالزر الأيمن على أيقونة لتعيين التشكيل الافتراضي، وستستخدمه تلقائيًا الوحدات المأمورة بالمشي أو بتسيير دورية."
+msgstr "انقر بإصبعك على أيقونة لتعيين التشكيل الافتراضي، وستستخدمه تلقائيًا الوحدات المأمورة بالمشي أو بتسيير دورية."
 
 #: gui/reference/tips/texts/default_formation.txt:3
 msgid "Can be deactivated by choosing “no formation” as the default."
@@ -6838,7 +6842,7 @@ msgstr "حقق أفضلية في ساحة المعركة بتموضع وحدات
 msgid ""
 "To do it, select some units, press and hold the right mouse button, draw any line, then"
 " release the button."
-msgstr "لتحقيق ذلك، حدّد بعض الوحدات واستمر بالضغط على زر الفأرة الأيمن وارسم خطًا ثم أفلت الزر."
+msgstr "لتحقيق ذلك، حدّد بعض الوحدات واستمر بالضغط على النقر المطوّل وارسم خطًا ثم أفلت الزر."
 
 #: gui/reference/tips/texts/freehand_position.txt:4
 msgid "Your units will now spread out on this line."
@@ -6916,7 +6920,7 @@ msgstr "تحديد الوحدات الخاملة"
 
 #: gui/reference/tips/texts/idle_units.txt:2
 msgid "Hold down the idle units hotkey ('I' by default) and drag to select only idle units."
-msgstr "استمر بالضغط على مفتاح اختصار الوحدات الخاملة («I» افتراضيًا) واسحب لتحديد الوحدات الخاملة فقط."
+msgstr "استمر بالضغط على لمسة سريعة الوحدات الخاملة («I» افتراضيًا) واسحب لتحديد الوحدات الخاملة فقط."
 
 #: gui/reference/tips/texts/lighthouse.txt:1
 msgid "LIGHTHOUSE"
@@ -7018,7 +7022,7 @@ msgstr "توجيه الأمر إلى وحدة واحدة"
 msgid ""
 "When right-clicking While holding the “Order one unit” hotkey (by default ALT), only "
 "one random unit from the current selection will perform the assigned task."
-msgstr "عند النقر بالزر الأيمن مع الضغط على مفتاح اختصار «توجيه الأمر إلى وحدة واحدة» (ALT افتراضيًا)، ستنفّذ وحدة واحدة عشوائية من التحديد الحالي المهمة المطلوبة."
+msgstr "عند النقر المطوّل مع الضغط على لمسة سريعة «توجيه الأمر إلى وحدة واحدة» (ALT افتراضيًا)، ستنفّذ وحدة واحدة عشوائية من التحديد الحالي المهمة المطلوبة."
 
 #: gui/reference/tips/texts/outposts.txt:1
 msgid "OUTPOSTS"
@@ -7116,7 +7120,7 @@ msgstr "إضافة الأوامر إلى قائمة الانتظار"
 msgid ""
 "While holding the “Queue order” hotkey (by default SHIFT), queue multiple tasks for "
 "units by right-clicking."
-msgstr "مع الضغط على مفتاح اختصار «إضافة الأمر إلى قائمة الانتظار» (SHIFT افتراضيًا)، أضف مهام متعددة للوحدات بالنقر بالزر الأيمن."
+msgstr "مع الضغط على لمسة سريعة «إضافة الأمر إلى قائمة الانتظار» (SHIFT افتراضيًا)، أضف مهام متعددة للوحدات بالنقر المطوّل."
 
 #: gui/reference/tips/texts/queue_orders.txt:3
 msgid "Once a task is done they will automatically execute their next task."
@@ -7214,7 +7218,7 @@ msgstr "تحديد الوحدات الجريحة"
 msgid ""
 "Hold down the “Select only wounded units” hotkey ('O' by default) and drag to select "
 "only wounded units."
-msgstr "استمر بالضغط على مفتاح اختصار «تحديد الوحدات الجريحة فقط» («O» افتراضيًا) واسحب لتحديد الوحدات الجريحة فقط."
+msgstr "استمر بالضغط على لمسة سريعة «تحديد الوحدات الجريحة فقط» («O» افتراضيًا) واسحب لتحديد الوحدات الجريحة فقط."
 
 #: gui/reference/tips/texts/select_wounded_units.txt:3
 msgid "Customize the threshold in Settings > Game Session."
@@ -7472,7 +7476,7 @@ msgstr "درّب تجارًا للتجارة البرية في السوق وسف
 msgid ""
 "Create a trade route by selecting a Trader or Merchantman and right-clicking on two "
 "trade points (Dock or Market). Longer distances yield more profits!"
-msgstr "أنشئ طريقًا تجاريًا بتحديد تاجر أو سفينة تجارية والنقر بالزر الأيمن على نقطتين تجاريتين (ميناء أو سوق). وكلما طالت المسافة زادت الأرباح!"
+msgstr "أنشئ طريقًا تجاريًا بتحديد تاجر أو سفينة تجارية والنقر المطوّل على نقطتين تجاريتين (ميناء أو سوق). وكلما طالت المسافة زادت الأرباح!"
 
 #: gui/reference/tips/texts/trading.txt:4
 msgid ""
@@ -8451,3 +8455,99 @@ msgstr "تاج الغبار — الإصدار العربي للهاتف"
 #: crown-of-dust/ui
 msgid "0 A.D. R28 Boiorix · Android port: rfsoftware.it"
 msgstr "0 A.D. R28 Boiorix · بورت أندرويد: rfsoftware.it"
+
+#: crown-of-dust/v3-options
+msgid "Player, touch camera, and UI controls."
+msgstr "اللاعب، حساسية الكاميرا باللمس، وإعدادات الواجهة."
+
+#: crown-of-dust/v3-options
+msgid "Name shown in matches."
+msgstr "الاسم الظاهر داخل المباريات."
+
+#: crown-of-dust/v3-options
+msgid "Pause automatically when switching apps."
+msgstr "إيقاف اللعبة تلقائيًا عند الانتقال لتطبيق آخر."
+
+#: crown-of-dust/v3-options
+msgid "Adjust interface and text size for your screen."
+msgstr "ضبط حجم الأزرار والنصوص ليناسب شاشة هاتفك."
+
+#: crown-of-dust/v3-options
+msgid "Balanced camera drag sensitivity (default 0.28)."
+msgstr "حساسية تحريك الكاميرا المتوازنة (الافتراضي 0.28)."
+
+#: crown-of-dust/v3-options
+msgid "Reverse camera drag direction."
+msgstr "عكس اتجاه سحب الكاميرا."
+
+#: crown-of-dust/v3-options
+msgid "Pixels moved before a tap becomes a camera drag."
+msgstr "المسافة بالبكسل قبل تحوّل النقر إلى سحب للكاميرا."
+
+#: crown-of-dust/v3-options
+msgid "Number of units queued when the ×5 button is active."
+msgstr "عدد الوحدات التي تُدرّب عند تفعيل زر الدفعات (×5)."
+
+#: crown-of-dust/v3-options
+msgid "Show frame rate counter during play."
+msgstr "إظهار عدّاد الإطارات (FPS) أثناء اللعب."
+
+#: crown-of-dust/v3-options
+msgid "Use quick presets above or fine-tune key visuals."
+msgstr "استخدم الأزرار السريعة أعلاه أو عدّل الخيارات الأساسية."
+
+#: crown-of-dust/v3-options
+msgid "Turn off to save battery and boost FPS."
+msgstr "أوقفها لتوفير البطارية ورفع الإطارات."
+
+#: crown-of-dust/v3-options
+msgid "Smoke, dust, and fire effects."
+msgstr "مؤثرات الدخان والغبار والنار."
+
+#: crown-of-dust/v3-options
+msgid "Animated water shaders."
+msgstr "مؤثرات المياه المتحركة."
+
+#: crown-of-dust/v3-options
+msgid "Lower uses less RAM on busy maps."
+msgstr "الأقل يستهلك ذاكرة أقل في المعارك الكبيرة."
+
+#: crown-of-dust/v3-options
+msgid "Cap frame rate to balance smoothness and heat."
+msgstr "تحديد سقف الإطارات للموازنة بين السلاسة والحرارة."
+
+#: crown-of-dust/v3-options
+msgid "Synchronize frames with display refresh."
+msgstr "مزامنة الإطارات مع تحديث الشاشة."
+
+#: crown-of-dust/v3-options
+msgid "Audio volume controls."
+msgstr "التحكم في مستويات الصوت."
+
+#: crown-of-dust/v3-options
+msgid "Overall game volume."
+msgstr "مستوى الصوت العام للعبة."
+
+#: crown-of-dust/v3-options
+msgid "Background soundtrack volume."
+msgstr "مستوى صوت الموسيقى الخلفية."
+
+#: crown-of-dust/v3-options
+msgid "Battle and unit sound effects."
+msgstr "مستوى أصوات المعارك والوحدات."
+
+#: crown-of-dust/v3-options
+msgid "Button and notification sounds."
+msgstr "مستوى أصوات الأزرار والتنبيهات."
+
+#: crown-of-dust/v3-options
+msgid "Auto"
+msgstr "تلقائي"
+
+#: crown-of-dust/v3-options
+msgid "×1"
+msgstr "×1"
+
+#: crown-of-dust/v3-options
+msgid "×5"
+msgstr "×5"

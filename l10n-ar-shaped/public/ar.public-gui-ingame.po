@@ -58,7 +58,7 @@ msgstr "ﺕﺍﺭﺎﻴﺨﻟﺍ"
 
 #: gui/session/MenuButtons.js:180
 msgid "Hotkeys"
-msgstr "ﺭﺎﺼﺘﺧﻻﺍ ﺢﻴﺗﺎﻔﻣ"
+msgstr "ﺲﻤﻠﻟﺍ ﺭﺍﺭﺯﺃ"
 
 #: gui/session/MenuButtons.js:213
 msgid "Resume"
@@ -586,7 +586,10 @@ msgstr "ﻦﻣﺰﻟﺍ ﻊﻳﺮﺴﺗ ﻊﺿﻭ"
 msgid ""
 "Note: time warp mode is a developer option, and not intended for use over long periods "
 "of time. Using it incorrectly may cause the game to run out of memory or crash."
-msgstr ".ﺎﻬﻠﻄﻌﺗ ﻭﺃ ﺔﺒﻌﻠﻟﺍ ﺓﺮﻛﺍﺫ ﺩﺎﻔﻧ ﻰﻟﺇ ﺢﻴﺤﺻ ﺮﻴﻏ ﻞﻜﺸﺑ ﻪﻣﺍﺪﺨﺘﺳﺍ ﻱﺩﺆﻳ ﺪﻗ .ﺔﻠﻳﻮﻃ ﺕﺍﺮﺘﻔﻟ ﻡﺍﺪﺨﺘﺳﻼﻟ ﺎﺼًﺼﺨﻣ ﺲﻴﻟﻭ ،ﻦﻳﺭﻮّﻄﻤﻟﺎﺑ ﺹﺎﺧ ﺭﺎﻴﺧ ﻦﻣﺰﻟﺍ ﻊﻳﺮﺴﺗ ﻊﺿﻭ :ﺔﻈﺣﻼﻣ"
+msgstr ""
+"ﺎﺼًﺼﺨﻣ ﺲﻴﻟﻭ ،ﻦﻳﺭﻮّﻄﻤﻟﺎﺑ ﺹﺎﺧ ﺭﺎﻴﺧ ﻦﻣﺰﻟﺍ ﻊﻳﺮﺴﺗ ﻊﺿﻭ :ﺔﻈﺣﻼﻣ\n"
+"ﻰﻟﺇ ﺢﻴﺤﺻ ﺮﻴﻏ ﻞﻜﺸﺑ ﻪﻣﺍﺪﺨﺘﺳﺍ ﻱﺩﺆﻳ ﺪﻗ .ﺔﻠﻳﻮﻃ ﺕﺍﺮﺘﻔﻟ ﻡﺍﺪﺨﺘﺳﻼﻟ\n"
+".ﺎﻬﻠﻄﻌﺗ ﻭﺃ ﺔﺒﻌﻠﻟﺍ ﺓﺮﻛﺍﺫ ﺩﺎﻔﻧ"
 
 #: gui/session/dialogs/yes_no.xml:11
 msgid "Question"
@@ -687,7 +690,9 @@ msgstr "x"
 msgid ""
 "Tribute %(resourceAmount)s %(resourceType)s to %(playerName)s. Shift-click to tribute "
 "%(greaterAmount)s."
-msgstr ".%(greaterAmount)s ﻝﺎﺳﺭﻹ Shift ﻊﻣ ﺮﻘﻧﺍ .%(playerName)s ﻰﻟﺇ %(resourceType)s ﻦﻣ %(resourceAmount)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻞﺳﺭﺃ"
+msgstr ""
+"ﻰﻟﺇ %(resourceType)s ﻦﻣ %(resourceAmount)s ﺎﻫﺭﺪﻗ ﺓﻭﺎﺗﺇ ﻞﺳﺭﺃ\n"
+".%(greaterAmount)s ﻝﺎﺳﺭﻹ ﻻًﻮّﻄﻣ ﻂﻐﺿﺍ .%(playerName)s"
 
 #: gui/session/input.js:195
 #, javascript-format
@@ -762,7 +767,9 @@ msgstr ".ﻒﻴﻀﻤﻟﺍ ﻯﺪﻟ ﺎﻬﺘﻟﺎﺣ ﻦﻋ ﺔﻔﻠﺘﺨ�
 #: gui/session/message_box/OutOfSyncNetwork.js:31
 msgctxt "Out-Of-Sync"
 msgid "Rejoining Multiplayer games with AIs is not supported yet!"
-msgstr "!ﺪﻌﺑ ﺔﻣﻮﻋﺪﻣ ﺮﻴﻏ ﺎﻴًﻋﺎﻨﻄﺻﺍ ﺀًﺎﻛﺫ ﻢﻀﺗ ﻲﺘﻟﺍ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﺓﺩﺎﻋﺇ"
+msgstr ""
+"ﺀًﺎﻛﺫ ﻢﻀﺗ ﻲﺘﻟﺍ ﻲﻋﺎﻤﺠﻟﺍ ﺐﻌﻠﻟﺍ ﺕﺎﻳﺭﺎﺒﻣ ﻰﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﺓﺩﺎﻋﺇ\n"
+"!ﺪﻌﺑ ﺔﻣﻮﻋﺪﻣ ﺮﻴﻏ ﺎﻴًﻋﺎﻨﻄﺻﺍ"
 
 #: gui/session/message_box/OutOfSyncNetwork.js:34
 msgctxt "Out-Of-Sync"
@@ -844,7 +851,9 @@ msgstr "ﻢﻠﺴﺘﺳﺃ"
 
 #: gui/session/message_box/QuitConfirmationMenu.js:53
 msgid "Are you sure you want to quit? Leaving will disconnect all other players."
-msgstr ".ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻋﻼﻟﺍ ﻊﻴﻤﺟ ﻞﺼﻓ ﻰﻟﺇ ﻚﺗﺭﺩﺎﻐﻣ ﻱﺩﺆﺘﺳ ؟ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮﺗ ﻚﻧﺃ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+msgstr ""
+"ﻊﻴﻤﺟ ﻞﺼﻓ ﻰﻟﺇ ﻚﺗﺭﺩﺎﻐﻣ ﻱﺩﺆﺘﺳ ؟ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮﺗ ﻚﻧﺃ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ\n"
+".ﻦﻳﺮﺧﻵﺍ ﻦﻴﺒﻋﻼﻟﺍ"
 
 #: gui/session/message_box/QuitConfirmationMenu.js:67
 msgid "Are you sure you want to quit?"
@@ -1084,7 +1093,7 @@ msgstr ".ﻞﻄّﻌﻣ ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ"
 
 #: gui/session/selection_panels.js:298
 msgid "Right-click to disable the default formation feature."
-msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﺓﺰﻴﻣ ﻞﻴﻄﻌﺘﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﺓﺰﻴﻣ ﻞﻴﻄﻌﺘﻟ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/session/selection_panels.js:301
 msgid "This is the default formation, used for movement orders."
@@ -1092,7 +1101,7 @@ msgstr ".ﺔﻛﺮﺤﻟﺍ ﺮﻣﺍﻭﻷ ﻡﺪﺨﺘﺴﻳُﻭ ،ﻲﺿﺍ�
 
 #: gui/session/selection_panels.js:302
 msgid "Right-click to set this as the default formation."
-msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﻪﻠﻌﺠﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+msgstr ".ﻲﺿﺍﺮﺘﻓﻻﺍ ﻞﻴﻜﺸﺘﻟﺍ ﻪﻠﻌﺠﻟ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/session/selection_panels.js:358
 #, javascript-format
@@ -1101,7 +1110,7 @@ msgstr "%(name)s ﻝﺍﺰﻧﺇ"
 
 #: gui/session/selection_panels.js:359
 msgid "Single-click to unload 1. Shift-click to unload all of this type."
-msgstr ".ﻉﻮﻨﻟﺍ ﺍﺬﻫ ﺕﺍﺪﺣﻭ ﻞﻛ ﻝﺍﺰﻧﻹ Shift ﻊﻣ ﺮﻘﻧﺍ .1 ﻝﺍﺰﻧﻹ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﺮﻘﻧﺍ"
+msgstr ".ﻉﻮﻨﻟﺍ ﺍﺬﻫ ﺕﺍﺪﺣﻭ ﻞﻛ ﻝﺍﺰﻧﻹ ﻻًﻮّﻄﻣ ﻂﻐﺿﺍ .ﺓﺪﺣﺍﻭ ﺓﺪﺣﻭ ﻝﺍﺰﻧﻹ ﺮﻘﻧﺍ"
 
 #: gui/session/selection_panels.js:361 gui/session/selection_panels.js:935
 #, javascript-format
@@ -1201,12 +1210,24 @@ msgstr "ﺔﻴﻗﺮﺘﻟﺍ ﺀﺎﻐﻟﺇ"
 #: gui/session/selection_panels.js:1226
 msgid "Cannot upgrade when the entity is training, researching or already upgrading."
 msgid_plural "Cannot upgrade when all entities are training, researching or already upgrading."
-msgstr[0] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
-msgstr[1] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻴﻜﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
-msgstr[2] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
-msgstr[3] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
-msgstr[4] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
-msgstr[5] ".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ"
+msgstr[0] ""
+"ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ\n"
+".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ"
+msgstr[1] ""
+"ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻴﻜﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ\n"
+".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ"
+msgstr[2] ""
+"ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﻥﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ\n"
+".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ"
+msgstr[3] ""
+"ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ\n"
+".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ"
+msgstr[4] ""
+"ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ\n"
+".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ"
+msgstr[5] ""
+"ﻭﺃ ﺚﺤﺒﻟﺍ ﻭﺃ ﺐﻳﺭﺪﺘﻟﺍ ﺪﻴﻗ ﺕﺎﻧﺎﻴﻜﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﺔﻴﻗﺮﺘﻟﺍ ﻦﻜﻤﻳ ﻻ\n"
+".ﻞﻌﻔﻟﺎﺑ ﺔﻴﻗﺮﺘﻟﺍ"
 
 #: gui/session/selection_panels_helpers.js:53
 msgctxt "stance"
@@ -1236,7 +1257,9 @@ msgstr "ﻥﺎﻜﻤﻟﺍ ﻲﻓ ﺕﺎﺒﺜﻟﺍ"
 #: gui/session/selection_panels_helpers.js:73
 msgctxt "stance"
 msgid "Attack nearby opponents, focus on attackers and chase while visible"
-msgstr "ﻦﻴﻴﺋﺮﻣ ﺍﻮﻣﺍﺩ ﺎﻣ ﻢﻬﺗﺩﺭﺎﻄﻣﻭ ﻦﻴﻤﺟﺎﻬﻤﻟﺍ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍﻭ ،ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
+msgstr ""
+"ﺎﻣ ﻢﻬﺗﺩﺭﺎﻄﻣﻭ ﻦﻴﻤﺟﺎﻬﻤﻟﺍ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍﻭ ،ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ\n"
+"ﻦﻴﻴﺋﺮﻣ ﺍﻮﻣﺍﺩ"
 
 #: gui/session/selection_panels_helpers.js:75
 msgctxt "stance"
@@ -1246,7 +1269,9 @@ msgstr "ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
 #: gui/session/selection_panels_helpers.js:77
 msgctxt "stance"
 msgid "Attack nearby opponents, chase a short distance and return to the original location"
-msgstr "ﻲﻠﺻﻷﺍ ﻊﻗﻮﻤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ ﺓﺮﻴﺼﻗ ﺔﻓﺎﺴﻤﻟ ﺓﺩﺭﺎﻄﻤﻟﺍﻭ ،ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ"
+msgstr ""
+"ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ ﺓﺮﻴﺼﻗ ﺔﻓﺎﺴﻤﻟ ﺓﺩﺭﺎﻄﻤﻟﺍﻭ ،ﻦﻴﺒﻳﺮﻘﻟﺍ ﻡﻮﺼﺨﻟﺍ ﺔﻤﺟﺎﻬﻣ\n"
+"ﻲﻠﺻﻷﺍ ﻊﻗﻮﻤﻟﺍ"
 
 #: gui/session/selection_panels_helpers.js:79
 msgctxt "stance"
@@ -1371,7 +1396,7 @@ msgstr ".%(number)s ﺐﻳﺭﺪﺘﻟ %(action)s"
 
 #: gui/session/selection_panels_helpers.js:226
 msgid "Shift-click"
-msgstr "Shift ﻊﻣ ﺮﻘﻨﻟﺍ"
+msgstr "(5×) ﺭﺯ ﻞﻴﻌﻔﺗ"
 
 #: gui/session/selection_panels_left/garrison_panel.xml:16
 #: gui/session/selection_panels_middle/single_details_area.xml:66
@@ -1402,7 +1427,9 @@ msgstr "ﺝﺎﺘﻧﻹﺍ ﺭﺎﻈﺘﻧﺍ ﺔﻤﺋﺎﻗ"
 msgid ""
 "Click to select grouped units, double-click to focus the grouped units and right-click "
 "to disband the group."
-msgstr ".ﺔﻋﻮﻤﺠﻤﻟﺍ ﻞّﺤﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍﻭ ،ﺎﻬﻴﻠﻋ ﺽﺮﻌﻟﺍ ﻂﻴﺳﻮﺘﻟ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍﻭ ،ﺔﻌﻤّﺠﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺮﻘﻧﺍ"
+msgstr ""
+"ﻂﻐﺿﺍﻭ ،ﺎﻬﻴﻠﻋ ﺰﻴﻛﺮﺘﻠﻟ ﺎﺟًﻭﺩﺰﻣ ﺍﺮًﻘﻧ ﺮﻘﻧﺍﻭ ،ﺔﻋﻮﻤﺠﻤﻟﺍ ﺪﻳﺪﺤﺘﻟ ﺮﻘﻧﺍ\n"
+".ﺎﻬﻜﻴﻜﻔﺘﻟ ﻻًﻮّﻄﻣ"
 
 #: gui/session/top_panel/BuildLabel.xml:6
 msgid "Release XXVIII: Boiorix"
@@ -1540,7 +1567,10 @@ msgid ""
 "Select one type of goods you want to modify by clicking on it, and then use the arrows "
 "of the other types to modify their shares. You can also press %(hotkey)s while "
 "selecting one type of goods to bring its share to 100%%."
-msgstr ".100%% ﻪﺘﺼﺣ ﻞﻌﺠﻟ ﻊﻠﺴﻟﺍ ﻦﻣ ﺪﺣﺍﻭ ﻉﻮﻧ ﺪﻳﺪﺤﺗ ﺀﺎﻨﺛﺃ %(hotkey)s ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﺎﻀًﻳﺃ ﻚﻨﻜﻤﻳ .ﺎﻬﺼﺼﺣ ﻞﻳﺪﻌﺘﻟ ﻯﺮﺧﻷﺍ ﻉﺍﻮﻧﻷﺍ ﻢﻬﺳﺃ ﻡﺪﺨﺘﺳﺍ ﻢﺛ ،ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻪﻠﻳﺪﻌﺗ ﺪﻳﺮﺗ ﻊﻠﺴﻟﺍ ﻦﻣ ﺍﺪًﺣﺍﻭ ﺎﻋًﻮﻧ ﺮﺘﺧﺍ"
+msgstr ""
+"ﻡﺪﺨﺘﺳﺍ ﻢﺛ ،ﻪﻴﻠﻋ ﺮﻘﻨﻟﺎﺑ ﻪﻠﻳﺪﻌﺗ ﺪﻳﺮﺗ ﻊﻠﺴﻟﺍ ﻦﻣ ﺍﺪًﺣﺍﻭ ﺎﻋًﻮﻧ ﺮﺘﺧﺍ\n"
+"ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﺎﻀًﻳﺃ ﻚﻨﻜﻤﻳ .ﺎﻬﺼﺼﺣ ﻞﻳﺪﻌﺘﻟ ﻯﺮﺧﻷﺍ ﻉﺍﻮﻧﻷﺍ ﻢﻬﺳﺃ\n"
+".100%% ﻪﺘﺼﺣ ﻞﻌﺠﻟ ﻊﻠﺴﻟﺍ ﻦﻣ ﺪﺣﺍﻭ ﻉﻮﻧ ﺪﻳﺪﺤﺗ ﺀﺎﻨﺛﺃ %(hotkey)s"
 
 #: gui/session/trade/TradeDialogBarterPanel.js:45
 #, javascript-format
@@ -1549,7 +1579,12 @@ msgid ""
 "lower buttons are pressed, %(quantity)s of the upper resource will be sold for the "
 "displayed quantity of the lower. Press and hold %(hotkey)s to temporarily multiply the "
 "traded amount by %(multiplier)s."
-msgstr ".%(multiplier)s ﻲﻓ ﺎﺘًﻗﺆﻣ ﺔﻟﻭﺍﺪﺘﻤﻟﺍ ﺔﻴﻤﻜﻟﺍ ﺏﺮﻀﻟ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﻻﺍ ﻊﻣ ﻂﻐﺿﺍ .ﻲﻠﻔﺴﻟﺍ ﺩﺭﻮﻤﻟﺍ ﻦﻣ ﺔﺿﻭﺮﻌﻤﻟﺍ ﺔﻴﻤﻜﻟﺍ ﻞﺑﺎﻘﻣ ﻱﻮﻠﻌﻟﺍ ﺩﺭﻮﻤﻟﺍ ﻦﻣ %(quantity)s ﻉﺎﺒﻴُﺳ ،ﺔﻴﻠﻔﺴﻟﺍ ﺭﺍﺭﺯﻷﺍ ﺎﻬﻴﻓ ﻂﻐﻀﺗ ﺓﺮﻣ ﻞﻛ ﻲﻓ .ﻱﻮﻠﻌﻟﺍ ﻒﺼﻟﺍ ﻦﻣ ﻪﻌﻴﺑ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺩﺭﻮﻤﻟﺍ ﺭﺎﻴﺘﺧﺎﺑ ﺃﺪﺑﺍ"
+msgstr ""
+"ﺓﺮﻣ ﻞﻛ ﻲﻓ .ﻱﻮﻠﻌﻟﺍ ﻒﺼﻟﺍ ﻦﻣ ﻪﻌﻴﺑ ﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺩﺭﻮﻤﻟﺍ ﺭﺎﻴﺘﺧﺎﺑ ﺃﺪﺑﺍ\n"
+"ﺩﺭﻮﻤﻟﺍ ﻦﻣ %(quantity)s ﻉﺎﺒﻴُﺳ ،ﺔﻴﻠﻔﺴﻟﺍ ﺭﺍﺭﺯﻷﺍ ﺎﻬﻴﻓ ﻂﻐﻀﺗ\n"
+"ﻊﻣ ﻂﻐﺿﺍ .ﻲﻠﻔﺴﻟﺍ ﺩﺭﻮﻤﻟﺍ ﻦﻣ ﺔﺿﻭﺮﻌﻤﻟﺍ ﺔﻴﻤﻜﻟﺍ ﻞﺑﺎﻘﻣ ﻱﻮﻠﻌﻟﺍ\n"
+"ﻲﻓ ﺎﺘًﻗﺆﻣ ﺔﻟﻭﺍﺪﺘﻤﻟﺍ ﺔﻴﻤﻜﻟﺍ ﺏﺮﻀﻟ %(hotkey)s ﻰﻠﻋ ﺭﺍﺮﻤﺘﺳﻻﺍ\n"
+"%(multiplier)s."
 
 #: gui/session/trade/TradePanel.xml:5
 msgid "Trade"
@@ -1609,9 +1644,13 @@ msgid "There is %(numberGarrisoned)s land trader garrisoned on a trading merchan
 msgid_plural "There are %(numberGarrisoned)s land traders garrisoned on a trading merchant ship"
 msgstr[0] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
 msgstr[1] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
-msgstr[2] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻥﺎﻳﺮﺑ ﻥﺍﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[2] ""
+"ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻥﺎﻳﺮﺑ ﻥﺍﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ\n"
+"ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
 msgstr[3] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻦﻴﻳﺮﺑ ﺭﺎﺠﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
-msgstr[4] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﺎﻳًﺮﺑ ﺍﺮًﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
+msgstr[4] ""
+"ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﺎﻳًﺮﺑ ﺍﺮًﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ\n"
+"ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ"
 msgstr[5] "ﺔﻳﺭﺎﺠﺗ ﺔﻨﻴﻔﺳ ﻦﺘﻣ ﻰﻠﻋ ﺔﻴﻣﺎﺤﻟﺍ ﻞﺧﺍﺩ ﻱﺮﺑ ﺮﺟﺎﺗ %(numberGarrisoned)s ﺪﺟﻮﻳ"
 
 #: gui/session/trade/TraderStatusTextLand.js:65
@@ -1706,7 +1745,7 @@ msgid ""
 "Right-click to cancel trade route."
 msgstr ""
 ".ﺓﺭﺎﺠﺘﻠﻟ ﻕﻼﻄﻧﻻﺍ ﻕﻮﺳ ﻮﻫ ﺍﺬﻫ\n"
-".ﺓﺭﺎﺠﺘﻟﺍ ﺭﺎﺴﻣ ﺀﺎﻐﻟﻹ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+".ﺓﺭﺎﺠﺘﻟﺍ ﺭﺎﺴﻣ ﺀﺎﻐﻟﻹ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/session/unit_actions.js:683
 msgid "Origin trade market."
@@ -1718,7 +1757,7 @@ msgstr ".ﺓﺭﺎﺠﺘﻠﻟ ﻝﻮﺻﻮﻟﺍ ﻕﻮﺳ"
 
 #: gui/session/unit_actions.js:700
 msgid "Right-click to set as origin trade market"
-msgstr "ﺓﺭﺎﺠﺘﻠﻟ ﻕﻼﻄﻧﺍ ﻕﻮﺳ ﻪﻨﻴﻴﻌﺘﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+msgstr "ﺓﺭﺎﺠﺘﻠﻟ ﻕﻼﻄﻧﺍ ﻕﻮﺳ ﻪﻨﻴﻴﻌﺘﻟ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/session/unit_actions.js:707 gui/session/unit_actions.js:1272
 msgid "This market is too close to the origin market."
@@ -1726,7 +1765,7 @@ msgstr ".ﻕﻼﻄﻧﻻﺍ ﻕﻮﺳ ﻦﻣ ﺍﺪًﺟ ﺐﻳﺮﻗ ﻕﻮﺴ�
 
 #: gui/session/unit_actions.js:711
 msgid "Right-click to set as destination trade market."
-msgstr ".ﺓﺭﺎﺠﺘﻠﻟ ﻝﻮﺻﻭ ﻕﻮﺳ ﻪﻨﻴﻴﻌﺘﻟ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+msgstr ".ﺓﺭﺎﺠﺘﻠﻟ ﻝﻮﺻﻭ ﻕﻮﺳ ﻪﻨﻴﻴﻌﺘﻟ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/session/unit_actions.js:778 gui/session/unit_actions.js:1204
 #, javascript-format
@@ -1740,7 +1779,7 @@ msgstr "%(capacity)s/%(garrisoned)s :ﺔﻴﻟﺎﺤﻟﺍ ﺔﻴﻣﺎﺤﻟﺍ
 
 #: gui/session/unit_actions.js:1263
 msgid "Right-click to establish a default route for new traders."
-msgstr ".ﺩﺪﺠﻟﺍ ﺭﺎﺠﺘﻠﻟ ﻲﺿﺍﺮﺘﻓﺍ ﺭﺎﺴﻣ ﺀﺎﺸﻧﻹ ﻦﻤﻳﻷﺍ ﺓﺭﺄﻔﻟﺍ ﺭﺰﺑ ﺮﻘﻧﺍ"
+msgstr ".ﺩﺪﺠﻟﺍ ﺭﺎﺠﺘﻠﻟ ﻲﺿﺍﺮﺘﻓﺍ ﺭﺎﺴﻣ ﺀﺎﺸﻧﻹ ﺮﻣﻷﺍ ﻪﻴﺟﻮﺘﻟ ﺮﻘﻧﺍ"
 
 #: gui/session/unit_actions.js:1267
 #, javascript-format
@@ -1802,7 +1841,9 @@ msgstr "ﻢﺟﺎﻫ"
 msgid ""
 "Send the selected units on attack move to the specified location after dropping "
 "resources."
-msgstr ".ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ ﺪﻌﺑ ﺩﺪﺤﻤﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻮﺤﻧ ﻡﻮﺠﻬﻟﺍﻭ ﻙﺮّﺤﺘﻠﻟ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﺳﺭﺇ"
+msgstr ""
+"ﺪﻌﺑ ﺩﺪﺤﻤﻟﺍ ﻊﻗﻮﻤﻟﺍ ﻮﺤﻧ ﻡﻮﺠﻬﻟﺍﻭ ﻙﺮّﺤﺘﻠﻟ ﺓﺩﺪﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻝﺎﺳﺭﺇ\n"
+".ﺩﺭﺍﻮﻤﻟﺍ ﻢﻴﻠﺴﺗ"
 
 #: gui/session/unit_actions.js:1604
 msgid "Garrison"
@@ -1883,7 +1924,9 @@ msgstr "ﺔﻳﺭﻭﺩ"
 
 #: gui/session/unit_actions.js:1817
 msgid "Order to repeatedly go to a point and come back, attacking all enemies along the way."
-msgstr ".ﻖﻳﺮﻄﻟﺍ ﻲﻓ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺔﻤﺟﺎﻬﻣ ﻊﻣ ،ﺍﺭًﺍﺮﻣ ﺎﻬﻨﻣ ﺓﺩﻮﻌﻟﺍﻭ ﺔﻄﻘﻧ ﻰﻟﺇ ﺏﺎﻫﺬﻟﺎﺑ ﺮﻣﺃ"
+msgstr ""
+"ﻊﻴﻤﺟ ﺔﻤﺟﺎﻬﻣ ﻊﻣ ،ﺍﺭًﺍﺮﻣ ﺎﻬﻨﻣ ﺓﺩﻮﻌﻟﺍﻭ ﺔﻄﻘﻧ ﻰﻟﺇ ﺏﺎﻫﺬﻟﺎﺑ ﺮﻣﺃ\n"
+".ﻖﻳﺮﻄﻟﺍ ﻲﻓ ﺀﺍﺪﻋﻷﺍ"
 
 #: gui/session/unit_actions.js:1845
 msgid "Share Dropsite"

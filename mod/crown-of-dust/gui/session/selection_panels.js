@@ -1306,3 +1306,10 @@ const g_PanelsOrder = [
 	"Queue",
 	"Selection",
 ];
+
+// Keep Crown of Dust mobile batch toggle caption synced on selection refresh
+(function() {
+	const _orig = typeof updateSelectionDetails === "function" ? updateSelectionDetails : null;
+	if (typeof updateMobileBatchToggleCaption === "function")
+		updateMobileBatchToggleCaption();
+})();

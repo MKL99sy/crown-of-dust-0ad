@@ -21,13 +21,13 @@ msgstr "مرحبًا بك في الدرس التعليمي للعبة 0 A.D."
 msgid ""
 "Left-click on a Civilian and then right-click on a berry bush to make that Civilian "
 "gather food. Civilians gather vegetables faster than other units."
-msgstr "انقر بزر الفأرة الأيسر على مدني، ثم انقر بزر الفأرة الأيمن على شجيرة توت لتجعل ذلك المدني يجمع الغذاء. يجمع المدنيون الخضروات أسرع من الوحدات الأخرى."
+msgstr "انقر على مدني، ثم انقر بإصبعك على شجيرة توت لتجعل ذلك المدني يجمع الغذاء. يجمع المدنيون الخضروات أسرع من الوحدات الأخرى."
 
 #: maps/tutorials/introductory_tutorial.js:15
 msgid ""
 "Select the Citizen Soldier, right-click on a tree near the Civic Center to begin "
 "gathering wood. Citizen Soldiers gather wood faster than Civilians."
-msgstr "حدّد الجندي المواطن، وانقر بزر الفأرة الأيمن على شجرة قرب المركز المدني لبدء جمع الخشب. يجمع الجنود المواطنون الخشب أسرع من المدنيين."
+msgstr "حدّد الجندي المواطن، وانقر بإصبعك على شجرة قرب المركز المدني لبدء جمع الخشب. يجمع الجنود المواطنون الخشب أسرع من المدنيين."
 
 #: maps/tutorials/introductory_tutorial.js:26
 #, javascript-format
@@ -41,7 +41,7 @@ msgstr "حدّد مبنى المركز المدني، واضغط باستمرا�
 msgid ""
 "Do not forget to press the batch training hotkey while clicking to produce multiple "
 "units."
-msgstr "لا تنسَ الضغط على مفتاح اختصار التدريب بالدفعات أثناء النقر لإنتاج وحدات متعددة."
+msgstr "لا تنسَ الضغط على لمسة سريعة التدريب بالدفعات أثناء النقر لإنتاج وحدات متعددة."
 
 #: maps/tutorials/introductory_tutorial.js:38 maps/tutorials/introductory_tutorial.js:162
 msgid "Click on the Hoplite icon."
@@ -51,7 +51,7 @@ msgstr "انقر أيقونة الهوبليت."
 msgid ""
 "Select the two idle Civilians and build a House nearby by selecting the House icon. "
 "Place the House by left-clicking on a piece of land."
-msgstr "حدّد المدنيَّين الخاملين وابنِ منزلًا قريبًا بتحديد أيقونة المنزل. ضع المنزل بالنقر بزر الفأرة الأيسر على قطعة أرض."
+msgstr "حدّد المدنيَّين الخاملين وابنِ منزلًا قريبًا بتحديد أيقونة المنزل. ضع المنزل بالنقر على قطعة أرض."
 
 #: maps/tutorials/introductory_tutorial.js:54
 msgid ""
@@ -97,13 +97,13 @@ msgid ""
 "Train a batch of Hoplites at the Civic Center. Select the Civic Center and with it "
 "selected right-click on a tree nearby. Units from the Civic Center will now "
 "automatically gather wood."
-msgstr "درّب دفعة من الهوبليت في المركز المدني. حدّد المركز المدني، وبينما هو محدّد انقر بزر الفأرة الأيمن على شجرة قريبة. وستبدأ الوحدات الخارجة من المركز المدني جمع الخشب تلقائيًا."
+msgstr "درّب دفعة من الهوبليت في المركز المدني. حدّد المركز المدني، وبينما هو محدّد انقر بإصبعك على شجرة قريبة. وستبدأ الوحدات الخارجة من المركز المدني جمع الخشب تلقائيًا."
 
 #: maps/tutorials/introductory_tutorial.js:176
 msgid ""
 "Select the Civic Center, then hover the cursor over the tree and right-click when you "
 "see your cursor change into a wood icon."
-msgstr "حدّد المركز المدني، ثم مرّر المؤشر فوق الشجرة وانقر بزر الفأرة الأيمن عندما ترى مؤشرك يتحوّل إلى أيقونة خشب."
+msgstr "حدّد المركز المدني، ثم مرّر المؤشر فوق الشجرة وانقر لتوجيه الأمر عندما ترى مؤشرك يتحوّل إلى أيقونة خشب."
 
 #: maps/tutorials/introductory_tutorial.js:185
 msgid ""
@@ -135,7 +135,7 @@ msgstr "مُر المناوشين الخاملين ببناء مخفر أمام�
 msgid ""
 "Start training a batch of Civilians in the Civic Center and set its rally point to the "
 "Field (right click on it)."
-msgstr "ابدأ تدريب دفعة من المدنيين في المركز المدني، وعيّن نقطة تجمّعه عند الحقل (انقر عليه بزر الفأرة الأيمن)."
+msgstr "ابدأ تدريب دفعة من المدنيين في المركز المدني، وعيّن نقطة تجمّعه عند الحقل (انقر عليه بالنقر المطوّل)."
 
 #: maps/tutorials/introductory_tutorial.js:246
 #: maps/tutorials/starting_economy_walkthrough.js:365
@@ -235,7 +235,9 @@ msgstr "\nقبل البدء، يمكنك التبديل بين وضع ملء ا�
 msgid ""
 "You can change the level of zoom using the mouse wheel and the camera view using any of"
 " your keyboard's arrow keys.\n"
-msgstr "يمكنك تغيير مستوى التكبير بعجلة الفأرة، وعرض الكاميرا بأي من مفاتيح الأسهم في لوحة المفاتيح.\n"
+msgstr ""
+"يمكنك تغيير مستوى التكبير بالقرص بإصبعين، وعرض الكاميرا بأي من السحب بإصبع واحد في شاشة اللمس.\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:10
 msgid "Adjust the game window to your preferences.\n"
@@ -288,7 +290,9 @@ msgstr "لديك نوعان رئيسيان من وحدات البداية: ال�
 msgid ""
 "As a general rule of thumb, left-clicking represents selection while right-clicking "
 "with an entity selected represents an order (gather, build, fight, etc.).\n"
-msgstr "كقاعدة عامة، يمثّل النقر بزر الفأرة الأيسر التحديد، بينما يمثّل النقر بزر الفأرة الأيمن مع تحديد كيان ما أمرًا (جمع، بناء، قتال، إلخ).\n"
+msgstr ""
+"كقاعدة عامة، يمثّل النقر التحديد، بينما يمثّل النقر بإصبعك مع تحديد كيان ما أمرًا (جمع، بناء، قتال، إلخ).\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:40
 msgid ""
@@ -305,7 +309,9 @@ msgstr "هناك أساسًا ثلاث طرق لتحديد الوحدات:\n"
 msgid ""
 "1) Hold the left mouse button and drag a selection rectangle that encloses the units "
 "you want to select.\n"
-msgstr "1) اضغط باستمرار على زر الفأرة الأيسر واسحب مستطيل تحديد يحيط بالوحدات التي تريد تحديدها.\n"
+msgstr ""
+"1) اضغط باستمرار على النقر واسحب مستطيل تحديد يحيط بالوحدات التي تريد تحديدها.\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:44
 #, javascript-format
@@ -329,13 +335,13 @@ msgid ""
 "methods before tasking all of your Civilians to gather the berries to the southeast of "
 "your Civic Center by right-clicking on the berries when you have all the Civilians "
 "selected."
-msgstr "يمكنك النقر على مساحة خالية في الخريطة لإعادة تعيين التحديد. جرّب كل طريقة من هذه الطرق قبل تكليف جميع مدنييك بجمع التوت في الجنوب الشرقي من مركزك المدني، وذلك بالنقر بزر الفأرة الأيمن على التوت عندما يكون جميع المدنيين محدّدين لديك."
+msgstr "يمكنك النقر على مساحة خالية في الخريطة لإعادة تعيين التحديد. جرّب كل طريقة من هذه الطرق قبل تكليف جميع مدنييك بجمع التوت في الجنوب الشرقي من مركزك المدني، وذلك بالنقر بإصبعك على التوت عندما يكون جميع المدنيين محدّدين لديك."
 
 #: maps/tutorials/starting_economy_walkthrough.js:62
 msgid ""
 "Now, let's gather some wood with your Infantry Citizen Soldiers. Select your Infantry "
 "Citizen Soldiers and order them to gather wood by right-clicking on the nearest tree."
-msgstr "الآن لنجمع بعض الخشب بجنود المشاة المواطنين لديك. حدّد جنود المشاة المواطنين ومُرهم بجمع الخشب بالنقر بزر الفأرة الأيمن على أقرب شجرة."
+msgstr "الآن لنجمع بعض الخشب بجنود المشاة المواطنين لديك. حدّد جنود المشاة المواطنين ومُرهم بجمع الخشب بالنقر بإصبعك على أقرب شجرة."
 
 #: maps/tutorials/starting_economy_walkthrough.js:73
 msgid ""
@@ -354,7 +360,9 @@ msgid ""
 "We want to send the newly trained units to gather wood on the group of trees to the "
 "south of the Civic Center. To do so, select the Civic Center by clicking on it and then"
 " right-click on one of the trees.\n"
-msgstr "أولًا، لنعيّن نقطة تجمّع. إن تعيين نقطة تجمّع لمبنى يستطيع تدريب الوحدات سيكلّف الوحدة الجديدة تلقائيًا بمهمة عند اكتمال تدريبها. نريد إرسال الوحدات المدرَّبة حديثًا لجمع الخشب من مجموعة الأشجار جنوب المركز المدني. وللقيام بذلك، حدّد المركز المدني بالنقر عليه ثم انقر بزر الفأرة الأيمن على إحدى الأشجار.\n"
+msgstr ""
+"أولًا، لنعيّن نقطة تجمّع. إن تعيين نقطة تجمّع لمبنى يستطيع تدريب الوحدات سيكلّف الوحدة الجديدة تلقائيًا بمهمة عند اكتمال تدريبها. نريد إرسال الوحدات المدرَّبة حديثًا لجمع الخشب من مجموعة الأشجار جنوب المركز المدني. وللقيام بذلك، حدّد المركز المدني بالنقر عليه ثم انقر بإصبعك على إحدى الأشجار.\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:86
 msgid "Rally points are indicated by a small flag at the end of the blue line."
@@ -364,7 +372,7 @@ msgstr "تدل على نقاط التجمّع راية صغيرة في نهاي�
 msgid ""
 "Select the Civic Center, then hover the cursor over a tree and right-click when you see"
 " the cursor change into a wood icon."
-msgstr "حدّد المركز المدني، ثم مرّر المؤشر فوق شجرة وانقر بزر الفأرة الأيمن عندما ترى مؤشرك يتحوّل إلى أيقونة خشب."
+msgstr "حدّد المركز المدني، ثم مرّر المؤشر فوق شجرة وانقر لتوجيه الأمر عندما ترى مؤشرك يتحوّل إلى أيقونة خشب."
 
 #: maps/tutorials/starting_economy_walkthrough.js:103
 msgid ""
@@ -384,7 +392,7 @@ msgstr "يجمع الجنود المواطنون الخشب أسرع من الم
 
 #: maps/tutorials/starting_economy_walkthrough.js:117
 msgid "Do not forget to hold the hotkey while clicking to train several units."
-msgstr "لا تنسَ الضغط باستمرار على مفتاح الاختصار أثناء النقر لتدريب عدة وحدات."
+msgstr "فعّل زر الدفعات (×5) بجانب قائمة الإنتاج لتدريب 5 وحدات بلمسة واحدة."
 
 #: maps/tutorials/starting_economy_walkthrough.js:118
 msgid "The second icon represents the Hoplites."
@@ -421,7 +429,9 @@ msgid ""
 "newly trained Citizen Soldiers and look for the construction panel on the bottom right,"
 " click on the Storehouse icon, move the mouse as close as possible to the trees you "
 "want to gather and click on a valid place to build the dropsite.\n"
-msgstr "لكن بما أن عليها إعادته إلى المركز المدني لإيداعه، تتضرر كفاءة جمعها بسبب المسافة. ولإصلاح ذلك، يمكننا بناء مخزن، وهو موقع تسليم للخشب والحجر والمعدن، قرب الأشجار. وللقيام بذلك، حدّد جنودك المواطنين الخمسة المدرَّبين حديثًا وابحث عن لوحة البناء في أسفل اليمين، وانقر أيقونة المخزن، وحرّك الفأرة أقرب ما يمكن إلى الأشجار التي تريد جمعها وانقر موضعًا صالحًا لبناء موقع التسليم.\n"
+msgstr ""
+"لكن بما أن عليها إعادته إلى المركز المدني لإيداعه، تتضرر كفاءة جمعها بسبب المسافة. ولإصلاح ذلك، يمكننا بناء مخزن، وهو موقع تسليم للخشب والحجر والمعدن، قرب الأشجار. وللقيام بذلك، حدّد جنودك المواطنين الخمسة المدرَّبين حديثًا وابحث عن لوحة البناء في أسفل اليمين، وانقر أيقونة المخزن، وحرّك اللمس أقرب ما يمكن إلى الأشجار التي تريد جمعها وانقر موضعًا صالحًا لبناء موقع التسليم.\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:140
 msgid "Invalid (obstructed) positions will show the building preview overlay in red."
@@ -443,7 +453,7 @@ msgid ""
 "current rally point of the Civic Center away from gathering wood. For that purpose, "
 "right-click on the Civic Center when it is selected (and the flag icon indicating the "
 "rally point is crossed out)."
-msgstr "في هذه الأثناء، يبدو أن لدينا عمالًا كافين يجمعون الخشب. ينبغي أن نزيل نقطة تجمّع المركز المدني الحالية عن جمع الخشب. ولهذا الغرض، انقر بزر الفأرة الأيمن على المركز المدني عندما يكون محدّدًا (وتكون أيقونة الراية الدالة على نقطة التجمّع مشطوبة)."
+msgstr "في هذه الأثناء، يبدو أن لدينا عمالًا كافين يجمعون الخشب. ينبغي أن نزيل نقطة تجمّع المركز المدني الحالية عن جمع الخشب. ولهذا الغرض، انقر بإصبعك على المركز المدني عندما يكون محدّدًا (وتكون أيقونة الراية الدالة على نقطة التجمّع مشطوبة)."
 
 #: maps/tutorials/starting_economy_walkthrough.js:177
 #, javascript-format
@@ -454,7 +464,7 @@ msgstr "لندرّب بعض المدنيين لجمع مزيد من الغذاء
 
 #: maps/tutorials/starting_economy_walkthrough.js:193
 msgid "Do not forget to hold the hotkey and click to train several units."
-msgstr "لا تنسَ الضغط باستمرار على مفتاح الاختصار والنقر لتدريب عدة وحدات."
+msgstr "فعّل زر الدفعات (×5) بجانب قائمة الإنتاج لتدريب 5 وحدات بلمسة واحدة."
 
 #: maps/tutorials/starting_economy_walkthrough.js:194
 msgid "The first icon represents the Civilians."
@@ -494,7 +504,9 @@ msgid ""
 "automatically switch to the next command in their queue when they finish their current "
 "command). Press Escape to get rid of the House cursor so you don't spam Houses all over"
 " the map.\n"
-msgstr "حدّد اثنين من مدنييك المدرَّبين حديثًا ومُرهم ببناء هذه المنازل في المساحة الخالية شرق المركز المدني. انقر أيقونة المنزل في اللوحة أسفل اليمين. وبينما تضغط باستمرار على %(hotkey)s انقر مواضع على الخريطة حيث تريد بناء المنازل. وسيبدأ المدنيون بعدئذ بناء المنازل بالترتيب. (عند إعطائك أمرًا أثناء الضغط باستمرار على %(hotkey)s، تضع الأمر في قائمة انتظار؛ وتنتقل الوحدات تلقائيًا إلى الأمر التالي في قائمة انتظارها عند إنهاء أمرها الحالي). اضغط Escape للتخلص من مؤشر المنزل حتى لا تملأ الخريطة بالمنازل.\n"
+msgstr ""
+"حدّد اثنين من مدنييك المدرَّبين حديثًا ومُرهم ببناء هذه المنازل في المساحة الخالية شرق المركز المدني. انقر أيقونة المنزل في اللوحة أسفل اليمين. وبينما تضغط باستمرار على %(hotkey)s انقر مواضع على الخريطة حيث تريد بناء المنازل. وسيبدأ المدنيون بعدئذ بناء المنازل بالترتيب. (عند إعطائك أمرًا أثناء الضغط باستمرار على %(hotkey)s، تضع الأمر في قائمة انتظار؛ وتنتقل الوحدات تلقائيًا إلى الأمر التالي في قائمة انتظارها عند إنهاء أمرها الحالي). اضغط زر الرجوعape للتخلص من مؤشر المنزل حتى لا تملأ الخريطة بالمنازل.\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:228
 #, javascript-format
@@ -568,7 +580,7 @@ msgid ""
 " area to the south of the Civic Center: there is a lake with some camels around. Move "
 "your cavalry by right-clicking on the point you want to go, and when you see a herd of "
 "camels, right-click on one of them to start hunting for food."
-msgstr "ينبغي أن تكون وحدة الفرسان قد ذبحت كل الدجاج الآن. حدّدها واستكشف المنطقة جنوب المركز المدني: هناك بحيرة حولها بعض الجمال. حرّك فارسك بالنقر بزر الفأرة الأيمن على النقطة التي تريد الذهاب إليها، وعندما ترى قطيع جمال، انقر بزر الفأرة الأيمن على أحدها لبدء الصيد من أجل الغذاء."
+msgstr "ينبغي أن تكون وحدة الفرسان قد ذبحت كل الدجاج الآن. حدّدها واستكشف المنطقة جنوب المركز المدني: هناك بحيرة حولها بعض الجمال. حرّك فارسك بالنقر بإصبعك على النقطة التي تريد الذهاب إليها، وعندما ترى قطيع جمال، انقر بإصبعك على أحدها لبدء الصيد من أجل الغذاء."
 
 #: maps/tutorials/starting_economy_walkthrough.js:334
 msgid ""
@@ -576,11 +588,11 @@ msgid ""
 " Center and set a rally point on a Field by right-clicking on it. If the Field is not "
 "yet finished, new Workers sent by a rally point will help building it, and when built, "
 "they will gather food."
-msgstr "يمكن لما يصل إلى خمسة عمال الجمع من حقل واحد. ولإضافة عمال إضافيين، حدّد المركز المدني وعيّن نقطة تجمّع على حقل بالنقر عليه بزر الفأرة الأيمن. وإذا لم يكن الحقل قد اكتمل بعد، فسيساعد العمال الجدد المرسلون بنقطة التجمّع في بنائه، وعند بنائه سيجمعون الغذاء."
+msgstr "يمكن لما يصل إلى خمسة عمال الجمع من حقل واحد. ولإضافة عمال إضافيين، حدّد المركز المدني وعيّن نقطة تجمّع على حقل بالنقر عليه بالنقر المطوّل. وإذا لم يكن الحقل قد اكتمل بعد، فسيساعد العمال الجدد المرسلون بنقطة التجمّع في بنائه، وعند بنائه سيجمعون الغذاء."
 
 #: maps/tutorials/starting_economy_walkthrough.js:342
 msgid "Select the Civic Center and right-click on the Field."
-msgstr "حدّد المركز المدني وانقر بزر الفأرة الأيمن على الحقل."
+msgstr "حدّد المركز المدني ثم انقر على الحقل لتحديد نقطة التجمّع."
 
 #: maps/tutorials/starting_economy_walkthrough.js:350
 msgid ""
@@ -590,7 +602,7 @@ msgstr "الآن انقر ثلاث مرات على أيقونة المدني ف�
 
 #: maps/tutorials/starting_economy_walkthrough.js:364
 msgid "Click without holding a hotkey to train a single unit."
-msgstr "انقر دون الضغط باستمرار على مفتاح اختصار لتدريب وحدة واحدة."
+msgstr "اترك زر الدفعات على الوضع (×1) لتدريب وحدة واحدة."
 
 #: maps/tutorials/starting_economy_walkthrough.js:375
 msgid ""
@@ -633,7 +645,7 @@ msgid ""
 "two soldiers to build it faster. To do so, select your Civic Center and set up a rally "
 "point on the Barracks foundation by right-clicking on it (you should see a hammer "
 "icon). Then produce two more builders by clicking on the Hoplite icon twice."
-msgstr "لننتظر بناء الثكنات. وبما أن هذا البناء طويل، يمكنك إضافة جنديَّين لبنائه أسرع. وللقيام بذلك، حدّد مركزك المدني وأنشئ نقطة تجمّع على أساس الثكنات بالنقر عليه بزر الفأرة الأيمن (ينبغي أن ترى أيقونة مطرقة). ثم أنتج بنّاءين آخرين بالنقر على أيقونة الهوبليت مرتين."
+msgstr "لننتظر بناء الثكنات. وبما أن هذا البناء طويل، يمكنك إضافة جنديَّين لبنائه أسرع. وللقيام بذلك، حدّد مركزك المدني وأنشئ نقطة تجمّع على أساس الثكنات بالنقر عليه بالنقر المطوّل (ينبغي أن ترى أيقونة مطرقة). ثم أنتج بنّاءين آخرين بالنقر على أيقونة الهوبليت مرتين."
 
 #: maps/tutorials/starting_economy_walkthrough.js:414
 msgid ""
@@ -661,7 +673,7 @@ msgid ""
 " the west of the Civic Center (the cursor changes when hovering the stone quarry while "
 "your soldiers are selected). However, these soldiers were gathering wood, so they may "
 "still carry some wood which would be lost when starting to gather another resource."
-msgstr "للقيام بذلك، يمكننا تحديد ثلاثة جنود مواطنين والنقر بزر الفأرة الأيمن على محجر الحجر غرب المركز المدني (يتغيّر المؤشر عند تمريره فوق محجر الحجر بينما جنودك محدّدون). لكن هؤلاء الجنود كانوا يجمعون الخشب، فقد يحملون بعض الخشب الذي سيُفقد عند بدء جمع مورد آخر."
+msgstr "للقيام بذلك، يمكننا تحديد ثلاثة جنود مواطنين والنقر بإصبعك على محجر الحجر غرب المركز المدني (يتغيّر المؤشر عند تمريره فوق محجر الحجر بينما جنودك محدّدون). لكن هؤلاء الجنود كانوا يجمعون الخشب، فقد يحملون بعض الخشب الذي سيُفقد عند بدء جمع مورد آخر."
 
 #: maps/tutorials/starting_economy_walkthrough.js:436
 #, javascript-format
@@ -670,7 +682,9 @@ msgid ""
 "do so, we will hold %(hotkey)s while clicking to queue orders: select your soldiers, "
 "hold %(hotkey)s and right-click on the Civic Center to deposit their wood and then hold"
 " %(hotkey)s and right-click on the stone quarry to gather it.\n"
-msgstr "لذا، ينبغي أن نأمرهم بإيداع خشبهم في المركز المدني في الطريق. وللقيام بذلك، سنضغط باستمرار على %(hotkey)s أثناء النقر لوضع الأوامر في قائمة الانتظار: حدّد جنودك، واضغط باستمرار على %(hotkey)s وانقر بزر الفأرة الأيمن على المركز المدني لإيداع خشبهم، ثم اضغط باستمرار على %(hotkey)s وانقر بزر الفأرة الأيمن على محجر الحجر لجمعه.\n"
+msgstr ""
+"لذا، ينبغي أن نأمرهم بإيداع خشبهم في المركز المدني في الطريق. وللقيام بذلك، سنضغط باستمرار على %(hotkey)s أثناء النقر لوضع الأوامر في قائمة الانتظار: حدّد جنودك، واضغط باستمرار على %(hotkey)s وانقر بإصبعك على المركز المدني لإيداع خشبهم، ثم اضغط باستمرار على %(hotkey)s وانقر بإصبعك على محجر الحجر لجمعه.\n"
+""
 
 #: maps/tutorials/starting_economy_walkthrough.js:439
 msgid ""

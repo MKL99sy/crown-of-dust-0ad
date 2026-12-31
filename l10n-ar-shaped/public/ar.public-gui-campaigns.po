@@ -23,7 +23,9 @@ msgctxt "Campaign Template"
 msgid ""
 "Discover the new and improved maps in Release XXVIII with a demo campaign, taking you "
 "through all of them."
-msgstr ".ﺎﻌًﻴﻤﺟ ﺎﻫﺮﺒﻋ ﺔﻟﻮﺟ ﻲﻓ ﻙﺬﺧﺄﺗ ﺔﻴﺒﻳﺮﺠﺗ ﺔﻠﻤﺣ ﻝﻼﺧ ﻦﻣ XXVIII ﺭﺍﺪﺻﻹﺍ ﻲﻓ ﺔﻨﺴّﺤﻤﻟﺍﻭ ﺓﺪﻳﺪﺠﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻒﺸﺘﻛﺍ"
+msgstr ""
+"ﺔﻠﻤﺣ ﻝﻼﺧ ﻦﻣ XXVIII ﺭﺍﺪﺻﻹﺍ ﻲﻓ ﺔﻨﺴّﺤﻤﻟﺍﻭ ﺓﺪﻳﺪﺠﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻒﺸﺘﻛﺍ\n"
+".ﺎﻌًﻴﻤﺟ ﺎﻫﺮﺒﻋ ﺔﻟﻮﺟ ﻲﻓ ﻙﺬﺧﺄﺗ ﺔﻴﺒﻳﺮﺠﺗ"
 
 #: campaigns/tutorial.json
 msgctxt "Campaign Template"
@@ -57,7 +59,11 @@ msgid ""
 "the most important thing is to gather resources as fast as possible so you are able to "
 "build enough troops later. Warning: This is very fast at the start, be prepared to run "
 "through the initial bit several times."
-msgstr ".ﺕﺍﺮﻣ ﺓﺪﻋ ﻝﻭﻷﺍ ﺀﺰﺠﻟﺍ ﺭﺍﺮﻜﺘﻟ ﺪﻌﺘﺳﺎﻓ ،ﺍﺪًﺟ ﺔﻌﻳﺮﺳ ﺔﻳﺍﺪﺒﻟﺍ :ﺮﻳﺬﺤﺗ .ﺎﻘًﺣﻻ ﺔﻴﻓﺎﻛ ﺕﺍﻮﻗ ﺀﺎﻨﺑ ﻦﻣ ﻦﻜّﻤﺘﺘﻟ ﻦﻜﻤﻳ ﺎﻣ ﻉﺮﺳﺄﺑ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺟ ﻮﻫ ﻢﻫﻷﺍ ،ﺔﺒﻌﻠﻟﺍ ﻊﻠﻄﻣ ﻲﻓ .ﺔﻴﻠﻋﺎﻔﺑ ﺔﺒﻌﻠﻟﺍ ﺀﺪﺒﻟ ﺎﻴًﺒﻳﺮﻘﺗ ﻼًﻴﻟﺩ ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻫ ﻚﻟ ﻡﺪّﻘﺘﺳ"
+msgstr ""
+"ﻲﻓ .ﺔﻴﻠﻋﺎﻔﺑ ﺔﺒﻌﻠﻟﺍ ﺀﺪﺒﻟ ﺎﻴًﺒﻳﺮﻘﺗ ﻼًﻴﻟﺩ ﺔﻄﻳﺮﺨﻟﺍ ﻩﺬﻫ ﻚﻟ ﻡﺪّﻘﺘﺳ\n"
+"ﻦﻣ ﻦﻜّﻤﺘﺘﻟ ﻦﻜﻤﻳ ﺎﻣ ﻉﺮﺳﺄﺑ ﺩﺭﺍﻮﻤﻟﺍ ﻊﻤﺟ ﻮﻫ ﻢﻫﻷﺍ ،ﺔﺒﻌﻠﻟﺍ ﻊﻠﻄﻣ\n"
+"ﺪﻌﺘﺳﺎﻓ ،ﺍﺪًﺟ ﺔﻌﻳﺮﺳ ﺔﻳﺍﺪﺒﻟﺍ :ﺮﻳﺬﺤﺗ .ﺎﻘًﺣﻻ ﺔﻴﻓﺎﻛ ﺕﺍﻮﻗ ﺀﺎﻨﺑ\n"
+".ﺕﺍﺮﻣ ﺓﺪﻋ ﻝﻭﻷﺍ ﺀﺰﺠﻟﺍ ﺭﺍﺮﻜﺘﻟ"
 
 #: gui/campaigns/default_menu/CampaignMenu.js:185
 msgctxt "campaign status"

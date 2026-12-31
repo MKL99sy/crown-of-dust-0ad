@@ -2257,7 +2257,7 @@ msgstr "أسرع! عدوك قريب من النصر!"
 #: maps/scenarios/treasure_islands.js:71
 #, javascript-format
 msgid "Treasures remaining to collect for victory:  %(remainingTreasures)s!"
-msgstr "الكنوز المتبقية لجمعها من أجل النصر:  %(remainingTreasures)s!"
+msgstr "الكنوز المتبقية لجمعها من أجل النصر: %(remainingTreasures)s!"
 
 #: maps/scenarios/treasure_islands.js:79
 msgid "You have collected a treasure!"
@@ -2701,7 +2701,10 @@ msgid ""
 "\n"
 "The surrounding lands are dotted with ancient and new monuments and temples, while the "
 "lake itself is stocked full of Tilapia, ready for fishing.  "
-msgstr "بحيرة موريس القديمة قرب نهر النيل في صحراء ليبيا استوطنها المصريون واستخدموها منذ عصور ما قبل التاريخ. \n\nالأراضي المحيطة منقّطة بآثار ومعابد قديمة وجديدة، بينما البحيرة نفسها مليئة بأسماك البلطي، جاهزة للصيد.  "
+msgstr ""
+"بحيرة موريس القديمة قرب نهر النيل في صحراء ليبيا استوطنها المصريون واستخدموها منذ عصور ما قبل التاريخ. \n"
+"\n"
+"الأراضي المحيطة منقّطة بآثار ومعابد قديمة وجديدة، بينما البحيرة نفسها مليئة بأسماك البلطي، جاهزة للصيد. "
 
 #: maps/skirmishes/crocodilopolis_4p.xml:39
 msgid "Crocodilopolis (4)"
