@@ -2,9 +2,9 @@
 
 نسخة عربية كاملة ومعدّلة للهاتف المحمول من لعبة الاستراتيجية التاريخية المفتوحة المصدر **0 A.D. Release 28 "Boiorix"** (Wildfire Games)، مبنية فوق بورت أندرويد غير الرسمي `0.28.0-android.5` (ARM64) من `rfsoftware.it`.
 
-## التحميل المباشر (APK)
-- **التحميل المباشر من Google Drive (ملف APK واحد جاهز للتثبيت):** [crown-of-dust-v2-arm64.apk](https://drive.google.com/file/d/1SiWBHDJinGI_VmUNKLG0f239YDcVCa31/view?usp=drivesdk)
-- **صفحة الإصدار على GitHub:** [Releases · v2.0](https://github.com/MKL99sy/crown-of-dust-0ad/releases/tag/v2.0) *(يمكن لصاحب المستودع إرفاق نفس ملف الـ APK يدويًا على صفحة الإصدار إذا رغب بنسخة احتياطية إضافية — `1.81 GiB` ضمن حد `2 GB` في GitHub Releases)*
+## التحميل المباشر من GitHub (APK جاهز للتثبيت)
+- **تحميل مباشر من المتصفح (ملف واحد):** [crown-of-dust-v2-arm64.apk](https://github.com/MKL99sy/crown-of-dust-0ad/releases/download/v2.0/crown-of-dust-v2-arm64.apk)
+- **صفحة الإصدار:** [Releases · v2.0](https://github.com/MKL99sy/crown-of-dust-0ad/releases/tag/v2.0)
 - **الحجم:** `1,948,259,665` بايت (~`1.81 GiB`)
 - **SHA-256:** `0a998b3b976fadee9a7f9a2c57e3a6b0a1cacb77d3242f31bdb51bcb8d46b4be`
 - **المتطلبات:** Android 10+ · معالج ARM64 (`arm64-v8a`) · مساحة فارغة **≥ 6 GB** للتثبيت.
