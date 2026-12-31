@@ -40,7 +40,7 @@ FONT_OVERLAY = ROOT / 'mod_zip_overlay' / 'fonts'
 L10N_LOGICAL = ROOT / 'l10n-ar'
 L10N_SHAPED = ROOT / 'l10n-ar-shaped'
 WORK = ROOT / 'repack_work'
-OUT_APK = ROOT / 'crown-of-dust-v3-arm64.apk'
+OUT_APK = ROOT / 'crown-of-dust-v4-arm64.apk'
 BT = pathlib.Path('/opt/android-sdk/build-tools/35.0.0')
 RES_APK = ROOT / 'build_res' / 'res.apk'
 

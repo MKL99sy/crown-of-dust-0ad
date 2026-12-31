@@ -4,13 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Release tag (e.g. v3.0)
+        description: Release tag (e.g. v4.0)
         required: true
-        default: v3.0
+        default: v4.0
       asset_name:
         description: Output APK filename
         required: true
-        default: crown-of-dust-v3-arm64.apk
+        default: crown-of-dust-v4-arm64.apk
+      part_prefix:
+        description: Split chunk filename prefix on apk-parts branch
+        required: true
+        default: crown-of-dust-v4.apk.part-
       expected_sha256:
         description: Expected SHA-256 of reassembled APK
         required: true
@@ -31,10 +35,11 @@ jobs:
       - name: Reassemble APK and verify SHA-256
         env:
           ASSET_NAME: ${{ inputs.asset_name }}
+          PART_PREFIX: ${{ inputs.part_prefix }}
           EXPECTED: ${{ inputs.expected_sha256 }}
         run: |
-          ls -lh crown-of-dust-v3.apk.part-*
-          cat crown-of-dust-v3.apk.part-* > "$ASSET_NAME"
+          ls -lh ${PART_PREFIX}*
+          cat ${PART_PREFIX}* > "$ASSET_NAME"
           ls -lh "$ASSET_NAME"
           ACTUAL=$(sha256sum "$ASSET_NAME" | awk '{print $1}')
           echo "Expected: $EXPECTED"

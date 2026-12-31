@@ -1,0 +1,9 @@
+{
+	"settings": {
+		"Name": "Incense Road (Mobile Trade)",
+		"Script": "petra_caravan_mobile.js",
+		"Description": "Wide caravan desert map with watering holes and plentiful stone/metal — ideal for Nabataean trade routes and fast camel raids.",
+		"Preview": "sahel_watering_holes.png",
+		"CircularMap": true
+	}
+}

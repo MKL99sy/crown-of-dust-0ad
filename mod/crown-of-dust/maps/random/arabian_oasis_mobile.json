@@ -1,0 +1,9 @@
+{
+	"settings": {
+		"Name": "Arabian Oasis (Mobile Fast)",
+		"Script": "arabian_oasis_mobile.js",
+		"Description": "Fast balanced desert oasis battle crafted for 10-15 minute mobile duels on Small maps. Rich central palms and oasis resources.",
+		"Preview": "oasis.png",
+		"CircularMap": true
+	}
+}

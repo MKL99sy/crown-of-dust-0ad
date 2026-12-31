@@ -4,15 +4,20 @@
 	type="image"
 	sprite="queuePanelShader"
 >
-	<object size="0 2 52 54" type="image" sprite="stretched:session/icons/production.png" tooltip_style="sessionToolTipBottom">
+	<object size="0 2 48 52" type="image" sprite="stretched:session/icons/production.png" tooltip_style="sessionToolTipBottom">
 		<translatableAttribute id="tooltip">Production queue</translatableAttribute>
 		<object name="queueTimeRemaining" ghost="true" style="iconButtonProgress" type="text"/>
 	</object>
-	<object name="mobileBatchToggle" type="button" style="StoneButtonFancy" size="56 5 108 51" tooltip_style="sessionToolTipBottom" caption="×1">
+	<object name="mobileBatchToggle" type="button" style="StoneButtonFancy" size="50 5 100 51" tooltip_style="sessionToolTipBottom" caption="×1">
 		<translatableAttribute id="tooltip">Default batch training size</translatableAttribute>
 		<action on="Press">toggleMobileBatchMode();</action>
 	</object>
-	<object size="114 5 100% 100%">
+	<object name="mobileAutoTrainToggle" type="button" style="StoneButtonFancy" size="104 5 170 51" tooltip_style="sessionToolTipBottom">
+		<translatableAttribute id="caption">Auto</translatableAttribute>
+		<translatableAttribute id="tooltip">Automatically keep training the last unit whenever the building queue is empty.</translatableAttribute>
+		<action on="Press">toggleMobileAutoTrainMode();</action>
+	</object>
+	<object size="174 5 100% 100%">
 		<repeat count="16">
 			<object name="unitQueueButton[n]" hidden="true" style="iconButton" type="button" size="0 0 46 46" tooltip_style="sessionToolTipBottom">
 				<object name="unitQueueIcon[n]" ghost="true" type="image" size="3 3 43 43"/>

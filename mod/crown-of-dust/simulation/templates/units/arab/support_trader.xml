@@ -14,4 +14,7 @@
   <VisualActor>
     <Actor>units/kushites/trader.xml</Actor>
   </VisualActor>
+  <Trader>
+    <GainMultiplier op="mul">1.10</GainMultiplier>
+  </Trader>
 </Entity>

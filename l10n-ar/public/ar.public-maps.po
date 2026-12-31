@@ -3436,3 +3436,19 @@ msgstr "الجبال الحاجزة لوطن الفرس، الممتدة عبر 
 #: maps/skirmishes/zagros_mountains_2p.xml:39
 msgid "Zagros Mountains (2)"
 msgstr "جبال زاغروس (2)"
+
+#: crown-of-dust/v4-maps
+msgid "Arabian Oasis (Mobile Fast)"
+msgstr "واحة العرب السريعة (موبايل)"
+
+#: crown-of-dust/v4-maps
+msgid "Fast balanced desert oasis battle crafted for 10-15 minute mobile duels on Small maps. Rich central palms and oasis resources."
+msgstr "معركة واحة صحراوية سريعة ومتوازنة مصمّمة لجولات موبايل من 10 إلى 15 دقيقة على الخرائط الصغيرة مع موارد وفيرة حول الواحة."
+
+#: crown-of-dust/v4-maps
+msgid "Incense Road (Mobile Trade)"
+msgstr "طريق البخور (تجارة موبايل)"
+
+#: crown-of-dust/v4-maps
+msgid "Wide caravan desert map with watering holes and plentiful stone/metal — ideal for Nabataean trade routes and fast camel raids."
+msgstr "خريطة قوافل صحراوية بآبار مياه وحجر ومعدن وفير — مثالية لطرق التجارة النبطية وغارات الهجانة السريعة."

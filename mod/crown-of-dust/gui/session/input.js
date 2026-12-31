@@ -1538,6 +1538,8 @@ function addTrainingToQueue(selection, trainEntType, playerState)
 	}
 	else
 	{
+		if (typeof recordAutoTrainOrder === "function")
+			recordAutoTrainOrder(appropriateBuildings, trainEntType);
 		let countToTrain = g_MobileBatchMode ? getDefaultBatchTrainingSize() : 1;
 		let buildingsForTraining = appropriateBuildings;
 		if (canBeAddedCount !== undefined)
@@ -1775,10 +1777,15 @@ function clearSelection()
 
 
 /**
- * Crown of Dust v3.0: Touch-friendly ×1 / ×5 batch training toggle.
- * Replaces desktop Shift+Click modifier.
+ * Crown of Dust v4.0:
+ *  - Touch ×1 / ×5 batch training toggle
+ *  - Continuous Auto-Train toggle (per building, remembers last trained template)
+ *  - One-tap Select All Army helper
  */
 var g_MobileBatchMode = false;
+var g_MobileAutoTrainMode = false;
+var g_AutoTrainMap = {};
+var g_LastAutoTrainTick = 0;
 
 function toggleMobileBatchMode()
 {
@@ -1791,6 +1798,102 @@ function updateMobileBatchToggleCaption()
 	const btn = Engine.GetGUIObjectByName("mobileBatchToggle");
 	if (!btn)
 		return;
-	const sz = getDefaultBatchTrainingSize();
-	btn.caption = g_MobileBatchMode ? ("×" + sz) : "×1";
+	btn.caption = g_MobileBatchMode ? ("×" + getDefaultBatchTrainingSize()) : "×1";
+}
+
+function toggleMobileAutoTrainMode()
+{
+	g_MobileAutoTrainMode = !g_MobileAutoTrainMode;
+	if (!g_MobileAutoTrainMode)
+		g_AutoTrainMap = {};
+	const btn = Engine.GetGUIObjectByName("mobileAutoTrainToggle");
+	if (btn)
+		btn.caption = g_MobileAutoTrainMode ? ("✓ " + translate("Auto")) : translate("Auto");
+}
+
+function recordAutoTrainOrder(buildings, templateName)
+{
+	if (!g_MobileAutoTrainMode || !buildings || !templateName)
+		return;
+	for (const id of buildings)
+		g_AutoTrainMap[id] = templateName;
+}
+
+function tickMobileAutoTrain(now)
+{
+	if (!g_MobileAutoTrainMode || (now - g_LastAutoTrainTick) < 2000)
+		return;
+	g_LastAutoTrainTick = now;
+	if (g_IsNetworked && g_Paused)
+		return;
+	const pid = Engine.GetPlayerID();
+	if (pid <= 0)
+		return;
+	const simState = GetSimState();
+	const playerState = simState && simState.players && simState.players[pid];
+	if (!playerState || playerState.popCount >= playerState.popLimit)
+		return;
+	const ids = Object.keys(g_AutoTrainMap).map(Number);
+	if (!ids.length)
+		return;
+	for (const id of ids)
+	{
+		const st = GetEntityState(id);
+		if (!st || st.player !== pid || !st.production)
+		{
+			delete g_AutoTrainMap[id];
+			continue;
+		}
+		if (st.production.queue && st.production.queue.length > 0)
+			continue;
+		const tplName = g_AutoTrainMap[id];
+		const tpl = GetTemplateData(tplName, pid);
+		if (!tpl || !tpl.cost)
+			continue;
+		const lim = getEntityLimitAndCount(playerState, tplName);
+		if (lim && lim.canBeAddedCount !== undefined && lim.canBeAddedCount <= 0)
+			continue;
+		const needed = Engine.GuiInterfaceCall("GetNeededResources", {
+			"cost": multiplyEntityCosts(tpl, 1),
+			"player": pid
+		});
+		if (!needed)
+			Engine.PostNetworkCommand({
+				"type": "train",
+				"template": tplName,
+				"count": 1,
+				"entities": [id],
+				"pushFront": false
+			});
+	}
+}
+
+function selectAllMobileArmy()
+{
+	const pid = Engine.GetPlayerID();
+	if (pid <= 0)
+		return;
+	const entIds = Engine.GuiInterfaceCall("GetPlayerEntities");
+	if (!entIds || !entIds.length)
+		return;
+	const states = GetMultipleEntityStates(entIds);
+	const army = [];
+	for (const id of entIds)
+	{
+		const st = states[id];
+		if (!st || !st.identity || !st.identity.classes)
+			continue;
+		const cls = st.identity.classes;
+		if (cls.includes("Structure") || cls.includes("Ship") || cls.includes("Support") || cls.includes("Domestic"))
+			continue;
+		if (cls.includes("Soldier") || cls.includes("Champion") || cls.includes("Hero"))
+			army.push(id);
+	}
+	if (!army.length)
+	{
+		Engine.GuiInterfaceCall("PlaySoundForPlayer", { "name": "no_idle_unit" });
+		return;
+	}
+	g_Selection.reset();
+	g_Selection.addList(army);
 }

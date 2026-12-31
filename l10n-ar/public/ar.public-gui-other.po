@@ -8551,3 +8551,27 @@ msgstr "×1"
 #: crown-of-dust/v3-options
 msgid "×5"
 msgstr "×5"
+
+#: crown-of-dust/v4-ui
+msgid "Quick Battle"
+msgstr "معركة سريعة"
+
+#: crown-of-dust/v4-ui
+msgid "Jump straight into a fast 1v1 desert duel as the Arabs (Nabataeans)."
+msgstr "ابدأ فورًا معركة صحراوية سريعة 1 ضد 1 بقيادة العرب (الأنباط)."
+
+#: crown-of-dust/v4-ui
+msgid "Automatically keep training the last unit whenever the building queue is empty."
+msgstr "يستمر تلقائيًا في تدريب آخر وحدة عند فراغ قائمة انتظار المبنى."
+
+#: crown-of-dust/v4-ui
+msgid "Idle"
+msgstr "خامل"
+
+#: crown-of-dust/v4-ui
+msgid "Army"
+msgstr "الجيش"
+
+#: crown-of-dust/v4-ui
+msgid "Select all combat military units on the battlefield."
+msgstr "تحديد كل الوحدات القتالية في ساحة المعركة."

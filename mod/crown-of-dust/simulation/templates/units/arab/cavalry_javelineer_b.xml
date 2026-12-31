@@ -12,9 +12,15 @@
     </Requirements>
   </Identity>
   <Promotion>
-    <Entity>units/arab/cavalry_javelineer_a</Entity>
+    <Entity>units/arab/cavalry_javelineer_a  <UnitMotion>
+    <WalkSpeed op="mul">1.12</WalkSpeed>
+  </UnitMotion>
+</Entity>
   </Promotion>
   <VisualActor>
     <Actor>units/ptolemies/camel_archer_b_m.xml</Actor>
   </VisualActor>
+  <UnitMotion>
+    <WalkSpeed op="mul">1.12</WalkSpeed>
+  </UnitMotion>
 </Entity>

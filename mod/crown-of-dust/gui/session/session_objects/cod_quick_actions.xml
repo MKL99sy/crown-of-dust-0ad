@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object name="codQuickActions" size="100%-82 100%-290 100%-6 100%-174" z="65">
+	<object name="idleWorkerQuickBtn" type="button" style="StoneButtonFancy" size="0 0 74 50" tooltip_style="sessionToolTip">
+		<translatableAttribute id="caption">Idle</translatableAttribute>
+		<translatableAttribute id="tooltip">Find idle worker</translatableAttribute>
+		<action on="Press">if (typeof g_WorkerTypes !== "undefined") findIdleUnit(g_WorkerTypes);</action>
+	</object>
+	<object name="selectArmyQuickBtn" type="button" style="StoneButtonFancy" size="0 56 74 106" tooltip_style="sessionToolTip">
+		<translatableAttribute id="caption">Army</translatableAttribute>
+		<translatableAttribute id="tooltip">Select all combat military units on the battlefield.</translatableAttribute>
+		<action on="Press">selectAllMobileArmy();</action>
+	</object>
+</object>

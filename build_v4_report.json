@@ -1,0 +1,18 @@
+{
+  "apk": "/home/antigravity/crown-of-dust/crown-of-dust-v4-arm64.apk",
+  "size_bytes": 1948276049,
+  "sha256": "289e68dd7666a5e81904da9f80a0656824d417184f6aea3704bcb13dca366fb7",
+  "po_counts": {
+    "files": 18,
+    "total": 7056,
+    "translated": 7056,
+    "fuzzy": 0,
+    "shaped_msgstrs": 7103
+  },
+  "public_zip_stats": {
+    "replaced": 40,
+    "added": 111,
+    "dropped_xmb": 26,
+    "po_files": 16
+  }
+}

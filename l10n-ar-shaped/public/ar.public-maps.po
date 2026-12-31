@@ -4089,3 +4089,23 @@ msgstr ""
 #: maps/skirmishes/zagros_mountains_2p.xml:39
 msgid "Zagros Mountains (2)"
 msgstr "(2) ﺱﻭﺮﻏﺍﺯ ﻝﺎﺒﺟ"
+
+#: crown-of-dust/v4-maps
+msgid "Arabian Oasis (Mobile Fast)"
+msgstr "(ﻞﻳﺎﺑﻮﻣ) ﺔﻌﻳﺮﺴﻟﺍ ﺏﺮﻌﻟﺍ ﺔﺣﺍﻭ"
+
+#: crown-of-dust/v4-maps
+msgid "Fast balanced desert oasis battle crafted for 10-15 minute mobile duels on Small maps. Rich central palms and oasis resources."
+msgstr ""
+"10 ﻦﻣ ﻞﻳﺎﺑﻮﻣ ﺕﻻﻮﺠﻟ ﺔﻤﻤّﺼﻣ ﺔﻧﺯﺍﻮﺘﻣﻭ ﺔﻌﻳﺮﺳ ﺔﻳﻭﺍﺮﺤﺻ ﺔﺣﺍﻭ ﺔﻛﺮﻌﻣ\n"
+".ﺔﺣﺍﻮﻟﺍ ﻝﻮﺣ ﺓﺮﻴﻓﻭ ﺩﺭﺍﻮﻣ ﻊﻣ ﺓﺮﻴﻐﺼﻟﺍ ﻂﺋﺍﺮﺨﻟﺍ ﻰﻠﻋ ﺔﻘﻴﻗﺩ 15 ﻰﻟﺇ"
+
+#: crown-of-dust/v4-maps
+msgid "Incense Road (Mobile Trade)"
+msgstr "(ﻞﻳﺎﺑﻮﻣ ﺓﺭﺎﺠﺗ) ﺭﻮﺨﺒﻟﺍ ﻖﻳﺮﻃ"
+
+#: crown-of-dust/v4-maps
+msgid "Wide caravan desert map with watering holes and plentiful stone/metal — ideal for Nabataean trade routes and fast camel raids."
+msgstr ""
+"ﻕﺮﻄﻟ ﺔﻴﻟﺎﺜﻣ — ﺮﻴﻓﻭ ﻥﺪﻌﻣﻭ ﺮﺠﺣﻭ ﻩﺎﻴﻣ ﺭﺎﺑﺂﺑ ﺔﻳﻭﺍﺮﺤﺻ ﻞﻓﺍﻮﻗ ﺔﻄﻳﺮﺧ\n"
+".ﺔﻌﻳﺮﺴﻟﺍ ﺔﻧﺎﺠﻬﻟﺍ ﺕﺍﺭﺎﻏﻭ ﺔﻴﻄﺒﻨﻟﺍ ﺓﺭﺎﺠﺘﻟﺍ"

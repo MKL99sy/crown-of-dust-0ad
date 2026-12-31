@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about">حول تاج الغبار</string>
-    <string name="about_message">تاج الغبار — Crown of Dust (0 A.D. الإصدار العربي للهاتف)\n0.28.0 · Android.5\n\nاللعبة الأصلية والرسومات والصوتيات من Wildfire Games والمساهمين (GPL-2.0-or-later / CC BY-SA 3.0).\n\nبورت أندرويد المجتمعي غير الرسمي: rfsoftware.it\n\nتعديل تاج الغبار v3.0: تعريب موبايل أصلي + حساسية كاميرا متوازنة + إعدادات مبسّطة وتدريب (×5) باللمس + حضارة العرب (الأنباط).\n\nتتطلب التهيئة الأولى نحو 2.1 GB مساحة حرة إضافية.</string>
+    <string name="about_message">تاج الغبار — Crown of Dust (0 A.D. الإصدار العربي للهاتف)\n0.28.0 · Android.5\n\nاللعبة الأصلية والرسومات والصوتيات من Wildfire Games والمساهمين (GPL-2.0-or-later / CC BY-SA 3.0).\n\nبورت أندرويد المجتمعي غير الرسمي: rfsoftware.it\n\nتاج الغبار v4.0: معركة سريعة بضغطة + تدريب تلقائي و(×5) + أزرار الجيش والعامل الخامل + خرائط صحراوية للموبايل + كاميرا متوازنة + حضارة العرب (الأنباط).\n\nتتطلب التهيئة الأولى نحو 2.1 GB مساحة حرة إضافية.</string>
     <string name="app_name">تاج الغبار</string>
     <string name="checking">جارٍ التحقق من بيانات اللعبة…</string>
     <string name="controls">دليل التحكم باللمس</string>
@@ -11,7 +11,7 @@
     <string name="launcher_subtitle">Crown of Dust · 0 A.D. R28</string>
     <string name="launcher_tagline">ابنِ حضارتك. قُد جيوشك. اصنع التاريخ.</string>
     <string name="launcher_title">تاج الغبار</string>
-    <string name="launcher_version">0.28.0 · v3.0 · العربية</string>
+    <string name="launcher_version">0.28.0 · v4.0 · العربية</string>
     <string name="play">ابدأ اللعب</string>
     <string name="preparation_error">فشلت التهيئة: %1$s</string>
     <string name="preparing">جارٍ تهيئة بيانات اللعبة…</string>
